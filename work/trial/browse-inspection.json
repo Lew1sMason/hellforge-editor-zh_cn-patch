@@ -1,0 +1,20 @@
+{
+  "editorVersion": "0.4.2",
+  "upstreamCommit": "d8a8b46ea830d0a3b8811199180563a803a79bbb",
+  "dllSha256": "45440A25C26D9D744EA01CE1F78657B418C1B722BCFEA2E73422F6A24EEBD021",
+  "annotationCommit": "ea3d802",
+  "renderer": "Direct3D 11 (standalone window)",
+  "windowSize": [
+    1600,
+    900
+  ],
+  "assetBytes": 56745869,
+  "launchScript": "work/preview/browse-inspection/open-inspection.bat",
+  "screenshot": "work/qa/browse-inspection.png",
+  "offlineScales": [
+    90,
+    100,
+    150
+  ],
+  "inspection": "running at verification"
+}

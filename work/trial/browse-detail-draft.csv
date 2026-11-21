@@ -2,7 +2,7 @@
 nav_group_0,nav_group,WEAPONS,catalog:index.categories[].group,武器,
 nav_group_1,nav_group,STRATAGEMS,catalog:index.categories[].group,战略配备,
 nav_group_2,nav_group,EQUIPMENT,catalog:index.categories[].group,装备,
-nav_group_3,nav_group,HELLDIVER,catalog:index.categories[].group,HELLDIVER（用户注：如果是最左栏的话，可以译为“绝地潜兵”）,专名，暂无本地可核实译法，保留英文。
+nav_group_3,nav_group,HELLDIVER,catalog:index.categories[].group,绝地潜兵,左栏分组与分类统一为「绝地潜兵」。
 nav_group_4,nav_group,ENEMIES,catalog:index.categories[].group,敌人,
 nav_group_5,nav_group,SPAWNING,catalog:index.categories[].group,生成,
 nav_group_6,nav_group,EFFECTS,catalog:index.categories[].group,效果,
@@ -16,12 +16,12 @@ nav_support,nav,Support Weapons,support,支援武器,
 nav_backpacks,nav,Support Backpacks,backpacks,支援背包,
 nav_vehicles,nav,Vehicles,vehicles,载具,
 nav_mission,nav,Mission,mission,任务,
-nav_boosters,nav,Boosters,boosters,强化剂（用户注：“需要进入实际面板查看地址，初步怀疑是‘强化效果’，如果没错的话内涵‘Hellpod什么什么Optimization’之类的词条”）,
-nav_helldiver,nav,Helldiver,helldiver,Helldiver,专名，保留英文，与分组标题一致。
-nav_perks,nav,Armor perks,perks,护甲专长（用户注：译为护甲强化效果）,
-nav_terminids,nav,Terminids,terminids,Terminids（用户注：译为终结族）,阵营名，保留英文；与筛选同名。
-nav_automatons,nav,Automatons,automatons,Automatons（用户注：译为机器人）,阵营名，保留英文；与筛选同名。
-nav_illuminate,nav,Illuminate,illuminate,Illuminate（用户注：译为光能者）,阵营名，保留英文；与筛选同名。
+nav_boosters,nav,Boosters,boosters,强化效果,已核实该分类含 Hellpod Space Optimization。
+nav_helldiver,nav,Helldiver,helldiver,绝地潜兵,与分组标题统一为「绝地潜兵」。
+nav_perks,nav,Armor perks,perks,护甲强化效果,
+nav_terminids,nav,Terminids,terminids,终结族,阵营名统一为「终结族」，与筛选同名。
+nav_automatons,nav,Automatons,automatons,机器人,阵营名统一为「机器人」，与筛选同名。
+nav_illuminate,nav,Illuminate,illuminate,光能者,阵营名统一为「光能者」，与筛选同名。
 nav_structures,nav,Structures,structures,建筑,
 nav_entities,nav,Other Entities,entities,其他实体,
 nav_difficulty,nav,Mission Difficulty,difficulty,任务难度,
@@ -42,9 +42,9 @@ filter_6,filter,Energy-Based,Energy-Based,能量,
 filter_7,filter,Special,Special,特殊,
 filter_8,filter,Pistol,Pistol,手枪,
 filter_9,filter,Melee,Melee,近战,
-filter_10,filter,Terminids,Terminids,Terminids,与分类同名，保留英文。
-filter_11,filter,Automatons,Automatons,Automatons,与分类同名，保留英文。
-filter_12,filter,Illuminate,Illuminate,Illuminate,与分类同名，保留英文。
+filter_10,filter,Terminids,Terminids,终结族,与分类同名，统一为「终结族」。
+filter_11,filter,Automatons,Automatons,机器人,与分类同名，统一为「机器人」。
+filter_12,filter,Illuminate,Illuminate,光能者,与分类同名，统一为「光能者」。
 filter_13,filter,Super Earth,Super Earth,超级地球,
 filter_14,filter,Unknown,Unknown,未知,
 projectile_header,header,Projectile,Projectile,投射物,分组标题，指投射物设置。

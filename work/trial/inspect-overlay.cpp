@@ -1,0 +1,176 @@
+#define main UpstreamOverlayTest
+#include "test/overlay_test.cpp"
+#undef main
+#include <vector>
+
+static LRESULT CALLBACK InspectionWindow(HWND window, UINT message, WPARAM key, LPARAM param)
+{
+    if (message == WM_DESTROY) {
+        PostQuitMessage(0);
+        return 0;
+    }
+    return DefWindowProcW(window, message, key, param);
+}
+
+static bool SaveFrame(const char* path, ID3D11Device* device, ID3D11DeviceContext* context,
+                      ID3D11Texture2D* target)
+{
+    D3D11_TEXTURE2D_DESC image;
+    target->GetDesc(&image);
+    image.Usage = D3D11_USAGE_STAGING;
+    image.BindFlags = 0;
+    image.CPUAccessFlags = D3D11_CPU_ACCESS_READ;
+    image.MiscFlags = 0;
+    ID3D11Texture2D* staging = nullptr;
+    if (FAILED(device->CreateTexture2D(&image, nullptr, &staging))) return false;
+    context->CopyResource(staging, target);
+    D3D11_MAPPED_SUBRESOURCE mapped;
+    if (FAILED(context->Map(staging, 0, D3D11_MAP_READ, 0, &mapped))) {
+        staging->Release();
+        return false;
+    }
+    const DWORD rowBytes = image.Width * 4;
+    const DWORD imageBytes = rowBytes * image.Height;
+    BITMAPINFOHEADER info = {sizeof info, (LONG)image.Width, -(LONG)image.Height, 1, 32, BI_RGB};
+    BITMAPFILEHEADER file = {0x4D42, (DWORD)(sizeof file + sizeof info + imageBytes), 0, 0,
+                            (DWORD)(sizeof file + sizeof info)};
+    FILE* output = fopen(path, "wb");
+    bool ok = output != nullptr;
+    if (output) {
+        ok = fwrite(&file, sizeof file, 1, output) == 1 && fwrite(&info, sizeof info, 1, output) == 1;
+        std::vector<unsigned char> row(rowBytes);
+        for (UINT y = 0; ok && y < image.Height; ++y) {
+            const auto* source = static_cast<const unsigned char*>(mapped.pData) + y * mapped.RowPitch;
+            for (UINT x = 0; x < rowBytes; x += 4) {
+                row[x] = source[x + 2];
+                row[x + 1] = source[x + 1];
+                row[x + 2] = source[x];
+                row[x + 3] = 255;
+            }
+            ok = fwrite(row.data(), 1, rowBytes, output) == rowBytes;
+        }
+        ok = fclose(output) == 0 && ok;
+    }
+    context->Unmap(staging, 0);
+    staging->Release();
+    return ok;
+}
+
+int main(int argc, char** argv)
+{
+    if (argc != 4 || strlen(argv[2]) >= sizeof g_folder) {
+        fputs("Usage: inspect-overlay.exe <editor.dll> <test catalogue folder> <initial.bmp>\n", stderr);
+        return 2;
+    }
+    setvbuf(stdout, nullptr, _IONBF, 0);
+    SetProcessDPIAware();
+    if (MH_Initialize() != MH_OK) {
+        fputs("Could not initialize the test hook provider.\n", stderr);
+        return 1;
+    }
+    snprintf(g_folder, sizeof g_folder, "%s", argv[2]);
+    g_api.version = HF_MOD_SDK_VERSION;
+    g_api.size = sizeof g_api;
+    g_api.log = Log;
+    g_api.build_id = Build;
+    g_api.on = On;
+    g_api.hook = Hook;
+    g_api.mod_folder = ModFolder;
+    g_api.set_live = SetLive;
+    g_api.get_live = GetLive;
+    g_api.record = Record;
+    g_api.get_stat = GetStat;
+    g_api.session = Session;
+    g_api.content = Content;
+    g_mod.api = &g_api;
+
+    const HINSTANCE instance = GetModuleHandleW(nullptr);
+    WNDCLASSEXW type = {sizeof type, 0, InspectionWindow, 0, 0, instance, nullptr, LoadCursor(nullptr, IDC_ARROW),
+        nullptr, nullptr, L"HellForgeEditorInspection", nullptr};
+    if (!RegisterClassExW(&type)) return 1;
+    constexpr DWORD style = WS_OVERLAPPED | WS_CAPTION | WS_SYSMENU | WS_MINIMIZEBOX;
+    RECT work = {0, 0, 1600, 900};
+    SystemParametersInfoW(SPI_GETWORKAREA, 0, &work, 0);
+    const LONG availableWidth = work.right - work.left - 70;
+    const LONG availableHeight = work.bottom - work.top - 85;
+    const UINT width = availableWidth < 640 ? 640 : availableWidth < 1600 ? (UINT)availableWidth : 1600;
+    const UINT height = availableHeight < 480 ? 480 : availableHeight < 900 ? (UINT)availableHeight : 900;
+    RECT rect = {0, 0, (LONG)width, (LONG)height};
+    AdjustWindowRect(&rect, style, FALSE);
+    HWND window = CreateWindowExW(0, type.lpszClassName, L"HellForge Editor - Inspection (F8 / Alt+F4)", style,
+        work.left + 20, work.top + 16, rect.right - rect.left, rect.bottom - rect.top, nullptr, nullptr, instance, nullptr);
+    if (!window) {
+        fprintf(stderr, "Could not create the inspection window (Win32 %lu).\n", GetLastError());
+        return 1;
+    }
+
+    ID3D11Device* device = nullptr;
+    ID3D11DeviceContext* context = nullptr;
+    IDXGIFactory2* factory = nullptr;
+    IDXGISwapChain1* chain = nullptr;
+    DXGI_SWAP_CHAIN_DESC1 display = {};
+    display.Width = width;
+    display.Height = height;
+    display.Format = DXGI_FORMAT_R8G8B8A8_UNORM;
+    display.SampleDesc.Count = 1;
+    display.BufferUsage = DXGI_USAGE_RENDER_TARGET_OUTPUT;
+    display.BufferCount = 1;
+    display.SwapEffect = DXGI_SWAP_EFFECT_SEQUENTIAL;
+    const HRESULT gpu = D3D11CreateDevice(nullptr, D3D_DRIVER_TYPE_HARDWARE, nullptr, 0, nullptr, 0,
+                                          D3D11_SDK_VERSION, &device, nullptr, &context);
+    if (FAILED(gpu) || FAILED(CreateDXGIFactory1(IID_PPV_ARGS(&factory))) ||
+        FAILED(factory->CreateSwapChainForHwnd(device, window, &display, nullptr, nullptr, &chain))) {
+        fprintf(stderr, "Could not start the Direct3D 11 inspection renderer (device 0x%08lx).\n", (unsigned long)gpu);
+        return 1;
+    }
+    factory->MakeWindowAssociation(window, DXGI_MWA_NO_ALT_ENTER);
+    HMODULE editor = LoadLibraryA(argv[1]);
+    using Init = int (*)(const HfApi*, HfMod*);
+    Init init = editor ? (Init)(void*)GetProcAddress(editor, "hellforge_mod_init") : nullptr;
+    if (!init || init(&g_api, &g_mod) || !g_ready) {
+        fputs("Could not initialize the Editor DLL.\n", stderr);
+        return 1;
+    }
+    g_ready(&g_mod, HF_EVENT_ENTITIES_READY, nullptr);
+    ShowWindow(window, SW_SHOW);
+    UpdateWindow(window);
+
+    ID3D11Texture2D* target = nullptr;
+    ID3D11RenderTargetView* view = nullptr;
+    if (FAILED(chain->GetBuffer(0, IID_PPV_ARGS(&target))) ||
+        FAILED(device->CreateRenderTargetView(target, nullptr, &view))) return 1;
+    const float clear[4] = {0.032f, 0.037f, 0.05f, 1.0f};
+    unsigned frame = 0;
+    MSG message;
+    while (IsWindow(window)) {
+        while (PeekMessageW(&message, nullptr, 0, 0, PM_REMOVE)) {
+            TranslateMessage(&message);
+            DispatchMessageW(&message);
+        }
+        if (!IsWindow(window)) break;
+        if (IsIconic(window)) { Sleep(80); continue; }
+        if (frame == 8) Key(window, VK_F8);
+        context->OMSetRenderTargets(1, &view, nullptr);
+        context->ClearRenderTargetView(view, clear);
+        const HRESULT shown = chain->Present(1, 0);
+        if (FAILED(shown)) {
+            fprintf(stderr, "Present failed (0x%08lx).\n", (unsigned long)shown);
+            return 1;
+        }
+        if (frame == 35) {
+            if (g_drawing && SaveFrame(argv[3], device, context, target))
+                printf("Inspection ready: %u x %u, screenshot saved.\n", width, height);
+            else
+                fputs("Inspection window opened, but the Editor screenshot is unavailable.\n", stderr);
+        }
+        ++frame;
+        Sleep(shown == DXGI_STATUS_OCCLUDED ? 80 : 8);
+    }
+    view->Release();
+    target->Release();
+    chain->Release();
+    factory->Release();
+    context->Release();
+    device->Release();
+    return 0;
+}

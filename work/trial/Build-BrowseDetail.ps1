@@ -1,13 +1,15 @@
+param([switch]$Inspection)
+
 $ErrorActionPreference = 'Stop'
 $PSNativeCommandUseErrorActionPreference = $true
 
 $build = (Resolve-Path -LiteralPath (Join-Path $PSScriptRoot '../build/editor-0.4.2')).Path
-$project = Join-Path $build 'detail-source'
+$project = Join-Path $build $(if ($Inspection) { 'inspection-source' } else { 'detail-source' })
 $editor = Join-Path $project 'native/editor'
 $zig = Join-Path $build 'tools/zig-x86_64-windows-0.17.0/zig.exe'
 $imgui = Join-Path $build 'tools/imgui-1.91.9b'
 $objects = Join-Path $build 'source/artifacts/editor/obj'
-$dest = Join-Path $build 'browse-detail'
+$dest = Join-Path $build $(if ($Inspection) { 'browse-inspection' } else { 'browse-detail' })
 $env:ZIG_GLOBAL_CACHE_DIR = Join-Path $build 'zig-global-cache'
 $env:ZIG_LOCAL_CACHE_DIR = Join-Path $build 'zig-local-cache'
 $common = @('-target', 'x86_64-windows-gnu', '-O2', '-std=c++17', '-fno-exceptions', '-fno-rtti',
