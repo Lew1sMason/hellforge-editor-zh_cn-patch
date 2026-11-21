@@ -1,0 +1,34 @@
+{
+  "editorVersion": "0.4.2",
+  "upstreamCommit": "d8a8b46ea830d0a3b8811199180563a803a79bbb",
+  "probeText": "内置风灵月影",
+  "originalSha256": "73989B7828219A86E8C562247C78DCD56AA1C3077D284C825A9F221429221FB3",
+  "probeSha256": "487D2F031D066D3519C564C49DB0219AB031E9DB0C3C2D4EBD67F85422043ADB",
+  "dllBytes": 1931776,
+  "previousTranslationCount": 21,
+  "newEntries": 86,
+  "keptEnglish": 8,
+  "sampleObject": "weapons/AR-59 Suppressor",
+  "sampleSection": "c|projectile",
+  "offlineChecks": {
+    "scales": [
+      90,
+      100,
+      150
+    ],
+    "glyphCoverage": "pass",
+    "textWidth": "pass",
+    "headerWidths": [
+      726.7,
+      745.0,
+      740.7
+    ],
+    "headerLimit": 1210,
+    "atlasSizes": [
+      "1024x2048",
+      "1024x2048",
+      "2048x2048"
+    ]
+  },
+  "gameAcceptance": "pending"
+}

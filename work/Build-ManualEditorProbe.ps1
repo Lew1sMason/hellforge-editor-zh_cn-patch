@@ -1,4 +1,4 @@
-param([switch]$BrowseTrial)
+param([switch]$BrowseTrial, [switch]$BrowseDetail)
 
 $ErrorActionPreference = 'Stop'
 
@@ -7,7 +7,11 @@ $preview = Join-Path $PSScriptRoot 'preview'
 $packageName = 'HellForge-Editor-0.4.2-font-probe-dragdrop'
 $payloadInfo = $probeInfo
 $payload = Join-Path $preview 'editor-0.4.2-font-probe/probe/hellforge_editor.dll'
-if ($BrowseTrial) {
+if ($BrowseDetail) {
+    $packageName = 'HellForge-Editor-0.4.2-browse-detail-dragdrop'
+    $payloadInfo = Get-Content -Raw -LiteralPath (Join-Path $PSScriptRoot 'trial/browse-detail.json') | ConvertFrom-Json
+    $payload = Join-Path $PSScriptRoot 'build/editor-0.4.2/browse-detail/hellforge_editor.dll'
+} elseif ($BrowseTrial) {
     $packageName = 'HellForge-Editor-0.4.2-browse-trial-dragdrop'
     $payloadInfo = Get-Content -Raw -LiteralPath (Join-Path $PSScriptRoot 'trial/browse-trial.json') | ConvertFrom-Json
     $payload = Join-Path $PSScriptRoot 'build/editor-0.4.2/browse-trial/hellforge_editor.dll'
@@ -22,13 +26,16 @@ Copy-Item -LiteralPath (Join-Path $templates 'support') -Destination $package.Fu
 foreach ($name in 'install.bat', '备份.bat', '卸载探针.bat', '使用说明.txt') {
     Copy-Item -LiteralPath (Join-Path $templates $name) -Destination $package.FullName
 }
-if ($BrowseTrial) {
+if ($BrowseTrial -or $BrowseDetail) {
     $installer = Join-Path $package.FullName 'install.bat'
     $installerText = [IO.File]::ReadAllText($installer).Replace($probeInfo.probeSha256, $payloadInfo.probeSha256)
     [IO.File]::WriteAllText($installer, $installerText)
     $instructions = Join-Path $package.FullName '使用说明.txt'
     $guide = [IO.File]::ReadAllText($instructions).Replace('中文显示探针', '浏览页简中试译')
-    $guide = $guide.Replace('“中文验证”，相邻页签可以点击且没有重叠。', ('“{0}”，检查顶部页签、浏览页按钮、列头和按键提示。' -f $payloadInfo.probeText))
+    $check = if ($BrowseDetail) {
+        '“{0}”，检查左侧分类和筛选按钮，再进入主武器的 AR-59 Suppressor，展开「投射物」分组和下级字段。'
+    } else { '“{0}”，检查顶部页签、浏览页按钮、列头和按键提示。' }
+    $guide = $guide.Replace('“中文验证”，相邻页签可以点击且没有重叠。', ($check -f $payloadInfo.probeText))
     [IO.File]::WriteAllText($instructions, $guide)
 }
 

@@ -1,0 +1,87 @@
+﻿id,kind,source,locator,translation,note
+nav_group_0,nav_group,WEAPONS,catalog:index.categories[].group,武器,
+nav_group_1,nav_group,STRATAGEMS,catalog:index.categories[].group,战略配备,
+nav_group_2,nav_group,EQUIPMENT,catalog:index.categories[].group,装备,
+nav_group_3,nav_group,HELLDIVER,catalog:index.categories[].group,HELLDIVER,专名，暂无本地可核实译法，保留英文。
+nav_group_4,nav_group,ENEMIES,catalog:index.categories[].group,敌人,
+nav_group_5,nav_group,SPAWNING,catalog:index.categories[].group,生成,
+nav_group_6,nav_group,EFFECTS,catalog:index.categories[].group,效果,
+nav_group_7,nav_group,ADVANCED,catalog:index.categories[].group,高级,
+nav_primary,nav,Primary,primary,主武器,
+nav_secondary,nav,Secondary,secondary,副武器,
+nav_throwables,nav,Throwables,throwables,投掷物,
+nav_offensive,nav,Offensive,offensive,进攻,
+nav_defensive,nav,Defensive,defensive,防御,
+nav_support,nav,Support Weapons,support,支援武器,
+nav_backpacks,nav,Support Backpacks,backpacks,支援背包,
+nav_vehicles,nav,Vehicles,vehicles,载具,
+nav_mission,nav,Mission,mission,任务,
+nav_boosters,nav,Boosters,boosters,强化剂,
+nav_helldiver,nav,Helldiver,helldiver,Helldiver,专名，保留英文，与分组标题一致。
+nav_perks,nav,Armor perks,perks,护甲专长,
+nav_terminids,nav,Terminids,terminids,Terminids,阵营名，保留英文；与筛选同名。
+nav_automatons,nav,Automatons,automatons,Automatons,阵营名，保留英文；与筛选同名。
+nav_illuminate,nav,Illuminate,illuminate,Illuminate,阵营名，保留英文；与筛选同名。
+nav_structures,nav,Structures,structures,建筑,
+nav_entities,nav,Other Entities,entities,其他实体,
+nav_difficulty,nav,Mission Difficulty,difficulty,任务难度,
+nav_rosters,nav,Spawn Rosters,rosters,生成名单,
+nav_compositions,nav,Spawn Compositions,compositions,生成组合,
+nav_demolition,nav,Demolition Templates,demolition,爆破模板,
+nav_statuses,nav,Status Effects,statuses,状态效果,
+nav_explosions,nav,Explosions,explosions,爆炸,
+nav_projectiles,nav,Projectiles,projectiles,投射物,
+nav_damage,nav,Damage Types,damage,伤害类型,
+filter_0,filter,All,All,全部,
+filter_1,filter,Assault Rifle,Assault Rifle,突击步枪,
+filter_2,filter,Marksman Rifle,Marksman Rifle,射手步枪,
+filter_3,filter,Submachine Gun,Submachine Gun,冲锋枪,
+filter_4,filter,Shotgun,Shotgun,霰弹枪,
+filter_5,filter,Explosive,Explosive,爆裂,
+filter_6,filter,Energy-Based,Energy-Based,能量,
+filter_7,filter,Special,Special,特殊,
+filter_8,filter,Pistol,Pistol,手枪,
+filter_9,filter,Melee,Melee,近战,
+filter_10,filter,Terminids,Terminids,Terminids,与分类同名，保留英文。
+filter_11,filter,Automatons,Automatons,Automatons,与分类同名，保留英文。
+filter_12,filter,Illuminate,Illuminate,Illuminate,与分类同名，保留英文。
+filter_13,filter,Super Earth,Super Earth,超级地球,
+filter_14,filter,Unknown,Unknown,未知,
+projectile_header,header,Projectile,Projectile,投射物,分组标题，指投射物设置。
+projectile_part_0,header,Swap,Swap,替换,行前缀；指更换攻击投射物。
+field_attack.primary.projectile,field,Attack projectile reference,attack.primary.projectile,攻击投射物引用,
+projectile_part_1,header,Flight,Flight,飞行,
+field_projectile.velocity,field,Projectile velocity,projectile.velocity,投射物速度,
+field_projectile.mass,field,Projectile mass,projectile.mass,投射物质量,
+field_projectile.drag,field,Projectile drag,projectile.drag,投射物阻力,
+field_projectile.gravity,field,Projectile gravity,projectile.gravity,投射物重力,
+field_projectile.pellet_count,field,Pellet count,projectile.pellet_count,弹丸数,
+field_projectile.penetration_slowdown,field,Penetration slowdown,projectile.penetration_slowdown,穿透减速,
+projectile_part_2,header,Direct hit,Direct hit,直接命中,
+field_damage.standard_damage,field,Standard damage,damage.standard_damage,标准伤害,
+field_damage.durable_damage,field,Durable damage,damage.durable_damage,耐久伤害,
+field_damage.ap_direct,field,Armor penetration: direct,damage.ap_direct,护甲穿透：正面,
+field_damage.ap_slight,field,Armor penetration: slight angle,damage.ap_slight,护甲穿透：小角度,
+field_damage.ap_large,field,Armor penetration: large angle,damage.ap_large,护甲穿透：大角度,
+field_damage.ap_extreme,field,Armor penetration: extreme angle,damage.ap_extreme,护甲穿透：极限角度,
+field_damage.demolition,field,Demolition,damage.demolition,爆破,
+field_damage.stagger,field,Stagger,damage.stagger,硬直,
+field_damage.push_force,field,Push force,damage.push_force,推力,
+field_damage.status_1_type,field,Status 1,damage.status_1_type,状态 1,
+field_damage.status_1_strength,field,Status 1 strength,damage.status_1_strength,状态 1 强度,
+field_damage.status_2_type,field,Status 2,damage.status_2_type,状态 2,
+field_damage.status_2_strength,field,Status 2 strength,damage.status_2_strength,状态 2 强度,
+field_damage.status_3_type,field,Status 3,damage.status_3_type,状态 3,
+field_damage.status_3_strength,field,Status 3 strength,damage.status_3_strength,状态 3 强度,
+field_damage.status_4_type,field,Status 4,damage.status_4_type,状态 4,
+field_damage.status_4_strength,field,Status 4 strength,damage.status_4_strength,状态 4 强度,
+projectile_part_3,header,Explosion · Impact,Explosion · Impact,爆炸 · 撞击,撞击时引爆；与「爆炸 · 到期」区分。
+field_terminal.primary.impact.explosion,field,Impact payload,terminal.primary.impact.explosion,撞击载荷,
+projectile_part_4,header,Explosion · Expiry,Explosion · Expiry,爆炸 · 到期,到期时引爆；与「爆炸 · 撞击」区分。
+field_terminal.primary.expiry.explosion,field,Expiry payload,terminal.primary.expiry.explosion,到期载荷,
+search_box,ui,Search   Ctrl+F,DrawObjectSearch,搜索   Ctrl+F,保留 Ctrl+F 与三个空格。
+empty_filter,ui,No match,DrawObjects,无匹配,
+empty_object_list,ui,Nothing here,DrawObjects,暂无内容,
+fields_suffix,ui, fields,DrawHeaderItem / DrawFields, 个字段,保留一个前导空格；数字由代码拼接。
+parts_suffix,ui, parts,DrawHeaderItem, 个部分,保留一个前导空格；数字由代码拼接。
+edited_suffix,ui, edited,DrawFields, 项已编辑,保留一个前导空格；数字由代码拼接。

@@ -1,0 +1,87 @@
+﻿id,kind,source,locator,context
+nav_group_0,nav_group,WEAPONS,catalog:index.categories[].group,Left column section heading. Keep it short.
+nav_group_1,nav_group,STRATAGEMS,catalog:index.categories[].group,Left column section heading. Keep it short.
+nav_group_2,nav_group,EQUIPMENT,catalog:index.categories[].group,Left column section heading. Keep it short.
+nav_group_3,nav_group,HELLDIVER,catalog:index.categories[].group,Left column section heading. Keep it short.
+nav_group_4,nav_group,ENEMIES,catalog:index.categories[].group,Left column section heading. Keep it short.
+nav_group_5,nav_group,SPAWNING,catalog:index.categories[].group,Left column section heading. Keep it short.
+nav_group_6,nav_group,EFFECTS,catalog:index.categories[].group,Left column section heading. Keep it short.
+nav_group_7,nav_group,ADVANCED,catalog:index.categories[].group,Left column section heading. Keep it short.
+nav_primary,nav,Primary,primary,Left column category under WEAPONS. Primary and Secondary are weapon slots.
+nav_secondary,nav,Secondary,secondary,Left column category under WEAPONS. Primary and Secondary are weapon slots.
+nav_throwables,nav,Throwables,throwables,Left column category under WEAPONS. Primary and Secondary are weapon slots.
+nav_offensive,nav,Offensive,offensive,Left column category under STRATAGEMS. Primary and Secondary are weapon slots.
+nav_defensive,nav,Defensive,defensive,Left column category under STRATAGEMS. Primary and Secondary are weapon slots.
+nav_support,nav,Support Weapons,support,Left column category under STRATAGEMS. Primary and Secondary are weapon slots.
+nav_backpacks,nav,Support Backpacks,backpacks,Left column category under STRATAGEMS. Primary and Secondary are weapon slots.
+nav_vehicles,nav,Vehicles,vehicles,Left column category under STRATAGEMS. Primary and Secondary are weapon slots.
+nav_mission,nav,Mission,mission,Left column category under STRATAGEMS. Primary and Secondary are weapon slots.
+nav_boosters,nav,Boosters,boosters,Left column category under EQUIPMENT. Primary and Secondary are weapon slots.
+nav_helldiver,nav,Helldiver,helldiver,Left column category under HELLDIVER. Primary and Secondary are weapon slots.
+nav_perks,nav,Armor perks,perks,Left column category under HELLDIVER. Primary and Secondary are weapon slots.
+nav_terminids,nav,Terminids,terminids,Left column category under ENEMIES. Primary and Secondary are weapon slots.
+nav_automatons,nav,Automatons,automatons,Left column category under ENEMIES. Primary and Secondary are weapon slots.
+nav_illuminate,nav,Illuminate,illuminate,Left column category under ENEMIES. Primary and Secondary are weapon slots.
+nav_structures,nav,Structures,structures,Left column category under ENEMIES. Primary and Secondary are weapon slots.
+nav_entities,nav,Other Entities,entities,Left column category under ENEMIES. Primary and Secondary are weapon slots.
+nav_difficulty,nav,Mission Difficulty,difficulty,Left column category under SPAWNING. Primary and Secondary are weapon slots.
+nav_rosters,nav,Spawn Rosters,rosters,Left column category under SPAWNING. Primary and Secondary are weapon slots.
+nav_compositions,nav,Spawn Compositions,compositions,Left column category under SPAWNING. Primary and Secondary are weapon slots.
+nav_demolition,nav,Demolition Templates,demolition,Left column category under SPAWNING. Primary and Secondary are weapon slots.
+nav_statuses,nav,Status Effects,statuses,Left column category under EFFECTS. Primary and Secondary are weapon slots.
+nav_explosions,nav,Explosions,explosions,Left column category under ADVANCED. Primary and Secondary are weapon slots.
+nav_projectiles,nav,Projectiles,projectiles,Left column category under ADVANCED. Primary and Secondary are weapon slots.
+nav_damage,nav,Damage Types,damage,Left column category under ADVANCED. Primary and Secondary are weapon slots.
+filter_0,filter,All,All,Browse filter chip. Weapon types also appear below equipment names; faction entries here are roster filters. Avoid very long chips.
+filter_1,filter,Assault Rifle,Assault Rifle,Browse filter chip. Weapon types also appear below equipment names; faction entries here are roster filters. Avoid very long chips.
+filter_2,filter,Marksman Rifle,Marksman Rifle,Browse filter chip. Weapon types also appear below equipment names; faction entries here are roster filters. Avoid very long chips.
+filter_3,filter,Submachine Gun,Submachine Gun,Browse filter chip. Weapon types also appear below equipment names; faction entries here are roster filters. Avoid very long chips.
+filter_4,filter,Shotgun,Shotgun,Browse filter chip. Weapon types also appear below equipment names; faction entries here are roster filters. Avoid very long chips.
+filter_5,filter,Explosive,Explosive,Browse filter chip. Weapon types also appear below equipment names; faction entries here are roster filters. Avoid very long chips.
+filter_6,filter,Energy-Based,Energy-Based,Browse filter chip. Weapon types also appear below equipment names; faction entries here are roster filters. Avoid very long chips.
+filter_7,filter,Special,Special,Browse filter chip. Weapon types also appear below equipment names; faction entries here are roster filters. Avoid very long chips.
+filter_8,filter,Pistol,Pistol,Browse filter chip. Weapon types also appear below equipment names; faction entries here are roster filters. Avoid very long chips.
+filter_9,filter,Melee,Melee,Browse filter chip. Weapon types also appear below equipment names; faction entries here are roster filters. Avoid very long chips.
+filter_10,filter,Terminids,Terminids,Browse filter chip. Weapon types also appear below equipment names; faction entries here are roster filters. Avoid very long chips.
+filter_11,filter,Automatons,Automatons,Browse filter chip. Weapon types also appear below equipment names; faction entries here are roster filters. Avoid very long chips.
+filter_12,filter,Illuminate,Illuminate,Browse filter chip. Weapon types also appear below equipment names; faction entries here are roster filters. Avoid very long chips.
+filter_13,filter,Super Earth,Super Earth,Browse filter chip. Weapon types also appear below equipment names; faction entries here are roster filters. Avoid very long chips.
+filter_14,filter,Unknown,Unknown,Browse filter chip. Weapon types also appear below equipment names; faction entries here are roster filters. Avoid very long chips.
+projectile_header,header,Projectile,Projectile,Top-level expandable section title on the AR-59 Suppressor page.
+projectile_part_0,header,Swap,Swap,"Inline row prefix inside Projectile, AR-59 Suppressor."
+field_attack.primary.projectile,field,Attack projectile reference,attack.primary.projectile,"AR-59 Suppressor, Projectile / Swap. Unit: none; field key identifies meaning. Keep unit separate."
+projectile_part_1,header,Flight,Flight,"Expandable subsection inside Projectile, AR-59 Suppressor."
+field_projectile.velocity,field,Projectile velocity,projectile.velocity,"AR-59 Suppressor, Projectile / Flight. Unit: m/s; field key identifies meaning. Keep unit separate."
+field_projectile.mass,field,Projectile mass,projectile.mass,"AR-59 Suppressor, Projectile / Flight. Unit: g; field key identifies meaning. Keep unit separate."
+field_projectile.drag,field,Projectile drag,projectile.drag,"AR-59 Suppressor, Projectile / Flight. Unit: ×; field key identifies meaning. Keep unit separate."
+field_projectile.gravity,field,Projectile gravity,projectile.gravity,"AR-59 Suppressor, Projectile / Flight. Unit: ×; field key identifies meaning. Keep unit separate."
+field_projectile.pellet_count,field,Pellet count,projectile.pellet_count,"AR-59 Suppressor, Projectile / Flight. Unit: /shot; field key identifies meaning. Keep unit separate."
+field_projectile.penetration_slowdown,field,Penetration slowdown,projectile.penetration_slowdown,"AR-59 Suppressor, Projectile / Flight. Unit: ×; field key identifies meaning. Keep unit separate."
+projectile_part_2,header,Direct hit,Direct hit,"Expandable subsection inside Projectile, AR-59 Suppressor."
+field_damage.standard_damage,field,Standard damage,damage.standard_damage,"AR-59 Suppressor, Projectile / Direct hit. Unit: none; field key identifies meaning. Keep unit separate."
+field_damage.durable_damage,field,Durable damage,damage.durable_damage,"AR-59 Suppressor, Projectile / Direct hit. Unit: none; field key identifies meaning. Keep unit separate."
+field_damage.ap_direct,field,Armor penetration: direct,damage.ap_direct,"AR-59 Suppressor, Projectile / Direct hit. Unit: AP; field key identifies meaning. Keep unit separate."
+field_damage.ap_slight,field,Armor penetration: slight angle,damage.ap_slight,"AR-59 Suppressor, Projectile / Direct hit. Unit: AP; field key identifies meaning. Keep unit separate."
+field_damage.ap_large,field,Armor penetration: large angle,damage.ap_large,"AR-59 Suppressor, Projectile / Direct hit. Unit: AP; field key identifies meaning. Keep unit separate."
+field_damage.ap_extreme,field,Armor penetration: extreme angle,damage.ap_extreme,"AR-59 Suppressor, Projectile / Direct hit. Unit: AP; field key identifies meaning. Keep unit separate."
+field_damage.demolition,field,Demolition,damage.demolition,"AR-59 Suppressor, Projectile / Direct hit. Unit: none; field key identifies meaning. Keep unit separate."
+field_damage.stagger,field,Stagger,damage.stagger,"AR-59 Suppressor, Projectile / Direct hit. Unit: none; field key identifies meaning. Keep unit separate."
+field_damage.push_force,field,Push force,damage.push_force,"AR-59 Suppressor, Projectile / Direct hit. Unit: none; field key identifies meaning. Keep unit separate."
+field_damage.status_1_type,field,Status 1,damage.status_1_type,"AR-59 Suppressor, Projectile / Direct hit. Unit: none; field key identifies meaning. Keep unit separate."
+field_damage.status_1_strength,field,Status 1 strength,damage.status_1_strength,"AR-59 Suppressor, Projectile / Direct hit. Unit: ×; field key identifies meaning. Keep unit separate."
+field_damage.status_2_type,field,Status 2,damage.status_2_type,"AR-59 Suppressor, Projectile / Direct hit. Unit: none; field key identifies meaning. Keep unit separate."
+field_damage.status_2_strength,field,Status 2 strength,damage.status_2_strength,"AR-59 Suppressor, Projectile / Direct hit. Unit: ×; field key identifies meaning. Keep unit separate."
+field_damage.status_3_type,field,Status 3,damage.status_3_type,"AR-59 Suppressor, Projectile / Direct hit. Unit: none; field key identifies meaning. Keep unit separate."
+field_damage.status_3_strength,field,Status 3 strength,damage.status_3_strength,"AR-59 Suppressor, Projectile / Direct hit. Unit: ×; field key identifies meaning. Keep unit separate."
+field_damage.status_4_type,field,Status 4,damage.status_4_type,"AR-59 Suppressor, Projectile / Direct hit. Unit: none; field key identifies meaning. Keep unit separate."
+field_damage.status_4_strength,field,Status 4 strength,damage.status_4_strength,"AR-59 Suppressor, Projectile / Direct hit. Unit: ×; field key identifies meaning. Keep unit separate."
+projectile_part_3,header,Explosion · Impact,Explosion · Impact,"Inline row prefix inside Projectile, AR-59 Suppressor."
+field_terminal.primary.impact.explosion,field,Impact payload,terminal.primary.impact.explosion,"AR-59 Suppressor, Projectile / Explosion · Impact. Unit: none; field key identifies meaning. Keep unit separate."
+projectile_part_4,header,Explosion · Expiry,Explosion · Expiry,"Inline row prefix inside Projectile, AR-59 Suppressor."
+field_terminal.primary.expiry.explosion,field,Expiry payload,terminal.primary.expiry.explosion,"AR-59 Suppressor, Projectile / Explosion · Expiry. Unit: none; field key identifies meaning. Keep unit separate."
+search_box,ui,Search   Ctrl+F,DrawObjectSearch,Search box placeholder. Ctrl+F and the three spaces must be preserved.
+empty_filter,ui,No match,DrawObjects,No results for the entered search.
+empty_object_list,ui,Nothing here,DrawObjects,Category list is empty.
+fields_suffix,ui, fields,DrawHeaderItem / DrawFields,Suffix after an integer count of fields. Keep the original single leading ASCII space.
+parts_suffix,ui, parts,DrawHeaderItem,Suffix after an integer count of subgroups under a section. Keep the original single leading ASCII space.
+edited_suffix,ui, edited,DrawFields,Suffix after the count of edited fields. Keep the original single leading ASCII space.
