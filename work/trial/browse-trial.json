@@ -1,0 +1,26 @@
+{
+  "editorVersion": "0.4.2",
+  "upstreamCommit": "d8a8b46ea830d0a3b8811199180563a803a79bbb",
+  "probeText": "内置风灵月影",
+  "translationCount": 21,
+  "font": "Windows Microsoft YaHei (msyh.ttc)",
+  "originalSha256": "73989B7828219A86E8C562247C78DCD56AA1C3077D284C825A9F221429221FB3",
+  "probeSha256": "31357AE100B6267C7D7C5C48E20EC2CBD575C0D84B85B36399165DC1214594DA",
+  "dllBytes": 1923584,
+  "offlineChecks": {
+    "scales": [
+      90,
+      100,
+      150
+    ],
+    "glyphCoverage": "pass",
+    "buttonAndHintWidth": "pass",
+    "headerWidths": [
+      726.7,
+      745.0,
+      740.7
+    ],
+    "headerLimit": 1210
+  },
+  "gameAcceptance": "pending"
+}
