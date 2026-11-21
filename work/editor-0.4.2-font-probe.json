@@ -23,5 +23,16 @@
       "atlasHeight": 2048
     }
   ],
-  "gameAcceptance": "pending"
+  "gameAcceptance": {
+    "status": "passed",
+    "scope": "Editor 0.4.2 font probe, original HellForge launcher",
+    "screenshot": "qa/editor-0.4.2-font-probe.png",
+    "screenshotShows": "BROWSE / Secondary / M6C/SOCOM Pistol and the Chinese probe title",
+    "reportedScaleRange": [
+      90,
+      150
+    ],
+    "reportedResults": "Selected second-level sections opened normally. No alignment problems were observed during testing at 90%-150% UI scale.",
+    "graphicsBackendAndHdr": "not recorded"
+  }
 }
