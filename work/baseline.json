@@ -1,0 +1,63 @@
+{
+  "hellforge": {
+    "version": "0.4.0-beta",
+    "commit": "d8a8b46",
+    "engine": "0.1.47",
+    "uncommittedChanges": false,
+    "gameBuild": "25480438"
+  },
+  "editor": {
+    "id": "hellforge.editor",
+    "version": "0.4.2",
+    "manifestSdk": 6,
+    "coop": "per-player",
+    "bundledDirectory": "E:\\HD2Modified\\HellForge\\app\\bundled-mods\\hellforge-editor",
+    "installedDirectory": "E:\\HD2Modified\\HellForge\\mods\\hellforge-editor",
+    "bundledFiles": [
+      {
+        "name": "hellforge_editor.dll",
+        "bytes": 1922560,
+        "bundledSha256": "73989B7828219A86E8C562247C78DCD56AA1C3077D284C825A9F221429221FB3",
+        "installedSha256": "73989B7828219A86E8C562247C78DCD56AA1C3077D284C825A9F221429221FB3"
+      },
+      {
+        "name": "hellforge-mod.json",
+        "bytes": 433,
+        "bundledSha256": "26DDD9D59ADFDA4533A8A2B12B0C8E913FC400ED5D2993BF8FD538732E99AAB4",
+        "installedSha256": "26DDD9D59ADFDA4533A8A2B12B0C8E913FC400ED5D2993BF8FD538732E99AAB4"
+      },
+      {
+        "name": "icon.png",
+        "bytes": 40147,
+        "bundledSha256": "1781BDEEC9F7B50C754DC9FF42E42570F9DF9F4BF0AD18A6EB16D62A5162E59F",
+        "installedSha256": "1781BDEEC9F7B50C754DC9FF42E42570F9DF9F4BF0AD18A6EB16D62A5162E59F"
+      },
+      {
+        "name": "imgui-LICENSE.txt",
+        "bytes": 1083,
+        "bundledSha256": "C80C5789748D955C4A650562BAA0D750494E2C7128C2CA66AAEBE2E3C4E198BF",
+        "installedSha256": "C80C5789748D955C4A650562BAA0D750494E2C7128C2CA66AAEBE2E3C4E198BF"
+      }
+    ],
+    "installedFonts": [
+      {
+        "name": "fs-sinclair.ttf",
+        "bytes": 62024,
+        "sha256": "AA9DF7382166CF7676599D5E2361A20341B07ECA72E2EC16499C88D3D729675A"
+      },
+      {
+        "name": "fs-sinclair-medium.ttf",
+        "bytes": 62504,
+        "sha256": "4414F0B2717925786DA8B197FB2727DE9C40DAB057D4750798980E6B63AD6848"
+      }
+    ]
+  },
+  "catalog": {
+    "fileCount": 26,
+    "bytes": 50479098.0,
+    "format": 2,
+    "build": "25480438",
+    "schema": "502AF6E01B4BAF5E9F3D3D561ABB1799D1E7EE888CD5E6B2669DF9FD6F1C65F9",
+    "indexSha256": "CAACF708DF706C94E77C4FC9187D1BAEA9AD57AB72286BC993035D3EDBB417C8"
+  }
+}
