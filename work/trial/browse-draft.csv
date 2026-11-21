@@ -1,4 +1,4 @@
-id,source,locator,translation,note
+﻿id,source,locator,translation,note
 title_editor,EDITOR,app_browse.cpp::DrawHeader,编辑器,品牌 HELLFORGE 保留；主表 HF-43590「编辑器改动」用「编辑器」。
 tab_browse,BROWSE,app_internal.h::VIEW_LABELS,浏览,无既有裁定；页签取「浏览」。
 tab_search,SEARCH,app_internal.h::VIEW_LABELS,搜索,无既有裁定；页签取「搜索」。

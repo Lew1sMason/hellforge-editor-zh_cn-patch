@@ -1,4 +1,4 @@
-id,source,locator,context
+﻿id,source,locator,context
 title_editor,EDITOR,app_browse.cpp::DrawHeader,HELLFORGE 品牌名之后的编辑器标题
 tab_browse,BROWSE,app_internal.h::VIEW_LABELS,浏览装备与字段
 tab_search,SEARCH,app_internal.h::VIEW_LABELS,跨类别搜索条目
