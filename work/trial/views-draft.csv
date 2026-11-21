@@ -1,0 +1,113 @@
+﻿id,module,source,locator,translation,note
+search_placeholder,SEARCH,"Search every primary, secondary and throwable...",app_views.cpp::DrawSearch@L18,搜索所有主武器、副武器与投掷物……,
+search_empty_query,SEARCH,"Type to search. Every word must match, in any order.",app_views.cpp::DrawSearch@L23,输入以搜索。每个词都须匹配，顺序不限。,
+search_no_match_prefix,SEARCH,"Nothing matches """,app_views.cpp::DrawSearch@L24,无匹配“,与 search_no_match_suffix 成对拼接，引号成对。
+search_no_match_suffix,SEARCH,""".",app_views.cpp::DrawSearch@L24,”。,接在玩家输入之后，与前半段引号成对。
+search_result_count,SEARCH, results,app_views.cpp::DrawSearch@L24, 个结果,保留一个前导空格。
+search_status_hint,SEARCH,"Every word must match, in any order. Enter or a click opens the object in BROWSE.",app_browse.cpp::ViewHint@L561,每个词都须匹配，顺序不限。按 Enter 或点击会在“浏览”中打开该条目。,
+search_keyboard_hint,SEARCH,Type to search   ↑↓ select   Enter open   Backspace erase   Del clear,app_browse.cpp::FooterHint@L589,输入搜索   ↑↓ 选择   Enter 打开   Backspace 删除   Del 清除,键名与各操作间三个空格原样保留。
+changes_heading,CHANGES,CHANGES,app_views.cpp::DrawChanges@L50,更改,
+changes_host_prefix,CHANGES,The changes ,app_views.cpp::DrawChanges@L53,以下更改 ,
+changes_host_fallback,CHANGES,the host,app_views.cpp::DrawChanges@L53,房主,
+changes_host_readonly,CHANGES," saved, which everyone in the lobby plays with (read-only).   ",app_views.cpp::DrawChanges@L53, 已保存，全大厅玩家均使用这些更改（只读）。   ,保留段末三个空格。
+changes_saved_count,CHANGES, saved,app_views.cpp::DrawChanges@L54, 项已保存,
+changes_editable_intro,CHANGES,"Values the editors saved into Local Stats (also the launcher's STATS page), and pending ones.   ",app_views.cpp::DrawChanges@L56,各编辑器保存到 Local Stats（也是启动器的 STATS 页）的值，以及待处理的值。   ,句尾三个空格保留。
+changes_saved_separator,CHANGES," saved, ",app_views.cpp::DrawChanges@L56, 项已保存，,
+changes_pending_separator,CHANGES," pending, ",app_views.cpp::DrawChanges@L57, 项待处理，,
+changes_failed_count,CHANGES, failed,app_views.cpp::DrawChanges@L57, 项失败,
+changes_revert_all,CHANGES,REVERT ALL,app_views.cpp::DrawChanges@L58,全部还原,撤掉待处理项，并把已保存的更改转为待重置；按“应用”才写入。
+changes_col_object,CHANGES,OBJECT,app_views.cpp::DrawChanges@L61,对象,
+changes_col_field,CHANGES,FIELD,app_views.cpp::DrawChanges@L62,字段,
+changes_col_default,CHANGES,DEFAULT,app_views.cpp::DrawChanges@L63,默认值,
+changes_col_value,CHANGES,VALUE,app_views.cpp::DrawChanges@L64,修改值,此处涵盖未应用的值，与浏览页「当前值」区分。
+changes_col_state,CHANGES,STATE,app_views.cpp::DrawChanges@L65,状态,
+changes_empty_host,CHANGES,The host plays without saved changes.,app_views.cpp::DrawChanges@L66,房主没有已保存的更改。,
+changes_empty_editor,CHANGES,"No editor changes. Edit a field in Browse, then Apply.",app_views.cpp::DrawChanges@L66,没有编辑器更改。在“浏览”中编辑字段，然后点“应用”。,
+changes_state_pending_reset,CHANGES,PENDING RESET,app_views.cpp::DrawChanges@L82,待重置,
+changes_state_pending,CHANGES,PENDING,app_views.cpp::DrawChanges@L82,待处理,
+changes_state_error,CHANGES,ERROR,app_views.cpp::DrawChanges@L83,错误,
+changes_state_edited,CHANGES,EDITED,app_views.cpp::DrawChanges@L84,已更改,
+changes_state_next_boot,CHANGES,NEXT BOOT,app_views.cpp::DrawChanges@L84,下次启动,
+changes_undo,CHANGES,UNDO,app_views.cpp::DrawChanges@L88,撤销,
+changes_reset,CHANGES,RESET,app_views.cpp::DrawChanges@L88,重置,
+changes_status_hint,CHANGES,"Enter jumps to the field. RESET or Backspace stages a reset, UNDO drops a pending change; APPLY writes them.",app_browse.cpp::ViewHint@L562,按 Enter 跳到该字段。按“重置”或 Backspace 暂存重置，按“撤销”放弃待处理更改；按“应用”写入。,
+changes_reset_count_one,CHANGES, reset,app_staging.cpp::StageResetAll@L334, 项重置,简中与复数分支同译。
+changes_reset_count_many,CHANGES, resets,app_staging.cpp::StageResetAll@L334, 项重置,简中与单数分支同译。
+changes_reset_feedback,CHANGES," pending: APPLY writes them, DISCARD takes them back",app_staging.cpp::StageResetAll@L334,待应用：按“应用”写入，按“放弃更改”撤回,与数量片段合读，省略前导空格。
+changes_reset_nothing,CHANGES,Nothing to reset,app_staging.cpp::StageResetAll@L334,没有可重置的内容,
+mods_section_lua,MODS,LUA MODS,app_mods_logs.cpp::ModEntries@L110,LUA 模组,仅用于 DrawModHeading 显示；ModEntries 原始英文 heading 与判等保持不变。
+mods_section_hellforge,MODS,HELLFORGE MODS,app_mods_logs.cpp::ModEntries@L110,HELLFORGE 模组,仅用于 DrawModHeading 显示；原始英文 heading 与分类数量计算不变。
+mods_empty_lua_group,MODS,none (an HD2Runtime mod shows once it changes a value),app_mods_logs.cpp::DrawModHeading@L252,无（HD2Runtime 模组更改数值后才会显示）,
+mods_empty_hellforge_group,MODS,none,app_mods_logs.cpp::DrawModHeading@L252,无,
+mods_sdk_unsupported,MODS,This HellForge cannot list its mods (its mod loader is older than SDK 10).,app_mods_logs.cpp::DrawMods@L266,此 HellForge 无法列出其模组（其模组加载器早于 SDK 10）。,
+mods_badge_not_loaded,MODS,NOT LOADED,app_mods_logs.cpp::DrawMods@L282,未加载,
+mods_badge_reading,MODS,READING,app_mods_logs.cpp::DrawMods@L284,读取中,
+mods_no_session_mods,MODS,No mods in this session.,app_mods_logs.cpp::DrawMods@L292,本次会话没有模组。,
+mods_kind_lua,MODS,LUA MOD,app_mods_logs.cpp::DrawMods@L295,LUA 模组,
+mods_kind_stats,MODS,STATS MOD,app_mods_logs.cpp::DrawMods@L295,属性模组,STATS 沿用主表「属性」译名。
+mods_kind_code,MODS,CODE MOD,app_mods_logs.cpp::DrawMods@L295,代码模组,
+mods_summary_no_values,MODS,holds no value the editor shows,app_mods_logs.cpp::DrawMods@L299,不包含编辑器显示的数值,
+mods_summary_value_one,MODS, value it holds,app_mods_logs.cpp::DrawMods@L300, 项数值,单数分支；简中与复数同译。
+mods_summary_value_many,MODS, values it holds,app_mods_logs.cpp::DrawMods@L300, 项数值,复数分支；简中与单数同译。
+mods_summary_reset,MODS,; reset in BROWSE goes back to the mod's value,app_mods_logs.cpp::DrawMods@L300,；在“浏览”中重置会回到模组的数值,
+mods_col_object,MODS,OBJECT,app_mods_logs.cpp::DrawMods@L304,对象,
+mods_col_field,MODS,FIELD,app_mods_logs.cpp::DrawMods@L305,字段,
+mods_col_mod_value,MODS,MOD'S VALUE,app_mods_logs.cpp::DrawMods@L306,模组值,
+mods_col_now,MODS,NOW,app_mods_logs.cpp::DrawMods@L307,当前值,
+mods_no_lua_values,MODS,None of its changes is a value the editor lists.,app_mods_logs.cpp::DrawMods@L310,它的更改中没有编辑器列出的数值。,
+mods_no_code_values,MODS,It adds content or hooks the game; it changes none of the values the editor lists.,app_mods_logs.cpp::DrawMods@L311,它会添加内容或挂钩游戏功能；不会更改编辑器列出的任何数值。,
+mods_status_hint,MODS,↑↓ mod   PgUp PgDn value   Enter or a click opens the field; its reset goes back to the mod's value   F5 read again,app_browse.cpp::ViewHint@L563,↑↓ 模组   PgUp PgDn 数值   Enter 或点击定位到字段；重置会回到模组的数值   F5 重新读取,键名、箭头与三空格分隔原样保留。
+presets_heading,PRESETS,PRESETS,app_presets.cpp::DrawPresets@L483,预设,
+presets_intro,PRESETS,HD2R Editor presets (.hd2rpreset.json) in the editor's presets folder. IMPORT stages their values for APPLY.,app_presets.cpp::DrawPresets@L484,编辑器预设文件夹中的 HD2R Editor 预设（.hd2rpreset.json）。“导入”会暂存其数值，等待“应用”。,
+presets_export,PRESETS,EXPORT,app_presets.cpp::DrawPresets@L487,导出,
+presets_open_folder,PRESETS,OPEN FOLDER,app_presets.cpp::DrawPresets@L488,打开文件夹,
+presets_refresh,PRESETS,REFRESH,app_presets.cpp::DrawPresets@L489,刷新,
+presets_col_name,PRESETS,PRESET,app_presets.cpp::DrawPresets@L497,预设,
+presets_col_file,PRESETS,FILE,app_presets.cpp::DrawPresets@L498,文件,
+presets_col_fields,PRESETS,FIELDS,app_presets.cpp::DrawPresets@L499,字段数,
+presets_col_made_with,PRESETS,MADE WITH,app_presets.cpp::DrawPresets@L500,制作工具,
+presets_empty,PRESETS,"No presets yet. OPEN FOLDER and put .hd2rpreset.json files there, or EXPORT your saved changes.",app_presets.cpp::DrawPresets@L502,尚无预设。请先“打开文件夹”，把 .hd2rpreset.json 文件放进去，或“导出”已保存的更改。,
+presets_import,PRESETS,IMPORT,app_presets.cpp::DrawPresets@L521,导入,
+presets_status_hint,PRESETS,Enter or IMPORT stages the selected preset; EXPORT writes your saved changes as a preset HD2R Editor reads.,app_browse.cpp::ViewHint@L564,按 Enter 或“导入”暂存所选预设；“导出”会把已保存的更改写成 HD2R Editor 可读取的预设。,
+presets_file_large,PRESETS,larger than 16 MB,app_presets.cpp::ReadPreset@L40,超过 16 MB,
+presets_file_unreadable,PRESETS,cannot be read,app_presets.cpp::ReadPreset@L41,无法读取,
+presets_file_json_error,PRESETS,not JSON: ,app_presets.cpp::ReadPreset@L43,不是 JSON: ,保留 ASCII 冒号与尾空格；后接 JSON 解析错误。
+presets_file_wrong_format,PRESETS,not an HD2R Editor preset,app_presets.cpp::ReadPreset@L44,不是 HD2R Editor 预设,
+presets_file_newer_version,PRESETS,a newer preset format,app_presets.cpp::ReadPreset@L45,预设格式版本较新,
+presets_import_unreadable,PRESETS,The preset cannot be read,app_presets.cpp::PresetFields@L196,无法读取该预设,
+presets_import_invalid_json,PRESETS,The preset is not JSON: ,app_presets.cpp::PresetFields@L198,该预设不是 JSON: ,保留 ASCII 冒号与尾空格；后接解析错误正文。
+presets_import_no_fields,PRESETS,The preset has no fields,app_presets.cpp::PresetFields@L200,该预设没有字段,
+presets_result_staged,PRESETS, staged (APPLY writes them),app_presets.cpp::ImportPreset@L281, 项已暂存（按“应用”写入）,仅显示副本；英文日志保留原串。
+presets_result_unmapped,PRESETS, with no HellForge row yet (,app_presets.cpp::ImportPreset@L282, 项暂无对应的 HellForge 字段 (,仅显示副本；代码补 ASCII 闭括号，本段保留 ASCII 左括号。
+presets_result_locked_round,PRESETS, for a weapon's own round while the preset swaps it,app_presets.cpp::ImportPreset@L283, 项因武器原弹体被预设替换而跳过,仅显示副本；保留拼接边界。
+presets_result_refused,PRESETS, refused (,app_presets.cpp::ImportPreset@L284, 项被拒绝 (,仅显示副本；代码补 ASCII 闭括号，本段保留 ASCII 左括号。
+presets_import_toast_count,PRESETS, preset value,app_presets.cpp::ImportPreset@L288, 项预设数值,代码可能追加英文复数 s，嵌字时中文省略。
+presets_import_toast_origin,PRESETS, staged from ,app_presets.cpp::ImportPreset@L288, 暂存自 ,首尾空格保留，后接预设名。
+presets_export_empty,PRESETS,Nothing to export: no change is saved yet,app_presets.cpp::ExportPreset@L440,无可导出的内容：尚无已保存的更改,
+presets_export_write_failed,PRESETS,The preset could not be written,app_presets.cpp::ExportPreset@L460,无法写入预设文件,
+presets_export_toast_count,PRESETS, saved change,app_presets.cpp::ExportPreset@L464, 项已保存更改,代码可能追加英文复数 s，嵌字时中文省略。
+presets_export_toast_name,PRESETS, exported as ,app_presets.cpp::ExportPreset@L464, 已导出为 ,首尾空格保留，后接文件名。
+presets_folder_path_toast,PRESETS,The presets are in ,app_presets.cpp::OpenPresetFolder@L476,预设位于 ,尾空格保留，后接真实路径。
+logs_heading,LOGS,LOGS,app_mods_logs.cpp::DrawLogs@L384,日志,
+logs_path_unknown,LOGS,This HellForge does not say where its logs are (update HellForge).,app_mods_logs.cpp::DrawLogs@L385,此 HellForge 未说明其日志位置（请更新 HellForge）。,
+logs_line_count,LOGS, lines,app_mods_logs.cpp::DrawLogs@L391, 行,保留一个前导空格。
+logs_open_file,LOGS,OPEN LOG FILE,app_mods_logs.cpp::DrawLogButtons@L336,打开日志文件,
+logs_show_in_folder,LOGS,SHOW IN FOLDER,app_mods_logs.cpp::DrawLogButtons@L338,在文件夹中显示,
+logs_path_toast,LOGS,Open it yourself: ,"app_mods_logs.cpp::DrawLogButtons@L337,L339",请自行打开: ,保留 ASCII 冒号与尾空格；后接日志路径。
+logs_editor_source,LOGS,EDITOR,app_mods_logs.cpp::DrawLogChips@L356,编辑器,日志来源标签，不是窗口标题。
+logs_follow,LOGS,Follow the end,app_mods_logs.cpp::DrawLogChips@L364,跟随末尾,
+logs_filter_all,LOGS,ALL,app_mods_logs.cpp::LOG_FILTERS@L9,全部,
+logs_filter_errors,LOGS,ERRORS,app_mods_logs.cpp::LOG_FILTERS@L9,错误,
+logs_filter_warnings,LOGS,WARNINGS,app_mods_logs.cpp::LOG_FILTERS@L9,警告,
+logs_status_hint,LOGS,←→ filter   Enter switch HellForge's log / the editor's   End follow the end,app_browse.cpp::ViewHint@L565,←→ 筛选   Enter 切换 HellForge 日志 / 编辑器日志   End 跟随末尾,键名、箭头与三空格分隔原样保留。
+settings_heading,SETTINGS,SETTINGS,app_views.cpp::DrawSettings@L97,设置,
+settings_interface_scale,SETTINGS,Interface size (text and everything else),app_views.cpp::DrawSettings@L100,界面大小（文字及其他所有元素）,
+settings_scale_limited,SETTINGS, fits this screen),app_views.cpp::DrawSettings@L111, 可适配本屏幕),代码补 ASCII 左括号，本段保留 ASCII 右括号。
+settings_menu_sounds,SETTINGS,Menu sounds on buttons (the game's own),app_views.cpp::DrawSettings@L116,菜单按钮音效（游戏自带）,
+settings_sounds_on,SETTINGS,ON,app_views.cpp::DrawSettings@L117,开,
+settings_sounds_off,SETTINGS,OFF,app_views.cpp::DrawSettings@L117,关,
+settings_window_size_help,SETTINGS,"The window is 1260 units wide on a 1080-unit-tall screen, centred: 100% fills the same share of every screen.",app_views.cpp::DrawSettings@L120,在 1080 单位高的屏幕上，窗口宽 1260 单位并居中：100% 在每块屏幕上的占比相同。,
+settings_game_build_prefix,SETTINGS,Game build ,app_views.cpp::DrawSettings@L122,游戏版本 ,尾空格保留，后接构建标识。
+settings_object_count,SETTINGS," objects, ",app_views.cpp::DrawSettings@L122, 个对象，,
+settings_field_count,SETTINGS, fields,app_views.cpp::DrawSettings@L123, 个字段,与浏览页字段后缀同义，保留前导空格。
+settings_status_hint,SETTINGS,Settings are saved with the editor and apply at once.,app_browse.cpp::ViewHint@L566,设置会随编辑器一同保存，并立即生效。,

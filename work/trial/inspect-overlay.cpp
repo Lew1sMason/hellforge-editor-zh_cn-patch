@@ -12,8 +12,13 @@ static LRESULT CALLBACK InspectionWindow(HWND window, UINT message, WPARAM key, 
     return DefWindowProcW(window, message, key, param);
 }
 
+struct FrameCheck {
+    uint64_t rgbHash = 14695981039346656037ULL;
+    unsigned contrastingPixels = 0;
+};
+
 static bool SaveFrame(const char* path, ID3D11Device* device, ID3D11DeviceContext* context,
-                      ID3D11Texture2D* target)
+                      ID3D11Texture2D* target, FrameCheck* check = nullptr)
 {
     D3D11_TEXTURE2D_DESC image;
     target->GetDesc(&image);
@@ -37,6 +42,7 @@ static bool SaveFrame(const char* path, ID3D11Device* device, ID3D11DeviceContex
     FILE* output = fopen(path, "wb");
     bool ok = output != nullptr;
     if (output) {
+        const auto* first = static_cast<const unsigned char*>(mapped.pData);
         ok = fwrite(&file, sizeof file, 1, output) == 1 && fwrite(&info, sizeof info, 1, output) == 1;
         std::vector<unsigned char> row(rowBytes);
         for (UINT y = 0; ok && y < image.Height; ++y) {
@@ -46,6 +52,11 @@ static bool SaveFrame(const char* path, ID3D11Device* device, ID3D11DeviceContex
                 row[x + 1] = source[x + 1];
                 row[x + 2] = source[x];
                 row[x + 3] = 255;
+                if (check) {
+                    const unsigned rgb = (unsigned)source[x] << 16 | (unsigned)source[x + 1] << 8 | source[x + 2];
+                    check->rgbHash = (check->rgbHash ^ rgb) * 1099511628211ULL;
+                    if (memcmp(source + x, first, 3) != 0) ++check->contrastingPixels;
+                }
             }
             ok = fwrite(row.data(), 1, rowBytes, output) == rowBytes;
         }
@@ -58,8 +69,10 @@ static bool SaveFrame(const char* path, ID3D11Device* device, ID3D11DeviceContex
 
 int main(int argc, char** argv)
 {
-    if (argc != 4 || strlen(argv[2]) >= sizeof g_folder) {
-        fputs("Usage: inspect-overlay.exe <editor.dll> <test catalogue folder> <initial.bmp>\n", stderr);
+    const bool sweep = argc == 5 && strcmp(argv[4], "--sweep") == 0;
+    if ((argc != 4 && !sweep) || strlen(argv[2]) >= sizeof g_folder) {
+        fputs("Usage: inspect-overlay.exe <editor.dll> <test catalogue folder> <initial.bmp>\n"
+              "       inspect-overlay.exe <editor.dll> <isolated catalogue folder> <output directory> --sweep\n", stderr);
         return 2;
     }
     setvbuf(stdout, nullptr, _IONBF, 0);
@@ -93,12 +106,13 @@ int main(int argc, char** argv)
     SystemParametersInfoW(SPI_GETWORKAREA, 0, &work, 0);
     const LONG availableWidth = work.right - work.left - 70;
     const LONG availableHeight = work.bottom - work.top - 85;
-    const UINT width = availableWidth < 640 ? 640 : availableWidth < 1600 ? (UINT)availableWidth : 1600;
-    const UINT height = availableHeight < 480 ? 480 : availableHeight < 900 ? (UINT)availableHeight : 900;
+    const UINT width = sweep ? 1600 : availableWidth < 640 ? 640 : availableWidth < 1600 ? (UINT)availableWidth : 1600;
+    const UINT height = sweep ? 900 : availableHeight < 480 ? 480 : availableHeight < 900 ? (UINT)availableHeight : 900;
     RECT rect = {0, 0, (LONG)width, (LONG)height};
     AdjustWindowRect(&rect, style, FALSE);
-    HWND window = CreateWindowExW(0, type.lpszClassName, L"HellForge Editor - Inspection (F8 / Alt+F4)", style,
-        work.left + 20, work.top + 16, rect.right - rect.left, rect.bottom - rect.top, nullptr, nullptr, instance, nullptr);
+    HWND window = CreateWindowExW(sweep ? WS_EX_NOACTIVATE : 0, type.lpszClassName,
+        L"HellForge Editor - Inspection (F8 / Alt+F4)", style, work.left + 20, work.top + 16,
+        rect.right - rect.left, rect.bottom - rect.top, nullptr, nullptr, instance, nullptr);
     if (!window) {
         fprintf(stderr, "Could not create the inspection window (Win32 %lu).\n", GetLastError());
         return 1;
@@ -132,14 +146,20 @@ int main(int argc, char** argv)
         return 1;
     }
     g_ready(&g_mod, HF_EVENT_ENTITIES_READY, nullptr);
-    ShowWindow(window, SW_SHOW);
-    UpdateWindow(window);
+    if (!sweep) {
+        ShowWindow(window, SW_SHOW);
+        UpdateWindow(window);
+    }
 
     ID3D11Texture2D* target = nullptr;
     ID3D11RenderTargetView* view = nullptr;
     if (FAILED(chain->GetBuffer(0, IID_PPV_ARGS(&target))) ||
         FAILED(device->CreateRenderTargetView(target, nullptr, &view))) return 1;
     const float clear[4] = {0.032f, 0.037f, 0.05f, 1.0f};
+    const char* const pages[] = {"01-browse", "02-search", "03-changes", "04-mods", "05-presets", "06-logs", "07-settings"};
+    constexpr unsigned pageCount = sizeof pages / sizeof *pages;
+    uint64_t pageHashes[pageCount] = {};
+    unsigned captured = 0;
     unsigned frame = 0;
     MSG message;
     while (IsWindow(window)) {
@@ -148,7 +168,7 @@ int main(int argc, char** argv)
             DispatchMessageW(&message);
         }
         if (!IsWindow(window)) break;
-        if (IsIconic(window)) { Sleep(80); continue; }
+        if (!sweep && IsIconic(window)) { Sleep(80); continue; }
         if (frame == 8) Key(window, VK_F8);
         context->OMSetRenderTargets(1, &view, nullptr);
         context->ClearRenderTargetView(view, clear);
@@ -157,7 +177,28 @@ int main(int argc, char** argv)
             fprintf(stderr, "Present failed (0x%08lx).\n", (unsigned long)shown);
             return 1;
         }
-        if (frame == 35) {
+        if (sweep && frame == 35 + captured * 8) {
+            char path[MAX_PATH];
+            const int length = snprintf(path, sizeof path, "%s\\%s.bmp", argv[3], pages[captured]);
+            FrameCheck check;
+            if (length < 0 || length >= (int)sizeof path || !g_drawing ||
+                !SaveFrame(path, device, context, target, &check) || check.contrastingPixels < 1024) {
+                fprintf(stderr, "Screenshot sweep failed for %s: missing or blank frame.\n", pages[captured]);
+                break;
+            }
+            bool repeated = false;
+            for (unsigned page = 0; page < captured; ++page)
+                if (pageHashes[page] == check.rgbHash) repeated = true;
+            if (repeated) {
+                fprintf(stderr, "Screenshot sweep failed for %s: repeated frame.\n", pages[captured]);
+                break;
+            }
+            printf("Captured %s: %u x %u, %u non-background pixels.\n", pages[captured], width, height,
+                   check.contrastingPixels);
+            pageHashes[captured++] = check.rgbHash;
+            if (captured == pageCount) break;
+            Key(window, VK_F6);
+        } else if (!sweep && frame == 35) {
             if (g_drawing && SaveFrame(argv[3], device, context, target))
                 printf("Inspection ready: %u x %u, screenshot saved.\n", width, height);
             else
@@ -172,5 +213,12 @@ int main(int argc, char** argv)
     factory->Release();
     context->Release();
     device->Release();
+    if (sweep) {
+        if (captured != pageCount) {
+            fprintf(stderr, "Screenshot sweep incomplete: saved %u of %u pages.\n", captured, pageCount);
+            return 1;
+        }
+        printf("Screenshot sweep passed: %u distinct rendered pages.\n", captured);
+    }
     return 0;
 }
