@@ -1,0 +1,22 @@
+id,source,locator,context
+title_editor,EDITOR,app_browse.cpp::DrawHeader,HELLFORGE 品牌名之后的编辑器标题
+tab_browse,BROWSE,app_internal.h::VIEW_LABELS,浏览装备与字段
+tab_search,SEARCH,app_internal.h::VIEW_LABELS,跨类别搜索条目
+tab_changes,CHANGES,app_internal.h::VIEW_LABELS,查看变更，可能在页签后显示计数
+tab_mods,MODS,app_internal.h::VIEW_LABELS,查看模组
+tab_presets,PRESETS,app_internal.h::VIEW_LABELS,导入导出编辑器预设
+tab_logs,LOGS,app_internal.h::VIEW_LABELS,查看日志
+tab_settings,SETTINGS,app_internal.h::VIEW_LABELS,编辑器设置
+reset_item,RESET ITEM,app_browse.cpp::DrawFields,重置当前选中对象的变更，按钮宽 132
+expand_all,EXPAND ALL,app_browse.cpp::DrawFields,展开当前对象的全部字段分组，按钮宽 142
+collapse_all,COLLAPSE ALL,app_browse.cpp::DrawFields,折叠当前对象的全部字段分组，按钮宽 142
+col_field,FIELD,app_browse.cpp::DrawFields,字段名称列头
+col_default,DEFAULT,app_browse.cpp::DrawFields,默认值列头
+col_value,VALUE,app_browse.cpp::DrawFields,当前可编辑值列头
+col_source,SOURCE,app_browse.cpp::DrawFields,字段值来源列头
+reset_defaults,RESET TO DEFAULTS,app_browse.cpp::DrawFooter,将恢复默认值的操作加入待应用清单，按钮宽 196
+discard,DISCARD,app_browse.cpp::DrawFooter,丢弃尚未应用的变更，按钮宽 110
+apply,APPLY,app_browse.cpp::DrawFooter,应用待处理变更，按钮宽 150；有变更时文案后接两个空格与计数
+pick_hint,"Pick a field: ↑↓ to move, → to go deeper, Tab to switch panes",app_browse.cpp::StatusBrowse,无字段聚焦时给出选择与展开提示
+footer_hint,F8 close   ↑↓ select   ←→ panes   Tab next pane   Shift+Tab next tab   F9 apply,app_browse.cpp::FooterHint,默认页脚提示，各快捷键间保留三个空格
+group_footer_hint,"F8 close   Enter open / close   ←→ open, close   Ctrl+↑ collapse all   Ctrl+↓ expand all   F9 apply",app_browse.cpp::FooterHint,字段分组聚焦时的页脚提示，各快捷键间保留三个空格

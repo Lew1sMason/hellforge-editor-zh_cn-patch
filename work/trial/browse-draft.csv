@@ -1,0 +1,22 @@
+id,source,locator,translation,note
+title_editor,EDITOR,app_browse.cpp::DrawHeader,编辑器,品牌 HELLFORGE 保留；主表 HF-43590「编辑器改动」用「编辑器」。
+tab_browse,BROWSE,app_internal.h::VIEW_LABELS,浏览,无既有裁定；页签取「浏览」。
+tab_search,SEARCH,app_internal.h::VIEW_LABELS,搜索,无既有裁定；页签取「搜索」。
+tab_changes,CHANGES,app_internal.h::VIEW_LABELS,更改,沿用主表 HF-39292「更改」；页签后计数由代码追加，译文不加数字。
+tab_mods,MODS,app_internal.h::VIEW_LABELS,模组,沿用主表 HF-71493「03   模组」。
+tab_presets,PRESETS,app_internal.h::VIEW_LABELS,预设,无既有裁定；暂取「预设」，正式英文译名待定。
+tab_logs,LOGS,app_internal.h::VIEW_LABELS,日志,沿用主表「日志」（HF-28821「打开会话日志」）。
+tab_settings,SETTINGS,app_internal.h::VIEW_LABELS,设置,沿用主表 HF-71539 锁定译名「设置」。
+reset_item,RESET ITEM,app_browse.cpp::DrawFields,重置对象,仅暂存当前选中对象各字段的恢复默认（ResetItem）；与「恢复默认值」「丢弃更改」范围不同。
+expand_all,EXPAND ALL,app_browse.cpp::DrawFields,展开全部,与「折叠全部」为同一按钮的两种文案，按对象展开状态切换。
+collapse_all,COLLAPSE ALL,app_browse.cpp::DrawFields,折叠全部,与「展开全部」为同一按钮的两种文案；分组页脚提示同用此词。
+col_field,FIELD,app_browse.cpp::DrawFields,字段,沿用主表 HF-48131「网络字段」的「字段」。
+col_default,DEFAULT,app_browse.cpp::DrawFields,默认值,主表 HF-80057「使用默认值」同词；此列为只读默认值。
+col_value,VALUE,app_browse.cpp::DrawFields,当前值,指当前编辑值；与「默认值」分列，不简译为「值」。
+col_source,SOURCE,app_browse.cpp::DrawFields,来源,指字段值来源；沿用主表「模组来源」的「来源」。
+reset_defaults,RESET TO DEFAULTS,app_browse.cpp::DrawFooter,恢复默认值,主表 HF-80057 备注已区分「使用默认值」；本按钮把所有已改字段的恢复默认加入待应用清单，并丢弃其他待处理更改，与「重置对象」范围不同。
+discard,DISCARD,app_browse.cpp::DrawFooter,丢弃更改,仅丢弃未应用的待处理更改（Discard）；已应用的值不受影响，与「重置对象」「恢复默认值」区分。
+apply,APPLY,app_browse.cpp::DrawFooter,应用,主表 HF-48905「应用并加入」用「应用」；计数「应用  N」由代码追加，译文不加占位符。
+pick_hint,"Pick a field: ↑↓ to move, → to go deeper, Tab to switch panes",app_browse.cpp::StatusBrowse,选择字段：↑↓ 移动，→ 进入下级，Tab 切换窗格,箭头与键名原样保留；状态栏提示，冒号用全角。
+footer_hint,F8 close   ↑↓ select   ←→ panes   Tab next pane   Shift+Tab next tab   F9 apply,app_browse.cpp::FooterHint,F8 关闭   ↑↓ 选择   ←→ 切换窗格   Tab 下一窗格   Shift+Tab 下一页签   F9 应用,提示间保留三个空格；F8/F9/Tab/Shift+Tab 与箭头原样；panes 暂译「窗格」。
+group_footer_hint,"F8 close   Enter open / close   ←→ open, close   Ctrl+↑ collapse all   Ctrl+↓ expand all   F9 apply",app_browse.cpp::FooterHint,F8 关闭   Enter 展开/收起   ←→ 展开、收起   Ctrl+↑ 折叠全部   Ctrl+↓ 展开全部   F9 应用,提示间保留三个空格；键名与箭头原样；与按钮「展开全部」「折叠全部」用词一致。
