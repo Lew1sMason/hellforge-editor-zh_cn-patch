@@ -1,0 +1,28 @@
+diff --git a/native/editor/canvas.cpp b/native/editor/canvas.cpp
+--- a/native/editor/canvas.cpp
++++ b/native/editor/canvas.cpp
+@@ -130,6 +130,12 @@
+     /* what FS Sinclair lacks: other characters from the fallback, the arrows from Segoe UI Symbol */
+     if (file != g_fallbackFile) MergeFont(g_fallbackFile, g_baked.fallback, SIZES[i], s, config.RasterizerMultiply, TEXT_RANGES);
+     MergeFont(g_symbolFile, g_baked.symbols, SIZES[i], s, config.RasterizerMultiply, SYMBOL_RANGES);
++    if (face == TITLE && SIZES[i] == 22)
++    {
++        // Limit the probe to the four glyphs used by the editor header.
++        static const ImWchar probeRanges[] = {0x4E2D, 0x4E2D, 0x6587, 0x6587, 0x8BC1, 0x8BC1, 0x9A8C, 0x9A8C, 0};
++        MergeFont(WindowsFont("msyh.ttc"), Metrics{}, SIZES[i], s, 1.0f, probeRanges);
++    }
+     return font;
+ }
+
+diff --git a/native/editor/app_browse.cpp b/native/editor/app_browse.cpp
+--- a/native/editor/app_browse.cpp
++++ b/native/editor/app_browse.cpp
+@@ -67,7 +67,7 @@
+     else Logo(18, 15, 28);
+     float x = 62;
+     x += g_cv.Text("HELLFORGE", x, h / 2, T(SZ_TITLE, TEXT, ui::TITLE));
+-    x += 8 + g_cv.Text("EDITOR", x + 8, h / 2, T(SZ_TITLE, BRAND, ui::TITLE));
++    x += 8 + g_cv.Text(u8"\u4E2D\u6587\u9A8C\u8BC1", x + 8, h / 2, T(SZ_TITLE, BRAND, ui::TITLE));
+     float tx = x + 24;
+     for (int v = 0; v < VIEW_COUNT; v++) tx += DrawTab(v, tx, h) + 2;
+     float tabsEnd = tx + 8;

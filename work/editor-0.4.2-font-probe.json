@@ -1,0 +1,27 @@
+{
+  "editorVersion": "0.4.2",
+  "upstreamCommit": "d8a8b46ea830d0a3b8811199180563a803a79bbb",
+  "zigVersion": "0.17.0",
+  "imGuiVersion": "1.91.9b",
+  "systemFont": "msyh.ttc",
+  "probeText": "中文验证",
+  "probeSha256": "4DE54E51A472CB56931AAC1EAF3A82FFC14B899669EFDA2B790696EAA6C75B22",
+  "probeBytes": 1923072,
+  "originalSha256": "73989B7828219A86E8C562247C78DCD56AA1C3077D284C825A9F221429221FB3",
+  "rebuiltOriginalSha256": "80BED7185303D34F8CBAFA4BFD86DFBE4F53971B71BD8CA02FD666BCFB1A76A4",
+  "glyphProbe": [
+    {
+      "scale": 1.0,
+      "glyphsVisible": 4,
+      "atlasWidth": 1024,
+      "atlasHeight": 1024
+    },
+    {
+      "scale": 1.5,
+      "glyphsVisible": 4,
+      "atlasWidth": 1024,
+      "atlasHeight": 2048
+    }
+  ],
+  "gameAcceptance": "pending"
+}
