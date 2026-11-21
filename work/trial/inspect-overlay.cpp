@@ -17,6 +17,32 @@ struct FrameCheck {
     unsigned contrastingPixels = 0;
 };
 
+static int EquipmentLive(HfMod* mod, HfRef ref, const HfField* field, HfLiveValue* out)
+{
+    int applies = GetLive(mod, ref, field, out);
+    if (ref == 0x708EA298C82093D0ull && !strcmp(field->component, "WeaponDataComponentData") &&
+        field->offset == 356) { // AR-59 Suppressor: weapon.ergonomics
+        out->base.number = 60;
+        out->now.number = 72;
+        out->mod = "skyeshade.vanilla-plus";
+    }
+    return applies;
+}
+
+static void EquipmentInput(HWND window, unsigned frame)
+{
+    switch (frame) {
+    case 20: case 56: case 76: case 80: case 84: case 96:
+    case 116: case 119: case 122: case 125: case 128:
+        Key(window, VK_F6);
+        break;
+    case 25: Type(window, "AR-59"); break;
+    case 39: case 67: case 103: Key(window, VK_RETURN); break;
+    case 59: Key(window, VK_DELETE); break;
+    case 62: Type(window, "P-2 Peacemaker"); break;
+    }
+}
+
 static bool SaveFrame(const char* path, ID3D11Device* device, ID3D11DeviceContext* context,
                       ID3D11Texture2D* target, FrameCheck* check = nullptr)
 {
@@ -69,11 +95,12 @@ static bool SaveFrame(const char* path, ID3D11Device* device, ID3D11DeviceContex
 
 int main(int argc, char** argv)
 {
-    const bool sweep = argc == 5 && strcmp(argv[4], "--sweep") == 0;
+    const bool equipment = argc == 5 && strcmp(argv[4], "--equipment") == 0;
+    const bool sweep = equipment || (argc == 5 && strcmp(argv[4], "--sweep") == 0);
     if ((argc != 4 && !sweep) || strlen(argv[2]) >= sizeof g_folder ||
         (sweep && strlen(argv[3]) >= sizeof g_logsFolder)) {
         fputs("Usage: inspect-overlay.exe <editor.dll> <test catalogue folder> <initial.bmp>\n"
-              "       inspect-overlay.exe <editor.dll> <isolated catalogue folder> <output directory> --sweep\n", stderr);
+              "       inspect-overlay.exe <editor.dll> <isolated catalogue folder> <output directory> --sweep|--equipment\n", stderr);
         return 2;
     }
     setvbuf(stdout, nullptr, _IONBF, 0);
@@ -91,14 +118,14 @@ int main(int argc, char** argv)
     g_api.hook = Hook;
     g_api.mod_folder = ModFolder;
     g_api.set_live = SetLive;
-    g_api.get_live = GetLive;
+    g_api.get_live = equipment ? EquipmentLive : GetLive;
     g_api.record = Record;
     g_api.get_stat = GetStat;
     g_api.session = Session;
     g_api.content = Content;
     if (sweep) {
         g_api.mods = Mods;
-        g_modsView = true;
+        g_modsView = !equipment;
         snprintf(g_logsFolder, sizeof g_logsFolder, "%s", argv[3]);
         g_api.logs_folder = LogsFolder;
     }
@@ -163,9 +190,11 @@ int main(int argc, char** argv)
     if (FAILED(chain->GetBuffer(0, IID_PPV_ARGS(&target))) ||
         FAILED(device->CreateRenderTargetView(target, nullptr, &view))) return 1;
     const float clear[4] = {0.032f, 0.037f, 0.05f, 1.0f};
-    const char* const pages[] = {"01-browse", "02-search", "03-changes", "04-mods", "05-presets", "06-logs", "07-settings"};
-    constexpr unsigned pageCount = sizeof pages / sizeof *pages;
-    uint64_t pageHashes[pageCount] = {};
+    const char* const tabs[] = {"01-browse", "02-search", "03-changes", "04-mods", "05-presets", "06-logs", "07-settings"};
+    const char* const samples[] = {"01-search", "02-primary", "03-secondary", "04-mods", "05-presets", "06-changes"};
+    const char* const* pages = equipment ? samples : tabs;
+    const unsigned pageCount = equipment ? sizeof samples / sizeof *samples : sizeof tabs / sizeof *tabs;
+    uint64_t pageHashes[sizeof tabs / sizeof *tabs] = {};
     unsigned captured = 0;
     unsigned frame = 0;
     MSG message;
@@ -177,6 +206,7 @@ int main(int argc, char** argv)
         if (!IsWindow(window)) break;
         if (!sweep && IsIconic(window)) { Sleep(80); continue; }
         if (frame == 8) Key(window, VK_F8);
+        if (equipment) EquipmentInput(window, frame);
         context->OMSetRenderTargets(1, &view, nullptr);
         context->ClearRenderTargetView(view, clear);
         const HRESULT shown = chain->Present(1, 0);
@@ -184,7 +214,7 @@ int main(int argc, char** argv)
             fprintf(stderr, "Present failed (0x%08lx).\n", (unsigned long)shown);
             return 1;
         }
-        if (sweep && frame == 35 + captured * 8) {
+        if (sweep && frame == 35 + captured * (equipment ? 20 : 8)) {
             char path[MAX_PATH];
             const int length = snprintf(path, sizeof path, "%s\\%s.bmp", argv[3], pages[captured]);
             FrameCheck check;
@@ -204,7 +234,7 @@ int main(int argc, char** argv)
                    check.contrastingPixels);
             pageHashes[captured++] = check.rgbHash;
             if (captured == pageCount) break;
-            Key(window, VK_F6);
+            if (!equipment) Key(window, VK_F6);
         } else if (!sweep && frame == 35) {
             if (g_drawing && SaveFrame(argv[3], device, context, target))
                 printf("Inspection ready: %u x %u, screenshot saved.\n", width, height);

@@ -1,0 +1,85 @@
+{
+  "reviewed": 56,
+  "checks": {
+    "rows": true,
+    "format": true,
+    "numbers": true,
+    "coverage": true,
+    "consistency": true,
+    "narrow_columns": true
+  },
+  "findings": [
+    {
+      "source": "Magazines from supply",
+      "severity": "must_fix",
+      "reason": "字段表示“补给时获得的弹匣数”（单位 mag），与「初始弹匣」「备用弹匣」并列。现译「补给弹匣」更像弹匣种类，未表达“获得/补充”的数量含义。社区绝地潜兵中文 wiki 的武器属性表把该值写作「补给箱补充弹匣」（另有「弹药盒补充弹匣」指另一来源），可作参照（社区译法，非官方，见 https://helldivers.wiki.gg/zh/wiki/AR-59_消音器 的「详细武器数据」）。",
+      "suggestion": "补给获得弹匣（或按社区用「补给箱补充弹匣」；列宽紧张时可用「补给弹匣数」）"
+    },
+    {
+      "source": "Stationary while firing",
+      "severity": "ask_owner",
+      "reason": "字段为 u8 0/1 开关，语义是“是否必须静止才能射击”（工单语境）。现译「射击时静止」更像状态描述，在 0/1 值下没有直接表达“必须静止才能开火”。未找到可核的简中出处，建议用条件式短句，待实机或原厂文案确认后定稿。",
+      "suggestion": "须静止射击（暂用；或「静止才能射击」）"
+    }
+  ],
+  "pending_terms": [
+    {
+      "source": "Ergonomics",
+      "current": "人机工效",
+      "provisional": "人机工效",
+      "reason": "社区绝地潜兵中文 wiki 的武器属性表作「人体工学（性能）」（AR-59、AR-2 页），正文也见「人机工效」，两说并存；官方简中未核实。现译可暂用，建议总验收时统一为「人体工学」或保留现译。",
+      "references": [
+        "https://helldivers.wiki.gg/zh/wiki/AR-59_消音器",
+        "https://helldivers.wiki.gg/zh/wiki/AR-2_野狼"
+      ]
+    },
+    {
+      "source": "Climb horizontal recoil / Climb vertical recoil",
+      "current": "水平爬升后坐 / 垂直爬升后坐",
+      "provisional": "水平/垂直爬升后坐",
+      "reason": "社区 wiki 属性表把该对值写作「镜头后坐力」（↔/↕），与本批字面直译「爬升」不同；Climb 指后坐曲线，编辑器数据字段用「爬升」更便于与键名对应。官方简中未核实，暂保留现译。",
+      "references": [
+        "https://helldivers.wiki.gg/zh/wiki/AR-59_消音器",
+        "https://helldivers.wiki.gg/zh/wiki/AR-2_野狼"
+      ]
+    },
+    {
+      "source": "Drift horizontal recoil / Drift vertical recoil",
+      "current": "水平漂移后坐 / 垂直漂移后坐",
+      "provisional": "水平/垂直漂移后坐",
+      "reason": "社区 wiki 属性表作「漂移后坐力」，与本批「漂移」一致；工单用「偏移」描述该概念，两者为同义转述。暂保留现译，待总验收裁定用「漂移」或「偏移」。",
+      "references": [
+        "https://helldivers.wiki.gg/zh/wiki/AR-59_消音器",
+        "https://helldivers.wiki.gg/zh/wiki/AR-2_野狼"
+      ]
+    },
+    {
+      "source": "Sway multiplier",
+      "current": "晃动倍率",
+      "provisional": "晃动倍率",
+      "reason": "社区 wiki 属性表作「摆动」（如「摆动 1」）；「晃动」「摆动」同义，暂保留现译，待统一。",
+      "references": [
+        "https://helldivers.wiki.gg/zh/wiki/AR-59_消音器"
+      ]
+    },
+    {
+      "source": "Burst rounds",
+      "current": "点射发数",
+      "provisional": "点射发数",
+      "reason": "社区 wiki 把 burst 射击的武器（PLAS-39 加速步枪为连发式，AR-59 为半自动•自动）的「开火模式」写作「连发」；常规汉语「点射」指短点射、与「连发」区分，官方简中未核实。现译语义可通，但可能与游戏内模式名不一致，暂保留并待裁定是否改为「连发发数」。",
+      "references": [
+        "https://helldivers.wiki.gg/zh/wiki/PLAS-39_加速步枪",
+        "https://helldivers.wiki.gg/zh/wiki/AR-59_消音器"
+      ]
+    },
+    {
+      "source": "Third-person reticle",
+      "current": "第三人称准星",
+      "provisional": "第三人称准星",
+      "reason": "未找到可靠简中依据；社区 wiki 只有「第三人称瞄准」的媒体说明，并非该数据字段。暂用现译，待有实机或原厂资料再核。",
+      "references": [
+        "https://helldivers.wiki.gg/zh/wiki/AR-59_消音器"
+      ]
+    }
+  ]
+}

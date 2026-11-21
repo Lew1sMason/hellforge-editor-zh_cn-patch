@@ -2,6 +2,11 @@
 
 2026-11-21。工作仓库位于 `E:\CN Translations\HellForge_ZH-CN\DS-HFeditorWorkspace`，分支为 `main`。启动新 Codex 会话后，在这个仓库读取 `AGENTS.md`、本交接和最新 Git 提交。
 
+## 当前接续点
+
+- 装备目录首批已合入独立预览。取 AR-59 Suppressor 和 P-2 Peacemaker 的操控／射击与弹药分组，共 56 条，按目录键、原文字段和单位应用至主武器、副武器的同语境标签。浏览、模组、更改页共用字段译文，搜索结果沿用现有类别及装备类型译名。审校、字形宽度和实测记录见 [装备首批构建记录](work/trial/catalog-equipment.json)，界面见 [截图总览](work/qa/editor-0.4.2-equipment-01.png)。
+- 最新常驻预览在 `work/build/editor-0.4.2/inspection-sweep/run-equipment/open-inspection.bat`。独立 D3D11 已点验搜索及跳转、两件装备的浏览、模组字段、预设导入暂存和更改列表。射击时静止的实际表现以及游戏内 F8 总验收仍待用户确认。
+
 ## 目标与基线
 
 - 将 HellForge 启动器内置 Editor 的主要游戏内界面译成简中。用户做总验收。提验前逐页核查主流程，补齐成片英文，并集中提交待定译名。
@@ -37,7 +42,7 @@ Excel 批注保存在对应的 [浏览首批译表](work/trial/browse-draft.csv)
 
 ## 从这里继续
 
-1. 新会话先确认最近提交及 `work/trial/browse-views.json`。预览、编译工具、二进制和原始截图在本机忽略目录，译表、补丁、构建入口、验证记录及截图总览已入库。
-2. 下一批从 `catalog-labels-source.csv` 中现有的装备优先级开始，处理浏览页剩余分组和字段，并同步核对搜索、模组页对同一批目录标签的引用。本轮截图仍能看到浏览页的 `HANDLING / FIRE`、`AMMUNITION` 等分组，以及模组表中的英文目录字段。预设导入结果、非空搜索和更改列表也需要用对应数据点验。
-3. 整合时从现有 21 条 `trial-source` 起跑 `work/trial/Prepare-BrowseViews.ps1`，用 `work/trial/Build-BrowseDetail.ps1 -Views` 重建 DLL 和跑三档字形检查，随后用 `work/trial/Build-EditorInspection.ps1 -Sweep` 重建截图程序。截图程序参数依次为 DLL、隔离目录、截图输出目录、`--sweep`。
+1. 新会话先确认最近提交及 `work/trial/catalog-equipment.json`。预览、编译工具、二进制和原始截图在本机忽略目录，译表、补丁、构建入口、验证记录及截图总览已入库。
+2. 下一批沿用 `catalog-labels-source.csv` 的装备优先级，从主副武器的 `ARMORY`、`MELEE`、`UNDERBARRELS` 与操控、弹药剩余字段接续。同步核对模组与更改页引用。截图中仍可见 `MOD` 和 `PENDING` 等界面状态，需要纳入提验前的残留英文检查。
+3. 整合时从现有 21 条 `trial-source` 起跑 `work/trial/Prepare-BrowseViews.ps1`，用 `work/trial/Build-BrowseDetail.ps1 -Views` 重建 DLL 和跑三档字形检查。用 `work/trial/Build-EditorInspection.ps1 -Sweep` 重建截图程序，再运行 `work/trial/Inspect-Equipment.ps1` 点验装备批次。
 4. 目录翻译推到主要路径无成片英文后，再准备关键版本的拖放测试包和总验收清单，集中向用户确认待定词、实机操作和缩放。用户的上线验收结论单独写进 Git。

@@ -35,7 +35,7 @@ $editorOrder = @('editor', 'app', 'app_values', 'app_staging', 'app_widgets', 'a
     'app_mods_logs', 'app_sync', 'app_lobbies', 'app_keys', 'app_browse', 'app_views', 'canvas', 'catalog',
     'icons', 'json', 'local_stats', 'sounds')
 $rebuild = @('canvas', 'app_browse')
-if ($Views) { $rebuild += 'app_views', 'app_mods_logs', 'app_presets', 'app_staging' }
+if ($Views) { $rebuild += 'app_page', 'app_views', 'app_mods_logs', 'app_presets', 'app_staging' }
 $editorObjects = foreach ($name in $editorOrder) {
     if ($name -in $rebuild) {
         $object = Join-Path $dest "$name.o"

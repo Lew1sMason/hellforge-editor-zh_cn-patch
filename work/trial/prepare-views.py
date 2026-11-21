@@ -86,7 +86,7 @@ for filename, edits in locations.items():
 
 font_file = 'canvas.cpp'
 font = (target / font_file).read_text(encoding='utf-8')
-font_rows = rows('browse-draft.csv') + rows('browse-detail-draft.csv') + draft
+font_rows = rows('browse-draft.csv') + rows('browse-detail-draft.csv') + rows('catalog-equipment-draft.csv') + draft
 glyphs = sorted({ord(char) for row in font_rows for char in row['translation'] if ord(char) >= 0x2E80})
 if glyphs[-1] > 0xFFFF:
     raise ValueError('A glyph falls outside the atlas range')

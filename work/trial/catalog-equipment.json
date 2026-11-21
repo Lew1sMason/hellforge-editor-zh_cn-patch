@@ -1,0 +1,68 @@
+{
+  "editorVersion": "0.4.2",
+  "gameBuild": "25480438",
+  "upstreamCommit": "d8a8b46ea830d0a3b8811199180563a803a79bbb",
+  "dllSha256": "9C0E3CC9BF69EA6036F2B091D947BE138C8D735C5D34EDDC5C98F1F2C092B595",
+  "sourceCsvSha256": "3BCCC894BDA72FF95B819815CCA6269AD258486F68136BE98928F7295EC300D3",
+  "reviewedDraftSha256": "281BEB08B52EC1106028DE84DF40290F7156B68B254F3BD510C99AC473084F0E",
+  "scope": {
+    "rows": {
+      "field_label": 48,
+      "group_title": 2,
+      "subgroup_title": 6
+    },
+    "sampleObjects": [
+      "AR-59 Suppressor",
+      "P-2 Peacemaker"
+    ],
+    "sampleGroups": [
+      "Handling / Fire",
+      "Ammunition"
+    ],
+    "objectCategories": [
+      "primary",
+      "secondary"
+    ]
+  },
+  "review": {
+    "firstReview": "work/trial/catalog-equipment-review.json",
+    "secondReview": {
+      "Magazines from supply": "补给弹匣数。明确表示可补充的弹匣数量。",
+      "Stationary while firing": "射击时保持静止。SDK 注释将 1 描述为射击过程中保持静止，字段标注为未验证。"
+    },
+    "pendingTerminology": "work/trial/terminology-pending.json"
+  },
+  "checks": {
+    "csv": "56 rows, original metadata and row order, UTF-8 BOM and CRLF",
+    "offlineScales": [
+      90,
+      100,
+      150
+    ],
+    "catalogueGlyphAndWidthCasesPerScale": 104,
+    "headerWidths": [
+      726.7,
+      745.0,
+      740.7
+    ],
+    "headerWidthLimit": 1210,
+    "renderer": "Direct3D 11, standalone fixture",
+    "windowSize": [
+      1600,
+      900
+    ],
+    "sevenTabSweep": "passed",
+    "sampleViews": {
+      "search": "AR-59 matched, localized category and weapon subtype, Enter navigated to Browse",
+      "browse": "AR-59 Handling / Fire and Drum Ammunition, plus P-2 Ammunition; sample labels displayed in Chinese",
+      "mods": "AR-59 ergonomics displayed with simulated mod values",
+      "presets": "One HD2R field staged through import; Apply was not invoked",
+      "changes": "AR-59 ergonomics displayed with pending value 41"
+    },
+    "unchangedCatalogFiles": 26,
+    "bundledAndInstalledDllSha256": "73989B7828219A86E8C562247C78DCD56AA1C3077D284C825A9F221429221FB3",
+    "inGameAcceptance": "pending"
+  },
+  "contactSheet": "work/qa/editor-0.4.2-equipment-01.png",
+  "localPreview": "work/build/editor-0.4.2/inspection-sweep/run-equipment/open-inspection.bat"
+}

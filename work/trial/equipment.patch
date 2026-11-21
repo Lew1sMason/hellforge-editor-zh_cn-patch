@@ -1,0 +1,197 @@
+diff --git a/native/editor/app_internal.h b/native/editor/app_internal.h
+--- a/native/editor/app_internal.h
++++ b/native/editor/app_internal.h
+@@ -269,2 +269,7 @@
+ std::string RowLabel(const Item& item, float max);
++/* The catalogue's equipment labels in Chinese (equipment batch 01): by source, key, unit and object category. */
++const char* CatalogFieldName(const Row& row);
++/* The Browse translations of a category label and an object's subtitle, for the search results' line. */
++std::string BrowseNavLabel(const std::string& text);
++std::string BrowseSubtitleText(const std::string& text);
+ struct ErrorsPopup { bool on = false; int index = 0; };
+diff --git a/native/editor/app_browse.cpp b/native/editor/app_browse.cpp
+--- a/native/editor/app_browse.cpp
++++ b/native/editor/app_browse.cpp
+@@ -201,2 +201,130 @@
+ }
++
++/* ---- the catalogue's equipment labels (equipment batch 01) ---- */
++/* One English label can sit on objects of several categories; this batch carries the primary and secondary
++ * weapons' rows, and everything else keeps its English. */
++struct CatalogLabel { const char* source; const char* key; const char* unit; const char* category; const char* translated; };
++
++static const CatalogLabel CATALOG_FIELDS[] = {
++    {"Climb horizontal recoil", "weapon.recoil_climb_horizontal", "\xC2\xB0/s", "primary", u8"\u6c34\u5e73\u722c\u5347\u540e\u5750"},
++    {"Climb horizontal recoil", "weapon.recoil_climb_horizontal", "\xC2\xB0/s", "secondary", u8"\u6c34\u5e73\u722c\u5347\u540e\u5750"},
++    {"Climb vertical recoil", "weapon.recoil_climb_vertical", "\xC2\xB0/s", "primary", u8"\u5782\u76f4\u722c\u5347\u540e\u5750"},
++    {"Climb vertical recoil", "weapon.recoil_climb_vertical", "\xC2\xB0/s", "secondary", u8"\u5782\u76f4\u722c\u5347\u540e\u5750"},
++    {"Drift horizontal recoil", "weapon.recoil_drift_horizontal", "\xC2\xB0/s", "primary", u8"\u6c34\u5e73\u6f02\u79fb\u540e\u5750"},
++    {"Drift horizontal recoil", "weapon.recoil_drift_horizontal", "\xC2\xB0/s", "secondary", u8"\u6c34\u5e73\u6f02\u79fb\u540e\u5750"},
++    {"Drift vertical recoil", "weapon.recoil_drift_vertical", "\xC2\xB0/s", "primary", u8"\u5782\u76f4\u6f02\u79fb\u540e\u5750"},
++    {"Drift vertical recoil", "weapon.recoil_drift_vertical", "\xC2\xB0/s", "secondary", u8"\u5782\u76f4\u6f02\u79fb\u540e\u5750"},
++    {"Sway multiplier", "weapon.sway", "\xC3\x97", "primary", u8"\u6643\u52a8\u500d\u7387"},
++    {"Sway multiplier", "weapon.sway", "\xC3\x97", "secondary", u8"\u6643\u52a8\u500d\u7387"},
++    {"Horizontal spread", "weapon.horizontal_spread", "mrad", "primary", u8"\u6c34\u5e73\u6563\u5e03"},
++    {"Horizontal spread", "weapon.horizontal_spread", "mrad", "secondary", u8"\u6c34\u5e73\u6563\u5e03"},
++    {"Vertical spread", "weapon.vertical_spread", "mrad", "primary", u8"\u5782\u76f4\u6563\u5e03"},
++    {"Vertical spread", "weapon.vertical_spread", "mrad", "secondary", u8"\u5782\u76f4\u6563\u5e03"},
++    {"Ergonomics", "weapon.ergonomics", "", "primary", u8"\u4eba\u673a\u5de5\u6548"},
++    {"Ergonomics", "weapon.ergonomics", "", "secondary", u8"\u4eba\u673a\u5de5\u6548"},
++    {"Stationary while firing", "weapon.stationary_while_firing", "", "primary", u8"\u5c04\u51fb\u65f6\u4fdd\u6301\u9759\u6b62"},
++    {"Stationary while firing", "weapon.stationary_while_firing", "", "secondary", u8"\u5c04\u51fb\u65f6\u4fdd\u6301\u9759\u6b62"},
++    {"Magazines from supply", "magazine.magazines_from_supply", "mag", "primary", u8"\u8865\u7ed9\u5f39\u5323\u6570"},
++    {"Magazines from supply", "magazine.magazines_from_supply", "mag", "secondary", u8"\u8865\u7ed9\u5f39\u5323\u6570"},
++    {"Starting magazines", "magazine.starting_magazines", "mag", "primary", u8"\u521d\u59cb\u5f39\u5323"},
++    {"Starting magazines", "magazine.starting_magazines", "mag", "secondary", u8"\u521d\u59cb\u5f39\u5323"},
++    {"Third-person reticle", "weapon.third_person_reticle", "", "primary", u8"\u7b2c\u4e09\u4eba\u79f0\u51c6\u661f"},
++    {"Third-person reticle", "weapon.third_person_reticle", "", "secondary", u8"\u7b2c\u4e09\u4eba\u79f0\u51c6\u661f"},
++    {"Spare magazines", "magazine.spare_magazines", "mag", "primary", u8"\u5907\u7528\u5f39\u5323"},
++    {"Spare magazines", "magazine.spare_magazines", "mag", "secondary", u8"\u5907\u7528\u5f39\u5323"},
++    {"Suppressed", "weapon.suppressed", "", "primary", u8"\u6d88\u97f3"},
++    {"Suppressed", "weapon.suppressed", "", "secondary", u8"\u6d88\u97f3"},
++    {"Fire mode 1 (default)", "fire_mode.modes.1", "", "primary", u8"\u5c04\u51fb\u6a21\u5f0f 1\uff08\u9ed8\u8ba4\uff09"},
++    {"Fire mode 1 (default)", "fire_mode.modes.1", "", "secondary", u8"\u5c04\u51fb\u6a21\u5f0f 1\uff08\u9ed8\u8ba4\uff09"},
++    {"Fire mode 2", "fire_mode.modes.2", "", "primary", u8"\u5c04\u51fb\u6a21\u5f0f 2"},
++    {"Fire mode 2", "fire_mode.modes.2", "", "secondary", u8"\u5c04\u51fb\u6a21\u5f0f 2"},
++    {"Burst rounds", "fire_mode.burst_rounds", "rnd", "primary", u8"\u70b9\u5c04\u53d1\u6570"},
++    {"Burst rounds", "fire_mode.burst_rounds", "rnd", "secondary", u8"\u70b9\u5c04\u53d1\u6570"},
++    {"Fire mode 3", "fire_mode.modes.3", "", "primary", u8"\u5c04\u51fb\u6a21\u5f0f 3"},
++    {"Fire mode 3", "fire_mode.modes.3", "", "secondary", u8"\u5c04\u51fb\u6a21\u5f0f 3"},
++    {"Rate of fire X", "fire_rate.modes.x", "rpm", "primary", u8"\u5c04\u901f X"},
++    {"Rate of fire X", "fire_rate.modes.x", "rpm", "secondary", u8"\u5c04\u901f X"},
++    {"Rate of fire Y", "weapon.fire_rate", "rpm", "primary", u8"\u5c04\u901f Y"},
++    {"Rate of fire Y", "weapon.fire_rate", "rpm", "secondary", u8"\u5c04\u901f Y"},
++    {"Rate of fire Z", "fire_rate.modes.z", "rpm", "primary", u8"\u5c04\u901f Z"},
++    {"Rate of fire Z", "fire_rate.modes.z", "rpm", "secondary", u8"\u5c04\u901f Z"},
++    {"Magazine capacity", "magazine.capacity", "rnd", "primary", u8"\u5f39\u5323\u5bb9\u91cf"},
++    {"Magazine capacity", "magazine.capacity", "rnd", "secondary", u8"\u5f39\u5323\u5bb9\u91cf"},
++    {"Ergonomics", "attachment.magazine.rifle_5_5x50mm_drum.ergonomics_modifier", "", "primary", u8"\u4eba\u673a\u5de5\u6548"},
++    {"Ergonomics", "attachment.magazine.rifle_5_5x50mm_standard.ergonomics_modifier", "", "primary", u8"\u4eba\u673a\u5de5\u6548"},
++    {"Magazine capacity", "attachment.magazine.rifle_5_5x50mm_standard.magazine_capacity", "", "primary", u8"\u5f39\u5323\u5bb9\u91cf"},
++    {"Magazines from supply", "attachment.magazine.rifle_5_5x50mm_standard.magazines_from_supply", "", "primary", u8"\u8865\u7ed9\u5f39\u5323\u6570"},
++    {"Reload duration", "attachment.magazine.rifle_5_5x50mm_extended.reload_duration", "s", "primary", u8"\u88c5\u586b\u65f6\u95f4"},
++    {"Reload duration", "attachment.magazine.rifle_5_5x50mm_drum.reload_duration", "s", "primary", u8"\u88c5\u586b\u65f6\u95f4"},
++    {"Reload duration", "attachment.magazine.rifle_5_5x50mm_standard.reload_duration", "s", "primary", u8"\u88c5\u586b\u65f6\u95f4"},
++    {"Spare magazines", "attachment.magazine.rifle_5_5x50mm_standard.spare_magazines", "", "primary", u8"\u5907\u7528\u5f39\u5323"},
++    {"Starting magazines", "attachment.magazine.rifle_5_5x50mm_standard.starting_magazines", "", "primary", u8"\u521d\u59cb\u5f39\u5323"},
++    {"Magazine capacity", "attachment.magazine.rifle_5_5x50mm_drum.magazine_capacity", "", "primary", u8"\u5f39\u5323\u5bb9\u91cf"},
++    {"Magazines from supply", "attachment.magazine.rifle_5_5x50mm_drum.magazines_from_supply", "", "primary", u8"\u8865\u7ed9\u5f39\u5323\u6570"},
++    {"Spare magazines", "attachment.magazine.rifle_5_5x50mm_drum.spare_magazines", "", "primary", u8"\u5907\u7528\u5f39\u5323"},
++    {"Starting magazines", "attachment.magazine.rifle_5_5x50mm_drum.starting_magazines", "", "primary", u8"\u521d\u59cb\u5f39\u5323"},
++    {"Ergonomics", "attachment.magazine.whisper_rifle_5_5x50mm_drum.ergonomics_modifier", "", "primary", u8"\u4eba\u673a\u5de5\u6548"},
++    {"Ergonomics", "attachment.magazine.whisper_rifle_5_5x50mm_standard.ergonomics_modifier", "", "primary", u8"\u4eba\u673a\u5de5\u6548"},
++    {"Magazine capacity", "attachment.magazine.whisper_rifle_5_5x50mm_drum.magazine_capacity", "", "primary", u8"\u5f39\u5323\u5bb9\u91cf"},
++    {"Magazine capacity", "attachment.magazine.whisper_rifle_5_5x50mm_standard.magazine_capacity", "", "primary", u8"\u5f39\u5323\u5bb9\u91cf"},
++    {"Magazines from supply", "attachment.magazine.whisper_rifle_5_5x50mm_standard.magazines_from_supply", "", "primary", u8"\u8865\u7ed9\u5f39\u5323\u6570"},
++    {"Magazines from supply", "attachment.magazine.whisper_rifle_5_5x50mm_drum.magazines_from_supply", "", "primary", u8"\u8865\u7ed9\u5f39\u5323\u6570"},
++    {"Reload duration", "attachment.magazine.whisper_rifle_5_5x50mm_drum.reload_duration", "s", "primary", u8"\u88c5\u586b\u65f6\u95f4"},
++    {"Reload duration", "attachment.magazine.whisper_rifle_5_5x50mm_standard.reload_duration", "s", "primary", u8"\u88c5\u586b\u65f6\u95f4"},
++    {"Reload duration", "attachment.magazine.pistol_12x20mm_standard.reload_duration", "s", "secondary", u8"\u88c5\u586b\u65f6\u95f4"},
++    {"Spare magazines", "attachment.magazine.whisper_rifle_5_5x50mm_standard.spare_magazines", "", "primary", u8"\u5907\u7528\u5f39\u5323"},
++    {"Spare magazines", "attachment.magazine.whisper_rifle_5_5x50mm_drum.spare_magazines", "", "primary", u8"\u5907\u7528\u5f39\u5323"},
++    {"Starting magazines", "attachment.magazine.whisper_rifle_5_5x50mm_drum.starting_magazines", "", "primary", u8"\u521d\u59cb\u5f39\u5323"},
++    {"Starting magazines", "attachment.magazine.whisper_rifle_5_5x50mm_standard.starting_magazines", "", "primary", u8"\u521d\u59cb\u5f39\u5323"},
++};
++
++struct CatalogHeading { const char* source; const char* key; const char* category; const char* translated; };
++
++static const CatalogHeading CATALOG_HEADINGS[] = {
++    {"Handling / Fire", "c|fire", "primary", u8"\u64cd\u63a7 / \u5c04\u51fb"},
++    {"Handling / Fire", "c|fire", "secondary", u8"\u64cd\u63a7 / \u5c04\u51fb"},
++    {"Handling", "c|fire|Handling", "primary", u8"\u64cd\u63a7\u6027"},
++    {"Handling", "c|fire|Handling", "secondary", u8"\u64cd\u63a7\u6027"},
++    {"Ammunition", "c|ammo", "primary", u8"\u5f39\u836f"},
++    {"Ammunition", "c|ammo", "secondary", u8"\u5f39\u836f"},
++    {"Fire", "c|fire|Fire", "primary", u8"\u5c04\u51fb"},
++    {"Fire", "c|fire|Fire", "secondary", u8"\u5c04\u51fb"},
++    {"Fire mode", "c|fire|Fire mode", "primary", u8"\u5c04\u51fb\u6a21\u5f0f"},
++    {"Fire mode", "c|fire|Fire mode", "secondary", u8"\u5c04\u51fb\u6a21\u5f0f"},
++    {"Ammunition", "c|ammo|Ammunition", "primary", u8"\u5f39\u836f"},
++    {"Ammunition", "c|ammo|Ammunition", "secondary", u8"\u5f39\u836f"},
++    {"Standard", "c|ammo|Standard", "primary", u8"\u6807\u51c6"},
++    {"Drum", "c|ammo|Drum", "primary", u8"\u5f39\u9f13"},
++};
++
++const char* CatalogFieldName(const Row& row)
++{
++    if (row.object != nullptr)
++        for (const CatalogLabel& field : CATALOG_FIELDS)
++            if (row.label == field.source && row.key == field.key && row.unit == field.unit
++                && row.object->category == field.category)
++                return field.translated;
++    return row.label.c_str();
++}
++
++/* A page's or a part's title: the catalogue key after Item.key's object id, the title, and the rows' category. */
++static std::string CatalogHeadingText(const Item& item)
++{
++    std::string category;
++    if (!item.rows.empty() && item.rows.front()->object != nullptr) category = item.rows.front()->object->category;
++    size_t bar = item.key.find('|');
++    if (bar != std::string::npos && !category.empty())
++    {
++        const std::string key = item.key.substr(bar + 1);
++        for (const CatalogHeading& heading : CATALOG_HEADINGS)
++            if (item.title == heading.source && key == heading.key && category == heading.category)
++                return heading.translated;
++    }
++    return BrowseText(item.title, FIELD_GROUPS);
++}
++
++/* The Browse translations a search result shows: its category label and the object's subtitle (weapon type). */
++std::string BrowseNavLabel(const std::string& text) { return BrowseText(text, NAV_LABELS); }
++std::string BrowseSubtitleText(const std::string& text) { return BrowseText(text, FILTER_LABELS); }
++
+
+@@ -422,3 +550,3 @@
+     {
+-        std::string upper = BrowseText(item.title, FIELD_GROUPS);
++        std::string upper = CatalogHeadingText(item);
+         if (upper == item.title) for (char& c : upper) c = (char)toupper((unsigned char)c);
+@@ -429,3 +557,3 @@
+     }
+-    g_cv.Text(BrowseText(item.title, FIELD_GROUPS), x + indent + 20, cy, T(SZ_LABEL, selected ? TEXT : DIM, ui::BODY, ui::LEFT, lw - indent - 150 - reserve));
++    g_cv.Text(CatalogHeadingText(item), x + indent + 20, cy, T(SZ_LABEL, selected ? TEXT : DIM, ui::BODY, ui::LEFT, lw - indent - 150 - reserve));
+     g_cv.Text(std::to_string(item.count) + u8" \u4e2a\u5b57\u6bb5", right, cy, T(SZ_TINY, FAINT, ui::BODY, ui::RIGHT));
+diff --git a/native/editor/app_page.cpp b/native/editor/app_page.cpp
+--- a/native/editor/app_page.cpp
++++ b/native/editor/app_page.cpp
+@@ -301,4 +301,5 @@
+ {
+-    if (item.prefix.empty()) return g_cv.Fit(item.row->label, max, SZ_LABEL);
+-    std::string rest = SEP + item.row->label;
++    std::string label = CatalogFieldName(*item.row);
++    if (item.prefix.empty()) return g_cv.Fit(label, max, SZ_LABEL);
++    std::string rest = SEP + label;
+     float room = max - g_cv.Measure(rest, SZ_LABEL);
+@@ -307,3 +308,3 @@
+     std::string cut = g_cv.Fit(item.prefix, room, SZ_LABEL) + SEP;
+-    return cut + g_cv.Fit(item.row->label, max - g_cv.Measure(cut, SZ_LABEL), SZ_LABEL);
++    return cut + g_cv.Fit(label, max - g_cv.Measure(cut, SZ_LABEL), SZ_LABEL);
+ }
+@@ -456,3 +457,3 @@
+             if (AllWords(words, hay, nav))
+-                out.push_back({o, nav.label + (o->subtitle.empty() ? "" : std::string("  \xC2\xB7  ") + o->subtitle),
++                out.push_back({o, BrowseNavLabel(nav.label) + (o->subtitle.empty() ? "" : std::string("  \xC2\xB7  ") + BrowseSubtitleText(o->subtitle)),
+                     Lower(o->name).rfind(words[0], 0) == 0, (int)out.size()});
+diff --git a/native/editor/app_mods_logs.cpp b/native/editor/app_mods_logs.cpp
+--- a/native/editor/app_mods_logs.cpp
++++ b/native/editor/app_mods_logs.cpp
+@@ -323,3 +323,3 @@
+         g_cv.Text(row->object->name, x + 18 + rh, cy, T(SZ_SMALL, DIM, ui::BODY, ui::LEFT, 260 - rh));
+-        g_cv.Text(row->label, x + 280, cy, T(SZ_SMALL, TEXT, ui::BODY, ui::LEFT, lw - 280 - 330));
++        g_cv.Text(CatalogFieldName(*row), x + 280, cy, T(SZ_SMALL, TEXT, ui::BODY, ui::LEFT, lw - 280 - 330));
+         const LiveState& live = Live(row);
+diff --git a/native/editor/app_views.cpp b/native/editor/app_views.cpp
+--- a/native/editor/app_views.cpp
++++ b/native/editor/app_views.cpp
+@@ -77,3 +77,3 @@
+         g_cv.Text(e.row->object->name, x + 18 + rh, cy, T(SZ_SMALL, DIM, ui::BODY, ui::LEFT, 300 - rh));
+-        g_cv.Text(e.row->label, x + 330, cy, T(SZ_SMALL, TEXT, ui::BODY, ui::LEFT, lw - 330 - 450));
++        g_cv.Text(CatalogFieldName(*e.row), x + 330, cy, T(SZ_SMALL, TEXT, ui::BODY, ui::LEFT, lw - 330 - 450));
+         LiveState& live = Live(e.row);
+@@ -261,3 +261,3 @@
+         float nw = g_cv.Text(row->object->name, lx, ry + 16, T(SZ_SMALL, DIM, ui::BODY, ui::LEFT, (rw - 300 - lx + rx) * 0.45f, 12));
+-        g_cv.Text(row->label, lx + nw + 12, ry + 16, T(SZ_LABEL, selected ? TEXT : DIM, ui::BODY, ui::LEFT, rw - 300 - (lx - rx) - nw - 12, 12));
++        g_cv.Text(CatalogFieldName(*row), lx + nw + 12, ry + 16, T(SZ_LABEL, selected ? TEXT : DIM, ui::BODY, ui::LEFT, rw - 300 - (lx - rx) - nw - 12, 12));
+         double v;
