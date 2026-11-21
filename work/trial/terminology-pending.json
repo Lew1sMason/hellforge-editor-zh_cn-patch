@@ -1,0 +1,27 @@
+{
+  "entries": [
+    {
+      "id": "field_damage.demolition",
+      "source": "Demolition",
+      "context": "浏览页 / AR-59 Suppressor / 投射物 / 直接命中",
+      "previous": "爆破",
+      "provisional": "拆毁强度",
+      "alternatives": ["拆毁力"],
+      "related": ["nav_demolition"],
+      "reason": "数值衡量能否拆毁构筑物。暂译与碰撞或到期触发的爆炸字段区分。待总验收确认用语。",
+      "references": ["https://helldivers.wiki.gg/zh/wiki/Demolition?variant=zh", "https://helldivers.wiki.gg/zh/wiki/伤害?variant=zh-cn"],
+      "status": "pending_final_acceptance"
+    },
+    {
+      "id": "nav_demolition",
+      "source": "Demolition Templates",
+      "context": "浏览页左侧 / 生成",
+      "previous": "爆破模板",
+      "provisional": "拆毁模板",
+      "related": ["field_damage.demolition"],
+      "reason": "与 Demolition 数值使用同一词根，到总验收一并裁定。",
+      "references": ["https://helldivers.wiki.gg/zh/wiki/伤害#拆毁强度与建筑"],
+      "status": "pending_final_acceptance"
+    }
+  ]
+}

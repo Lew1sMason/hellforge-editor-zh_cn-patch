@@ -1,0 +1,26 @@
+{
+  "reviewed": 86,
+  "checks": {
+    "rows": true,
+    "format": true,
+    "keys": true
+  },
+  "findings": [
+    {
+      "id": "field_damage.demolition",
+      "severity": "ask_owner",
+      "source": "Demolition",
+      "current": "爆破",
+      "suggestion": "拆毁（社区多作「拆毁强度」）",
+      "reason": "此处 Demolition 是武器的拆毁值（能否摧毁建筑/构筑物），与会造成范围伤害的「爆炸」不是同一概念；同一「直接命中」区已有「爆炸」「爆裂」译名，译作「爆破」容易被读成爆炸类数据。简中社区 wiki「伤害」页采用「拆毁强度」，见「拆毁强度与建筑」：https://helldivers.wiki.gg/zh/wiki/伤害#拆毁强度与建筑 。未查到官方简中依据，按待裁定上报。"
+    },
+    {
+      "id": "nav_demolition",
+      "severity": "ask_owner",
+      "source": "Demolition Templates",
+      "current": "爆破模板",
+      "suggestion": "拆毁模板",
+      "reason": "与本批 Demolition 字段同词根；若确认按简中社区用法统一为「拆毁」，此分类名宜同步为「拆毁模板」，避免与「爆炸」「爆裂」类数据混淆。依据同上：https://helldivers.wiki.gg/zh/wiki/伤害#拆毁强度与建筑"
+    }
+  ]
+}
