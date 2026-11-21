@@ -22,5 +22,16 @@
     ],
     "headerLimit": 1210
   },
-  "gameAcceptance": "pending"
+  "gameAcceptance": {
+    "status": "passed",
+    "scope": "User screenshot of the Browse view and opened nested groups",
+    "evidence": "User attachment in conversation showing AR-59 Suppressor, Projectile, Flight and Direct hit",
+    "visibleChecks": [
+      "Chinese preview title and seven tabs",
+      "Chinese column headings, buttons and key hints",
+      "Visible expanded groups",
+      "No visible clipping or overlap in translated text"
+    ],
+    "uiScaleAndRenderBackend": "not recorded for this trial"
+  }
 }
