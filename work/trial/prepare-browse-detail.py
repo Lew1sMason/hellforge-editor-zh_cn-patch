@@ -10,10 +10,13 @@ from pathlib import Path
 trial = Path(__file__).resolve().parent
 build = trial.parent / 'build/editor-0.4.2'
 arguments = argparse.ArgumentParser()
-arguments.add_argument('--inspection', action='store_true')
-inspection = arguments.parse_args().inspection
-source = build / ('inspection-source' if inspection else 'detail-source')
-out = build / ('browse-inspection' if inspection else 'browse-detail')
+mode = arguments.add_mutually_exclusive_group()
+mode.add_argument('--inspection', action='store_true')
+mode.add_argument('--views', action='store_true')
+options = arguments.parse_args()
+variant = 'views' if options.views else 'inspection' if options.inspection else 'detail'
+source = build / f'{variant}-source'
+out = build / f'browse-{variant}'
 
 
 def rows(name):
@@ -131,7 +134,8 @@ font = replace(font,
                'face == TITLE ? (SIZES[i] == 12 || SIZES[i] == 15 || SIZES[i] == 22) : SIZES[i] == 13',
                'face == TITLE ? (SIZES[i] <= 15 || SIZES[i] == 22) : SIZES[i] <= 15')
 
-with (trial / ('browse-inspection.patch' if inspection else 'browse-detail.patch')).open('w', encoding='ascii', newline='\n') as patch:
+patch_name = 'browse-views-detail.patch' if options.views else f'browse-{variant}.patch'
+with (trial / patch_name).open('w', encoding='ascii', newline='\n') as patch:
     for path, before, after in ((browse_path, browse, localized), (canvas_path, canvas, font)):
         patch.write(f'diff --git a/{path} b/{path}\n')
         patch.writelines(unified_diff(before.splitlines(keepends=True), after.splitlines(keepends=True),

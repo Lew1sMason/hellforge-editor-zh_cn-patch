@@ -1,15 +1,19 @@
-param([switch]$Inspection)
+param(
+    [Parameter(ParameterSetName='Inspection')][switch]$Inspection,
+    [Parameter(ParameterSetName='Views')][switch]$Views
+)
 
 $ErrorActionPreference = 'Stop'
 $PSNativeCommandUseErrorActionPreference = $true
 
 $build = (Resolve-Path -LiteralPath (Join-Path $PSScriptRoot '../build/editor-0.4.2')).Path
-$project = Join-Path $build $(if ($Inspection) { 'inspection-source' } else { 'detail-source' })
+$variant = if ($Views) { 'views' } elseif ($Inspection) { 'inspection' } else { 'detail' }
+$project = Join-Path $build "$variant-source"
 $editor = Join-Path $project 'native/editor'
 $zig = Join-Path $build 'tools/zig-x86_64-windows-0.17.0/zig.exe'
 $imgui = Join-Path $build 'tools/imgui-1.91.9b'
 $objects = Join-Path $build 'source/artifacts/editor/obj'
-$dest = Join-Path $build $(if ($Inspection) { 'browse-inspection' } else { 'browse-detail' })
+$dest = Join-Path $build "browse-$variant"
 $env:ZIG_GLOBAL_CACHE_DIR = Join-Path $build 'zig-global-cache'
 $env:ZIG_LOCAL_CACHE_DIR = Join-Path $build 'zig-local-cache'
 $common = @('-target', 'x86_64-windows-gnu', '-O2', '-std=c++17', '-fno-exceptions', '-fno-rtti',
@@ -30,8 +34,10 @@ function Invoke-ZigLink([string[]]$linkArguments) {
 $editorOrder = @('editor', 'app', 'app_values', 'app_staging', 'app_widgets', 'app_page', 'app_presets',
     'app_mods_logs', 'app_sync', 'app_lobbies', 'app_keys', 'app_browse', 'app_views', 'canvas', 'catalog',
     'icons', 'json', 'local_stats', 'sounds')
+$rebuild = @('canvas', 'app_browse')
+if ($Views) { $rebuild += 'app_views', 'app_mods_logs', 'app_presets', 'app_staging' }
 $editorObjects = foreach ($name in $editorOrder) {
-    if ($name -in 'canvas', 'app_browse') {
+    if ($name -in $rebuild) {
         $object = Join-Path $dest "$name.o"
         & $zig c++ @common -Wall -Werror -Wno-unused-parameter -c (Join-Path $editor "$name.cpp") -o $object
         $object

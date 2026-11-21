@@ -1,0 +1,43 @@
+# HellForge Editor 简体中文交接
+
+2026-11-21。工作仓库位于 `E:\CN Translations\HellForge_ZH-CN\DS-HFeditorWorkspace`，分支为 `main`。启动新 Codex 会话后，在这个仓库读取 `AGENTS.md`、本交接和最新 Git 提交。
+
+## 目标与基线
+
+- 将 HellForge 启动器内置 Editor 的主要游戏内界面译成简中。用户做总验收。提验前逐页核查主流程，补齐成片英文，并集中提交待定译名。
+- 当前基线是 HellForge `0.4.0-beta`、Editor `0.4.2`、游戏构建 `25480438`。原生源码基于 `d8a8b46ea830d0a3b8811199180563a803a79bbb`。源安装在 `E:\HD2Modified\HellForge`，详细位置及原始文件哈希见 [work/baseline.json](work/baseline.json)。Editor 有启动器内置和已部署两个目录，均已定位。
+
+## 已生效的工作记录
+
+| 事项 | 结果与依据 |
+| --- | --- |
+| 中文字体探针 | 中文标题已实机验证。用户反馈部分页面二级展开正常，90%～150% 缩放未见错位。结论和对应基线见 `f195ae2`、`work/editor-0.4.2-font-probe.json`。 |
+| 浏览页首批 21 条 | 已按用户三条附注定稿。用户截图确认 AR-59 Suppressor 的标题、页签、列头、按钮和提示显示正常，二级分组可见。附注见 `11cb13f`，当次验收见 `6a7cd2c`。 |
+| 浏览页明细 86 条 | 已整理左侧分类、中栏筛选、右侧投射物分组与 AR-59 样本字段。第二次用户附注见 `ea3d802`。常驻预览和对应截图见 `eac99bf`、`work/trial/browse-inspection.json`。二审将 `Demolition`、`Demolition Templates` 暂译为「拆毁强度」「拆毁模板」，`Explosive` 筛选用「爆炸」。审校见 `342a654`。 |
+| 六个非浏览页 | 搜索、更改、模组、预设、日志、设置的 112 条原文和首版草稿已在 `14684ad`、`f56946b` 入库。原文表带源码行号和上下文。 |
+| 目录盘点 | [catalog-visibility.json](work/trial/catalog-visibility.json) 统计了 26 份目录文件及 4,775 条唯一标签记录。[catalog-labels-source.csv](work/trial/catalog-labels-source.csv) 保留类型、范围和定位，装备高优先级类别已有标记，可据此分批。 |
+
+Excel 批注保存在对应的 [浏览首批译表](work/trial/browse-draft.csv) 和 [浏览明细译表](work/trial/browse-detail-draft.csv)。[术语待决表](work/trial/terminology-pending.json) 记录暂译、语境、来源和裁定状态。
+
+## 本轮交付与验证
+
+- 独立 DSH 一审已检查六页 112 条，提出两处修改。Codex 主助手完成二审，修正房主说明的拼接，并按启动器主表的实际证据把 `STATS` 描述为「属性页面」。字体检查发现 Lua 空组提示超宽，缩短后复测通过。审校和定稿见 [一审报告](work/trial/views-review.json)、[六页译表](work/trial/views-draft.csv)。
+- 已将六页文字和最新 86 条浏览明细合入同一份独立预览 DLL。90%、100%、150% 三档离线字形和受限宽度检查通过。D3D11 在 1600×900 分别渲染七页并逐页目视检查，模组、预设、日志包含模拟数据。[构建和验证记录](work/trial/browse-views.json) · [七页截图](work/qa/editor-0.4.2-seven-tabs.png)
+- 本机预览位于 `work/build/editor-0.4.2/inspection-sweep/run-views`，含 `open-inspection.bat`、DLL、七张原始截图及运行日志。独立数据约 56.7 MB。原启动器内置 DLL 与已部署 DLL 的 SHA-256 均与项目基线一致。该构建待实机验收。
+
+## 关键用户对话与执行约束
+
+- 「Editor 是启动器内置的模组」「我来验收」。这里的 Editor 界面是游戏内按 F8 打开的覆盖层。「面板」指覆盖层中的页签或页面区块。
+- 「我怕硬盘有点遭不住这种瞬发高强度读写」。沿用现有工作区。用小规模只读来源、局部备份和独立测试数据，整套游戏复制或大规模读写前另行确认。
+- 游戏副本启动异常。用户已排除代理造成许可证检查失败的可能，并报告打开会话日志时启动器崩溃。用户要求恢复先前的拖放安装方式，在原启动器自行验证。安装流程按逐文件备份、拖放安装、可回滚设计，参考 `work/manual-package/install.bat` 和同目录的备份、卸载脚本。
+- 用户报告 CSV 双击出现乱码。交给用户在 Windows Excel 打开的译表用 UTF-8 BOM、CRLF，提交前查记录数和格式。
+- 用户希望项目负责人做好拆单、二审、需求沟通和返工决策，翻译、一审、嵌字可交给组员。后续明确「你不要在 Codex 使用子代理了」。Codex 主助手直接执行。DSH 保持用户单独授权的范围，翻译和一审使用不同会话。一审确有需要才可用一名独立 DSH 审校员。简中互联网术语检索仅开放给一审和二审，用于核实有分歧的社区译法。
+- 用户希望先独立运行，测试窗口可常驻以便看错译漏译。独立窗口使用 Editor 自身的 D3D11 渲染和模拟宿主，适合静态文案、字形、布局及页签检查。游戏实机和正式验收由用户完成。
+- 「创建 Git，记录包括本轮与之后的所有工作历史」。实质进展、用户裁定及验收结果都进 Git。用户要求本轮收尾写交接，并在新的 Codex 会话继续。
+
+## 从这里继续
+
+1. 新会话先确认最近提交及 `work/trial/browse-views.json`。预览、编译工具、二进制和原始截图在本机忽略目录，译表、补丁、构建入口、验证记录及截图总览已入库。
+2. 下一批从 `catalog-labels-source.csv` 中现有的装备优先级开始，处理浏览页剩余分组和字段，并同步核对搜索、模组页对同一批目录标签的引用。本轮截图仍能看到浏览页的 `HANDLING / FIRE`、`AMMUNITION` 等分组，以及模组表中的英文目录字段。预设导入结果、非空搜索和更改列表也需要用对应数据点验。
+3. 整合时从现有 21 条 `trial-source` 起跑 `work/trial/Prepare-BrowseViews.ps1`，用 `work/trial/Build-BrowseDetail.ps1 -Views` 重建 DLL 和跑三档字形检查，随后用 `work/trial/Build-EditorInspection.ps1 -Sweep` 重建截图程序。截图程序参数依次为 DLL、隔离目录、截图输出目录、`--sweep`。
+4. 目录翻译推到主要路径无成片英文后，再准备关键版本的拖放测试包和总验收清单，集中向用户确认待定词、实机操作和缩放。用户的上线验收结论单独写进 Git。

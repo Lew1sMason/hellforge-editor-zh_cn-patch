@@ -7,11 +7,11 @@ search_result_count,SEARCH, results,app_views.cpp::DrawSearch@L24, 个结果,保
 search_status_hint,SEARCH,"Every word must match, in any order. Enter or a click opens the object in BROWSE.",app_browse.cpp::ViewHint@L561,每个词都须匹配，顺序不限。按 Enter 或点击会在“浏览”中打开该条目。,
 search_keyboard_hint,SEARCH,Type to search   ↑↓ select   Enter open   Backspace erase   Del clear,app_browse.cpp::FooterHint@L589,输入搜索   ↑↓ 选择   Enter 打开   Backspace 删除   Del 清除,键名与各操作间三个空格原样保留。
 changes_heading,CHANGES,CHANGES,app_views.cpp::DrawChanges@L50,更改,
-changes_host_prefix,CHANGES,The changes ,app_views.cpp::DrawChanges@L53,以下更改 ,
+changes_host_prefix,CHANGES,The changes ,app_views.cpp::DrawChanges@L53,以下更改由,一审、二审：与房主名及后半段拼接。
 changes_host_fallback,CHANGES,the host,app_views.cpp::DrawChanges@L53,房主,
-changes_host_readonly,CHANGES," saved, which everyone in the lobby plays with (read-only).   ",app_views.cpp::DrawChanges@L53, 已保存，全大厅玩家均使用这些更改（只读）。   ,保留段末三个空格。
+changes_host_readonly,CHANGES," saved, which everyone in the lobby plays with (read-only).   ",app_views.cpp::DrawChanges@L53,保存，全大厅玩家均使用这些更改（只读）。   ,一审、二审：紧接房主名，段末保留三个半角空格。
 changes_saved_count,CHANGES, saved,app_views.cpp::DrawChanges@L54, 项已保存,
-changes_editable_intro,CHANGES,"Values the editors saved into Local Stats (also the launcher's STATS page), and pending ones.   ",app_views.cpp::DrawChanges@L56,各编辑器保存到 Local Stats（也是启动器的 STATS 页）的值，以及待处理的值。   ,句尾三个空格保留。
+changes_editable_intro,CHANGES,"Values the editors saved into Local Stats (also the launcher's STATS page), and pending ones.   ",app_views.cpp::DrawChanges@L56,显示各编辑器保存到 Local Stats 的数值（也可在启动器的属性页面查看），以及待处理的数值。   ,二审：启动器主表的“属性”系模组标签。此处用“属性页面”描述功能位置，段末保留三个半角空格。
 changes_saved_separator,CHANGES," saved, ",app_views.cpp::DrawChanges@L56, 项已保存，,
 changes_pending_separator,CHANGES," pending, ",app_views.cpp::DrawChanges@L57, 项待处理，,
 changes_failed_count,CHANGES, failed,app_views.cpp::DrawChanges@L57, 项失败,
@@ -37,7 +37,7 @@ changes_reset_feedback,CHANGES," pending: APPLY writes them, DISCARD takes them 
 changes_reset_nothing,CHANGES,Nothing to reset,app_staging.cpp::StageResetAll@L334,没有可重置的内容,
 mods_section_lua,MODS,LUA MODS,app_mods_logs.cpp::ModEntries@L110,LUA 模组,仅用于 DrawModHeading 显示；ModEntries 原始英文 heading 与判等保持不变。
 mods_section_hellforge,MODS,HELLFORGE MODS,app_mods_logs.cpp::ModEntries@L110,HELLFORGE 模组,仅用于 DrawModHeading 显示；原始英文 heading 与分类数量计算不变。
-mods_empty_lua_group,MODS,none (an HD2Runtime mod shows once it changes a value),app_mods_logs.cpp::DrawModHeading@L252,无（HD2Runtime 模组更改数值后才会显示）,
+mods_empty_lua_group,MODS,none (an HD2Runtime mod shows once it changes a value),app_mods_logs.cpp::DrawModHeading@L252,无（HD2Runtime 模组修改数值后显示）,布局验证：右对齐提示区域只有 210 个界面单位。
 mods_empty_hellforge_group,MODS,none,app_mods_logs.cpp::DrawModHeading@L252,无,
 mods_sdk_unsupported,MODS,This HellForge cannot list its mods (its mod loader is older than SDK 10).,app_mods_logs.cpp::DrawMods@L266,此 HellForge 无法列出其模组（其模组加载器早于 SDK 10）。,
 mods_badge_not_loaded,MODS,NOT LOADED,app_mods_logs.cpp::DrawMods@L282,未加载,

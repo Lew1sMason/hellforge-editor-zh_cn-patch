@@ -1,0 +1,230 @@
+diff --git a/native/editor/app_browse.cpp b/native/editor/app_browse.cpp
+--- a/native/editor/app_browse.cpp
++++ b/native/editor/app_browse.cpp
+@@ -84,2 +84,120 @@
+ /* ---- BROWSE ---- */
++
++struct BrowseLabel { const char* source; const char* translated; };
++
++template <size_t N>
++static const char* BrowseText(const std::string& text, const BrowseLabel (&labels)[N])
++{
++    for (const BrowseLabel& label : labels)
++        if (text == label.source) return label.translated;
++    return text.c_str();
++}
++
++static const BrowseLabel NAV_GROUPS[] = {
++    {u8"WEAPONS", u8"\u6b66\u5668"},
++    {u8"STRATAGEMS", u8"\u6218\u7565\u914d\u5907"},
++    {u8"EQUIPMENT", u8"\u88c5\u5907"},
++    {u8"HELLDIVER", u8"\u7edd\u5730\u6f5c\u5175"},
++    {u8"ENEMIES", u8"\u654c\u4eba"},
++    {u8"SPAWNING", u8"\u751f\u6210"},
++    {u8"EFFECTS", u8"\u6548\u679c"},
++    {u8"ADVANCED", u8"\u9ad8\u7ea7"},
++};
++
++static const BrowseLabel NAV_LABELS[] = {
++    {u8"Primary", u8"\u4e3b\u6b66\u5668"},
++    {u8"Secondary", u8"\u526f\u6b66\u5668"},
++    {u8"Throwables", u8"\u6295\u63b7\u7269"},
++    {u8"Offensive", u8"\u8fdb\u653b"},
++    {u8"Defensive", u8"\u9632\u5fa1"},
++    {u8"Support Weapons", u8"\u652f\u63f4\u6b66\u5668"},
++    {u8"Support Backpacks", u8"\u652f\u63f4\u80cc\u5305"},
++    {u8"Vehicles", u8"\u8f7d\u5177"},
++    {u8"Mission", u8"\u4efb\u52a1"},
++    {u8"Boosters", u8"\u5f3a\u5316\u6548\u679c"},
++    {u8"Helldiver", u8"\u7edd\u5730\u6f5c\u5175"},
++    {u8"Armor perks", u8"\u62a4\u7532\u5f3a\u5316\u6548\u679c"},
++    {u8"Terminids", u8"\u7ec8\u7ed3\u65cf"},
++    {u8"Automatons", u8"\u673a\u5668\u4eba"},
++    {u8"Illuminate", u8"\u5149\u80fd\u8005"},
++    {u8"Structures", u8"\u5efa\u7b51"},
++    {u8"Other Entities", u8"\u5176\u4ed6\u5b9e\u4f53"},
++    {u8"Mission Difficulty", u8"\u4efb\u52a1\u96be\u5ea6"},
++    {u8"Spawn Rosters", u8"\u751f\u6210\u540d\u5355"},
++    {u8"Spawn Compositions", u8"\u751f\u6210\u7ec4\u5408"},
++    {u8"Demolition Templates", u8"\u62c6\u6bc1\u6a21\u677f"},
++    {u8"Status Effects", u8"\u72b6\u6001\u6548\u679c"},
++    {u8"Explosions", u8"\u7206\u70b8"},
++    {u8"Projectiles", u8"\u6295\u5c04\u7269"},
++    {u8"Damage Types", u8"\u4f24\u5bb3\u7c7b\u578b"},
++};
++
++static const BrowseLabel FILTER_LABELS[] = {
++    {u8"All", u8"\u5168\u90e8"},
++    {u8"Assault Rifle", u8"\u7a81\u51fb\u6b65\u67aa"},
++    {u8"Marksman Rifle", u8"\u5c04\u624b\u6b65\u67aa"},
++    {u8"Submachine Gun", u8"\u51b2\u950b\u67aa"},
++    {u8"Shotgun", u8"\u9730\u5f39\u67aa"},
++    {u8"Explosive", u8"\u7206\u70b8"},
++    {u8"Energy-Based", u8"\u80fd\u91cf"},
++    {u8"Special", u8"\u7279\u6b8a"},
++    {u8"Pistol", u8"\u624b\u67aa"},
++    {u8"Melee", u8"\u8fd1\u6218"},
++    {u8"Terminids", u8"\u7ec8\u7ed3\u65cf"},
++    {u8"Automatons", u8"\u673a\u5668\u4eba"},
++    {u8"Illuminate", u8"\u5149\u80fd\u8005"},
++    {u8"Super Earth", u8"\u8d85\u7ea7\u5730\u7403"},
++    {u8"Unknown", u8"\u672a\u77e5"},
++};
++
++static const BrowseLabel FIELD_GROUPS[] = {
++    {u8"Projectile", u8"\u6295\u5c04\u7269"},
++    {u8"Swap", u8"\u66ff\u6362"},
++    {u8"Flight", u8"\u98de\u884c"},
++    {u8"Direct hit", u8"\u76f4\u63a5\u547d\u4e2d"},
++    {u8"Explosion \u00b7 Impact", u8"\u7206\u70b8 \u00b7 \u649e\u51fb"},
++    {u8"Explosion \u00b7 Expiry", u8"\u7206\u70b8 \u00b7 \u5230\u671f"},
++};
++
++struct BrowseField { BrowseLabel label; const char* key; };
++static const BrowseField PROJECTILE_FIELDS[] = {
++    {{u8"Attack projectile reference", u8"\u653b\u51fb\u6295\u5c04\u7269\u5f15\u7528"}, u8"attack.primary.projectile"},
++    {{u8"Projectile velocity", u8"\u6295\u5c04\u7269\u901f\u5ea6"}, u8"projectile.velocity"},
++    {{u8"Projectile mass", u8"\u6295\u5c04\u7269\u8d28\u91cf"}, u8"projectile.mass"},
++    {{u8"Projectile drag", u8"\u6295\u5c04\u7269\u963b\u529b"}, u8"projectile.drag"},
++    {{u8"Projectile gravity", u8"\u6295\u5c04\u7269\u91cd\u529b"}, u8"projectile.gravity"},
++    {{u8"Pellet count", u8"\u5f39\u4e38\u6570"}, u8"projectile.pellet_count"},
++    {{u8"Penetration slowdown", u8"\u7a7f\u900f\u51cf\u901f"}, u8"projectile.penetration_slowdown"},
++    {{u8"Standard damage", u8"\u6807\u51c6\u4f24\u5bb3"}, u8"damage.standard_damage"},
++    {{u8"Durable damage", u8"\u8010\u4e45\u4f24\u5bb3"}, u8"damage.durable_damage"},
++    {{u8"Armor penetration: direct", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u6b63\u9762"}, u8"damage.ap_direct"},
++    {{u8"Armor penetration: slight angle", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u5c0f\u89d2\u5ea6"}, u8"damage.ap_slight"},
++    {{u8"Armor penetration: large angle", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u5927\u89d2\u5ea6"}, u8"damage.ap_large"},
++    {{u8"Armor penetration: extreme angle", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u6781\u9650\u89d2\u5ea6"}, u8"damage.ap_extreme"},
++    {{u8"Demolition", u8"\u62c6\u6bc1\u5f3a\u5ea6"}, u8"damage.demolition"},
++    {{u8"Stagger", u8"\u786c\u76f4"}, u8"damage.stagger"},
++    {{u8"Push force", u8"\u63a8\u529b"}, u8"damage.push_force"},
++    {{u8"Status 1", u8"\u72b6\u6001 1"}, u8"damage.status_1_type"},
++    {{u8"Status 1 strength", u8"\u72b6\u6001 1 \u5f3a\u5ea6"}, u8"damage.status_1_strength"},
++    {{u8"Status 2", u8"\u72b6\u6001 2"}, u8"damage.status_2_type"},
++    {{u8"Status 2 strength", u8"\u72b6\u6001 2 \u5f3a\u5ea6"}, u8"damage.status_2_strength"},
++    {{u8"Status 3", u8"\u72b6\u6001 3"}, u8"damage.status_3_type"},
++    {{u8"Status 3 strength", u8"\u72b6\u6001 3 \u5f3a\u5ea6"}, u8"damage.status_3_strength"},
++    {{u8"Status 4", u8"\u72b6\u6001 4"}, u8"damage.status_4_type"},
++    {{u8"Status 4 strength", u8"\u72b6\u6001 4 \u5f3a\u5ea6"}, u8"damage.status_4_strength"},
++    {{u8"Impact payload", u8"\u649e\u51fb\u8f7d\u8377"}, u8"terminal.primary.impact.explosion"},
++    {{u8"Expiry payload", u8"\u5230\u671f\u8f7d\u8377"}, u8"terminal.primary.expiry.explosion"},
++};
++
++static std::string BrowseRowText(const Item& item, float max)
++{
++    const Row& row = *item.row;
++    if (row.category == "weapons" && row.target == "AR-59 Suppressor")
++        for (const BrowseField& field : PROJECTILE_FIELDS)
++            if (row.key == field.key && row.label == field.label.source)
++                return item.prefix.empty() ? field.label.translated
++                    : std::string(BrowseText(item.prefix, FIELD_GROUPS)) + SEP + field.label.translated;
++    return RowLabel(item, max);
++}
++
+ /* A selected row in its tone (a stratagem category's colour), else in gold: brighter while its pane has the focus. */
+@@ -165,3 +283,3 @@
+     float mx = DrawMarks(found != marks.navs.end() ? found->second : Marks{}, right, y + rh / 2, 26);
+-    g_cv.Text(item.label, 22, y + rh / 2, T(SZ_LABEL, selected ? TEXT : DIM, ui::BODY, ui::LEFT, std::min(CAT_W - 80, mx - 30)));
++    g_cv.Text(BrowseText(item.label, NAV_LABELS), 22, y + rh / 2, T(SZ_LABEL, selected ? TEXT : DIM, ui::BODY, ui::LEFT, std::min(CAT_W - 80, mx - 30)));
+     if (g_cv.Hit(8, y, CAT_W - 16, rh, id)) { SelectCategory(i); g_focus = CATEGORIES; }
+@@ -193,3 +311,3 @@
+             yy += i > 0 ? CAT_GAP : 0;
+-            if (inside(y0 + yy, CAT_HEAD_H)) g_cv.Text(g_cats[i].label, 18, y0 + yy + 11, T(SZ_HEADING, FAINT, ui::TITLE));
++            if (inside(y0 + yy, CAT_HEAD_H)) g_cv.Text(BrowseText(g_cats[i].label, NAV_GROUPS), 18, y0 + yy + 11, T(SZ_HEADING, FAINT, ui::TITLE));
+             yy += CAT_HEAD_H;
+@@ -210,3 +328,3 @@
+     g_cv.Frame(x0 + 12, sy, OBJ_W - 24, 32, searching ? BOX_FOCUS : BOX_EDGE, 4);
+-    if (g_search.text.empty() && !searching) g_cv.Text("Search   Ctrl+F", x0 + 24, sy + 16, T(SZ_SMALL, FAINT));
++    if (g_search.text.empty() && !searching) g_cv.Text(u8"\u641c\u7d22   Ctrl+F", x0 + 24, sy + 16, T(SZ_SMALL, FAINT));
+     else
+@@ -224,3 +342,4 @@
+         {"Submachine Gun", "SMG"}, {"Energy-Based", "Energy"}};
+-    std::string label = shortLabels.count(g) ? shortLabels.at(g) : g;
++    std::string label = BrowseText(g, FILTER_LABELS);
++    if (label == g && shortLabels.count(g)) label = shortLabels.at(g);
+     float w = g_cv.Measure(label, SZ_TINY, ui::TITLE) + 18;
+@@ -261,3 +380,3 @@
+     bool focused = g_focus == OBJECTS;
+-    if (objects.empty()) g_cv.Text(!g_search.text.empty() ? "No match" : "Nothing here", x0 + 20, ly + 20, T(SZ_SMALL, FAINT, ui::BODY, ui::LEFT, OBJ_W - 40));
++    if (objects.empty()) g_cv.Text(!g_search.text.empty() ? u8"\u65e0\u5339\u914d" : u8"\u6682\u65e0\u5185\u5bb9", x0 + 20, ly + 20, T(SZ_SMALL, FAINT, ui::BODY, ui::LEFT, OBJ_W - 40));
+     ListOpts o;
+@@ -276,3 +395,3 @@
+         g_cv.Text(object->name, tx, y + 15, T(SZ_LABEL, selected ? TEXT : DIM, ui::BODY, ui::LEFT, w - 56 - (tx - x)));
+-        g_cv.Text(object->subtitle, tx, y + 31, T(SZ_TINY, FAINT, ui::BODY, ui::LEFT, w - 56 - (tx - x)));
++        g_cv.Text(BrowseText(object->subtitle, FILTER_LABELS), tx, y + 31, T(SZ_TINY, FAINT, ui::BODY, ui::LEFT, w - 56 - (tx - x)));
+         auto found = marks.objects.find(object);
+@@ -303,6 +422,6 @@
+     {
+-        std::string upper = item.title;
+-        for (char& c : upper) c = (char)toupper((unsigned char)c);
++        std::string upper = BrowseText(item.title, FIELD_GROUPS);
++        if (upper == item.title) for (char& c : upper) c = (char)toupper((unsigned char)c);
+         g_cv.Text(upper, x + indent + 20, cy, T(SZ_SMALL, GOLD, ui::TITLE, ui::LEFT, lw - indent - 170 - reserve));
+-        g_cv.Text(item.parts > 1 ? std::to_string(item.parts) + " parts" + SEP + std::to_string(item.count) + " fields" : std::to_string(item.count) + " fields",
++        g_cv.Text(item.parts > 1 ? std::to_string(item.parts) + u8" \u4e2a\u90e8\u5206" + SEP + std::to_string(item.count) + u8" \u4e2a\u5b57\u6bb5" : std::to_string(item.count) + u8" \u4e2a\u5b57\u6bb5",
+             right, cy, T(SZ_TINY, FAINT, ui::BODY, ui::RIGHT));
+@@ -310,4 +429,4 @@
+     }
+-    g_cv.Text(item.title, x + indent + 20, cy, T(SZ_LABEL, selected ? TEXT : DIM, ui::BODY, ui::LEFT, lw - indent - 150 - reserve));
+-    g_cv.Text(std::to_string(item.count) + " fields", right, cy, T(SZ_TINY, FAINT, ui::BODY, ui::RIGHT));
++    g_cv.Text(BrowseText(item.title, FIELD_GROUPS), x + indent + 20, cy, T(SZ_LABEL, selected ? TEXT : DIM, ui::BODY, ui::LEFT, lw - indent - 150 - reserve));
++    g_cv.Text(std::to_string(item.count) + u8" \u4e2a\u5b57\u6bb5", right, cy, T(SZ_TINY, FAINT, ui::BODY, ui::RIGHT));
+ }
+@@ -389,3 +508,3 @@
+     float labelMax = FX_DEFAULT_RIGHT - std::max(dw, 24.0f) - 12 - lx;
+-    g_cv.Text(RowLabel(item, labelMax), x + lx, cy, T(SZ_LABEL, selected ? TEXT : DIM, ui::BODY, ui::LEFT, labelMax));
++    g_cv.Text(BrowseRowText(item, labelMax), x + lx, cy, T(SZ_LABEL, selected ? TEXT : DIM, ui::BODY, ui::LEFT, labelMax));
+     g_cv.Text(def, x + FX_DEFAULT_RIGHT, cy, T(SZ_SMALL, FAINT, ui::BODY, ui::RIGHT, 84));
+@@ -415,4 +534,4 @@
+     for (const Row* row : object->rows) { double saved; if ((!Locked() && PendingOf(row)) || Saved(row, &saved)) edited++; }
+-    std::string sub = (object->subtitle.empty() ? "" : object->subtitle + "   ") + std::to_string(object->rows.size()) + " fields" +
+-        (edited > 0 ? "   " + std::to_string(edited) + " edited" : "");
++    std::string sub = (object->subtitle.empty() ? "" : std::string(BrowseText(object->subtitle, FILTER_LABELS)) + "   ") + std::to_string(object->rows.size()) + u8" \u4e2a\u5b57\u6bb5" +
++        (edited > 0 ? "   " + std::to_string(edited) + u8" \u9879\u5df2\u7f16\u8f91" : "");
+     g_cv.Text(sub, hx, y0 + 47, T(SZ_SMALL, FAINT, ui::BODY, ui::LEFT, w - 40 - (hx - x0)));
+diff --git a/native/editor/canvas.cpp b/native/editor/canvas.cpp
+--- a/native/editor/canvas.cpp
++++ b/native/editor/canvas.cpp
+@@ -132,3 +132,3 @@
+     MergeFont(g_symbolFile, g_baked.symbols, SIZES[i], s, config.RasterizerMultiply, SYMBOL_RANGES);
+-    const bool trialFace = face == TITLE ? (SIZES[i] == 12 || SIZES[i] == 15 || SIZES[i] == 22) : SIZES[i] == 13;
++    const bool trialFace = face == TITLE ? (SIZES[i] <= 15 || SIZES[i] == 22) : SIZES[i] <= 15;
+     if (trialFace)
+@@ -137,3 +137,36 @@
+         static const auto chinese = FileBytes(WindowsFont("msyh.ttc"));
+-        static const ImWchar chineseRanges[] = {0x3001, 0x3001, 0x4E00, 0x4E00, 0x4E0B, 0x4E0B, 0x503C, 0x503C, 0x5165, 0x5165, 0x5168, 0x5168, 0x5173, 0x5173, 0x5185, 0x5185, 0x5207, 0x5207, 0x524D, 0x524D, 0x52A8, 0x52A8, 0x533A, 0x533A, 0x53E0, 0x53E0, 0x57DF, 0x57DF, 0x590D, 0x590D, 0x5B57, 0x5B57, 0x5BF9, 0x5BF9, 0x5C55, 0x5C55, 0x5E94, 0x5E94, 0x5F00, 0x5F00, 0x5F03, 0x5F03, 0x5F53, 0x5F53, 0x5F71, 0x5F71, 0x5FD7, 0x5FD7, 0x6062, 0x6062, 0x6298, 0x6298, 0x62E9, 0x62E9, 0x6362, 0x6362, 0x641C, 0x641C, 0x6539, 0x6539, 0x653E, 0x653E, 0x65E5, 0x65E5, 0x66F4, 0x66F4, 0x6708, 0x6708, 0x6765, 0x6765, 0x6A21, 0x6A21, 0x6BB5, 0x6BB5, 0x6D4F, 0x6D4F, 0x6E90, 0x6E90, 0x7075, 0x7075, 0x7528, 0x7528, 0x79FB, 0x79FB, 0x7B7E, 0x7B7E, 0x7D22, 0x7D22, 0x7EA7, 0x7EA7, 0x7EC4, 0x7EC4, 0x7F6E, 0x7F6E, 0x89C8, 0x89C8, 0x8BA4, 0x8BA4, 0x8BBE, 0x8BBE, 0x8C61, 0x8C61, 0x8FDB, 0x8FDB, 0x9009, 0x9009, 0x90E8, 0x90E8, 0x91CD, 0x91CD, 0x95ED, 0x95ED, 0x9875, 0x9875, 0x9884, 0x9884, 0x98CE, 0x98CE, 0x9ED8, 0x9ED8, 0xFF0C, 0xFF0C, 0xFF1A, 0xFF1A, 0};
++        static const ImWchar chineseRanges[] = {
++            0x3001, 0x3001, 0x4E00, 0x4E00, 0x4E0B, 0x4E0B, 0x4E2A, 0x4E2A, 0x4E2D, 0x4E2D, 0x4E38, 0x4E38,
++            0x4E3B, 0x4E3B, 0x4E45, 0x4E45, 0x4EBA, 0x4EBA, 0x4ED6, 0x4ED6, 0x4EFB, 0x4EFB, 0x4F24, 0x4F24,
++            0x4F53, 0x4F53, 0x503C, 0x503C, 0x5149, 0x5149, 0x5165, 0x5165, 0x5168, 0x5168, 0x5173, 0x5173,
++            0x5175, 0x5175, 0x5176, 0x5176, 0x5177, 0x5177, 0x5185, 0x5185, 0x51B2, 0x51B2, 0x51C6, 0x51C6,
++            0x51CF, 0x51CF, 0x51FB, 0x51FB, 0x5206, 0x5206, 0x5207, 0x5207, 0x5230, 0x5230, 0x524D, 0x524D,
++            0x526F, 0x526F, 0x529B, 0x529B, 0x52A1, 0x52A1, 0x52A8, 0x52A8, 0x5305, 0x5305, 0x5316, 0x5316,
++            0x5339, 0x5339, 0x533A, 0x533A, 0x5355, 0x5355, 0x53E0, 0x53E0, 0x5408, 0x5408, 0x540D, 0x540D,
++            0x547D, 0x547D, 0x5668, 0x5668, 0x5730, 0x5730, 0x578B, 0x578B, 0x57DF, 0x57DF, 0x5907, 0x5907,
++            0x590D, 0x590D, 0x5927, 0x5927, 0x5B57, 0x5B57, 0x5B9E, 0x5B9E, 0x5BB3, 0x5BB3, 0x5BB9, 0x5BB9,
++            0x5BF9, 0x5BF9, 0x5C04, 0x5C04, 0x5C0F, 0x5C0F, 0x5C55, 0x5C55, 0x5DF2, 0x5DF2, 0x5E94, 0x5E94,
++            0x5EA6, 0x5EA6, 0x5EFA, 0x5EFA, 0x5F00, 0x5F00, 0x5F03, 0x5F03, 0x5F15, 0x5F15, 0x5F39, 0x5F39,
++            0x5F3A, 0x5F3A, 0x5F53, 0x5F53, 0x5F71, 0x5F71, 0x5FA1, 0x5FA1, 0x5FD7, 0x5FD7, 0x6001, 0x6001,
++            0x6062, 0x6062, 0x6210, 0x6210, 0x6218, 0x6218, 0x624B, 0x624B, 0x6295, 0x6295, 0x6298, 0x6298,
++            0x62A4, 0x62A4, 0x62C6, 0x62C6, 0x62E9, 0x62E9, 0x6362, 0x6362, 0x63A5, 0x63A5, 0x63A8, 0x63A8,
++            0x63B7, 0x63B7, 0x63F4, 0x63F4, 0x641C, 0x641C, 0x649E, 0x649E, 0x652F, 0x652F, 0x6539, 0x6539,
++            0x653B, 0x653B, 0x653E, 0x653E, 0x6548, 0x6548, 0x654C, 0x654C, 0x6570, 0x6570, 0x65CF, 0x65CF,
++            0x65E0, 0x65E0, 0x65E5, 0x65E5, 0x6682, 0x6682, 0x66F4, 0x66F4, 0x66FF, 0x66FF, 0x6708, 0x6708,
++            0x671F, 0x671F, 0x672A, 0x672A, 0x673A, 0x673A, 0x6765, 0x6765, 0x677F, 0x677F, 0x6781, 0x6781,
++            0x679C, 0x679C, 0x67AA, 0x67AA, 0x6807, 0x6807, 0x6A21, 0x6A21, 0x6B63, 0x6B63, 0x6B65, 0x6B65,
++            0x6B66, 0x6B66, 0x6B8A, 0x6B8A, 0x6BB5, 0x6BB5, 0x6BC1, 0x6BC1, 0x6D4F, 0x6D4F, 0x6E90, 0x6E90,
++            0x6F5C, 0x6F5C, 0x7075, 0x7075, 0x70B8, 0x70B8, 0x7206, 0x7206, 0x7269, 0x7269, 0x7279, 0x7279,
++            0x72B6, 0x72B6, 0x7403, 0x7403, 0x751F, 0x751F, 0x7528, 0x7528, 0x7532, 0x7532, 0x7565, 0x7565,
++            0x76F4, 0x76F4, 0x77E5, 0x77E5, 0x786C, 0x786C, 0x79FB, 0x79FB, 0x7A7F, 0x7A7F, 0x7A81, 0x7A81,
++            0x7B51, 0x7B51, 0x7B7E, 0x7B7E, 0x7C7B, 0x7C7B, 0x7D22, 0x7D22, 0x7EA7, 0x7EA7, 0x7EC4, 0x7EC4,
++            0x7EC8, 0x7EC8, 0x7ED3, 0x7ED3, 0x7EDD, 0x7EDD, 0x7F16, 0x7F16, 0x7F6E, 0x7F6E, 0x8005, 0x8005,
++            0x8010, 0x8010, 0x80CC, 0x80CC, 0x80FD, 0x80FD, 0x8377, 0x8377, 0x884C, 0x884C, 0x88C5, 0x88C5,
++            0x89C8, 0x89C8, 0x89D2, 0x89D2, 0x8BA4, 0x8BA4, 0x8BBE, 0x8BBE, 0x8C61, 0x8C61, 0x8D28, 0x8D28,
++            0x8D85, 0x8D85, 0x8F7D, 0x8F7D, 0x8F91, 0x8F91, 0x8FD1, 0x8FD1, 0x8FDB, 0x8FDB, 0x9009, 0x9009,
++            0x900F, 0x900F, 0x901F, 0x901F, 0x90E8, 0x90E8, 0x914D, 0x914D, 0x91CD, 0x91CD, 0x91CF, 0x91CF,
++            0x950B, 0x950B, 0x95ED, 0x95ED, 0x9632, 0x9632, 0x963B, 0x963B, 0x9650, 0x9650, 0x96BE, 0x96BE,
++            0x9730, 0x9730, 0x9762, 0x9762, 0x9875, 0x9875, 0x9879, 0x9879, 0x9884, 0x9884, 0x98CE, 0x98CE,
++            0x98DE, 0x98DE, 0x9AD8, 0x9AD8, 0x9ED8, 0x9ED8, 0xFF0C, 0xFF0C, 0xFF1A, 0xFF1A,
++            0};
+         if (!chinese.empty())

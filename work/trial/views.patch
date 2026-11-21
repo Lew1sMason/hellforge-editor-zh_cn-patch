@@ -1,0 +1,417 @@
+diff --git a/native/editor/app_browse.cpp b/native/editor/app_browse.cpp
+--- a/native/editor/app_browse.cpp
++++ b/native/editor/app_browse.cpp
+@@ -680,8 +680,8 @@
+ {
+-    return g_view == SEARCH ? "Every word must match, in any order. Enter or a click opens the object in BROWSE." :
+-        g_view == CHANGES ? "Enter jumps to the field. RESET or Backspace stages a reset, UNDO drops a pending change; APPLY writes them." :
+-        g_view == MODS ? "\xE2\x86\x91\xE2\x86\x93 mod   PgUp PgDn value   Enter or a click opens the field; its reset goes back to the mod's value   F5 read again" :
+-        g_view == PRESETS ? "Enter or IMPORT stages the selected preset; EXPORT writes your saved changes as a preset HD2R Editor reads." :
+-        g_view == LOGS ? "\xE2\x86\x90\xE2\x86\x92 filter   Enter switch HellForge's log / the editor's   End follow the end" :
+-        "Settings are saved with the editor and apply at once.";
++    return g_view == SEARCH ? u8"\u6bcf\u4e2a\u8bcd\u90fd\u987b\u5339\u914d\uff0c\u987a\u5e8f\u4e0d\u9650\u3002\u6309 Enter \u6216\u70b9\u51fb\u4f1a\u5728\u201c\u6d4f\u89c8\u201d\u4e2d\u6253\u5f00\u8be5\u6761\u76ee\u3002" :
++        g_view == CHANGES ? u8"\u6309 Enter \u8df3\u5230\u8be5\u5b57\u6bb5\u3002\u6309\u201c\u91cd\u7f6e\u201d\u6216 Backspace \u6682\u5b58\u91cd\u7f6e\uff0c\u6309\u201c\u64a4\u9500\u201d\u653e\u5f03\u5f85\u5904\u7406\u66f4\u6539\uff1b\u6309\u201c\u5e94\u7528\u201d\u5199\u5165\u3002" :
++        g_view == MODS ? u8"\u2191\u2193 \u6a21\u7ec4   PgUp PgDn \u6570\u503c   Enter \u6216\u70b9\u51fb\u5b9a\u4f4d\u5230\u5b57\u6bb5\uff1b\u91cd\u7f6e\u4f1a\u56de\u5230\u6a21\u7ec4\u7684\u6570\u503c   F5 \u91cd\u65b0\u8bfb\u53d6" :
++        g_view == PRESETS ? u8"\u6309 Enter \u6216\u201c\u5bfc\u5165\u201d\u6682\u5b58\u6240\u9009\u9884\u8bbe\uff1b\u201c\u5bfc\u51fa\u201d\u4f1a\u628a\u5df2\u4fdd\u5b58\u7684\u66f4\u6539\u5199\u6210 HD2R Editor \u53ef\u8bfb\u53d6\u7684\u9884\u8bbe\u3002" :
++        g_view == LOGS ? u8"\u2190\u2192 \u7b5b\u9009   Enter \u5207\u6362 HellForge \u65e5\u5fd7 / \u7f16\u8f91\u5668\u65e5\u5fd7   End \u8ddf\u968f\u672b\u5c3e" :
++        u8"\u8bbe\u7f6e\u4f1a\u968f\u7f16\u8f91\u5668\u4e00\u540c\u4fdd\u5b58\uff0c\u5e76\u7acb\u5373\u751f\u6548\u3002";
+ }
+@@ -708,3 +708,3 @@
+     if (g_search.active) return "Type to filter   Backspace erase   Tab done   Del clear";
+-    if (g_view == SEARCH) return "Type to search   \xE2\x86\x91\xE2\x86\x93 select   Enter open   Backspace erase   Del clear";
++    if (g_view == SEARCH) return u8"\u8f93\u5165\u641c\u7d22   \u2191\u2193 \u9009\u62e9   Enter \u6253\u5f00   Backspace \u5220\u9664   Del \u6e05\u9664";
+     if (g_view == BROWSE && g_focus == FIELDS && header)
+diff --git a/native/editor/app_mods_logs.cpp b/native/editor/app_mods_logs.cpp
+--- a/native/editor/app_mods_logs.cpp
++++ b/native/editor/app_mods_logs.cpp
+@@ -8,3 +8,3 @@
+ LogView g_logs;
+-const char* const LOG_FILTERS[] = {"ALL", "ERRORS", "WARNINGS"};
++const char* const LOG_FILTERS[] = {u8"\u5168\u90e8", u8"\u9519\u8bef", u8"\u8b66\u544a"};
+ 
+@@ -250,4 +250,4 @@
+     for (const ModInfo& m : g_modList) count += (m.kind == HF_MOD_LUA) == lua;
+-    g_cv.Text(e.heading, x + 20, y + rh - 16, T(SZ_HEADING, GOLD, ui::TITLE));
+-    g_cv.Text(count == 0 ? (lua ? "none (an HD2Runtime mod shows once it changes a value)" : "none") : std::to_string(count),
++    g_cv.Text(lua ? u8"LUA \u6a21\u7ec4" : u8"HELLFORGE \u6a21\u7ec4", x + 20, y + rh - 16, T(SZ_HEADING, GOLD, ui::TITLE));
++    g_cv.Text(count == 0 ? (lua ? u8"\u65e0\uff08HD2Runtime \u6a21\u7ec4\u4fee\u6539\u6570\u503c\u540e\u663e\u793a\uff09" : u8"\u65e0") : std::to_string(count),
+         x + lw - 20, y + rh - 16, T(SZ_TINY, FAINT, ui::BODY, ui::RIGHT, lw - 170));
+@@ -265,3 +265,3 @@
+     {
+-        g_cv.Text("This HellForge cannot list its mods (its mod loader is older than SDK 10).", 20, y0 + 30, T(SZ_SMALL, FAINT, ui::BODY, ui::LEFT, W - 40));
++        g_cv.Text(u8"\u6b64 HellForge \u65e0\u6cd5\u5217\u51fa\u5176\u6a21\u7ec4\uff08\u5176\u6a21\u7ec4\u52a0\u8f7d\u5668\u65e9\u4e8e SDK 10\uff09\u3002", 20, y0 + 30, T(SZ_SMALL, FAINT, ui::BODY, ui::LEFT, W - 40));
+         return;
+@@ -281,5 +281,5 @@
+         g_cv.Text(m.detail, x + 24, y + 32, T(SZ_TINY, FAINT, ui::BODY, ui::LEFT, lw - 120));
+-        if (!m.loaded) Chip("NOT LOADED", x + lw - 18, y + rh / 2, ERROR_, ERROR_SOFT, true);
++        if (!m.loaded) Chip(u8"\u672a\u52a0\u8f7d", x + lw - 18, y + rh / 2, ERROR_, ERROR_SOFT, true);
+         else if (!m.rows.empty()) Chip(std::to_string(m.rows.size()), x + lw - 18, y + rh / 2, m.kind == HF_MOD_LUA ? LUA : MOD, m.kind == HF_MOD_LUA ? LUA_SOFT : MOD_SOFT, true);
+-        else if (!g_holdersRead) Chip("READING", x + lw - 18, y + rh / 2, FAINT, LINE, true);
++        else if (!g_holdersRead) Chip(u8"\u8bfb\u53d6\u4e2d", x + lw - 18, y + rh / 2, FAINT, LINE, true);
+     };
+@@ -291,6 +291,6 @@
+     {
+-        g_cv.Text("No mods in this session.", x0 + 24, y0 + 34, T(SZ_SMALL, FAINT));
++        g_cv.Text(u8"\u672c\u6b21\u4f1a\u8bdd\u6ca1\u6709\u6a21\u7ec4\u3002", x0 + 24, y0 + 34, T(SZ_SMALL, FAINT));
+         return;
+     }
+-    const char* kind = m->kind == HF_MOD_LUA ? "LUA MOD" : m->kind == HF_MOD_STATS ? "STATS MOD" : "CODE MOD";
++    const char* kind = m->kind == HF_MOD_LUA ? u8"LUA \u6a21\u7ec4" : m->kind == HF_MOD_STATS ? u8"\u5c5e\u6027\u6a21\u7ec4" : u8"\u4ee3\u7801\u6a21\u7ec4";
+     g_cv.Text(m->name, x0 + 24, y0 + 26, T(20, TEXT, ui::TITLE, ui::LEFT, rw - 200));
+@@ -298,4 +298,4 @@
+     Chip(kind, x0 + rw - 20, y0 + 26, tone, m->kind == HF_MOD_LUA ? LUA_SOFT : MOD_SOFT, true);
+-    std::string about = m->id + SEP + (m->rows.empty() ? std::string("holds no value the editor shows") :
+-        std::to_string(m->rows.size()) + (m->rows.size() == 1 ? " value it holds" : " values it holds") + "; reset in BROWSE goes back to the mod's value");
++    std::string about = m->id + SEP + (m->rows.empty() ? std::string(u8"\u4e0d\u5305\u542b\u7f16\u8f91\u5668\u663e\u793a\u7684\u6570\u503c") :
++        std::to_string(m->rows.size()) + (m->rows.size() == 1 ? u8" \u9879\u6570\u503c" : u8" \u9879\u6570\u503c") + u8"\uff1b\u5728\u201c\u6d4f\u89c8\u201d\u4e2d\u91cd\u7f6e\u4f1a\u56de\u5230\u6a21\u7ec4\u7684\u6570\u503c");
+     g_cv.Text(about, x0 + 24, y0 + 50, T(SZ_SMALL, FAINT, ui::BODY, ui::LEFT, rw - 48));
+@@ -303,10 +303,10 @@
+     g_cv.Rect(x0, hy, rw, 22, HEADER, 2);
+-    g_cv.Text("OBJECT", x0 + 20, hy + 11, T(SZ_TINY, FAINT, ui::TITLE));
+-    g_cv.Text("FIELD", x0 + 280, hy + 11, T(SZ_TINY, FAINT, ui::TITLE));
+-    g_cv.Text("MOD'S VALUE", x0 + rw - 170, hy + 11, T(SZ_TINY, FAINT, ui::TITLE, ui::RIGHT));
+-    g_cv.Text("NOW", x0 + rw - 24, hy + 11, T(SZ_TINY, FAINT, ui::TITLE, ui::RIGHT));
++    g_cv.Text(u8"\u5bf9\u8c61", x0 + 20, hy + 11, T(SZ_TINY, FAINT, ui::TITLE));
++    g_cv.Text(u8"\u5b57\u6bb5", x0 + 280, hy + 11, T(SZ_TINY, FAINT, ui::TITLE));
++    g_cv.Text(u8"\u6a21\u7ec4\u503c", x0 + rw - 170, hy + 11, T(SZ_TINY, FAINT, ui::TITLE, ui::RIGHT));
++    g_cv.Text(u8"\u5f53\u524d\u503c", x0 + rw - 24, hy + 11, T(SZ_TINY, FAINT, ui::TITLE, ui::RIGHT));
+     const std::vector<const Row*> rows = m->rows;
+     if (rows.empty())
+-        g_cv.Text(m->kind == HF_MOD_LUA ? "None of its changes is a value the editor lists." :
+-            "It adds content or hooks the game; it changes none of the values the editor lists.", x0 + 24, hy + 44, T(SZ_SMALL, FAINT));
++        g_cv.Text(m->kind == HF_MOD_LUA ? u8"\u5b83\u7684\u66f4\u6539\u4e2d\u6ca1\u6709\u7f16\u8f91\u5668\u5217\u51fa\u7684\u6570\u503c\u3002" :
++            u8"\u5b83\u4f1a\u6dfb\u52a0\u5185\u5bb9\u6216\u6302\u94a9\u6e38\u620f\u529f\u80fd\uff1b\u4e0d\u4f1a\u66f4\u6539\u7f16\u8f91\u5668\u5217\u51fa\u7684\u4efb\u4f55\u6570\u503c\u3002", x0 + 24, hy + 44, T(SZ_SMALL, FAINT));
+     g_modRow = std::clamp(g_modRow, 0, std::max(0, (int)rows.size() - 1));
+@@ -335,6 +335,6 @@
+ {
+-    if (Button("OPEN LOG FILE", {W - 216, y0 + 16, 196, 34}, g_logs.path.empty() ? DISABLED : NORMAL, ui::Id("logfile")) && !g_logs.path.empty())
+-        if (!OpenWith(L"\"" + g_logs.path + L"\"")) Toast("Open it yourself: " + Narrow(g_logs.path), PENDING);
+-    if (Button("SHOW IN FOLDER", {W - 424, y0 + 16, 196, 34}, g_logs.path.empty() ? DISABLED : NORMAL, ui::Id("logfolder")) && !g_logs.path.empty())
+-        if (!OpenWith(L"/select,\"" + g_logs.path + L"\"")) Toast("Open it yourself: " + Narrow(g_logs.path), PENDING);
++    if (Button(u8"\u6253\u5f00\u65e5\u5fd7\u6587\u4ef6", {W - 216, y0 + 16, 196, 34}, g_logs.path.empty() ? DISABLED : NORMAL, ui::Id("logfile")) && !g_logs.path.empty())
++        if (!OpenWith(L"\"" + g_logs.path + L"\"")) Toast(u8"\u8bf7\u81ea\u884c\u6253\u5f00: " + Narrow(g_logs.path), PENDING);
++    if (Button(u8"\u5728\u6587\u4ef6\u5939\u4e2d\u663e\u793a", {W - 424, y0 + 16, 196, 34}, g_logs.path.empty() ? DISABLED : NORMAL, ui::Id("logfolder")) && !g_logs.path.empty())
++        if (!OpenWith(L"/select,\"" + g_logs.path + L"\"")) Toast(u8"\u8bf7\u81ea\u884c\u6253\u5f00: " + Narrow(g_logs.path), PENDING);
+ }
+@@ -355,3 +355,3 @@
+     if (chip("HELLFORGE", g_logs.source == 0, GOLD, ui::Id("logsrc", 0))) { g_logs.source = g_logSource = 0; g_logs.follow = true; LogRead(true); SaveSettings(); }
+-    if (chip("EDITOR", g_logs.source == 1, GOLD, ui::Id("logsrc", 1))) { g_logs.source = g_logSource = 1; g_logs.follow = true; LogRead(true); SaveSettings(); }
++    if (chip(u8"\u7f16\u8f91\u5668", g_logs.source == 1, GOLD, ui::Id("logsrc", 1))) { g_logs.source = g_logSource = 1; g_logs.follow = true; LogRead(true); SaveSettings(); }
+     fx += 18;
+@@ -363,3 +363,3 @@
+     g_cv.Rect(g_logs.follow ? fx + 30 : fx + 14, fy + 4, 14, 14, g_logs.follow ? INVERSE : DIM, 4);
+-    g_cv.Text("Follow the end", fx + 56, fy + 11, T(SZ_SMALL, DIM));
++    g_cv.Text(u8"\u8ddf\u968f\u672b\u5c3e", fx + 56, fy + 11, T(SZ_SMALL, DIM));
+     if (g_cv.Hit(fx + 12, fy, 160, 22, followId)) { g_logs.follow = !g_logs.follow; LogFilter(); }
+@@ -383,4 +383,4 @@
+     g_cv.Rect(0, y0, W, h, PANEL, 1);
+-    g_cv.Text("LOGS", 20, y0 + 24, T(20, TEXT, ui::TITLE));
+-    g_cv.Text(g_logs.path.empty() ? "This HellForge does not say where its logs are (update HellForge)." : Narrow(g_logs.path),
++    g_cv.Text(u8"\u65e5\u5fd7", 20, y0 + 24, T(20, TEXT, ui::TITLE));
++    g_cv.Text(g_logs.path.empty() ? u8"\u6b64 HellForge \u672a\u8bf4\u660e\u5176\u65e5\u5fd7\u4f4d\u7f6e\uff08\u8bf7\u66f4\u65b0 HellForge\uff09\u3002" : Narrow(g_logs.path),
+         20, y0 + 47, T(SZ_SMALL, g_logs.path.empty() ? ERROR_ : FAINT, ui::BODY, ui::LEFT, W - 480));
+@@ -390,3 +390,3 @@
+     int n = (int)g_logs.shown.size();
+-    g_cv.Text(std::to_string(n) + " lines", W - 20, fy + 11, T(SZ_TINY, FAINT, ui::BODY, ui::RIGHT));
++    g_cv.Text(std::to_string(n) + u8" \u884c", W - 20, fy + 11, T(SZ_TINY, FAINT, ui::BODY, ui::RIGHT));
+     float ly = fy + 32, detail = 54;
+diff --git a/native/editor/app_presets.cpp b/native/editor/app_presets.cpp
+--- a/native/editor/app_presets.cpp
++++ b/native/editor/app_presets.cpp
+@@ -39,8 +39,8 @@
+     hfjson::Value root;
+-    if (found.nFileSizeHigh || found.nFileSizeLow > (16u << 20)) { p.error = "larger than 16 MB"; return; }
+-    if (!hfjson::ReadFile(p.path, &text)) { p.error = "cannot be read"; return; }
++    if (found.nFileSizeHigh || found.nFileSizeLow > (16u << 20)) { p.error = u8"\u8d85\u8fc7 16 MB"; return; }
++    if (!hfjson::ReadFile(p.path, &text)) { p.error = u8"\u65e0\u6cd5\u8bfb\u53d6"; return; }
+     if (text.size() >= 3 && (unsigned char)text[0] == 0xEF && (unsigned char)text[1] == 0xBB && (unsigned char)text[2] == 0xBF) text.erase(0, 3);
+-    if (!hfjson::Parse(text, &root, &error)) p.error = "not JSON: " + error;
+-    else if (root.GetString("format") != "hd2r-editor-preset") p.error = "not an HD2R Editor preset";
+-    else if (root.GetNumber("version", 0) > 1) p.error = "a newer preset format";
++    if (!hfjson::Parse(text, &root, &error)) p.error = u8"\u4e0d\u662f JSON: " + error;
++    else if (root.GetString("format") != "hd2r-editor-preset") p.error = u8"\u4e0d\u662f HD2R Editor \u9884\u8bbe";
++    else if (root.GetNumber("version", 0) > 1) p.error = u8"\u9884\u8bbe\u683c\u5f0f\u7248\u672c\u8f83\u65b0";
+     else
+@@ -195,7 +195,7 @@
+     std::string text, error;
+-    if (!p.error.empty() || !hfjson::ReadFile(p.path, &text)) { Toast("The preset cannot be read", ERROR_); return false; }
++    if (!p.error.empty() || !hfjson::ReadFile(p.path, &text)) { Toast(u8"\u65e0\u6cd5\u8bfb\u53d6\u8be5\u9884\u8bbe", ERROR_); return false; }
+     if (text.size() >= 3 && (unsigned char)text[0] == 0xEF) text.erase(0, 3);
+-    if (!hfjson::Parse(text, root, &error)) { Toast("The preset is not JSON: " + error, ERROR_); return false; }
++    if (!hfjson::Parse(text, root, &error)) { Toast(u8"\u8be5\u9884\u8bbe\u4e0d\u662f JSON: " + error, ERROR_); return false; }
+     const hfjson::Value* fields = root->Find("fields");
+-    if (fields == nullptr || fields->kind != hfjson::Value::Array) { Toast("The preset has no fields", ERROR_); return false; }
++    if (fields == nullptr || fields->kind != hfjson::Value::Array) { Toast(u8"\u8be5\u9884\u8bbe\u6ca1\u6709\u5b57\u6bb5", ERROR_); return false; }
+     for (const hfjson::Value& f : fields->items)
+@@ -280,3 +280,8 @@
+     g_presetResult.name = root.GetString("name", p.file);
+-    g_presetResult.text = std::to_string(count.staged) + " staged (APPLY writes them)" +
++    g_presetResult.text = std::to_string(count.staged) + u8" \u9879\u5df2\u6682\u5b58\uff08\u6309\u201c\u5e94\u7528\u201d\u5199\u5165\uff09" +
++        (skip ? u8"\uFF0C" + std::to_string(skip) + u8" \u9879\u6682\u65e0\u5bf9\u5e94\u7684 HellForge \u5b57\u6bb5 (" + families + ")" : "") +
++        (count.locked ? u8"\uFF0C" + std::to_string(count.locked) + u8" \u9879\u56e0\u6b66\u5668\u539f\u5f39\u4f53\u88ab\u9884\u8bbe\u66ff\u6362\u800c\u8df3\u8fc7" : "") +
++        (count.refused ? u8"\uFF0C" + std::to_string(count.refused) + u8" \u9879\u88ab\u62d2\u7edd (" + count.firstWhy + (count.refused > 1 ? ", ..." : "") + ")" : "");
++    g_presetResult.colour = count.staged ? OK : PENDING;
++    std::string diagnostic = std::to_string(count.staged) + " staged (APPLY writes them)" +
+         (skip ? ", " + std::to_string(skip) + " with no HellForge row yet (" + families + ")" : "") +
+@@ -284,6 +289,5 @@
+         (count.refused ? ", " + std::to_string(count.refused) + " refused (" + count.firstWhy + (count.refused > 1 ? ", ..." : "") + ")" : "");
+-    g_presetResult.colour = count.staged ? OK : PENDING;
+-    g_host.api->log(g_host.mod, "editor: preset %s: %s", g_presetResult.name.c_str(), g_presetResult.text.c_str());
++    g_host.api->log(g_host.mod, "editor: preset %s: %s", g_presetResult.name.c_str(), diagnostic.c_str());
+     Sound(count.staged ? sounds::APPLY : sounds::ERROR_);
+-    Toast(std::to_string(count.staged) + " preset value" + (count.staged == 1 ? "" : "s") + " staged from " + g_presetResult.name, count.staged ? OK : PENDING);
++    Toast(std::to_string(count.staged) + u8" \u9879\u9884\u8bbe\u6570\u503c" + u8" \u6682\u5b58\u81ea " + g_presetResult.name, count.staged ? OK : PENDING);
+ }
+@@ -439,3 +443,3 @@
+     CollectFields(fields, structured);
+-    if (fields.empty()) { Toast("Nothing to export: no change is saved yet", PENDING); return; }
++    if (fields.empty()) { Toast(u8"\u65e0\u53ef\u5bfc\u51fa\u7684\u5185\u5bb9\uff1a\u5c1a\u65e0\u5df2\u4fdd\u5b58\u7684\u66f4\u6539", PENDING); return; }
+     SYSTEMTIME now;
+@@ -459,3 +463,3 @@
+     std::wstring path = PresetWriteFolder() + L"\\" + hfjson::Wide(name) + L".hd2rpreset.json";
+-    if (!hfjson::WriteAtomically(path, hfjson::Write(root))) { Toast("The preset could not be written", ERROR_); return; }
++    if (!hfjson::WriteAtomically(path, hfjson::Write(root))) { Toast(u8"\u65e0\u6cd5\u5199\u5165\u9884\u8bbe\u6587\u4ef6", ERROR_); return; }
+     ScanPresets();
+@@ -463,3 +467,3 @@
+     Sound(sounds::APPLY);
+-    Toast(std::to_string(written) + " saved change" + (written == 1 ? "" : "s") + " exported as " + name, OK);
++    Toast(std::to_string(written) + u8" \u9879\u5df2\u4fdd\u5b58\u66f4\u6539" + u8" \u5df2\u5bfc\u51fa\u4e3a " + name, OK);
+ }
+@@ -475,3 +479,3 @@
+     /* a session's game may not start other programs (its job holds it alone): the folder is said instead */
+-    else Toast("The presets are in " + Narrow(folder), PENDING);
++    else Toast(u8"\u9884\u8bbe\u4f4d\u4e8e " + Narrow(folder), PENDING);
+ }
+@@ -482,9 +486,9 @@
+     g_cv.Rect(0, y0, W, h, PANEL, 1);
+-    g_cv.Text("PRESETS", 20, y0 + 24, T(20, TEXT, ui::TITLE));
+-    g_cv.Text("HD2R Editor presets (.hd2rpreset.json) in the editor's presets folder. IMPORT stages their values for APPLY.",
++    g_cv.Text(u8"\u9884\u8bbe", 20, y0 + 24, T(20, TEXT, ui::TITLE));
++    g_cv.Text(u8"\u7f16\u8f91\u5668\u9884\u8bbe\u6587\u4ef6\u5939\u4e2d\u7684 HD2R Editor \u9884\u8bbe\uff08.hd2rpreset.json\uff09\u3002\u201c\u5bfc\u5165\u201d\u4f1a\u6682\u5b58\u5176\u6570\u503c\uff0c\u7b49\u5f85\u201c\u5e94\u7528\u201d\u3002",
+         20, y0 + 47, T(SZ_SMALL, FAINT, ui::BODY, ui::LEFT, W - 520));
+     float bx = W - 20;
+-    bx -= 150; if (Button("EXPORT", {bx, y0 + 16, 150, 34}, NORMAL, ui::Id("presetexport"))) ExportPreset();
+-    bx -= 160; if (Button("OPEN FOLDER", {bx, y0 + 16, 150, 34}, NORMAL, ui::Id("presetfolder"))) OpenPresetFolder();
+-    bx -= 130; if (Button("REFRESH", {bx, y0 + 16, 120, 34}, NORMAL, ui::Id("presetscan"))) ScanPresets();
++    bx -= 150; if (Button(u8"\u5bfc\u51fa", {bx, y0 + 16, 150, 34}, NORMAL, ui::Id("presetexport"))) ExportPreset();
++    bx -= 160; if (Button(u8"\u6253\u5f00\u6587\u4ef6\u5939", {bx, y0 + 16, 150, 34}, NORMAL, ui::Id("presetfolder"))) OpenPresetFolder();
++    bx -= 130; if (Button(u8"\u5237\u65b0", {bx, y0 + 16, 120, 34}, NORMAL, ui::Id("presetscan"))) ScanPresets();
+     float hy = y0 + 66;
+@@ -496,8 +500,8 @@
+     g_cv.Rect(0, hy, W, 22, HEADER, 2);
+-    g_cv.Text("PRESET", 20, hy + 11, T(SZ_TINY, FAINT, ui::TITLE));
+-    g_cv.Text("FILE", 420, hy + 11, T(SZ_TINY, FAINT, ui::TITLE));
+-    g_cv.Text("FIELDS", W - 330, hy + 11, T(SZ_TINY, FAINT, ui::TITLE, ui::RIGHT));
+-    g_cv.Text("MADE WITH", W - 140, hy + 11, T(SZ_TINY, FAINT, ui::TITLE, ui::RIGHT));
++    g_cv.Text(u8"\u9884\u8bbe", 20, hy + 11, T(SZ_TINY, FAINT, ui::TITLE));
++    g_cv.Text(u8"\u6587\u4ef6", 420, hy + 11, T(SZ_TINY, FAINT, ui::TITLE));
++    g_cv.Text(u8"\u5b57\u6bb5\u6570", W - 330, hy + 11, T(SZ_TINY, FAINT, ui::TITLE, ui::RIGHT));
++    g_cv.Text(u8"\u5236\u4f5c\u5de5\u5177", W - 140, hy + 11, T(SZ_TINY, FAINT, ui::TITLE, ui::RIGHT));
+     if (g_presets.empty())
+-        g_cv.Text("No presets yet. OPEN FOLDER and put .hd2rpreset.json files there, or EXPORT your saved changes.", 20, hy + 44, T(SZ_SMALL, FAINT));
++        g_cv.Text(u8"\u5c1a\u65e0\u9884\u8bbe\u3002\u8bf7\u5148\u201c\u6253\u5f00\u6587\u4ef6\u5939\u201d\uff0c\u628a .hd2rpreset.json \u6587\u4ef6\u653e\u8fdb\u53bb\uff0c\u6216\u201c\u5bfc\u51fa\u201d\u5df2\u4fdd\u5b58\u7684\u66f4\u6539\u3002", 20, hy + 44, T(SZ_SMALL, FAINT));
+     ListOpts o;
+@@ -520,3 +524,3 @@
+     o.after = [&](int i, float x, float y, float lw, float rh) {
+-        if (g_presets[i].error.empty() && Button("IMPORT", {x + lw - 116, y + 4, 100, rh - 8}, PRIMARY, ui::Id("presetimport", (uint64_t)i)))
++        if (g_presets[i].error.empty() && Button(u8"\u5bfc\u5165", {x + lw - 116, y + 4, 100, rh - 8}, PRIMARY, ui::Id("presetimport", (uint64_t)i)))
+         { g_preset = i; ImportPreset(g_presets[i]); }
+diff --git a/native/editor/app_staging.cpp b/native/editor/app_staging.cpp
+--- a/native/editor/app_staging.cpp
++++ b/native/editor/app_staging.cpp
+@@ -333,3 +333,3 @@
+     g_markVersion++;
+-    Toast(n ? std::to_string(n) + (n == 1 ? " reset" : " resets") + " pending: APPLY writes them, DISCARD takes them back" : "Nothing to reset", TEXT);
++    Toast(n ? std::to_string(n) + (n == 1 ? u8" \u9879\u91cd\u7f6e" : u8" \u9879\u91cd\u7f6e") + u8"\u5f85\u5e94\u7528\uff1a\u6309\u201c\u5e94\u7528\u201d\u5199\u5165\uff0c\u6309\u201c\u653e\u5f03\u66f4\u6539\u201d\u64a4\u56de" : u8"\u6ca1\u6709\u53ef\u91cd\u7f6e\u7684\u5185\u5bb9", TEXT);
+ }
+diff --git a/native/editor/app_views.cpp b/native/editor/app_views.cpp
+--- a/native/editor/app_views.cpp
++++ b/native/editor/app_views.cpp
+@@ -17,3 +17,3 @@
+     bool empty = g_gsearch.text.empty();
+-    float tw = g_cv.Text(empty ? "Search every primary, secondary and throwable..." : g_gsearch.text, bx + 14, by + bh / 2,
++    float tw = g_cv.Text(empty ? u8"\u641c\u7d22\u6240\u6709\u4e3b\u6b66\u5668\u3001\u526f\u6b66\u5668\u4e0e\u6295\u63b7\u7269\u2026\u2026" : g_gsearch.text, bx + 14, by + bh / 2,
+         T(SZ_LABEL, empty ? FAINT : TEXT, ui::BODY, ui::LEFT, bw - 28, 6));
+@@ -22,4 +22,4 @@
+     g_gsearch.index = std::clamp(g_gsearch.index, 0, std::max(0, (int)results.size() - 1));
+-    std::string info = empty ? "Type to search. Every word must match, in any order." :
+-        results.empty() ? "Nothing matches \"" + g_gsearch.text + "\"." : std::to_string(results.size()) + " results";
++    std::string info = empty ? u8"\u8f93\u5165\u4ee5\u641c\u7d22\u3002\u6bcf\u4e2a\u8bcd\u90fd\u987b\u5339\u914d\uff0c\u987a\u5e8f\u4e0d\u9650\u3002" :
++        results.empty() ? u8"\u65e0\u5339\u914d\u201c" + g_gsearch.text + u8"\u201d\u3002" : std::to_string(results.size()) + u8" \u4e2a\u7ed3\u679c";
+     g_cv.Text(info, bx, by + bh + 18, T(SZ_SMALL, FAINT, ui::BODY, ui::LEFT, bw));
+@@ -49,19 +49,19 @@
+     g_cv.Rect(0, y0, W, h, PANEL, 1);
+-    g_cv.Text("CHANGES", 20, y0 + 24, T(20, TEXT, ui::TITLE));
++    g_cv.Text(u8"\u66f4\u6539", 20, y0 + 24, T(20, TEXT, ui::TITLE));
+     int saved = (int)SavedRows().size();
+     if (Locked())
+-        g_cv.Text(std::string("The changes ") + (g_session.host[0] ? g_session.host : "the host") + " saved, which everyone in the lobby plays with (read-only).   " +
+-            std::to_string(saved) + " saved", 20, y0 + 47, T(SZ_SMALL, FAINT, ui::BODY, ui::LEFT, W - 300));
++        g_cv.Text(std::string(u8"\u4ee5\u4e0b\u66f4\u6539\u7531") + (g_session.host[0] ? g_session.host : u8"\u623f\u4e3b") + u8"\u4fdd\u5b58\uff0c\u5168\u5927\u5385\u73a9\u5bb6\u5747\u4f7f\u7528\u8fd9\u4e9b\u66f4\u6539\uff08\u53ea\u8bfb\uff09\u3002   " +
++            std::to_string(saved) + u8" \u9879\u5df2\u4fdd\u5b58", 20, y0 + 47, T(SZ_SMALL, FAINT, ui::BODY, ui::LEFT, W - 300));
+     else
+-        g_cv.Text("Values the editors saved into Local Stats (also the launcher's STATS page), and pending ones.   " + std::to_string(saved) + " saved, " +
+-            std::to_string(PendingCount()) + " pending, " + std::to_string(g_errors.size()) + " failed", 20, y0 + 47, T(SZ_SMALL, FAINT, ui::BODY, ui::LEFT, W - 300));
+-    if (Button("REVERT ALL", {W - 216, y0 + 16, 196, 34}, !Locked() && (saved > 0 || PendingCount() > 0) ? DANGER : DISABLED, ui::Id("revertall"))) StageResetAll();
++        g_cv.Text(u8"\u663e\u793a\u5404\u7f16\u8f91\u5668\u4fdd\u5b58\u5230 Local Stats \u7684\u6570\u503c\uff08\u4e5f\u53ef\u5728\u542f\u52a8\u5668\u7684\u5c5e\u6027\u9875\u9762\u67e5\u770b\uff09\uff0c\u4ee5\u53ca\u5f85\u5904\u7406\u7684\u6570\u503c\u3002   " + std::to_string(saved) + u8" \u9879\u5df2\u4fdd\u5b58\uff0c" +
++            std::to_string(PendingCount()) + u8" \u9879\u5f85\u5904\u7406\uff0c" + std::to_string(g_errors.size()) + u8" \u9879\u5931\u8d25", 20, y0 + 47, T(SZ_SMALL, FAINT, ui::BODY, ui::LEFT, W - 300));
++    if (Button(u8"\u5168\u90e8\u8fd8\u539f", {W - 216, y0 + 16, 196, 34}, !Locked() && (saved > 0 || PendingCount() > 0) ? DANGER : DISABLED, ui::Id("revertall"))) StageResetAll();
+     float hy = y0 + 66;
+     g_cv.Rect(0, hy, W, 22, HEADER, 2);
+-    g_cv.Text("OBJECT", 20, hy + 11, T(SZ_TINY, FAINT, ui::TITLE));
+-    g_cv.Text("FIELD", 330, hy + 11, T(SZ_TINY, FAINT, ui::TITLE));
+-    g_cv.Text("DEFAULT", W - 420, hy + 11, T(SZ_TINY, FAINT, ui::TITLE, ui::RIGHT));
+-    g_cv.Text("VALUE", W - 250, hy + 11, T(SZ_TINY, FAINT, ui::TITLE, ui::RIGHT));
+-    g_cv.Text("STATE", W - 112, hy + 11, T(SZ_TINY, FAINT, ui::TITLE, ui::RIGHT));
+-    if (list.empty()) g_cv.Text(Locked() ? "The host plays without saved changes." : "No editor changes. Edit a field in Browse, then Apply.", 20, hy + 44, T(SZ_SMALL, FAINT));
++    g_cv.Text(u8"\u5bf9\u8c61", 20, hy + 11, T(SZ_TINY, FAINT, ui::TITLE));
++    g_cv.Text(u8"\u5b57\u6bb5", 330, hy + 11, T(SZ_TINY, FAINT, ui::TITLE));
++    g_cv.Text(u8"\u9ed8\u8ba4\u503c", W - 420, hy + 11, T(SZ_TINY, FAINT, ui::TITLE, ui::RIGHT));
++    g_cv.Text(u8"\u4fee\u6539\u503c", W - 250, hy + 11, T(SZ_TINY, FAINT, ui::TITLE, ui::RIGHT));
++    g_cv.Text(u8"\u72b6\u6001", W - 112, hy + 11, T(SZ_TINY, FAINT, ui::TITLE, ui::RIGHT));
++    if (list.empty()) g_cv.Text(Locked() ? u8"\u623f\u4e3b\u6ca1\u6709\u5df2\u4fdd\u5b58\u7684\u66f4\u6539\u3002" : u8"\u6ca1\u6709\u7f16\u8f91\u5668\u66f4\u6539\u3002\u5728\u201c\u6d4f\u89c8\u201d\u4e2d\u7f16\u8f91\u5b57\u6bb5\uff0c\u7136\u540e\u70b9\u201c\u5e94\u7528\u201d\u3002", 20, hy + 44, T(SZ_SMALL, FAINT));
+     ListOpts o;
+@@ -81,5 +81,5 @@
+         g_cv.Text(e.reset && !live.read ? "\xE2\x80\x94" : Format(e.row, e.value), x + lw - 250, cy, T(SZ_LABEL, e.state == 1 ? PENDING : GOLD, ui::BODY, ui::RIGHT, 160));
+-        if (e.state == 1) Chip(e.reset ? "PENDING RESET" : "PENDING", x + lw - 112, cy, PENDING, PENDING_SOFT, true);
+-        else if (e.state == 2) Chip("ERROR", x + lw - 112, cy, ERROR_, ERROR_SOFT, true);
+-        else Chip(e.row->Live() || LiveStat(e.row) ? "EDITED" : "NEXT BOOT", x + lw - 112, cy, GOLD, GOLD_WASH, true);
++        if (e.state == 1) Chip(e.reset ? u8"\u5f85\u91cd\u7f6e" : u8"\u5f85\u5904\u7406", x + lw - 112, cy, PENDING, PENDING_SOFT, true);
++        else if (e.state == 2) Chip(u8"\u9519\u8bef", x + lw - 112, cy, ERROR_, ERROR_SOFT, true);
++        else Chip(e.row->Live() || LiveStat(e.row) ? u8"\u5df2\u66f4\u6539" : u8"\u4e0b\u6b21\u542f\u52a8", x + lw - 112, cy, GOLD, GOLD_WASH, true);
+     };
+@@ -87,3 +87,3 @@
+         if (Locked()) return; /* the host's: nothing to reset here */
+-        if (Button(list[i].state == 1 ? "UNDO" : "RESET", {x + lw - 96, y + 4, 80, rh - 8}, list[i].state == 1 ? NORMAL : DANGER, ui::Id("changereset", (uint64_t)i)))
++        if (Button(list[i].state == 1 ? u8"\u64a4\u9500" : u8"\u91cd\u7f6e", {x + lw - 96, y + 4, 80, rh - 8}, list[i].state == 1 ? NORMAL : DANGER, ui::Id("changereset", (uint64_t)i)))
+             Revert(list[i].row);
+@@ -96,6 +96,6 @@
+     g_cv.Rect(0, y0, PANEL_W, h, PANEL, 1);
+-    g_cv.Text("SETTINGS", 20, y0 + 24, T(20, TEXT, ui::TITLE));
++    g_cv.Text(u8"\u8bbe\u7f6e", 20, y0 + 24, T(20, TEXT, ui::TITLE));
+     float x = 24, y = y0 + 64;
+     g_cv.Rect(x - 8, y - 14, 560, 28, SELECT, 1);
+-    g_cv.Text("Interface size (text and everything else)", x, y, T(SZ_LABEL, DIM));
++    g_cv.Text(u8"\u754c\u9762\u5927\u5c0f\uff08\u6587\u5b57\u53ca\u5176\u4ed6\u6240\u6709\u5143\u7d20\uff09", x, y, T(SZ_LABEL, DIM));
+     int index = 0;
+@@ -110,3 +110,3 @@
+         snprintf(percent, sizeof percent, "%d%%", (int)floorf(g_scaleNow * 100 + 0.5f));
+-        g_cv.Text(std::string("(") + percent + " fits this screen)", x + 552, y, T(SZ_TINY, FAINT));
++        g_cv.Text(std::string("(") + percent + u8" \u53ef\u9002\u914d\u672c\u5c4f\u5e55)", x + 552, y, T(SZ_TINY, FAINT));
+     }
+@@ -115,10 +115,10 @@
+     if (g_cv.Hovered() == soundsId) g_cv.Rect(x - 8, y - 14, 560, 28, HOVER, 1);
+-    g_cv.Text("Menu sounds on buttons (the game's own)", x, y, T(SZ_LABEL, DIM));
+-    Chip(g_soundsOn ? "ON" : "OFF", x + 540, y, g_soundsOn ? INVERSE : FAINT, g_soundsOn ? GOLD : LINE, true);
++    g_cv.Text(u8"\u83dc\u5355\u6309\u94ae\u97f3\u6548\uff08\u6e38\u620f\u81ea\u5e26\uff09", x, y, T(SZ_LABEL, DIM));
++    Chip(g_soundsOn ? u8"\u5f00" : u8"\u5173", x + 540, y, g_soundsOn ? INVERSE : FAINT, g_soundsOn ? GOLD : LINE, true);
+     if (g_cv.Hit(x - 8, y - 14, 560, 28, soundsId)) { g_soundsOn = !g_soundsOn; sounds::SetEnabled(g_soundsOn); SaveSettings(); Sound(sounds::CLICK); }
+     y += 34;
+-    g_cv.Text("The window is 1260 units wide on a 1080-unit-tall screen, centred: 100% fills the same share of every screen.", x, y, T(SZ_SMALL, FAINT, ui::BODY, ui::LEFT, PANEL_W - 60));
++    g_cv.Text(u8"\u5728 1080 \u5355\u4f4d\u9ad8\u7684\u5c4f\u5e55\u4e0a\uff0c\u7a97\u53e3\u5bbd 1260 \u5355\u4f4d\u5e76\u5c45\u4e2d\uff1a100% \u5728\u6bcf\u5757\u5c4f\u5e55\u4e0a\u7684\u5360\u6bd4\u76f8\u540c\u3002", x, y, T(SZ_SMALL, FAINT, ui::BODY, ui::LEFT, PANEL_W - 60));
+     y += 26;
+-    g_cv.Text(std::string("Game build ") + g_host.api->build_id() + "   " + std::to_string(g_catalog.objects.size()) + " objects, " +
+-        std::to_string(g_catalog.rows.size()) + " fields", x, y, T(SZ_SMALL, FAINT, ui::BODY, ui::LEFT, PANEL_W - 60));
++    g_cv.Text(std::string(u8"\u6e38\u620f\u7248\u672c ") + g_host.api->build_id() + "   " + std::to_string(g_catalog.objects.size()) + u8" \u4e2a\u5bf9\u8c61\uff0c" +
++        std::to_string(g_catalog.rows.size()) + u8" \u4e2a\u5b57\u6bb5", x, y, T(SZ_SMALL, FAINT, ui::BODY, ui::LEFT, PANEL_W - 60));
+ }
+diff --git a/native/editor/canvas.cpp b/native/editor/canvas.cpp
+--- a/native/editor/canvas.cpp
++++ b/native/editor/canvas.cpp
+@@ -132,3 +132,3 @@
+     MergeFont(g_symbolFile, g_baked.symbols, SIZES[i], s, config.RasterizerMultiply, SYMBOL_RANGES);
+-    const bool trialFace = face == TITLE ? (SIZES[i] <= 15 || SIZES[i] == 22) : SIZES[i] <= 15;
++    const bool trialFace = face == TITLE ? (SIZES[i] <= 15 || SIZES[i] == 20 || SIZES[i] == 22) : SIZES[i] <= 15;
+     if (trialFace)
+@@ -138,34 +138,60 @@
+         static const ImWchar chineseRanges[] = {
+-            0x3001, 0x3001, 0x4E00, 0x4E00, 0x4E0B, 0x4E0B, 0x4E2A, 0x4E2A, 0x4E2D, 0x4E2D, 0x4E38, 0x4E38,
+-            0x4E3B, 0x4E3B, 0x4E45, 0x4E45, 0x4EBA, 0x4EBA, 0x4ED6, 0x4ED6, 0x4EFB, 0x4EFB, 0x4F24, 0x4F24,
+-            0x4F53, 0x4F53, 0x503C, 0x503C, 0x5149, 0x5149, 0x5165, 0x5165, 0x5168, 0x5168, 0x5173, 0x5173,
+-            0x5175, 0x5175, 0x5176, 0x5176, 0x5177, 0x5177, 0x5185, 0x5185, 0x51B2, 0x51B2, 0x51C6, 0x51C6,
+-            0x51CF, 0x51CF, 0x51FB, 0x51FB, 0x5206, 0x5206, 0x5207, 0x5207, 0x5230, 0x5230, 0x524D, 0x524D,
+-            0x526F, 0x526F, 0x529B, 0x529B, 0x52A1, 0x52A1, 0x52A8, 0x52A8, 0x5305, 0x5305, 0x5316, 0x5316,
+-            0x5339, 0x5339, 0x533A, 0x533A, 0x5355, 0x5355, 0x53E0, 0x53E0, 0x5408, 0x5408, 0x540D, 0x540D,
+-            0x547D, 0x547D, 0x5668, 0x5668, 0x5730, 0x5730, 0x578B, 0x578B, 0x57DF, 0x57DF, 0x5907, 0x5907,
+-            0x590D, 0x590D, 0x5927, 0x5927, 0x5B57, 0x5B57, 0x5B9E, 0x5B9E, 0x5BB3, 0x5BB3, 0x5BB9, 0x5BB9,
+-            0x5BF9, 0x5BF9, 0x5C04, 0x5C04, 0x5C0F, 0x5C0F, 0x5C55, 0x5C55, 0x5DF2, 0x5DF2, 0x5E94, 0x5E94,
+-            0x5EA6, 0x5EA6, 0x5EFA, 0x5EFA, 0x5F00, 0x5F00, 0x5F03, 0x5F03, 0x5F15, 0x5F15, 0x5F39, 0x5F39,
+-            0x5F3A, 0x5F3A, 0x5F53, 0x5F53, 0x5F71, 0x5F71, 0x5FA1, 0x5FA1, 0x5FD7, 0x5FD7, 0x6001, 0x6001,
+-            0x6062, 0x6062, 0x6210, 0x6210, 0x6218, 0x6218, 0x624B, 0x624B, 0x6295, 0x6295, 0x6298, 0x6298,
+-            0x62A4, 0x62A4, 0x62C6, 0x62C6, 0x62E9, 0x62E9, 0x6362, 0x6362, 0x63A5, 0x63A5, 0x63A8, 0x63A8,
+-            0x63B7, 0x63B7, 0x63F4, 0x63F4, 0x641C, 0x641C, 0x649E, 0x649E, 0x652F, 0x652F, 0x6539, 0x6539,
+-            0x653B, 0x653B, 0x653E, 0x653E, 0x6548, 0x6548, 0x654C, 0x654C, 0x6570, 0x6570, 0x65CF, 0x65CF,
+-            0x65E0, 0x65E0, 0x65E5, 0x65E5, 0x6682, 0x6682, 0x66F4, 0x66F4, 0x66FF, 0x66FF, 0x6708, 0x6708,
+-            0x671F, 0x671F, 0x672A, 0x672A, 0x673A, 0x673A, 0x6765, 0x6765, 0x677F, 0x677F, 0x6781, 0x6781,
+-            0x679C, 0x679C, 0x67AA, 0x67AA, 0x6807, 0x6807, 0x6A21, 0x6A21, 0x6B63, 0x6B63, 0x6B65, 0x6B65,
+-            0x6B66, 0x6B66, 0x6B8A, 0x6B8A, 0x6BB5, 0x6BB5, 0x6BC1, 0x6BC1, 0x6D4F, 0x6D4F, 0x6E90, 0x6E90,
+-            0x6F5C, 0x6F5C, 0x7075, 0x7075, 0x70B8, 0x70B8, 0x7206, 0x7206, 0x7269, 0x7269, 0x7279, 0x7279,
+-            0x72B6, 0x72B6, 0x7403, 0x7403, 0x751F, 0x751F, 0x7528, 0x7528, 0x7532, 0x7532, 0x7565, 0x7565,
+-            0x76F4, 0x76F4, 0x77E5, 0x77E5, 0x786C, 0x786C, 0x79FB, 0x79FB, 0x7A7F, 0x7A7F, 0x7A81, 0x7A81,
+-            0x7B51, 0x7B51, 0x7B7E, 0x7B7E, 0x7C7B, 0x7C7B, 0x7D22, 0x7D22, 0x7EA7, 0x7EA7, 0x7EC4, 0x7EC4,
++            0x3001, 0x3001, 0x3002, 0x3002, 0x4E00, 0x4E00, 0x4E0A, 0x4E0A, 0x4E0B, 0x4E0B, 0x4E0D, 0x4E0D,
++            0x4E0E, 0x4E0E, 0x4E2A, 0x4E2A, 0x4E2D, 0x4E2D, 0x4E38, 0x4E38, 0x4E3A, 0x4E3A, 0x4E3B, 0x4E3B,
++            0x4E45, 0x4E45, 0x4E5F, 0x4E5F, 0x4E8E, 0x4E8E, 0x4E9B, 0x4E9B, 0x4EBA, 0x4EBA, 0x4ED6, 0x4ED6,
++            0x4EE3, 0x4EE3, 0x4EE5, 0x4EE5, 0x4EF6, 0x4EF6, 0x4EFB, 0x4EFB, 0x4F1A, 0x4F1A, 0x4F24, 0x4F24,
++            0x4F4D, 0x4F4D, 0x4F53, 0x4F53, 0x4F55, 0x4F55, 0x4F5C, 0x4F5C, 0x4F7F, 0x4F7F, 0x4FDD, 0x4FDD,
++            0x4FEE, 0x4FEE, 0x503C, 0x503C, 0x5143, 0x5143, 0x5148, 0x5148, 0x5149, 0x5149, 0x5165, 0x5165,
++            0x5168, 0x5168, 0x5173, 0x5173, 0x5175, 0x5175, 0x5176, 0x5176, 0x5177, 0x5177, 0x5185, 0x5185,
++            0x5199, 0x5199, 0x51B2, 0x51B2, 0x51C6, 0x51C6, 0x51CF, 0x51CF, 0x51FA, 0x51FA, 0x51FB, 0x51FB,
++            0x5206, 0x5206, 0x5207, 0x5207, 0x5217, 0x5217, 0x5220, 0x5220, 0x5230, 0x5230, 0x5236, 0x5236,
++            0x5237, 0x5237, 0x524D, 0x524D, 0x526F, 0x526F, 0x529B, 0x529B, 0x529F, 0x529F, 0x52A0, 0x52A0,
++            0x52A1, 0x52A1, 0x52A8, 0x52A8, 0x5305, 0x5305, 0x5316, 0x5316, 0x5339, 0x5339, 0x533A, 0x533A,
++            0x5355, 0x5355, 0x5360, 0x5360, 0x5373, 0x5373, 0x5385, 0x5385, 0x539F, 0x539F, 0x53BB, 0x53BB,
++            0x53CA, 0x53CA, 0x53D6, 0x53D6, 0x53E0, 0x53E0, 0x53E3, 0x53E3, 0x53EA, 0x53EA, 0x53EF, 0x53EF,
++            0x5404, 0x5404, 0x5408, 0x5408, 0x540C, 0x540C, 0x540D, 0x540D, 0x540E, 0x540E, 0x542B, 0x542B,
++            0x542F, 0x542F, 0x544A, 0x544A, 0x547D, 0x547D, 0x5668, 0x5668, 0x56DE, 0x56DE, 0x56E0, 0x56E0,
++            0x5728, 0x5728, 0x5730, 0x5730, 0x5747, 0x5747, 0x5757, 0x5757, 0x578B, 0x578B, 0x57DF, 0x57DF,
++            0x5904, 0x5904, 0x5907, 0x5907, 0x590D, 0x590D, 0x5927, 0x5927, 0x5931, 0x5931, 0x5939, 0x5939,
++            0x5B57, 0x5B57, 0x5B58, 0x5B58, 0x5B83, 0x5B83, 0x5B9A, 0x5B9A, 0x5B9E, 0x5B9E, 0x5BB3, 0x5BB3,
++            0x5BB6, 0x5BB6, 0x5BB9, 0x5BB9, 0x5BBD, 0x5BBD, 0x5BF9, 0x5BF9, 0x5BFC, 0x5BFC, 0x5C04, 0x5C04,
++            0x5C0F, 0x5C0F, 0x5C1A, 0x5C1A, 0x5C3E, 0x5C3E, 0x5C45, 0x5C45, 0x5C4F, 0x5C4F, 0x5C55, 0x5C55,
++            0x5C5E, 0x5C5E, 0x5DE5, 0x5DE5, 0x5DF2, 0x5DF2, 0x5E26, 0x5E26, 0x5E55, 0x5E55, 0x5E76, 0x5E76,
++            0x5E8F, 0x5E8F, 0x5E94, 0x5E94, 0x5EA6, 0x5EA6, 0x5EFA, 0x5EFA, 0x5F00, 0x5F00, 0x5F03, 0x5F03,
++            0x5F0F, 0x5F0F, 0x5F15, 0x5F15, 0x5F39, 0x5F39, 0x5F3A, 0x5F3A, 0x5F53, 0x5F53, 0x5F71, 0x5F71,
++            0x5F85, 0x5F85, 0x5FA1, 0x5FA1, 0x5FD7, 0x5FD7, 0x6001, 0x6001, 0x6027, 0x6027, 0x6062, 0x6062,
++            0x620F, 0x620F, 0x6210, 0x6210, 0x6216, 0x6216, 0x6218, 0x6218, 0x623F, 0x623F, 0x6240, 0x6240,
++            0x624B, 0x624B, 0x6253, 0x6253, 0x628A, 0x628A, 0x6295, 0x6295, 0x6298, 0x6298, 0x62A4, 0x62A4,
++            0x62C6, 0x62C6, 0x62D2, 0x62D2, 0x62E9, 0x62E9, 0x6302, 0x6302, 0x6309, 0x6309, 0x6362, 0x6362,
++            0x63A5, 0x63A5, 0x63A8, 0x63A8, 0x63B7, 0x63B7, 0x63F4, 0x63F4, 0x641C, 0x641C, 0x649E, 0x649E,
++            0x64A4, 0x64A4, 0x652F, 0x652F, 0x6539, 0x6539, 0x653B, 0x653B, 0x653E, 0x653E, 0x6548, 0x6548,
++            0x654C, 0x654C, 0x6570, 0x6570, 0x6587, 0x6587, 0x65B0, 0x65B0, 0x65CF, 0x65CF, 0x65E0, 0x65E0,
++            0x65E5, 0x65E5, 0x65E9, 0x65E9, 0x660E, 0x660E, 0x662F, 0x662F, 0x663E, 0x663E, 0x6682, 0x6682,
++            0x66F4, 0x66F4, 0x66FF, 0x66FF, 0x6708, 0x6708, 0x6709, 0x6709, 0x671F, 0x671F, 0x672A, 0x672A,
++            0x672B, 0x672B, 0x672C, 0x672C, 0x673A, 0x673A, 0x6761, 0x6761, 0x6765, 0x6765, 0x677F, 0x677F,
++            0x6781, 0x6781, 0x679C, 0x679C, 0x67AA, 0x67AA, 0x67E5, 0x67E5, 0x6807, 0x6807, 0x683C, 0x683C,
++            0x6A21, 0x6A21, 0x6B21, 0x6B21, 0x6B63, 0x6B63, 0x6B64, 0x6B64, 0x6B65, 0x6B65, 0x6B66, 0x6B66,
++            0x6B8A, 0x6B8A, 0x6BB5, 0x6BB5, 0x6BC1, 0x6BC1, 0x6BCF, 0x6BCF, 0x6BD4, 0x6BD4, 0x6CA1, 0x6CA1,
++            0x6CD5, 0x6CD5, 0x6D4F, 0x6D4F, 0x6DFB, 0x6DFB, 0x6E05, 0x6E05, 0x6E38, 0x6E38, 0x6E90, 0x6E90,
++            0x6F5C, 0x6F5C, 0x7075, 0x7075, 0x70B8, 0x70B8, 0x70B9, 0x70B9, 0x7136, 0x7136, 0x7206, 0x7206,
++            0x7248, 0x7248, 0x7269, 0x7269, 0x7279, 0x7279, 0x72B6, 0x72B6, 0x73A9, 0x73A9, 0x7403, 0x7403,
++            0x7406, 0x7406, 0x751F, 0x751F, 0x7528, 0x7528, 0x7531, 0x7531, 0x7532, 0x7532, 0x754C, 0x754C,
++            0x7565, 0x7565, 0x7684, 0x7684, 0x76EE, 0x76EE, 0x76F4, 0x76F4, 0x76F8, 0x76F8, 0x770B, 0x770B,
++            0x77E5, 0x77E5, 0x7801, 0x7801, 0x786C, 0x786C, 0x793A, 0x793A, 0x79FB, 0x79FB, 0x7A7F, 0x7A7F,
++            0x7A81, 0x7A81, 0x7A97, 0x7A97, 0x7ACB, 0x7ACB, 0x7B49, 0x7B49, 0x7B51, 0x7B51, 0x7B5B, 0x7B5B,
++            0x7B7E, 0x7B7E, 0x7C7B, 0x7C7B, 0x7D20, 0x7D20, 0x7D22, 0x7D22, 0x7EA7, 0x7EA7, 0x7EC4, 0x7EC4,
+             0x7EC8, 0x7EC8, 0x7ED3, 0x7ED3, 0x7EDD, 0x7EDD, 0x7F16, 0x7F16, 0x7F6E, 0x7F6E, 0x8005, 0x8005,
+-            0x8010, 0x8010, 0x80CC, 0x80CC, 0x80FD, 0x80FD, 0x8377, 0x8377, 0x884C, 0x884C, 0x88C5, 0x88C5,
+-            0x89C8, 0x89C8, 0x89D2, 0x89D2, 0x8BA4, 0x8BA4, 0x8BBE, 0x8BBE, 0x8C61, 0x8C61, 0x8D28, 0x8D28,
+-            0x8D85, 0x8D85, 0x8F7D, 0x8F7D, 0x8F91, 0x8F91, 0x8FD1, 0x8FD1, 0x8FDB, 0x8FDB, 0x9009, 0x9009,
+-            0x900F, 0x900F, 0x901F, 0x901F, 0x90E8, 0x90E8, 0x914D, 0x914D, 0x91CD, 0x91CD, 0x91CF, 0x91CF,
+-            0x950B, 0x950B, 0x95ED, 0x95ED, 0x9632, 0x9632, 0x963B, 0x963B, 0x9650, 0x9650, 0x96BE, 0x96BE,
+-            0x9730, 0x9730, 0x9762, 0x9762, 0x9875, 0x9875, 0x9879, 0x9879, 0x9884, 0x9884, 0x98CE, 0x98CE,
+-            0x98DE, 0x98DE, 0x9AD8, 0x9AD8, 0x9ED8, 0x9ED8, 0xFF0C, 0xFF0C, 0xFF1A, 0xFF1A,
++            0x800C, 0x800C, 0x8010, 0x8010, 0x80CC, 0x80CC, 0x80FD, 0x80FD, 0x81EA, 0x81EA, 0x8377, 0x8377,
++            0x83DC, 0x83DC, 0x884C, 0x884C, 0x88AB, 0x88AB, 0x88C5, 0x88C5, 0x89C8, 0x89C8, 0x89D2, 0x89D2,
++            0x8B66, 0x8B66, 0x8BA4, 0x8BA4, 0x8BBE, 0x8BBE, 0x8BCD, 0x8BCD, 0x8BDD, 0x8BDD, 0x8BE5, 0x8BE5,
++            0x8BEF, 0x8BEF, 0x8BF4, 0x8BF4, 0x8BF7, 0x8BF7, 0x8BFB, 0x8BFB, 0x8C61, 0x8C61, 0x8D25, 0x8D25,
++            0x8D28, 0x8D28, 0x8D85, 0x8D85, 0x8DDF, 0x8DDF, 0x8DF3, 0x8DF3, 0x8F7D, 0x8F7D, 0x8F83, 0x8F83,
++            0x8F91, 0x8F91, 0x8F93, 0x8F93, 0x8FC7, 0x8FC7, 0x8FD1, 0x8FD1, 0x8FD8, 0x8FD8, 0x8FD9, 0x8FD9,
++            0x8FDB, 0x8FDB, 0x9002, 0x9002, 0x9009, 0x9009, 0x900F, 0x900F, 0x901F, 0x901F, 0x90E8, 0x90E8,
++            0x90FD, 0x90FD, 0x914D, 0x914D, 0x91CD, 0x91CD, 0x91CF, 0x91CF, 0x94A9, 0x94A9, 0x94AE, 0x94AE,
++            0x9500, 0x9500, 0x950B, 0x950B, 0x9519, 0x9519, 0x95ED, 0x95ED, 0x9632, 0x9632, 0x963B, 0x963B,
++            0x9650, 0x9650, 0x9664, 0x9664, 0x968F, 0x968F, 0x96BE, 0x96BE, 0x9730, 0x9730, 0x9762, 0x9762,
++            0x97F3, 0x97F3, 0x9875, 0x9875, 0x9879, 0x9879, 0x987A, 0x987A, 0x987B, 0x987B, 0x9884, 0x9884,
++            0x98CE, 0x98CE, 0x98DE, 0x98DE, 0x9AD8, 0x9AD8, 0x9ED8, 0x9ED8, 0xFF08, 0xFF08, 0xFF09, 0xFF09,
++            0xFF0C, 0xFF0C, 0xFF1A, 0xFF1A, 0xFF1B, 0xFF1B,
+             0};

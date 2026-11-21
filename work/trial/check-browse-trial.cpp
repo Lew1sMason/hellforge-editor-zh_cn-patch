@@ -1,6 +1,8 @@
 #include <cfloat>
 #include <cstdio>
 #include <cstring>
+#include <algorithm>
+#include <iterator>
 #include "canvas.h"
 #include "imgui_internal.h"
 
@@ -29,7 +31,10 @@ int main(int argc, char** argv)
         ImFont* title = atlas->Fonts[14];
         float header = 62 + title->CalcTextSizeA(title->FontSize, FLT_MAX, 0, "HELLFORGE").x / scale + 8 + 24 + 8;
         for (const TextCase& item : cases) {
-            int sizeIndex = item.size == 12 ? 0 : item.size == 13 ? 1 : item.size == 15 ? 2 : 6;
+            constexpr int sizes[] = {12, 13, 15, 16, 19, 20, 22, 24};
+            const auto* size = std::find(std::begin(sizes), std::end(sizes), item.size);
+            if (size == std::end(sizes)) return 2;
+            int sizeIndex = (int)(size - sizes);
             ImFont* font = atlas->Fonts[(item.body ? 0 : 8) + sizeIndex];
             for (const char* cursor = item.label; *cursor;) {
                 unsigned codepoint = 0;

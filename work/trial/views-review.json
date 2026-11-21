@@ -1,0 +1,26 @@
+{
+  "reviewed": 112,
+  "checks": {
+    "rows": true,
+    "format": true,
+    "keys": true
+  },
+  "findings": [
+    {
+      "id": "changes_host_prefix",
+      "severity": "must_fix",
+      "source": "The changes ",
+      "current": "以下更改 ",
+      "suggestion": "以下更改由；并配套把 changes_host_readonly 改为「保存，全大厅玩家均使用这些更改（只读）。   」（去掉该段前导空格，保留段末三个空格）",
+      "reason": "按“本段 + 房主名或 changes_host_fallback + changes_host_readonly + 项数 + changes_saved_count”拼接后为「以下更改 房主 已保存，全大厅玩家均使用这些更改（只读）。   3 项已保存」，缺少「由…保存」的句式，主谓关系不清，读起来像碎片。改为「以下更改由房主保存，全大厅玩家均使用这些更改（只读）。   3 项已保存」；有玩家名时即为「以下更改由<玩家名>保存，…」，fallback「房主」可继续沿用。"
+    },
+    {
+      "id": "changes_editable_intro",
+      "severity": "must_fix",
+      "source": "Values the editors saved into Local Stats (also the launcher's STATS page), and pending ones.   ",
+      "current": "各编辑器保存到 Local Stats（也是启动器的 STATS 页）的值，以及待处理的值。   ",
+      "suggestion": "各编辑器保存到 Local Stats（也是启动器的“属性”页）的值，以及待处理的值。   ",
+      "reason": "本批 mods_kind_stats 备注写明 STATS 沿用主表「属性」译名，启动器该页的简中标签应作「属性」；此处仍留英文 STATS，与启动器界面名称不一致，玩家难以对应到该页面。句末三个空格保持不变。"
+    }
+  ]
+}

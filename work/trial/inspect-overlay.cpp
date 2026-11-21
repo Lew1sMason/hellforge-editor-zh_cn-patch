@@ -70,7 +70,8 @@ static bool SaveFrame(const char* path, ID3D11Device* device, ID3D11DeviceContex
 int main(int argc, char** argv)
 {
     const bool sweep = argc == 5 && strcmp(argv[4], "--sweep") == 0;
-    if ((argc != 4 && !sweep) || strlen(argv[2]) >= sizeof g_folder) {
+    if ((argc != 4 && !sweep) || strlen(argv[2]) >= sizeof g_folder ||
+        (sweep && strlen(argv[3]) >= sizeof g_logsFolder)) {
         fputs("Usage: inspect-overlay.exe <editor.dll> <test catalogue folder> <initial.bmp>\n"
               "       inspect-overlay.exe <editor.dll> <isolated catalogue folder> <output directory> --sweep\n", stderr);
         return 2;
@@ -95,6 +96,12 @@ int main(int argc, char** argv)
     g_api.get_stat = GetStat;
     g_api.session = Session;
     g_api.content = Content;
+    if (sweep) {
+        g_api.mods = Mods;
+        g_modsView = true;
+        snprintf(g_logsFolder, sizeof g_logsFolder, "%s", argv[3]);
+        g_api.logs_folder = LogsFolder;
+    }
     g_mod.api = &g_api;
 
     const HINSTANCE instance = GetModuleHandleW(nullptr);

@@ -1,0 +1,31 @@
+{
+  "editorVersion": "0.4.2",
+  "upstreamCommit": "d8a8b46ea830d0a3b8811199180563a803a79bbb",
+  "dllSha256": "0016A51898B79D3D9D2314F1227292FDAC2196C232297717CB1E6F8D97199561",
+  "viewsDraftSha256": "8AEE0F9FE642B21A7A497B173ADB94B4A26A157FE8E427275B2E427CC53286F8",
+  "viewsReviewSha256": "4036A067AE2005D46F842D87B5DFEA6BA77872384F9014BEC5841758949EA4FC",
+  "review": {
+    "rows": 112,
+    "firstReviewFindings": 2,
+    "secondReview": [
+      "修正房主说明两段的拼接，保留段末三个空格。",
+      "将 STATS 页的提法改成属性页面的功能描述。启动器主表 HF-46395 只确认了模组标签的译法。",
+      "压缩 Lua 空组提示，使其通过 210 个界面单位的宽度检查。"
+    ]
+  },
+  "checks": {
+    "csv": "UTF-8 BOM, CRLF, 112 records, source identities and shortcuts verified",
+    "offlineScales": [90, 100, 150],
+    "headerWidths": [726.7, 745.0, 740.7],
+    "headerWidthLimit": 1210,
+    "renderer": "Direct3D 11, standalone fixture",
+    "windowSize": [1600, 900],
+    "pagesCapturedAndInspected": ["Browse", "Search", "Changes", "Mods", "Presets", "Logs", "Settings"],
+    "demoAssetsBytes": 56745869,
+    "bundledAndInstalledDllSha256": "73989B7828219A86E8C562247C78DCD56AA1C3077D284C825A9F221429221FB3",
+    "inGameAcceptance": "pending"
+  },
+  "contactSheet": "work/qa/editor-0.4.2-seven-tabs.png",
+  "localRun": "work/build/editor-0.4.2/inspection-sweep/run-views",
+  "localPreview": "work/build/editor-0.4.2/inspection-sweep/run-views/open-inspection.bat"
+}
