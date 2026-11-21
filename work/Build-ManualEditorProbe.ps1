@@ -7,10 +7,10 @@ if ((Get-FileHash -LiteralPath $probe).Hash -ne $probeInfo.probeSha256) {
     throw 'The Editor probe DLL failed SHA-256 verification.'
 }
 
-$package = New-Item -ItemType Directory -Path (Join-Path $preview 'HellForge-Editor-0.4.2-font-probe-manual')
+$package = New-Item -ItemType Directory -Path (Join-Path $preview 'HellForge-Editor-0.4.2-font-probe-dragdrop')
 $templates = Join-Path $PSScriptRoot 'manual-package'
 Copy-Item -LiteralPath (Join-Path $templates 'support') -Destination $package.FullName -Recurse
-foreach ($name in '备份.bat', '卸载探针.bat', '使用说明.txt') {
+foreach ($name in 'install.bat', '备份.bat', '卸载探针.bat', '使用说明.txt') {
     Copy-Item -LiteralPath (Join-Path $templates $name) -Destination $package.FullName
 }
 

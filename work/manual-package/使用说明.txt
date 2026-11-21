@@ -3,9 +3,8 @@ HellForge Editor 0.4.2 中文显示探针 · Windows 0.4.0-beta（d8a8b46）
 将整个压缩包解压到有写入权限的文件夹。关闭 HellForge 启动器和游戏。
 
 安装
-1. 把 HellForge 安装目录（里面有 app 和 mods 文件夹）拖到「备份.bat」上。
-2. 看到 Backup OK 后，打开 payload，将里面的 app 和 mods 一起复制到 HellForge 安装目录，在资源管理器中选择合并文件夹和替换文件。
-3. 用原启动器进入游戏，按 F8，确认顶部显示“中文验证”，相邻页签可以点击且没有重叠。
+1. 把 HellForge 安装目录（里面有 app 和 mods 文件夹）拖到 install.bat 上。脚本会先备份两份 Editor DLL，再替换文件。看到 Install OK 即安装完成。
+2. 用原启动器进入游戏，按 F8，确认顶部显示“中文验证”，相邻页签可以点击且没有重叠。
 
 卸载
 关闭游戏和启动器，把同一个 HellForge 安装目录拖到「卸载探针.bat」上。看到 Restore OK 就表示两份原版 DLL 已恢复。
