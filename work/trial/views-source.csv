@@ -1,0 +1,113 @@
+﻿id,module,source,locator,context
+search_placeholder,SEARCH,"Search every primary, secondary and throwable...",app_views.cpp::DrawSearch@L18,页首搜索输入框占位。搜索范围是主武器、副武器和投掷物。
+search_empty_query,SEARCH,"Type to search. Every word must match, in any order.",app_views.cpp::DrawSearch@L23,空查询时的列表上方说明。所有分词均须匹配，顺序不限。
+search_no_match_prefix,SEARCH,"Nothing matches """,app_views.cpp::DrawSearch@L24,零结果提示前段。结构为 本段 + 玩家输入的查询 + search_no_match_suffix。两段一起处理，保留查询及引号边界。
+search_no_match_suffix,SEARCH,""".",app_views.cpp::DrawSearch@L24,零结果提示尾段。紧随玩家输入，配合 search_no_match_prefix 处理闭引号和句尾。
+search_result_count,SEARCH, results,app_views.cpp::DrawSearch@L24,显示 结果数 + 本后缀。保留一个前导空格。
+search_status_hint,SEARCH,"Every word must match, in any order. Enter or a click opens the object in BROWSE.",app_browse.cpp::ViewHint@L561,搜索页状态条。Enter 或点结果会切到「浏览」并打开条目。
+search_keyboard_hint,SEARCH,Type to search   ↑↓ select   Enter open   Backspace erase   Del clear,app_browse.cpp::FooterHint@L589,搜索页页脚。保留原键名、方向箭头和各操作之间三个半角空格。
+changes_heading,CHANGES,CHANGES,app_views.cpp::DrawChanges@L50,更改页正文标题，独立于页签。沿用 browse-draft.csv 的 tab_changes。这里只改 DrawChanges 的正文标题；导航页签由既有 VIEW_LABELS 回填负责。
+changes_host_prefix,CHANGES,The changes ,app_views.cpp::DrawChanges@L53,大厅为只读时的说明前段。拼接顺序：本段 + 房主名或 changes_host_fallback + changes_host_readonly + 已保存项数 + changes_saved_count。
+changes_host_fallback,CHANGES,the host,app_views.cpp::DrawChanges@L53,房主名为空时的占位，直接接在 changes_host_prefix 之后。
+changes_host_readonly,CHANGES," saved, which everyone in the lobby plays with (read-only).   ",app_views.cpp::DrawChanges@L53,紧接房主名，随后拼接已保存项数。强调全大厅采用房主已保存的更改，当前只读。保留段末三个空格。
+changes_saved_count,CHANGES, saved,app_views.cpp::DrawChanges@L54,只读说明尾部，紧接已保存项数。与下一行可编辑说明的 saved 片段用途相同。
+changes_editable_intro,CHANGES,"Values the editors saved into Local Stats (also the launcher's STATS page), and pending ones.   ",app_views.cpp::DrawChanges@L56,可编辑时的页面说明，句尾三个空格后接已保存项数。Local Stats 为模组名称；STATS 指启动器的统计页。
+changes_saved_separator,CHANGES," saved, ",app_views.cpp::DrawChanges@L56,可编辑说明中 已保存项数 + 本段 + 待处理项数，保留分隔功能。
+changes_pending_separator,CHANGES," pending, ",app_views.cpp::DrawChanges@L57,可编辑说明中 待处理项数 + 本段 + 失败项数，保留分隔功能。
+changes_failed_count,CHANGES, failed,app_views.cpp::DrawChanges@L57,可编辑说明末尾，紧接失败项数。
+changes_revert_all,CHANGES,REVERT ALL,app_views.cpp::DrawChanges@L58,更改页 196 宽按钮。撤掉其他待处理项，把已保存的改动改为待重置，按应用才写入。
+changes_col_object,CHANGES,OBJECT,app_views.cpp::DrawChanges@L61,更改页第一列，武器、道具等对象，模组页同名列。
+changes_col_field,CHANGES,FIELD,app_views.cpp::DrawChanges@L62,字段名称列。沿用 browse-draft.csv 的 col_field。同一字面在浏览、模组等页面也使用；按 locator 处理当前列头。
+changes_col_default,CHANGES,DEFAULT,app_views.cpp::DrawChanges@L63,字段默认值列。沿用 browse-draft.csv 的 col_default。按 locator 处理此列头，避免全文替换。
+changes_col_value,CHANGES,VALUE,app_views.cpp::DrawChanges@L64,字段修改值列，可能待处理或已保存。参考 browse-draft.csv 的 col_value，注意这里涵盖未应用的值。按 locator 处理此列头，避免全文替换。
+changes_col_state,CHANGES,STATE,app_views.cpp::DrawChanges@L65,显示待处理、保存或失败的状态列。
+changes_empty_host,CHANGES,The host plays without saved changes.,app_views.cpp::DrawChanges@L66,加入大厅后且房主没有已保存更改时的列表空态。
+changes_empty_editor,CHANGES,"No editor changes. Edit a field in Browse, then Apply.",app_views.cpp::DrawChanges@L66,玩家自己的更改列表空态。Browse 与 Apply 用现有已定页签、按钮名。
+changes_state_pending_reset,CHANGES,PENDING RESET,app_views.cpp::DrawChanges@L82,字段重置已暂存，仍待应用。窄标签。本行与 PENDING 共用一个条件表达式；两分支分别译，保留条件。
+changes_state_pending,CHANGES,PENDING,app_views.cpp::DrawChanges@L82,字段改动已暂存，仍待应用。窄标签。本行与 PENDING RESET 共用一个条件表达式；两分支分别译，保留条件。
+changes_state_error,CHANGES,ERROR,app_views.cpp::DrawChanges@L83,更改写入失败的窄标签。
+changes_state_edited,CHANGES,EDITED,app_views.cpp::DrawChanges@L84,已更改且可在当前游戏中读取的值。窄标签。与 NEXT BOOT 为同一显示条件的两分支，保持生效时机判断。
+changes_state_next_boot,CHANGES,NEXT BOOT,app_views.cpp::DrawChanges@L84,保存后须等下次游戏会话启动才生效。窄标签。与 EDITED 为同一显示条件的两分支，保持生效时机判断。
+changes_undo,CHANGES,UNDO,app_views.cpp::DrawChanges@L88,"行内 80 宽按钮，撤销本次未应用改动。与 RESET 共用 Button 调用，保留 ui::Id(""changereset"", i) 和 state 判断。"
+changes_reset,CHANGES,RESET,app_views.cpp::DrawChanges@L88,"行内 80 宽按钮，为已保存改动暂存重置。与 changes_undo 分开。与 UNDO 共用 Button 调用，保留 ui::Id(""changereset"", i) 和 state 判断。"
+changes_status_hint,CHANGES,"Enter jumps to the field. RESET or Backspace stages a reset, UNDO drops a pending change; APPLY writes them.",app_browse.cpp::ViewHint@L562,页面状态条。RESET、UNDO、APPLY 用相应按钮译名，Enter 和 Backspace 保持原键名。
+changes_reset_count_one,CHANGES, reset,app_staging.cpp::StageResetAll@L334,全部还原的消息，单数分支：数量 + 本段 + changes_reset_feedback。简中可与复数分支同译。
+changes_reset_count_many,CHANGES, resets,app_staging.cpp::StageResetAll@L334,全部还原的消息，复数分支：数量 + 本段 + changes_reset_feedback。简中可与单数分支同译。
+changes_reset_feedback,CHANGES," pending: APPLY writes them, DISCARD takes them back",app_staging.cpp::StageResetAll@L334,接在数量和 reset(s) 之后，说明暂存待重置。按钮 APPLY、DISCARD 沿用「应用」「放弃更改」。
+changes_reset_nothing,CHANGES,Nothing to reset,app_staging.cpp::StageResetAll@L334,全部还原没有可暂存重置项时的提示气泡。
+mods_section_lua,MODS,LUA MODS,app_mods_logs.cpp::ModEntries@L110,左侧列表分组，指通过 HD2Runtime 接入的 Lua 模组。ModEntries 构造的 heading 还供 DrawModHeading L248 做精确匹配。保留对象原始英文 heading 与判等字面；只在 DrawModHeading L251 的 Text 调用按 lua 选择中文显示。
+mods_section_hellforge,MODS,HELLFORGE MODS,app_mods_logs.cpp::ModEntries@L110,左侧列表分组，含 HellForge 的代码模组和数值模组。品牌保留。与 Lua 分组一起改 DrawModHeading L251 的显示选择。保留 ModEntries 的原始数据、分类及数量计算。
+mods_empty_lua_group,MODS,none (an HD2Runtime mod shows once it changes a value),app_mods_logs.cpp::DrawModHeading@L252,Lua 分组数量为零时的小字。HD2Runtime 模组更改数值后才会出现。
+mods_empty_hellforge_group,MODS,none,app_mods_logs.cpp::DrawModHeading@L252,HellForge 模组分组中零项数量的小字。
+mods_sdk_unsupported,MODS,This HellForge cannot list its mods (its mod loader is older than SDK 10).,app_mods_logs.cpp::DrawMods@L266,旧加载器缺少列表功能时的提示；保留 HellForge 与 SDK 10。
+mods_badge_not_loaded,MODS,NOT LOADED,app_mods_logs.cpp::DrawMods@L282,左侧模组条目窄标签，当前会话未加载该模组。
+mods_badge_reading,MODS,READING,app_mods_logs.cpp::DrawMods@L284,左侧模组条目窄标签，正在读取它所影响的字段。
+mods_no_session_mods,MODS,No mods in this session.,app_mods_logs.cpp::DrawMods@L292,右侧模组详情空态。
+mods_kind_lua,MODS,LUA MOD,app_mods_logs.cpp::DrawMods@L295,模组详情右上的类型标签。Lua 保留。
+mods_kind_stats,MODS,STATS MOD,app_mods_logs.cpp::DrawMods@L295,类型标签，只提供字段数值改动。
+mods_kind_code,MODS,CODE MOD,app_mods_logs.cpp::DrawMods@L295,类型标签，可加载代码。
+mods_summary_no_values,MODS,holds no value the editor shows,app_mods_logs.cpp::DrawMods@L299,详情说明，拼接 模组 ID + 分隔符 + 本段。说明该模组未提供编辑器可列出的值。
+mods_summary_value_one,MODS, value it holds,app_mods_logs.cpp::DrawMods@L300,紧随数值数量的说明片段，单数分支。其后接 mods_summary_reset。
+mods_summary_value_many,MODS, values it holds,app_mods_logs.cpp::DrawMods@L300,紧随数值数量的说明片段，复数分支。其后接 mods_summary_reset。
+mods_summary_reset,MODS,; reset in BROWSE goes back to the mod's value,app_mods_logs.cpp::DrawMods@L300,接在数量和 value(s) it holds 之后。在「浏览」重置会回到模组提供的值。保留分隔功能。
+mods_col_object,MODS,OBJECT,app_mods_logs.cpp::DrawMods@L304,模组数值列表的对象列，与 changes_col_object 统一。
+mods_col_field,MODS,FIELD,app_mods_logs.cpp::DrawMods@L305,字段名称列，沿用 browse-draft.csv 的 col_field。
+mods_col_mod_value,MODS,MOD'S VALUE,app_mods_logs.cpp::DrawMods@L306,模组提供的原有值，和可被玩家编辑覆盖的当前值对照。
+mods_col_now,MODS,NOW,app_mods_logs.cpp::DrawMods@L307,模组数值列表的当前值列，对照 MOD'S VALUE。
+mods_no_lua_values,MODS,None of its changes is a value the editor lists.,app_mods_logs.cpp::DrawMods@L310,Lua 模组详情中没有可列数值时的空态。
+mods_no_code_values,MODS,It adds content or hooks the game; it changes none of the values the editor lists.,app_mods_logs.cpp::DrawMods@L311,非 Lua 模组未改任何可列数值时的说明，可能添加内容或在游戏功能上挂钩。
+mods_status_hint,MODS,↑↓ mod   PgUp PgDn value   Enter or a click opens the field; its reset goes back to the mod's value   F5 read again,app_browse.cpp::ViewHint@L563,模组页状态条。保留原键名、方向箭头和三个空格的段间距。Enter 或点击会定位到字段。
+presets_heading,PRESETS,PRESETS,app_presets.cpp::DrawPresets@L483,预设页正文标题，沿用 browse-draft.csv 的 tab_presets。
+presets_intro,PRESETS,HD2R Editor presets (.hd2rpreset.json) in the editor's presets folder. IMPORT stages their values for APPLY.,app_presets.cpp::DrawPresets@L484,页首说明。HD2R Editor 与 .hd2rpreset.json 原样，IMPORT 暂存，APPLY 才写入。
+presets_export,PRESETS,EXPORT,app_presets.cpp::DrawPresets@L487,150 宽按钮，将已保存更改导出为 HD2R Editor 可识别的预设。
+presets_open_folder,PRESETS,OPEN FOLDER,app_presets.cpp::DrawPresets@L488,150 宽按钮，打开预设所在文件夹。只改按钮文字，不改资源管理器命令、路径或 ID。
+presets_refresh,PRESETS,REFRESH,app_presets.cpp::DrawPresets@L489,120 宽按钮，重新扫描预设文件。
+presets_col_name,PRESETS,PRESET,app_presets.cpp::DrawPresets@L497,预设显示名列。
+presets_col_file,PRESETS,FILE,app_presets.cpp::DrawPresets@L498,预设的原始文件名列，损坏预设在此处显示错误。
+presets_col_fields,PRESETS,FIELDS,app_presets.cpp::DrawPresets@L499,计数列，值为预设包含的字段数。
+presets_col_made_with,PRESETS,MADE WITH,app_presets.cpp::DrawPresets@L500,制作预设所用编辑器名和运行时版本的列头。
+presets_empty,PRESETS,"No presets yet. OPEN FOLDER and put .hd2rpreset.json files there, or EXPORT your saved changes.",app_presets.cpp::DrawPresets@L502,列表空态。按钮名与本页统一，扩展名 .hd2rpreset.json 原样。
+presets_import,PRESETS,IMPORT,app_presets.cpp::DrawPresets@L521,行内 100 宽按钮。暂存预设数值，需按应用生效。
+presets_status_hint,PRESETS,Enter or IMPORT stages the selected preset; EXPORT writes your saved changes as a preset HD2R Editor reads.,app_browse.cpp::ViewHint@L564,预设页状态条。沿用导入、导出按钮名和 Enter 键名；只导出已保存更改。
+presets_file_large,PRESETS,larger than 16 MB,app_presets.cpp::ReadPreset@L40,预设列表中文件无效原因，保留 16 MB。
+presets_file_unreadable,PRESETS,cannot be read,app_presets.cpp::ReadPreset@L41,预设列表中文件无效原因，文件不可读取。
+presets_file_json_error,PRESETS,not JSON: ,app_presets.cpp::ReadPreset@L43,预设列表中文件无效原因的前缀，紧接 JSON 解析器错误，保留末尾分隔。
+presets_file_wrong_format,PRESETS,not an HD2R Editor preset,app_presets.cpp::ReadPreset@L44,预设列表中文件格式不匹配；HD2R Editor 原样。
+presets_file_newer_version,PRESETS,a newer preset format,app_presets.cpp::ReadPreset@L45,预设列表中文件格式版本超出编辑器支持的版本。
+presets_import_unreadable,PRESETS,The preset cannot be read,app_presets.cpp::PresetFields@L196,用户导入时的错误气泡。
+presets_import_invalid_json,PRESETS,The preset is not JSON: ,app_presets.cpp::PresetFields@L198,错误气泡前段，其后拼接解析错误。JSON 保留。只改 Toast 前段，不改 JSON 解析或错误正文。
+presets_import_no_fields,PRESETS,The preset has no fields,app_presets.cpp::PresetFields@L200,预设缺少字段数组或它不是数组时的错误气泡。
+presets_result_staged,PRESETS, staged (APPLY writes them),app_presets.cpp::ImportPreset@L281,导入结果条，紧接成功暂存数量。APPLY 沿用「应用」。之后可能接跳过、锁定和拒绝三类说明。此拼接结果同时用于 DrawPresets L493 显示与 ImportPreset L286 日志；只本地化显示副本，保持原日志，保留可选分支、括号、逗号及拼接边界。特别是英文日志仍需保留 staged (APPLY writes them)。
+presets_result_unmapped,PRESETS, with no HellForge row yet (,app_presets.cpp::ImportPreset@L282,紧接因未找到对应字段而跳过的数量，后接类型汇总和代码中的闭括号。HellForge 保留。此拼接结果同时用于 DrawPresets L493 显示与 ImportPreset L286 日志；只本地化显示副本，保持原日志，保留可选分支、括号、逗号及拼接边界。特别是英文日志仍需保留 staged (APPLY writes them)。
+presets_result_locked_round,PRESETS, for a weapon's own round while the preset swaps it,app_presets.cpp::ImportPreset@L283,紧接被跳过的数量。预设替换了武器所用弹体，故不应用其原弹体的字段。此拼接结果同时用于 DrawPresets L493 显示与 ImportPreset L286 日志；只本地化显示副本，保持原日志，保留可选分支、括号、逗号及拼接边界。特别是英文日志仍需保留 staged (APPLY writes them)。
+presets_result_refused,PRESETS, refused (,app_presets.cpp::ImportPreset@L284,紧接拒绝数量，后接第一条拒绝原因、可选省略和代码中的闭括号。此拼接结果同时用于 DrawPresets L493 显示与 ImportPreset L286 日志；只本地化显示副本，保持原日志，保留可选分支、括号、逗号及拼接边界。特别是英文日志仍需保留 staged (APPLY writes them)。
+presets_import_toast_count,PRESETS, preset value,app_presets.cpp::ImportPreset@L288,导入反馈气泡：数量 + 本片段 + 英语复数 s（如适用）+ presets_import_toast_origin + 预设名。嵌字时中文无需 s。
+presets_import_toast_origin,PRESETS, staged from ,app_presets.cpp::ImportPreset@L288,紧接计数和名词，随后拼预设名。含义是暂存，不是已应用。
+presets_export_empty,PRESETS,Nothing to export: no change is saved yet,app_presets.cpp::ExportPreset@L440,没有已保存更改时的导出提示气泡。
+presets_export_write_failed,PRESETS,The preset could not be written,app_presets.cpp::ExportPreset@L460,无法写入文件时的导出错误气泡。
+presets_export_toast_count,PRESETS, saved change,app_presets.cpp::ExportPreset@L464,导出反馈气泡：数量 + 本片段 + 英语复数 s（如适用）+ presets_export_toast_name + 文件名。嵌字时中文无需 s。
+presets_export_toast_name,PRESETS, exported as ,app_presets.cpp::ExportPreset@L464,接在数量和名词之后，末尾拼接文件名。
+presets_folder_path_toast,PRESETS,The presets are in ,app_presets.cpp::OpenPresetFolder@L476,无法打开资源管理器时的提示前段，后接真实路径。
+logs_heading,LOGS,LOGS,app_mods_logs.cpp::DrawLogs@L384,日志页正文标题，独立于页签，沿用 browse-draft.csv 的 tab_logs。
+logs_path_unknown,LOGS,This HellForge does not say where its logs are (update HellForge).,app_mods_logs.cpp::DrawLogs@L385,没有可读取的日志路径时显示在页面；这是界面提示，日志内容原样。
+logs_line_count,LOGS, lines,app_mods_logs.cpp::DrawLogs@L391,紧接当前筛选显示的日志行数。保留前导空格。
+logs_open_file,LOGS,OPEN LOG FILE,app_mods_logs.cpp::DrawLogButtons@L336,196 宽按钮，直接打开当前日志文件。
+logs_show_in_folder,LOGS,SHOW IN FOLDER,app_mods_logs.cpp::DrawLogButtons@L338,196 宽按钮，在资源管理器中定位当前日志文件。
+logs_path_toast,LOGS,Open it yourself: ,"app_mods_logs.cpp::DrawLogButtons@L337,L339",两个按钮在游戏无法启动资源管理器时共用的提示前段，随后拼接日志路径。同一语义命中两处，L337 与 L339 只改 Toast 的前缀，OpenWith 参数与真实路径不动。
+logs_editor_source,LOGS,EDITOR,app_mods_logs.cpp::DrawLogChips@L356,日志来源切换，表示编辑器自身日志。与品牌化的窗口大标题用途不同。只改 DrawLogChips L356 的可见标签；保持 logsrc、源索引与分支行为。
+logs_follow,LOGS,Follow the end,app_mods_logs.cpp::DrawLogChips@L364,开关，打开时新日志出现就自动滚到末尾。
+logs_filter_all,LOGS,ALL,app_mods_logs.cpp::LOG_FILTERS@L9,日志级别筛选，显示全部。和浏览页芯片的语义一致。改 LOG_FILTERS 元素显示文本；保持数组顺序、数量和筛选 ID，不改 LogKind 的匹配字符串。
+logs_filter_errors,LOGS,ERRORS,app_mods_logs.cpp::LOG_FILTERS@L9,日志级别筛选，仅显示错误。只翻标签，不改筛选规则。保持 LOG_FILTERS 元素位置 1、筛选 ID 和其他匹配逻辑。
+logs_filter_warnings,LOGS,WARNINGS,app_mods_logs.cpp::LOG_FILTERS@L9,日志级别筛选，仅显示警告。只翻标签，不改筛选规则。保持 LOG_FILTERS 元素位置 2、筛选 ID 和其他匹配逻辑。
+logs_status_hint,LOGS,←→ filter   Enter switch HellForge's log / the editor's   End follow the end,app_browse.cpp::ViewHint@L565,日志页状态条。方向箭头和 Enter、End 键名原样，三个空格分隔各操作。
+settings_heading,SETTINGS,SETTINGS,app_views.cpp::DrawSettings@L97,设置页正文标题，沿用 browse-draft.csv 的 tab_settings。
+settings_interface_scale,SETTINGS,Interface size (text and everything else),app_views.cpp::DrawSettings@L100,界面整体缩放选项，文字与其他界面元素一起缩放。
+settings_scale_limited,SETTINGS, fits this screen),app_views.cpp::DrawSettings@L111,界面指定比例高于当前窗口可容纳比例时的提示后缀。代码先拼左括号与实际百分比，再拼本段；保留闭括号。
+settings_menu_sounds,SETTINGS,Menu sounds on buttons (the game's own),app_views.cpp::DrawSettings@L116,菜单按钮是否播放游戏自带提示音。
+settings_sounds_on,SETTINGS,ON,app_views.cpp::DrawSettings@L117,菜单提示音开关状态，窄标签。
+settings_sounds_off,SETTINGS,OFF,app_views.cpp::DrawSettings@L117,菜单提示音开关状态，窄标签。
+settings_window_size_help,SETTINGS,"The window is 1260 units wide on a 1080-unit-tall screen, centred: 100% fills the same share of every screen.",app_views.cpp::DrawSettings@L120,说明 1080 单位参考高度下 1260 单位为基准宽，居中显示；100% 在不同屏幕占比一致。
+settings_game_build_prefix,SETTINGS,Game build ,app_views.cpp::DrawSettings@L122,页面底部信息前缀，后接游戏构建标识、三个空格和对象总数。
+settings_object_count,SETTINGS," objects, ",app_views.cpp::DrawSettings@L122,对象数量 + 本段 + 字段数量，用于页面底部信息。
+settings_field_count,SETTINGS, fields,app_views.cpp::DrawSettings@L123,字段总数后缀，与 browse-detail-draft.csv 的 fields_suffix 同义。
+settings_status_hint,SETTINGS,Settings are saved with the editor and apply at once.,app_browse.cpp::ViewHint@L566,设置页状态条，修改立即生效且自动保存。

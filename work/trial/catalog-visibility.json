@@ -1,0 +1,837 @@
+{
+  "editor_version": "0.4.2",
+  "catalog": {
+    "format": 2,
+    "build": "25480438",
+    "schema": "502AF6E01B4BAF5E9F3D3D561ABB1799D1E7EE888CD5E6B2669DF9FD6F1C65F9"
+  },
+  "files_read": 26,
+  "bytes_read": 50479098,
+  "category_count": 25,
+  "equipment_priority_categories": [
+    "primary",
+    "secondary",
+    "throwables",
+    "offensive",
+    "defensive",
+    "support",
+    "backpacks",
+    "vehicles",
+    "boosters",
+    "helldiver",
+    "perks"
+  ],
+  "label_inventory": {
+    "unique_records": 4775,
+    "occurrences": 134365,
+    "unique_per_kind": {
+      "choice_group": 6,
+      "choice_label": 253,
+      "enum_label": 217,
+      "field_label": 2733,
+      "group_title": 184,
+      "object_subtitle": 223,
+      "reference_group": 27,
+      "reference_label": 267,
+      "row_prefix": 126,
+      "subgroup_title": 739
+    },
+    "unique_per_priority": {
+      "equipment": 2421,
+      "other_catalog": 2060,
+      "picker_references": 294
+    },
+    "trial_candidate_records": 93,
+    "exact_equipment_names_in_options": 131,
+    "equipment_names_with_qualifier_in_options": 165,
+    "distinct_kind_and_english_pairs": 2491,
+    "equipment_unprotected_distinct_kind_and_english_per_kind": {
+      "choice_group": 6,
+      "choice_label": 125,
+      "enum_label": 50,
+      "field_label": 612,
+      "group_title": 49,
+      "object_subtitle": 17,
+      "row_prefix": 59,
+      "subgroup_title": 148
+    }
+  },
+  "notes": {
+    "occurrences": 33161,
+    "unique_texts_across_note_types": 487,
+    "unique_utf8_bytes_across_note_types": 31639,
+    "unique_at_least_80_characters": 104,
+    "per_kind": {
+      "object_detail": {
+        "occurrences": 32,
+        "unique": 32,
+        "occurrence_utf8_bytes": 3553,
+        "unique_utf8_bytes": 3553,
+        "unique_at_least_80_characters": 25,
+        "longest_characters": 218
+      },
+      "option_note": {
+        "occurrences": 15387,
+        "unique": 122,
+        "occurrence_utf8_bytes": 895650,
+        "unique_utf8_bytes": 9052,
+        "unique_at_least_80_characters": 32,
+        "longest_characters": 209
+      },
+      "picker_warning_text": {
+        "occurrences": 7,
+        "unique": 7,
+        "occurrence_utf8_bytes": 588,
+        "unique_utf8_bytes": 588,
+        "unique_at_least_80_characters": 3,
+        "longest_characters": 152
+      },
+      "projectile_unavailable_reason": {
+        "occurrences": 7,
+        "unique": 7,
+        "occurrence_utf8_bytes": 3372,
+        "unique_utf8_bytes": 3372,
+        "unique_at_least_80_characters": 7,
+        "longest_characters": 625
+      },
+      "reference_note": {
+        "occurrences": 268,
+        "unique": 268,
+        "occurrence_utf8_bytes": 8917,
+        "unique_utf8_bytes": 8917,
+        "unique_at_least_80_characters": 0,
+        "longest_characters": 76
+      },
+      "row_note": {
+        "occurrences": 17460,
+        "unique": 52,
+        "occurrence_utf8_bytes": 1751718,
+        "unique_utf8_bytes": 6250,
+        "unique_at_least_80_characters": 38,
+        "longest_characters": 262
+      }
+    }
+  },
+  "categories": {
+    "primary": {
+      "objects": 56,
+      "label_occurrences": {
+        "choice_label": 336,
+        "enum_label": 8370,
+        "field_label": 5775,
+        "group_title": 389,
+        "object_subtitle": 56,
+        "row_prefix": 183,
+        "subgroup_title": 787
+      },
+      "note_occurrences": 451,
+      "unique_note_texts": 20,
+      "notes": {
+        "option_note": {
+          "occurrences": 336,
+          "unique": 6,
+          "occurrence_utf8_bytes": 12264,
+          "unique_utf8_bytes": 219,
+          "unique_at_least_80_characters": 0,
+          "longest_characters": 41
+        },
+        "row_note": {
+          "occurrences": 115,
+          "unique": 14,
+          "occurrence_utf8_bytes": 15517,
+          "unique_utf8_bytes": 1260,
+          "unique_at_least_80_characters": 8,
+          "longest_characters": 168
+        }
+      }
+    },
+    "secondary": {
+      "objects": 25,
+      "label_occurrences": {
+        "choice_label": 138,
+        "enum_label": 3403,
+        "field_label": 1814,
+        "group_title": 130,
+        "object_subtitle": 25,
+        "row_prefix": 35,
+        "subgroup_title": 168
+      },
+      "note_occurrences": 170,
+      "unique_note_texts": 14,
+      "notes": {
+        "option_note": {
+          "occurrences": 138,
+          "unique": 6,
+          "occurrence_utf8_bytes": 5037,
+          "unique_utf8_bytes": 219,
+          "unique_at_least_80_characters": 0,
+          "longest_characters": 41
+        },
+        "projectile_unavailable_reason": {
+          "occurrences": 3,
+          "unique": 3,
+          "occurrence_utf8_bytes": 1392,
+          "unique_utf8_bytes": 1392,
+          "unique_at_least_80_characters": 3,
+          "longest_characters": 625
+        },
+        "row_note": {
+          "occurrences": 29,
+          "unique": 5,
+          "occurrence_utf8_bytes": 4376,
+          "unique_utf8_bytes": 556,
+          "unique_at_least_80_characters": 4,
+          "longest_characters": 168
+        }
+      }
+    },
+    "throwables": {
+      "objects": 23,
+      "label_occurrences": {
+        "choice_label": 3,
+        "field_label": 859,
+        "group_title": 51,
+        "object_subtitle": 23,
+        "row_prefix": 7,
+        "subgroup_title": 9
+      },
+      "note_occurrences": 6,
+      "unique_note_texts": 5,
+      "notes": {
+        "option_note": {
+          "occurrences": 3,
+          "unique": 3,
+          "occurrence_utf8_bytes": 159,
+          "unique_utf8_bytes": 159,
+          "unique_at_least_80_characters": 0,
+          "longest_characters": 71
+        },
+        "row_note": {
+          "occurrences": 3,
+          "unique": 2,
+          "occurrence_utf8_bytes": 382,
+          "unique_utf8_bytes": 257,
+          "unique_at_least_80_characters": 2,
+          "longest_characters": 132
+        }
+      }
+    },
+    "offensive": {
+      "objects": 20,
+      "label_occurrences": {
+        "enum_label": 24,
+        "field_label": 628,
+        "group_title": 66,
+        "object_subtitle": 20,
+        "subgroup_title": 35
+      },
+      "note_occurrences": 0,
+      "unique_note_texts": 0,
+      "notes": {}
+    },
+    "defensive": {
+      "objects": 18,
+      "label_occurrences": {
+        "enum_label": 62,
+        "field_label": 753,
+        "group_title": 85,
+        "object_subtitle": 18,
+        "row_prefix": 21,
+        "subgroup_title": 106
+      },
+      "note_occurrences": 54,
+      "unique_note_texts": 4,
+      "notes": {
+        "row_note": {
+          "occurrences": 54,
+          "unique": 4,
+          "occurrence_utf8_bytes": 5451,
+          "unique_utf8_bytes": 392,
+          "unique_at_least_80_characters": 3,
+          "longest_characters": 125
+        }
+      }
+    },
+    "support": {
+      "objects": 35,
+      "label_occurrences": {
+        "choice_group": 8764,
+        "choice_label": 9268,
+        "enum_label": 4218,
+        "field_label": 3209,
+        "group_title": 249,
+        "object_subtitle": 2,
+        "row_prefix": 127,
+        "subgroup_title": 235
+      },
+      "note_occurrences": 9501,
+      "unique_note_texts": 83,
+      "notes": {
+        "option_note": {
+          "occurrences": 9268,
+          "unique": 67,
+          "occurrence_utf8_bytes": 560590,
+          "unique_utf8_bytes": 4034,
+          "unique_at_least_80_characters": 5,
+          "longest_characters": 85
+        },
+        "projectile_unavailable_reason": {
+          "occurrences": 2,
+          "unique": 2,
+          "occurrence_utf8_bytes": 1134,
+          "unique_utf8_bytes": 1134,
+          "unique_at_least_80_characters": 2,
+          "longest_characters": 567
+        },
+        "row_note": {
+          "occurrences": 231,
+          "unique": 14,
+          "occurrence_utf8_bytes": 27074,
+          "unique_utf8_bytes": 2041,
+          "unique_at_least_80_characters": 13,
+          "longest_characters": 260
+        }
+      }
+    },
+    "backpacks": {
+      "objects": 13,
+      "label_occurrences": {
+        "choice_group": 3563,
+        "choice_label": 3692,
+        "enum_label": 40,
+        "field_label": 398,
+        "group_title": 60,
+        "row_prefix": 20,
+        "subgroup_title": 33
+      },
+      "note_occurrences": 3779,
+      "unique_note_texts": 66,
+      "notes": {
+        "option_note": {
+          "occurrences": 3692,
+          "unique": 58,
+          "occurrence_utf8_bytes": 224912,
+          "unique_utf8_bytes": 3646,
+          "unique_at_least_80_characters": 4,
+          "longest_characters": 85
+        },
+        "row_note": {
+          "occurrences": 87,
+          "unique": 8,
+          "occurrence_utf8_bytes": 9522,
+          "unique_utf8_bytes": 972,
+          "unique_at_least_80_characters": 7,
+          "longest_characters": 191
+        }
+      }
+    },
+    "vehicles": {
+      "objects": 11,
+      "label_occurrences": {
+        "choice_label": 1039,
+        "enum_label": 486,
+        "field_label": 2085,
+        "group_title": 61,
+        "object_subtitle": 2,
+        "row_prefix": 16,
+        "subgroup_title": 332
+      },
+      "note_occurrences": 1574,
+      "unique_note_texts": 32,
+      "notes": {
+        "option_note": {
+          "occurrences": 1039,
+          "unique": 22,
+          "occurrence_utf8_bytes": 33806,
+          "unique_utf8_bytes": 1456,
+          "unique_at_least_80_characters": 4,
+          "longest_characters": 84
+        },
+        "projectile_unavailable_reason": {
+          "occurrences": 2,
+          "unique": 2,
+          "occurrence_utf8_bytes": 846,
+          "unique_utf8_bytes": 846,
+          "unique_at_least_80_characters": 2,
+          "longest_characters": 568
+        },
+        "row_note": {
+          "occurrences": 533,
+          "unique": 8,
+          "occurrence_utf8_bytes": 50542,
+          "unique_utf8_bytes": 1089,
+          "unique_at_least_80_characters": 6,
+          "longest_characters": 262
+        }
+      }
+    },
+    "mission": {
+      "objects": 1,
+      "label_occurrences": {
+        "choice_group": 272,
+        "choice_label": 284,
+        "enum_label": 2,
+        "field_label": 10,
+        "group_title": 2,
+        "row_prefix": 1,
+        "subgroup_title": 1
+      },
+      "note_occurrences": 289,
+      "unique_note_texts": 60,
+      "notes": {
+        "option_note": {
+          "occurrences": 284,
+          "unique": 58,
+          "occurrence_utf8_bytes": 17372,
+          "unique_utf8_bytes": 3637,
+          "unique_at_least_80_characters": 4,
+          "longest_characters": 85
+        },
+        "row_note": {
+          "occurrences": 5,
+          "unique": 2,
+          "occurrence_utf8_bytes": 796,
+          "unique_utf8_bytes": 283,
+          "unique_at_least_80_characters": 2,
+          "longest_characters": 171
+        }
+      }
+    },
+    "boosters": {
+      "objects": 20,
+      "label_occurrences": {
+        "choice_group": 274,
+        "choice_label": 284,
+        "field_label": 47,
+        "group_title": 7,
+        "row_prefix": 14
+      },
+      "note_occurrences": 289,
+      "unique_note_texts": 60,
+      "notes": {
+        "option_note": {
+          "occurrences": 284,
+          "unique": 58,
+          "occurrence_utf8_bytes": 17318,
+          "unique_utf8_bytes": 3646,
+          "unique_at_least_80_characters": 4,
+          "longest_characters": 85
+        },
+        "row_note": {
+          "occurrences": 5,
+          "unique": 2,
+          "occurrence_utf8_bytes": 940,
+          "unique_utf8_bytes": 319,
+          "unique_at_least_80_characters": 2,
+          "longest_characters": 207
+        }
+      }
+    },
+    "helldiver": {
+      "objects": 2,
+      "label_occurrences": {
+        "choice_label": 61,
+        "enum_label": 60,
+        "field_label": 68,
+        "group_title": 6,
+        "object_subtitle": 1,
+        "row_prefix": 2,
+        "subgroup_title": 6
+      },
+      "note_occurrences": 69,
+      "unique_note_texts": 35,
+      "notes": {
+        "option_note": {
+          "occurrences": 59,
+          "unique": 30,
+          "occurrence_utf8_bytes": 6784,
+          "unique_utf8_bytes": 3403,
+          "unique_at_least_80_characters": 23,
+          "longest_characters": 209
+        },
+        "row_note": {
+          "occurrences": 10,
+          "unique": 5,
+          "occurrence_utf8_bytes": 1170,
+          "unique_utf8_bytes": 515,
+          "unique_at_least_80_characters": 3,
+          "longest_characters": 190
+        }
+      }
+    },
+    "perks": {
+      "objects": 32,
+      "label_occurrences": {
+        "field_label": 75,
+        "group_title": 29,
+        "row_prefix": 6
+      },
+      "note_occurrences": 32,
+      "unique_note_texts": 32,
+      "notes": {
+        "object_detail": {
+          "occurrences": 32,
+          "unique": 32,
+          "occurrence_utf8_bytes": 3553,
+          "unique_utf8_bytes": 3553,
+          "unique_at_least_80_characters": 25,
+          "longest_characters": 218
+        }
+      }
+    },
+    "terminids": {
+      "objects": 44,
+      "label_occurrences": {
+        "field_label": 5050,
+        "group_title": 149,
+        "object_subtitle": 2,
+        "row_prefix": 23,
+        "subgroup_title": 555
+      },
+      "note_occurrences": 1774,
+      "unique_note_texts": 3,
+      "notes": {
+        "row_note": {
+          "occurrences": 1774,
+          "unique": 3,
+          "occurrence_utf8_bytes": 171952,
+          "unique_utf8_bytes": 409,
+          "unique_at_least_80_characters": 3,
+          "longest_characters": 190
+        }
+      }
+    },
+    "automatons": {
+      "objects": 87,
+      "label_occurrences": {
+        "field_label": 8054,
+        "group_title": 385,
+        "object_subtitle": 15,
+        "subgroup_title": 853
+      },
+      "note_occurrences": 2838,
+      "unique_note_texts": 5,
+      "notes": {
+        "row_note": {
+          "occurrences": 2838,
+          "unique": 5,
+          "occurrence_utf8_bytes": 281177,
+          "unique_utf8_bytes": 698,
+          "unique_at_least_80_characters": 5,
+          "longest_characters": 198
+        }
+      }
+    },
+    "illuminate": {
+      "objects": 27,
+      "label_occurrences": {
+        "field_label": 3740,
+        "group_title": 104,
+        "object_subtitle": 1,
+        "subgroup_title": 416
+      },
+      "note_occurrences": 1402,
+      "unique_note_texts": 3,
+      "notes": {
+        "row_note": {
+          "occurrences": 1402,
+          "unique": 3,
+          "occurrence_utf8_bytes": 133096,
+          "unique_utf8_bytes": 409,
+          "unique_at_least_80_characters": 3,
+          "longest_characters": 190
+        }
+      }
+    },
+    "structures": {
+      "objects": 428,
+      "label_occurrences": {
+        "field_label": 2401,
+        "group_title": 570,
+        "subgroup_title": 58
+      },
+      "note_occurrences": 1608,
+      "unique_note_texts": 5,
+      "notes": {
+        "row_note": {
+          "occurrences": 1608,
+          "unique": 5,
+          "occurrence_utf8_bytes": 199431,
+          "unique_utf8_bytes": 698,
+          "unique_at_least_80_characters": 5,
+          "longest_characters": 198
+        }
+      }
+    },
+    "entities": {
+      "objects": 584,
+      "label_occurrences": {
+        "choice_group": 272,
+        "choice_label": 284,
+        "field_label": 15022,
+        "group_title": 1149,
+        "object_subtitle": 369,
+        "row_prefix": 3,
+        "subgroup_title": 1103
+      },
+      "note_occurrences": 7180,
+      "unique_note_texts": 66,
+      "notes": {
+        "option_note": {
+          "occurrences": 284,
+          "unique": 58,
+          "occurrence_utf8_bytes": 17408,
+          "unique_utf8_bytes": 3646,
+          "unique_at_least_80_characters": 4,
+          "longest_characters": 85
+        },
+        "row_note": {
+          "occurrences": 6896,
+          "unique": 8,
+          "occurrence_utf8_bytes": 737863,
+          "unique_utf8_bytes": 1098,
+          "unique_at_least_80_characters": 8,
+          "longest_characters": 198
+        }
+      }
+    },
+    "difficulty": {
+      "objects": 11,
+      "label_occurrences": {
+        "field_label": 121,
+        "group_title": 33
+      },
+      "note_occurrences": 121,
+      "unique_note_texts": 2,
+      "notes": {
+        "row_note": {
+          "occurrences": 121,
+          "unique": 2,
+          "occurrence_utf8_bytes": 9284,
+          "unique_utf8_bytes": 187,
+          "unique_at_least_80_characters": 1,
+          "longest_characters": 114
+        }
+      }
+    },
+    "rosters": {
+      "objects": 191,
+      "label_occurrences": {
+        "field_label": 2101,
+        "group_title": 191,
+        "object_subtitle": 191
+      },
+      "note_occurrences": 191,
+      "unique_note_texts": 1,
+      "notes": {
+        "row_note": {
+          "occurrences": 191,
+          "unique": 1,
+          "occurrence_utf8_bytes": 13561,
+          "unique_utf8_bytes": 71,
+          "unique_at_least_80_characters": 0,
+          "longest_characters": 71
+        }
+      }
+    },
+    "compositions": {
+      "objects": 452,
+      "label_occurrences": {
+        "field_label": 4522,
+        "group_title": 1556,
+        "object_subtitle": 452,
+        "row_prefix": 75
+      },
+      "note_occurrences": 1549,
+      "unique_note_texts": 2,
+      "notes": {
+        "row_note": {
+          "occurrences": 1549,
+          "unique": 2,
+          "occurrence_utf8_bytes": 88225,
+          "unique_utf8_bytes": 116,
+          "unique_at_least_80_characters": 0,
+          "longest_characters": 65
+        }
+      }
+    },
+    "demolition": {
+      "objects": 9,
+      "label_occurrences": {
+        "field_label": 9,
+        "row_prefix": 9
+      },
+      "note_occurrences": 9,
+      "unique_note_texts": 1,
+      "notes": {
+        "row_note": {
+          "occurrences": 9,
+          "unique": 1,
+          "occurrence_utf8_bytes": 1359,
+          "unique_utf8_bytes": 151,
+          "unique_at_least_80_characters": 1,
+          "longest_characters": 151
+        }
+      }
+    },
+    "statuses": {
+      "objects": 71,
+      "label_occurrences": {
+        "field_label": 296,
+        "group_title": 25,
+        "object_subtitle": 71,
+        "row_prefix": 71
+      },
+      "note_occurrences": 0,
+      "unique_note_texts": 0,
+      "notes": {}
+    },
+    "explosions": {
+      "objects": 241,
+      "label_occurrences": {
+        "field_label": 3070,
+        "group_title": 475,
+        "object_subtitle": 241
+      },
+      "note_occurrences": 0,
+      "unique_note_texts": 0,
+      "notes": {}
+    },
+    "projectiles": {
+      "objects": 350,
+      "label_occurrences": {
+        "field_label": 2921,
+        "group_title": 350,
+        "object_subtitle": 350
+      },
+      "note_occurrences": 0,
+      "unique_note_texts": 0,
+      "notes": {}
+    },
+    "damage": {
+      "objects": 649,
+      "label_occurrences": {
+        "field_label": 11033,
+        "group_title": 649,
+        "object_subtitle": 649
+      },
+      "note_occurrences": 0,
+      "unique_note_texts": 0,
+      "notes": {}
+    }
+  },
+  "picker_references": {
+    "label_occurrences": {
+      "reference_group": 268,
+      "reference_label": 268
+    },
+    "notes": {
+      "picker_warning_text": {
+        "occurrences": 7,
+        "unique": 7,
+        "occurrence_utf8_bytes": 588,
+        "unique_utf8_bytes": 588,
+        "unique_at_least_80_characters": 3,
+        "longest_characters": 152
+      },
+      "reference_note": {
+        "occurrences": 268,
+        "unique": 268,
+        "occurrence_utf8_bytes": 8917,
+        "unique_utf8_bytes": 8917,
+        "unique_at_least_80_characters": 0,
+        "longest_characters": 76
+      }
+    }
+  },
+  "raw_display_units": {
+    "AP": 7843,
+    "hp": 5390,
+    "×": 5092,
+    "m": 3085,
+    "s": 2074,
+    "°/s": 644,
+    "m/s": 576,
+    "health/second": 503,
+    "g": 470,
+    "/shot": 465,
+    "mag": 315,
+    "mrad": 280,
+    "rnd": 272,
+    "rpm": 255,
+    "uses": 95,
+    "°": 83,
+    "items": 46,
+    "kg": 26,
+    "charge/second": 24,
+    "heat units/second": 23,
+    "per second": 20,
+    "heat": 18,
+    "reloads": 15,
+    "heat units/shot": 11,
+    "fraction": 11,
+    "m/s2": 10,
+    "enum": 8,
+    "beams": 8,
+    "stamina fraction": 4,
+    "ergonomics": 3,
+    "boxes": 3,
+    "meters/second squared": 2,
+    "reinforcements": 1,
+    "samples": 1,
+    "probability": 1,
+    "stims": 1
+  },
+  "scope": [
+    "This inventory covers catalog-backed display candidates in the existing shipping catalog. It does not copy or alter source files.",
+    "Object names, already-inventoried navigation labels, raw units, IDs, model codes and dynamic copy/prefix literals are not new translation rows. Exact equipment names in option lists are marked to preserve; a model qualifier can be translated separately without changing its equipment name.",
+    "Row-load type and choice filters are applied. Normal browse branches account for plain groups, flat groups and folded parts. Runtime Hidden/LockOf and picker exclusion can reduce what is visible for a particular selection. Runtime-derived donor and vehicle headings need the display component translated before concatenation.",
+    "Occurrence counts catalog entries and loaded browse branches, not renders. trial_candidate_id matches English plus field key for fields, English alone for headers and subtitles. All reuse candidates still require context review.",
+    "lookup_context is raw group or part key, field key followed by a tab and unit, choice type, enum field key (or boolean), or reference kind. An empty subtitle context means exact-source matching in the subtitle role."
+  ],
+  "large_untranslated_regions": [
+    {
+      "paths": [
+        "row.note",
+        "options[].note",
+        "references.*[].note"
+      ],
+      "locations": "app_browse.cpp::StatusField/StatusChoice/StatusPick; app_views.cpp::DrawPicker/DrawPickOption",
+      "priority": "Translate the notes opened by the selected field and the picker subline next to the high-visibility equipment batch."
+    },
+    {
+      "paths": [
+        "object.detail",
+        "object.notOffered"
+      ],
+      "locations": "app_page.cpp::ItemsNow -> app_browse.cpp::DrawRowItem; StatusBrowse",
+      "priority": "When present these render as whole lines before the fields; translate their values and the separate UI prefix as paired display strings."
+    },
+    {
+      "paths": [
+        "references.warnings"
+      ],
+      "locations": "app_views.cpp::DrawPickerHint",
+      "priority": "The warning descriptions are full sentences; translate descriptions, preserve warning IDs."
+    }
+  ],
+  "render_only_mapping": [
+    {
+      "locations": "app_browse.cpp::DrawObjects/DrawFields and app_views.cpp::DrawSearch",
+      "method": "Map object subtitle and nav label as separate display components; preserve original Object::subtitle/group/search and Nav::label used by Objects/SearchResults."
+    },
+    {
+      "locations": "app_browse.cpp::DrawHeaderItem and app_page.cpp::RowLabel",
+      "method": "Map header/title/prefix/field name before Measure/Fit and before composing dynamic donor names. Preserve raw category/part keys and uppercase only English fallback. Do not replace raw object keys, row keys, or saved target/value."
+    },
+    {
+      "locations": "app_views.cpp::DrawPickHeading/DrawPickOption/DrawPickerHint; app_browse.cpp::StatusField/StatusChoice/StatusPick; app_values.cpp::Format/RefLabel",
+      "method": "PickEntry gets display variants after raw Matches has run. Map textual variants at paint sites or through a display-only formatter, leaving raw option labels/group/notes and numeric option IDs in matching, parsers, HD2R preset conversion and change application. Keep numeric/identifier portions of note fragments and compose translated text components in display."
+    }
+  ],
+  "batch_suggestions": [
+    "First cover equipment object subtitles, top-level groups, common expandable subgroup headings and the most repeated field labels. The CSV starts with equipment, sorted by descending catalog occurrence.",
+    "Review repeated English by display role and field semantics before assigning one translation to multiple source IDs. The distinct-English count only indicates opportunities to reuse wording.",
+    "For the same equipment batch, translate applicable repeated row and choice descriptions plus object details. Then cover the reference picker headings, warnings and note templates without changing reference IDs or equipment names."
+  ]
+}
