@@ -13,8 +13,8 @@
     "mission": 1
   },
   "sourceCsvSha256": "B629BF39C8BD9E002B3ADC93E000ED0817DD872199B3B7BB122D11361FBC4773",
-  "reviewedDraftSha256": "26E1EFCF43D23E4B5B89B50C74013E7A8E29C53E5EB108F368C55CECE50621B1",
-  "previewDllSha256": "FE31103BB5E40A372FC6899EEBEEFB5F8DFB4089834A70F07BEFE03BDFEE5F5E",
+  "reviewedDraftSha256": "5B270AFCCB4B25405F27A2678396BA41D0477C5D07FD7A4E9BD5A78CE14716F2",
+  "previewDllSha256": "CD7086C163F07E47761D19844C84E52AE20B5A62A5E6658CC98F56739E36D8F9",
   "review": {
     "translated": 178,
     "preservedModelName": "AX/ARC-3 K-9",
@@ -22,7 +22,11 @@
     "firstReview": "独立 DSH 一审核对 179 条对象名及型号，标出 EAT、FX-12 与 R-63CS 的改译项。",
     "secondReview": "二审核对有分歧的简中名称，修订 EAT-17、EAT-700、FX-12、R-63CS、M-1000、P-11、AX/TX-13 与 B-100。资料链接见译表。",
     "pendingNames": 24,
-    "pendingList": "work/trial/terminology-pending.json#equipmentNames"
+    "pendingList": "work/trial/terminology-pending.json#equipmentNames",
+    "vehicleNameDecisions": {
+      "FRV (Super Earth variant)": "快速侦察载具（超级地球型）",
+      "GATER Oil Rig": "地面全地形采集钻机"
+    }
   },
   "checks": {
     "csv": "179 rows, all IDs and source locators match the baseline directory data, UTF-8 BOM and CRLF",

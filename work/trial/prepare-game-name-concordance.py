@@ -54,7 +54,7 @@ for row in draft:
                                if (asset, option.casefold()) in by_name), (None, []))
     normalized = {candidate['zhCN'].strip().casefold() for candidate in candidates}
     matched = min(candidates, key=lambda candidate: (candidate['en'].isupper(), candidate['stringId'])) if len(normalized) == 1 else None
-    match_note = None
+    match_note = row.get('note') if not candidates else None
     if obj['id'] == 'throwables/G-6 Frag':
         # The title-case equipment string and one all-caps string agree; keep the other variant for review.
         matched = next(candidate for candidate in candidates if candidate['stringId'] == '0x7222be4b')

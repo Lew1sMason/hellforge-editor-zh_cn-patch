@@ -175,6 +175,6 @@ stratagems/M-103 Supply FRV,vehicles,M-103 Supply FRV,editor-catalog-vehicles.js
 stratagems/M-104 Incinerator FRV,vehicles,M-104 Incinerator FRV,editor-catalog-vehicles.json#/objects/6/name,M-104 焚化者 FRV,
 stratagems/TD-110 Maelstrom,vehicles,TD-110 Maelstrom,editor-catalog-vehicles.json#/objects/7/name,TD-110 大漩涡,
 stratagems/TD-220 Bastion MK XVI,vehicles,TD-220 Bastion MK XVI,editor-catalog-vehicles.json#/objects/8/name,TD-220 堡垒 MK XVI,MK XVI 保留。
-vehicles/FRV (Super Earth variant),vehicles,FRV (Super Earth variant),editor-catalog-vehicles.json#/objects/9/name,FRV（超级地球型）,FRV 保留；括号改为全角。
-vehicles/GATER Oil Rig,vehicles,GATER Oil Rig,editor-catalog-vehicles.json#/objects/10/name,GATER 石油钻井平台,GATER 未在本地资料核实，疑为代号，保留原文。
+vehicles/FRV (Super Earth variant),vehicles,FRV (Super Earth variant),editor-catalog-vehicles.json#/objects/9/name,快速侦察载具（超级地球型）,用户确认使用「快速侦察载具」；编辑器变体用「超级地球型」。游戏未找到独立标题。
+vehicles/GATER Oil Rig,vehicles,GATER Oil Rig,editor-catalog-vehicles.json#/objects/10/name,地面全地形采集钻机,用户确认采用游戏简中任务文本（字符串 ID 0xd8776d50）。
 stratagems/Resupply,mission,Resupply,editor-catalog-mission.json#/objects/0/name,补给,与 B-1 补给包、M-103 补给 FRV 区分。
