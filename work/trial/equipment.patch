@@ -1,10 +1,11 @@
 diff --git a/native/editor/app_internal.h b/native/editor/app_internal.h
 --- a/native/editor/app_internal.h
 +++ b/native/editor/app_internal.h
-@@ -269,2 +269,7 @@
+@@ -269,2 +269,8 @@
  std::string RowLabel(const Item& item, float max);
-+/* The catalogue's equipment labels in Chinese (equipment batch 01): by source, key, unit and object category. */
++/* The catalogue's localized field names and folded row prefixes. */
 +const char* CatalogFieldName(const Row& row);
++const char* CatalogRowPrefix(const Item& item);
 +/* The Browse translations of a category label and an object's subtitle, for the search results' line. */
 +std::string BrowseNavLabel(const std::string& text);
 +std::string BrowseSubtitleText(const std::string& text);
@@ -12,12 +13,38 @@ diff --git a/native/editor/app_internal.h b/native/editor/app_internal.h
 diff --git a/native/editor/app_browse.cpp b/native/editor/app_browse.cpp
 --- a/native/editor/app_browse.cpp
 +++ b/native/editor/app_browse.cpp
-@@ -201,2 +201,130 @@
- }
+@@ -161,42 +161,413 @@
+
+-struct BrowseField { BrowseLabel label; const char* key; };
+-static const BrowseField PROJECTILE_FIELDS[] = {
+-    {{u8"Attack projectile reference", u8"\u653b\u51fb\u6295\u5c04\u7269\u5f15\u7528"}, u8"attack.primary.projectile"},
+-    {{u8"Projectile velocity", u8"\u6295\u5c04\u7269\u901f\u5ea6"}, u8"projectile.velocity"},
+-    {{u8"Projectile mass", u8"\u6295\u5c04\u7269\u8d28\u91cf"}, u8"projectile.mass"},
+-    {{u8"Projectile drag", u8"\u6295\u5c04\u7269\u963b\u529b"}, u8"projectile.drag"},
+-    {{u8"Projectile gravity", u8"\u6295\u5c04\u7269\u91cd\u529b"}, u8"projectile.gravity"},
+-    {{u8"Pellet count", u8"\u5f39\u4e38\u6570"}, u8"projectile.pellet_count"},
+-    {{u8"Penetration slowdown", u8"\u7a7f\u900f\u51cf\u901f"}, u8"projectile.penetration_slowdown"},
+-    {{u8"Standard damage", u8"\u6807\u51c6\u4f24\u5bb3"}, u8"damage.standard_damage"},
+-    {{u8"Durable damage", u8"\u8010\u4e45\u4f24\u5bb3"}, u8"damage.durable_damage"},
+-    {{u8"Armor penetration: direct", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u6b63\u9762"}, u8"damage.ap_direct"},
+-    {{u8"Armor penetration: slight angle", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u5c0f\u89d2\u5ea6"}, u8"damage.ap_slight"},
+-    {{u8"Armor penetration: large angle", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u5927\u89d2\u5ea6"}, u8"damage.ap_large"},
+-    {{u8"Armor penetration: extreme angle", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u6781\u9650\u89d2\u5ea6"}, u8"damage.ap_extreme"},
+-    {{u8"Demolition", u8"\u62c6\u6bc1\u5f3a\u5ea6"}, u8"damage.demolition"},
+-    {{u8"Stagger", u8"\u786c\u76f4"}, u8"damage.stagger"},
+-    {{u8"Push force", u8"\u63a8\u529b"}, u8"damage.push_force"},
+-    {{u8"Status 1", u8"\u72b6\u6001 1"}, u8"damage.status_1_type"},
+-    {{u8"Status 1 strength", u8"\u72b6\u6001 1 \u5f3a\u5ea6"}, u8"damage.status_1_strength"},
+-    {{u8"Status 2", u8"\u72b6\u6001 2"}, u8"damage.status_2_type"},
+-    {{u8"Status 2 strength", u8"\u72b6\u6001 2 \u5f3a\u5ea6"}, u8"damage.status_2_strength"},
+-    {{u8"Status 3", u8"\u72b6\u6001 3"}, u8"damage.status_3_type"},
+-    {{u8"Status 3 strength", u8"\u72b6\u6001 3 \u5f3a\u5ea6"}, u8"damage.status_3_strength"},
+-    {{u8"Status 4", u8"\u72b6\u6001 4"}, u8"damage.status_4_type"},
+-    {{u8"Status 4 strength", u8"\u72b6\u6001 4 \u5f3a\u5ea6"}, u8"damage.status_4_strength"},
+-    {{u8"Impact payload", u8"\u649e\u51fb\u8f7d\u8377"}, u8"terminal.primary.impact.explosion"},
+-    {{u8"Expiry payload", u8"\u5230\u671f\u8f7d\u8377"}, u8"terminal.primary.expiry.explosion"},
 +
-+/* ---- the catalogue's equipment labels (equipment batch 01) ---- */
-+/* One English label can sit on objects of several categories; this batch carries the primary and secondary
-+ * weapons' rows, and everything else keeps its English. */
++/* ---- the catalogue's equipment labels ---- */
 +struct CatalogLabel { const char* source; const char* key; const char* unit; const char* category; const char* translated; };
 +
 +static const CatalogLabel CATALOG_FIELDS[] = {
@@ -91,6 +118,275 @@ diff --git a/native/editor/app_browse.cpp b/native/editor/app_browse.cpp
 +    {"Spare magazines", "attachment.magazine.whisper_rifle_5_5x50mm_drum.spare_magazines", "", "primary", u8"\u5907\u7528\u5f39\u5323"},
 +    {"Starting magazines", "attachment.magazine.whisper_rifle_5_5x50mm_drum.starting_magazines", "", "primary", u8"\u521d\u59cb\u5f39\u5323"},
 +    {"Starting magazines", "attachment.magazine.whisper_rifle_5_5x50mm_standard.starting_magazines", "", "primary", u8"\u521d\u59cb\u5f39\u5323"},
++    {"Alternate projectile (BUCKSHOT ALTERNATE #2)", "ammunition.buckshot_alternate_2.projectile", "", "primary", u8"\u5907\u9009\u6295\u5c04\u7269\uff08\u9e7f\u5f39 #2\uff09"},
++    {"Alternate projectile (BUCKSHOT ALTERNATE)", "ammunition.buckshot_alternate.projectile", "", "primary", u8"\u5907\u9009\u6295\u5c04\u7269\uff08\u9e7f\u5f39\uff09"},
++    {"Alternate projectile (BUGSHOT ALTERNATE)", "ammunition.bugshot_alternate.projectile", "", "primary", u8"\u5907\u9009\u6295\u5c04\u7269\uff08\u866b\u5f39\uff09"},
++    {"Alternate projectile (DUAL SABOT ALTERNATE #2)", "ammunition.dual_sabot_alternate_2.projectile", "", "primary", u8"\u5907\u9009\u6295\u5c04\u7269\uff08\u53cc\u8428\u535a\u7279\u5f0f\u9730\u5f39 #2\uff09"},
++    {"Alternate projectile (DUAL SABOT ALTERNATE)", "ammunition.dual_sabot_alternate.projectile", "", "primary", u8"\u5907\u9009\u6295\u5c04\u7269\uff08\u53cc\u8428\u535a\u7279\u5f0f\u9730\u5f39\uff09"},
++    {"Alternate projectile (FLECHETTES ALTERNATE)", "ammunition.flechettes_alternate.projectile", "", "primary", u8"\u5907\u9009\u6295\u5c04\u7269\uff08\u98de\u9556\u5f39\uff09"},
++    {"Alternate projectile (FRAGMENTATION ALTERNATE)", "ammunition.fragmentation_alternate.projectile", "", "primary", u8"\u5907\u9009\u6295\u5c04\u7269\uff08\u7834\u7247\u5f39\uff09"},
++    {"Alternate projectile (HIGH VELOCITY SABOT ALTERNATE)", "ammunition.high_velocity_sabot_alternate.projectile", "", "primary", u8"\u5907\u9009\u6295\u5c04\u7269\uff08\u9ad8\u901f\u8428\u535a\u7279\u5f0f\u9730\u5f39\uff09"},
++    {"Alternate projectile (LIBERTY FIRE ALTERNATE)", "ammunition.liberty_fire_alternate.projectile", "", "primary", u8"\u5907\u9009\u6295\u5c04\u7269\uff08\u201c\u89e3\u653e\u4e4b\u706b\u201d\u9730\u5f39\uff09"},
++    {"Alternate projectile (MAGNUM ALTERNATE)", "ammunition.magnum_alternate.projectile", "", "primary", u8"\u5907\u9009\u6295\u5c04\u7269\uff08\u9a6c\u683c\u5357\u9730\u5f39\uff09"},
++    {"Alternate projectile (MAGNUM TRIBALL ALTERNATE)", "ammunition.magnum_triball_alternate.projectile", "", "primary", u8"\u5907\u9009\u6295\u5c04\u7269\uff08\u9a6c\u683c\u5357\u4e09\u8fde\u5f39\uff09"},
++    {"Alternate projectile (SCATTER SHOT ALTERNATE)", "ammunition.scatter_shot_alternate.projectile", "", "primary", u8"\u5907\u9009\u6295\u5c04\u7269\uff08\u6563\u5c04\u5f39\uff09"},
++    {"Alternate projectile (SLUG ALTERNATE)", "ammunition.slug_alternate.projectile", "", "primary", u8"\u5907\u9009\u6295\u5c04\u7269\uff08\u72ec\u5934\u5f39\uff09"},
++    {"Alternate projectile (Stun ALTERNATE, default)", "ammunition.stun_alternate.projectile", "", "primary", u8"\u5907\u9009\u6295\u5c04\u7269\uff08\u7729\u6655\u5f39\uff0c\u9ed8\u8ba4\uff09"},
++    {"Alternate projectile (TRI-BALL ALTERNATE)", "ammunition.tri_ball_alternate.projectile", "", "primary", u8"\u5907\u9009\u6295\u5c04\u7269\uff08\u4e09\u8fde\u5f39\uff09"},
++    {"Arming delay", "fired.arming_delay", "s", "secondary", u8"\u89e3\u9664\u4fdd\u9669\u5ef6\u8fdf"},
++    {"Armor penetration: direct", "damage.alternate.ap_direct", "AP", "primary", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u76f4\u51fb"},
++    {"Armor penetration: direct", "damage.ap_direct", "AP", "primary", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u76f4\u51fb"},
++    {"Armor penetration: direct", "damage.ap_direct", "AP", "secondary", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u76f4\u51fb"},
++    {"Armor penetration: direct", "damage.primary.ap_direct", "AP", "primary", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u76f4\u51fb"},
++    {"Armor penetration: direct", "explosion.detonation.damage.ap_direct", "AP", "secondary", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u76f4\u51fb"},
++    {"Armor penetration: extreme angle", "damage.alternate.ap_extreme", "AP", "primary", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u6781\u9650\u89d2\u5ea6"},
++    {"Armor penetration: extreme angle", "damage.ap_extreme", "AP", "primary", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u6781\u9650\u89d2\u5ea6"},
++    {"Armor penetration: extreme angle", "damage.ap_extreme", "AP", "secondary", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u6781\u9650\u89d2\u5ea6"},
++    {"Armor penetration: extreme angle", "damage.primary.ap_extreme", "AP", "primary", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u6781\u9650\u89d2\u5ea6"},
++    {"Armor penetration: extreme angle", "explosion.detonation.damage.ap_extreme", "AP", "secondary", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u6781\u9650\u89d2\u5ea6"},
++    {"Armor penetration: large angle", "damage.alternate.ap_large", "AP", "primary", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u5927\u89d2\u5ea6"},
++    {"Armor penetration: large angle", "damage.ap_large", "AP", "primary", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u5927\u89d2\u5ea6"},
++    {"Armor penetration: large angle", "damage.ap_large", "AP", "secondary", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u5927\u89d2\u5ea6"},
++    {"Armor penetration: large angle", "damage.primary.ap_large", "AP", "primary", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u5927\u89d2\u5ea6"},
++    {"Armor penetration: large angle", "explosion.detonation.damage.ap_large", "AP", "secondary", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u5927\u89d2\u5ea6"},
++    {"Armor penetration: slight angle", "damage.alternate.ap_slight", "AP", "primary", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u5c0f\u89d2\u5ea6"},
++    {"Armor penetration: slight angle", "damage.ap_slight", "AP", "primary", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u5c0f\u89d2\u5ea6"},
++    {"Armor penetration: slight angle", "damage.ap_slight", "AP", "secondary", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u5c0f\u89d2\u5ea6"},
++    {"Armor penetration: slight angle", "damage.primary.ap_slight", "AP", "primary", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u5c0f\u89d2\u5ea6"},
++    {"Armor penetration: slight angle", "explosion.detonation.damage.ap_slight", "AP", "secondary", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u5c0f\u89d2\u5ea6"},
++    {"Attack projectile reference", "attack.feed_primary.projectile", "", "primary", u8"\u653b\u51fb\u6295\u5c04\u7269\u5f15\u7528"},
++    {"Attack projectile reference", "attack.feed_primary.projectile", "", "secondary", u8"\u653b\u51fb\u6295\u5c04\u7269\u5f15\u7528"},
++    {"Attack projectile reference", "attack.primary.projectile", "", "primary", u8"\u653b\u51fb\u6295\u5c04\u7269\u5f15\u7528"},
++    {"Attack projectile reference", "attack.primary.projectile", "", "secondary", u8"\u653b\u51fb\u6295\u5c04\u7269\u5f15\u7528"},
++    {"Demolition", "damage.alternate.demolition", "", "primary", u8"\u62c6\u6bc1\u5f3a\u5ea6"},
++    {"Demolition", "damage.demolition", "", "primary", u8"\u62c6\u6bc1\u5f3a\u5ea6"},
++    {"Demolition", "damage.demolition", "", "secondary", u8"\u62c6\u6bc1\u5f3a\u5ea6"},
++    {"Demolition", "damage.primary.demolition", "", "primary", u8"\u62c6\u6bc1\u5f3a\u5ea6"},
++    {"Demolition", "explosion.detonation.damage.demolition", "", "secondary", u8"\u62c6\u6bc1\u5f3a\u5ea6"},
++    {"Durable damage", "damage.alternate.durable_damage", "", "primary", u8"\u8010\u4e45\u4f24\u5bb3"},
++    {"Durable damage", "damage.durable_damage", "", "primary", u8"\u8010\u4e45\u4f24\u5bb3"},
++    {"Durable damage", "damage.durable_damage", "", "secondary", u8"\u8010\u4e45\u4f24\u5bb3"},
++    {"Durable damage", "damage.primary.durable_damage", "", "primary", u8"\u8010\u4e45\u4f24\u5bb3"},
++    {"Durable damage", "explosion.detonation.damage.durable_damage", "", "secondary", u8"\u8010\u4e45\u4f24\u5bb3"},
++    {"Expiry payload", "terminal.primary.expiry.explosion", "", "primary", u8"\u5230\u671f\u8f7d\u8377"},
++    {"Expiry payload", "terminal.primary.expiry.explosion", "", "secondary", u8"\u5230\u671f\u8f7d\u8377"},
++    {"Explosion AP: direct", "explosion.primary.impact.damage.ap_direct", "AP", "primary", u8"\u7206\u70b8\u62a4\u7532\u7a7f\u900f\uff1a\u76f4\u51fb"},
++    {"Explosion AP: direct", "explosion.primary.impact.damage.ap_direct", "AP", "secondary", u8"\u7206\u70b8\u62a4\u7532\u7a7f\u900f\uff1a\u76f4\u51fb"},
++    {"Explosion AP: extreme angle", "explosion.primary.impact.damage.ap_extreme", "AP", "primary", u8"\u7206\u70b8\u62a4\u7532\u7a7f\u900f\uff1a\u6781\u9650\u89d2\u5ea6"},
++    {"Explosion AP: extreme angle", "explosion.primary.impact.damage.ap_extreme", "AP", "secondary", u8"\u7206\u70b8\u62a4\u7532\u7a7f\u900f\uff1a\u6781\u9650\u89d2\u5ea6"},
++    {"Explosion AP: large angle", "explosion.primary.impact.damage.ap_large", "AP", "primary", u8"\u7206\u70b8\u62a4\u7532\u7a7f\u900f\uff1a\u5927\u89d2\u5ea6"},
++    {"Explosion AP: large angle", "explosion.primary.impact.damage.ap_large", "AP", "secondary", u8"\u7206\u70b8\u62a4\u7532\u7a7f\u900f\uff1a\u5927\u89d2\u5ea6"},
++    {"Explosion AP: slight angle", "explosion.primary.impact.damage.ap_slight", "AP", "primary", u8"\u7206\u70b8\u62a4\u7532\u7a7f\u900f\uff1a\u5c0f\u89d2\u5ea6"},
++    {"Explosion AP: slight angle", "explosion.primary.impact.damage.ap_slight", "AP", "secondary", u8"\u7206\u70b8\u62a4\u7532\u7a7f\u900f\uff1a\u5c0f\u89d2\u5ea6"},
++    {"Explosion demolition", "explosion.primary.impact.damage.demolition", "", "primary", u8"\u7206\u70b8\u62c6\u6bc1\u5f3a\u5ea6"},
++    {"Explosion demolition", "explosion.primary.impact.damage.demolition", "", "secondary", u8"\u7206\u70b8\u62c6\u6bc1\u5f3a\u5ea6"},
++    {"Explosion durable damage", "explosion.primary.impact.damage.durable_damage", "", "primary", u8"\u7206\u70b8\u8010\u4e45\u4f24\u5bb3"},
++    {"Explosion durable damage", "explosion.primary.impact.damage.durable_damage", "", "secondary", u8"\u7206\u70b8\u8010\u4e45\u4f24\u5bb3"},
++    {"Explosion inner radius", "explosion.primary.impact.inner_radius", "m", "primary", u8"\u7206\u70b8\u5185\u534a\u5f84"},
++    {"Explosion inner radius", "explosion.primary.impact.inner_radius", "m", "secondary", u8"\u7206\u70b8\u5185\u534a\u5f84"},
++    {"Explosion outer radius", "explosion.primary.impact.outer_radius", "m", "primary", u8"\u7206\u70b8\u5916\u534a\u5f84"},
++    {"Explosion outer radius", "explosion.primary.impact.outer_radius", "m", "secondary", u8"\u7206\u70b8\u5916\u534a\u5f84"},
++    {"Explosion payload", "fired.explosion", "", "secondary", u8"\u7206\u70b8\u8f7d\u8377"},
++    {"Explosion push force", "explosion.primary.impact.damage.push_force", "", "primary", u8"\u7206\u70b8\u63a8\u529b"},
++    {"Explosion push force", "explosion.primary.impact.damage.push_force", "", "secondary", u8"\u7206\u70b8\u63a8\u529b"},
++    {"Explosion shockwave radius", "explosion.primary.impact.shockwave_radius", "m", "primary", u8"\u7206\u70b8\u51b2\u51fb\u6ce2\u534a\u5f84"},
++    {"Explosion shockwave radius", "explosion.primary.impact.shockwave_radius", "m", "secondary", u8"\u7206\u70b8\u51b2\u51fb\u6ce2\u534a\u5f84"},
++    {"Explosion stagger", "explosion.primary.impact.damage.stagger", "", "primary", u8"\u7206\u70b8\u786c\u76f4"},
++    {"Explosion stagger", "explosion.primary.impact.damage.stagger", "", "secondary", u8"\u7206\u70b8\u786c\u76f4"},
++    {"Explosion standard damage", "explosion.primary.impact.damage.standard_damage", "", "primary", u8"\u7206\u70b8\u6807\u51c6\u4f24\u5bb3"},
++    {"Explosion standard damage", "explosion.primary.impact.damage.standard_damage", "", "secondary", u8"\u7206\u70b8\u6807\u51c6\u4f24\u5bb3"},
++    {"Fuse (explosion delay)", "fired.explosion_delay", "s", "secondary", u8"\u5f15\u4fe1\uff08\u7206\u70b8\u5ef6\u8fdf\uff09"},
++    {"Impact payload", "terminal.primary.impact.explosion", "", "primary", u8"\u649e\u51fb\u8f7d\u8377"},
++    {"Impact payload", "terminal.primary.impact.explosion", "", "secondary", u8"\u649e\u51fb\u8f7d\u8377"},
++    {"Inner radius", "explosion.detonation.inner_radius", "m", "secondary", u8"\u5185\u534a\u5f84"},
++    {"Outer radius", "explosion.detonation.outer_radius", "m", "secondary", u8"\u5916\u534a\u5f84"},
++    {"Pellet count", "projectile.alternate.pellet_count", "/shot", "primary", u8"\u5f39\u4e38\u6570"},
++    {"Pellet count", "projectile.pellet_count", "/shot", "primary", u8"\u5f39\u4e38\u6570"},
++    {"Pellet count", "projectile.pellet_count", "/shot", "secondary", u8"\u5f39\u4e38\u6570"},
++    {"Pellet count", "projectile.primary.pellet_count", "/shot", "primary", u8"\u5f39\u4e38\u6570"},
++    {"Penetration slowdown", "projectile.alternate.penetration_slowdown", "\xC3\x97", "primary", u8"\u7a7f\u900f\u51cf\u901f"},
++    {"Penetration slowdown", "projectile.penetration_slowdown", "\xC3\x97", "primary", u8"\u7a7f\u900f\u51cf\u901f"},
++    {"Penetration slowdown", "projectile.penetration_slowdown", "\xC3\x97", "secondary", u8"\u7a7f\u900f\u51cf\u901f"},
++    {"Penetration slowdown", "projectile.primary.penetration_slowdown", "\xC3\x97", "primary", u8"\u7a7f\u900f\u51cf\u901f"},
++    {"Projectile", "ammunition.projectile", "", "primary", u8"\u6295\u5c04\u7269"},
++    {"Projectile", "ammunition.projectile", "", "secondary", u8"\u6295\u5c04\u7269"},
++    {"Projectile", "attack.feed_primary.projectile", "", "primary", u8"\u6295\u5c04\u7269"},
++    {"Projectile", "attack.feed_primary.projectile", "", "secondary", u8"\u6295\u5c04\u7269"},
++    {"Projectile", "attack.primary.projectile", "", "primary", u8"\u6295\u5c04\u7269"},
++    {"Projectile", "attack.primary.projectile", "", "secondary", u8"\u6295\u5c04\u7269"},
++    {"Projectile (BIRDSHOT)", "ammunition.birdshot.projectile", "", "primary", u8"\u6295\u5c04\u7269\uff08\u9e1f\u5f39\uff09"},
++    {"Projectile (BUCKSHOT, default)", "ammunition.projectile", "", "primary", u8"\u6295\u5c04\u7269\uff08\u9e7f\u5f39\uff0c\u9ed8\u8ba4\uff09"},
++    {"Projectile (BUGSHOT)", "ammunition.bugshot.projectile", "", "primary", u8"\u6295\u5c04\u7269\uff08\u866b\u5f39\uff09"},
++    {"Projectile (DUAL SABOT #2)", "ammunition.dual_sabot_2.projectile", "", "primary", u8"\u6295\u5c04\u7269\uff08\u53cc\u8428\u535a\u7279\u5f0f\u9730\u5f39 #2\uff09"},
++    {"Projectile (DUAL SABOT)", "ammunition.dual_sabot.projectile", "", "primary", u8"\u6295\u5c04\u7269\uff08\u53cc\u8428\u535a\u7279\u5f0f\u9730\u5f39\uff09"},
++    {"Projectile (EXPLOSIVE)", "ammunition.explosive.projectile", "", "primary", u8"\u6295\u5c04\u7269\uff08\u7206\u70b8\u5b50\u5f39\uff09"},
++    {"Projectile (Explosive)", "ammunition.explosive.projectile", "", "primary", u8"\u6295\u5c04\u7269\uff08\u7206\u70b8\u5b50\u5f39\uff09"},
++    {"Projectile (FLECHETTES)", "ammunition.flechettes.projectile", "", "primary", u8"\u6295\u5c04\u7269\uff08\u98de\u9556\u5f39\uff09"},
++    {"Projectile (FLECHETTES, default)", "ammunition.projectile", "", "primary", u8"\u6295\u5c04\u7269\uff08\u98de\u9556\u5f39\uff0c\u9ed8\u8ba4\uff09"},
++    {"Projectile (FRAGMENTATION)", "ammunition.fragmentation.projectile", "", "primary", u8"\u6295\u5c04\u7269\uff08\u7834\u7247\u5f39\uff09"},
++    {"Projectile (FULL METAL JACKET)", "ammunition.full_metal_jacket.projectile", "", "primary", u8"\u6295\u5c04\u7269\uff08\u5168\u91d1\u5c5e\u88ab\u7532\u5f39\uff09"},
++    {"Projectile (FULL METAL JACKET, default)", "ammunition.projectile", "", "primary", u8"\u6295\u5c04\u7269\uff08\u5168\u91d1\u5c5e\u88ab\u7532\u5f39\uff0c\u9ed8\u8ba4\uff09"},
++    {"Projectile (HIGH VELOCITY SABOT)", "ammunition.high_velocity_sabot.projectile", "", "primary", u8"\u6295\u5c04\u7269\uff08\u9ad8\u901f\u8428\u535a\u7279\u5f0f\u9730\u5f39\uff09"},
++    {"Projectile (HIGH VELOCITY)", "ammunition.high_velocity.projectile", "", "primary", u8"\u6295\u5c04\u7269\uff08\u9ad8\u901f\u5f39\uff09"},
++    {"Projectile (HOLLOW POINT)", "ammunition.hollow_point.projectile", "", "primary", u8"\u6295\u5c04\u7269\uff08\u7a7a\u5c16\u5f39\uff09"},
++    {"Projectile (LIBERTY FIRE)", "ammunition.liberty_fire.projectile", "", "primary", u8"\u6295\u5c04\u7269\uff08\u201c\u89e3\u653e\u4e4b\u706b\u201d\u9730\u5f39\uff09"},
++    {"Projectile (MAGNUM TRIBALL)", "ammunition.magnum_triball.projectile", "", "primary", u8"\u6295\u5c04\u7269\uff08\u9a6c\u683c\u5357\u4e09\u8fde\u5f39\uff09"},
++    {"Projectile (MAGNUM)", "ammunition.magnum.projectile", "", "primary", u8"\u6295\u5c04\u7269\uff08\u9a6c\u683c\u5357\u9730\u5f39\uff09"},
++    {"Projectile (PLASMA)", "ammunition.plasma.projectile", "", "primary", u8"\u6295\u5c04\u7269\uff08\u7b49\u79bb\u5b50\u5f39\uff09"},
++    {"Projectile (Plasma)", "ammunition.plasma.projectile", "", "primary", u8"\u6295\u5c04\u7269\uff08\u7b49\u79bb\u5b50\u5f39\uff09"},
++    {"Projectile (RIPPER)", "ammunition.ripper.projectile", "", "primary", u8"\u6295\u5c04\u7269\uff08\u6495\u88c2\u5f39\uff09"},
++    {"Projectile (Ripper)", "ammunition.ripper.projectile", "", "primary", u8"\u6295\u5c04\u7269\uff08\u6495\u88c2\u5f39\uff09"},
++    {"Projectile (SCATTER SHOT)", "ammunition.scatter_shot.projectile", "", "primary", u8"\u6295\u5c04\u7269\uff08\u6563\u5c04\u5f39\uff09"},
++    {"Projectile (SLUG)", "ammunition.slug.projectile", "", "primary", u8"\u6295\u5c04\u7269\uff08\u72ec\u5934\u5f39\uff09"},
++    {"Projectile (THERMITE)", "ammunition.thermite.projectile", "", "primary", u8"\u6295\u5c04\u7269\uff08\u94dd\u70ed\u5f39\uff09"},
++    {"Projectile (TOXIC)", "ammunition.toxic.projectile", "", "primary", u8"\u6295\u5c04\u7269\uff08\u6bd2\u5f39\uff09"},
++    {"Projectile (TRI-BALL)", "ammunition.tri_ball.projectile", "", "primary", u8"\u6295\u5c04\u7269\uff08\u4e09\u8fde\u5f39\uff09"},
++    {"Projectile (below heat level 1)", "attack.primary.projectile", "", "primary", u8"\u6295\u5c04\u7269\uff08\u70ed\u91cf\u7b49\u7ea7 1 \u4ee5\u4e0b\uff09"},
++    {"Projectile (standard ammunition)", "attack.primary.projectile", "", "primary", u8"\u6295\u5c04\u7269\uff08\u6807\u51c6\u5f39\u836f\uff09"},
++    {"Projectile drag", "projectile.alternate.drag", "\xC3\x97", "primary", u8"\u6295\u5c04\u7269\u963b\u529b"},
++    {"Projectile drag", "projectile.drag", "\xC3\x97", "primary", u8"\u6295\u5c04\u7269\u963b\u529b"},
++    {"Projectile drag", "projectile.drag", "\xC3\x97", "secondary", u8"\u6295\u5c04\u7269\u963b\u529b"},
++    {"Projectile drag", "projectile.primary.drag", "\xC3\x97", "primary", u8"\u6295\u5c04\u7269\u963b\u529b"},
++    {"Projectile gravity", "projectile.alternate.gravity", "\xC3\x97", "primary", u8"\u6295\u5c04\u7269\u91cd\u529b"},
++    {"Projectile gravity", "projectile.gravity", "\xC3\x97", "primary", u8"\u6295\u5c04\u7269\u91cd\u529b"},
++    {"Projectile gravity", "projectile.gravity", "\xC3\x97", "secondary", u8"\u6295\u5c04\u7269\u91cd\u529b"},
++    {"Projectile gravity", "projectile.primary.gravity", "\xC3\x97", "primary", u8"\u6295\u5c04\u7269\u91cd\u529b"},
++    {"Projectile lifetime", "projectile.lifetime", "s", "primary", u8"\u6295\u5c04\u7269\u5b58\u7eed\u65f6\u95f4"},
++    {"Projectile lifetime", "projectile.lifetime", "s", "secondary", u8"\u6295\u5c04\u7269\u5b58\u7eed\u65f6\u95f4"},
++    {"Projectile mass", "projectile.alternate.mass", "g", "primary", u8"\u6295\u5c04\u7269\u8d28\u91cf"},
++    {"Projectile mass", "projectile.mass", "g", "primary", u8"\u6295\u5c04\u7269\u8d28\u91cf"},
++    {"Projectile mass", "projectile.mass", "g", "secondary", u8"\u6295\u5c04\u7269\u8d28\u91cf"},
++    {"Projectile mass", "projectile.primary.mass", "g", "primary", u8"\u6295\u5c04\u7269\u8d28\u91cf"},
++    {"Projectile velocity", "projectile.alternate.velocity", "m/s", "primary", u8"\u6295\u5c04\u7269\u901f\u5ea6"},
++    {"Projectile velocity", "projectile.primary.velocity", "m/s", "primary", u8"\u6295\u5c04\u7269\u901f\u5ea6"},
++    {"Projectile velocity", "projectile.velocity", "m/s", "primary", u8"\u6295\u5c04\u7269\u901f\u5ea6"},
++    {"Projectile velocity", "projectile.velocity", "m/s", "secondary", u8"\u6295\u5c04\u7269\u901f\u5ea6"},
++    {"Push force", "damage.alternate.push_force", "", "primary", u8"\u63a8\u529b"},
++    {"Push force", "damage.primary.push_force", "", "primary", u8"\u63a8\u529b"},
++    {"Push force", "damage.push_force", "", "primary", u8"\u63a8\u529b"},
++    {"Push force", "damage.push_force", "", "secondary", u8"\u63a8\u529b"},
++    {"Push force", "explosion.detonation.damage.push_force", "", "secondary", u8"\u63a8\u529b"},
++    {"Shockwave radius", "explosion.detonation.shockwave_radius", "m", "secondary", u8"\u51b2\u51fb\u6ce2\u534a\u5f84"},
++    {"Shrapnel count", "explosion.detonation.shrapnel_count", "", "secondary", u8"\u7834\u7247\u6570"},
++    {"Stagger", "damage.alternate.stagger", "", "primary", u8"\u786c\u76f4"},
++    {"Stagger", "damage.primary.stagger", "", "primary", u8"\u786c\u76f4"},
++    {"Stagger", "damage.stagger", "", "primary", u8"\u786c\u76f4"},
++    {"Stagger", "damage.stagger", "", "secondary", u8"\u786c\u76f4"},
++    {"Stagger", "explosion.detonation.damage.stagger", "", "secondary", u8"\u786c\u76f4"},
++    {"Standard damage", "damage.alternate.standard_damage", "", "primary", u8"\u6807\u51c6\u4f24\u5bb3"},
++    {"Standard damage", "damage.primary.standard_damage", "", "primary", u8"\u6807\u51c6\u4f24\u5bb3"},
++    {"Standard damage", "damage.standard_damage", "", "primary", u8"\u6807\u51c6\u4f24\u5bb3"},
++    {"Standard damage", "damage.standard_damage", "", "secondary", u8"\u6807\u51c6\u4f24\u5bb3"},
++    {"Standard damage", "explosion.detonation.damage.standard_damage", "", "secondary", u8"\u6807\u51c6\u4f24\u5bb3"},
++    {"Status 1", "damage.alternate.status_1_type", "", "primary", u8"\u72b6\u6001 1"},
++    {"Status 1", "damage.primary.status_1_type", "", "primary", u8"\u72b6\u6001 1"},
++    {"Status 1", "damage.status_1_type", "", "primary", u8"\u72b6\u6001 1"},
++    {"Status 1", "damage.status_1_type", "", "secondary", u8"\u72b6\u6001 1"},
++    {"Status 1", "explosion.primary.impact.damage.status_1_type", "", "primary", u8"\u72b6\u6001 1"},
++    {"Status 1", "explosion.primary.impact.damage.status_1_type", "", "secondary", u8"\u72b6\u6001 1"},
++    {"Status 1 strength", "damage.alternate.status_1_strength", "\xC3\x97", "primary", u8"\u72b6\u6001 1 \u5f3a\u5ea6"},
++    {"Status 1 strength", "damage.primary.status_1_strength", "\xC3\x97", "primary", u8"\u72b6\u6001 1 \u5f3a\u5ea6"},
++    {"Status 1 strength", "damage.status_1_strength", "\xC3\x97", "primary", u8"\u72b6\u6001 1 \u5f3a\u5ea6"},
++    {"Status 1 strength", "damage.status_1_strength", "\xC3\x97", "secondary", u8"\u72b6\u6001 1 \u5f3a\u5ea6"},
++    {"Status 1 strength", "explosion.primary.impact.damage.status_1_strength", "\xC3\x97", "primary", u8"\u72b6\u6001 1 \u5f3a\u5ea6"},
++    {"Status 1 strength", "explosion.primary.impact.damage.status_1_strength", "\xC3\x97", "secondary", u8"\u72b6\u6001 1 \u5f3a\u5ea6"},
++    {"Status 2", "damage.alternate.status_2_type", "", "primary", u8"\u72b6\u6001 2"},
++    {"Status 2", "damage.primary.status_2_type", "", "primary", u8"\u72b6\u6001 2"},
++    {"Status 2", "damage.status_2_type", "", "primary", u8"\u72b6\u6001 2"},
++    {"Status 2", "damage.status_2_type", "", "secondary", u8"\u72b6\u6001 2"},
++    {"Status 2", "explosion.primary.impact.damage.status_2_type", "", "primary", u8"\u72b6\u6001 2"},
++    {"Status 2", "explosion.primary.impact.damage.status_2_type", "", "secondary", u8"\u72b6\u6001 2"},
++    {"Status 2 strength", "damage.alternate.status_2_strength", "\xC3\x97", "primary", u8"\u72b6\u6001 2 \u5f3a\u5ea6"},
++    {"Status 2 strength", "damage.primary.status_2_strength", "\xC3\x97", "primary", u8"\u72b6\u6001 2 \u5f3a\u5ea6"},
++    {"Status 2 strength", "damage.status_2_strength", "\xC3\x97", "primary", u8"\u72b6\u6001 2 \u5f3a\u5ea6"},
++    {"Status 2 strength", "damage.status_2_strength", "\xC3\x97", "secondary", u8"\u72b6\u6001 2 \u5f3a\u5ea6"},
++    {"Status 2 strength", "explosion.primary.impact.damage.status_2_strength", "\xC3\x97", "primary", u8"\u72b6\u6001 2 \u5f3a\u5ea6"},
++    {"Status 2 strength", "explosion.primary.impact.damage.status_2_strength", "\xC3\x97", "secondary", u8"\u72b6\u6001 2 \u5f3a\u5ea6"},
++    {"Status 3", "damage.alternate.status_3_type", "", "primary", u8"\u72b6\u6001 3"},
++    {"Status 3", "damage.primary.status_3_type", "", "primary", u8"\u72b6\u6001 3"},
++    {"Status 3", "damage.status_3_type", "", "primary", u8"\u72b6\u6001 3"},
++    {"Status 3", "damage.status_3_type", "", "secondary", u8"\u72b6\u6001 3"},
++    {"Status 3", "explosion.primary.impact.damage.status_3_type", "", "primary", u8"\u72b6\u6001 3"},
++    {"Status 3", "explosion.primary.impact.damage.status_3_type", "", "secondary", u8"\u72b6\u6001 3"},
++    {"Status 3 strength", "damage.alternate.status_3_strength", "\xC3\x97", "primary", u8"\u72b6\u6001 3 \u5f3a\u5ea6"},
++    {"Status 3 strength", "damage.primary.status_3_strength", "\xC3\x97", "primary", u8"\u72b6\u6001 3 \u5f3a\u5ea6"},
++    {"Status 3 strength", "damage.status_3_strength", "\xC3\x97", "primary", u8"\u72b6\u6001 3 \u5f3a\u5ea6"},
++    {"Status 3 strength", "damage.status_3_strength", "\xC3\x97", "secondary", u8"\u72b6\u6001 3 \u5f3a\u5ea6"},
++    {"Status 3 strength", "explosion.primary.impact.damage.status_3_strength", "\xC3\x97", "primary", u8"\u72b6\u6001 3 \u5f3a\u5ea6"},
++    {"Status 3 strength", "explosion.primary.impact.damage.status_3_strength", "\xC3\x97", "secondary", u8"\u72b6\u6001 3 \u5f3a\u5ea6"},
++    {"Status 4", "damage.alternate.status_4_type", "", "primary", u8"\u72b6\u6001 4"},
++    {"Status 4", "damage.primary.status_4_type", "", "primary", u8"\u72b6\u6001 4"},
++    {"Status 4", "damage.status_4_type", "", "primary", u8"\u72b6\u6001 4"},
++    {"Status 4", "damage.status_4_type", "", "secondary", u8"\u72b6\u6001 4"},
++    {"Status 4", "explosion.primary.impact.damage.status_4_type", "", "primary", u8"\u72b6\u6001 4"},
++    {"Status 4", "explosion.primary.impact.damage.status_4_type", "", "secondary", u8"\u72b6\u6001 4"},
++    {"Status 4 strength", "damage.alternate.status_4_strength", "\xC3\x97", "primary", u8"\u72b6\u6001 4 \u5f3a\u5ea6"},
++    {"Status 4 strength", "damage.primary.status_4_strength", "\xC3\x97", "primary", u8"\u72b6\u6001 4 \u5f3a\u5ea6"},
++    {"Status 4 strength", "damage.status_4_strength", "\xC3\x97", "primary", u8"\u72b6\u6001 4 \u5f3a\u5ea6"},
++    {"Status 4 strength", "damage.status_4_strength", "\xC3\x97", "secondary", u8"\u72b6\u6001 4 \u5f3a\u5ea6"},
++    {"Status 4 strength", "explosion.primary.impact.damage.status_4_strength", "\xC3\x97", "primary", u8"\u72b6\u6001 4 \u5f3a\u5ea6"},
++    {"Status 4 strength", "explosion.primary.impact.damage.status_4_strength", "\xC3\x97", "secondary", u8"\u72b6\u6001 4 \u5f3a\u5ea6"},
+ };
+-
+-static std::string BrowseRowText(const Item& item, float max)
+-{
+-    const Row& row = *item.row;
+-    if (row.category == "weapons" && row.target == "AR-59 Suppressor")
+-        for (const BrowseField& field : PROJECTILE_FIELDS)
+-            if (row.key == field.key && row.label == field.label.source)
+-                return item.prefix.empty() ? field.label.translated
+-                    : std::string(BrowseText(item.prefix, FIELD_GROUPS)) + SEP + field.label.translated;
+-    return RowLabel(item, max);
+-}
++static const CatalogLabel CATALOG_PREFIXES[] = {
++    {"Explosion \xC2\xB7 Expiry", "terminal.primary.expiry.explosion", "", "primary", u8"\u7206\u70b8 \u00b7 \u5230\u671f"},
++    {"Explosion \xC2\xB7 Expiry", "terminal.primary.expiry.explosion", "", "secondary", u8"\u7206\u70b8 \u00b7 \u5230\u671f"},
++    {"Explosion \xC2\xB7 Impact", "terminal.primary.impact.explosion", "", "primary", u8"\u7206\u70b8 \u00b7 \u649e\u51fb"},
++    {"Explosion \xC2\xB7 Impact", "terminal.primary.impact.explosion", "", "secondary", u8"\u7206\u70b8 \u00b7 \u649e\u51fb"},
++    {"Flight", "projectile.lifetime", "s", "secondary", u8"\u98de\u884c"},
++    {"Swap", "ammunition.projectile", "", "primary", u8"\u66ff\u6362"},
++    {"Swap", "ammunition.projectile", "", "secondary", u8"\u66ff\u6362"},
++    {"Swap", "attack.feed_primary.projectile", "", "primary", u8"\u66ff\u6362"},
++    {"Swap", "attack.feed_primary.projectile", "", "secondary", u8"\u66ff\u6362"},
++    {"Swap", "attack.primary.projectile", "", "primary", u8"\u66ff\u6362"},
++    {"Swap", "attack.primary.projectile", "", "secondary", u8"\u66ff\u6362"},
++    {"Swap \xC2\xB7 Birdshot", "ammunition.birdshot.projectile", "", "primary", u8"\u66ff\u6362 \u00b7 \u9e1f\u5f39"},
++    {"Swap \xC2\xB7 Buckshot alternate", "ammunition.buckshot_alternate.projectile", "", "primary", u8"\u66ff\u6362 \u00b7 \u9e7f\u5f39\u5907\u9009"},
++    {"Swap \xC2\xB7 Buckshot alternate 2", "ammunition.buckshot_alternate_2.projectile", "", "primary", u8"\u66ff\u6362 \u00b7 \u9e7f\u5f39\u5907\u9009 2"},
++    {"Swap \xC2\xB7 Bugshot", "ammunition.bugshot.projectile", "", "primary", u8"\u66ff\u6362 \u00b7 \u866b\u5f39"},
++    {"Swap \xC2\xB7 Bugshot alternate", "ammunition.bugshot_alternate.projectile", "", "primary", u8"\u66ff\u6362 \u00b7 \u866b\u5f39\u5907\u9009"},
++    {"Swap \xC2\xB7 Dual sabot", "ammunition.dual_sabot.projectile", "", "primary", u8"\u66ff\u6362 \u00b7 \u53cc\u8428\u535a\u7279\u5f0f\u9730\u5f39"},
++    {"Swap \xC2\xB7 Dual sabot 2", "ammunition.dual_sabot_2.projectile", "", "primary", u8"\u66ff\u6362 \u00b7 \u53cc\u8428\u535a\u7279\u5f0f\u9730\u5f39 2"},
++    {"Swap \xC2\xB7 Dual sabot alternate", "ammunition.dual_sabot_alternate.projectile", "", "primary", u8"\u66ff\u6362 \u00b7 \u53cc\u8428\u535a\u7279\u5f0f\u9730\u5f39\u5907\u9009"},
++    {"Swap \xC2\xB7 Dual sabot alternate 2", "ammunition.dual_sabot_alternate_2.projectile", "", "primary", u8"\u66ff\u6362 \u00b7 \u53cc\u8428\u535a\u7279\u5f0f\u9730\u5f39\u5907\u9009 2"},
++    {"Swap \xC2\xB7 Explosive", "ammunition.explosive.projectile", "", "primary", u8"\u66ff\u6362 \u00b7 \u7206\u70b8\u5b50\u5f39"},
++    {"Swap \xC2\xB7 Flechettes", "ammunition.flechettes.projectile", "", "primary", u8"\u66ff\u6362 \u00b7 \u98de\u9556\u5f39"},
++    {"Swap \xC2\xB7 Flechettes alternate", "ammunition.flechettes_alternate.projectile", "", "primary", u8"\u66ff\u6362 \u00b7 \u98de\u9556\u5f39\u5907\u9009"},
++    {"Swap \xC2\xB7 Fragmentation", "ammunition.fragmentation.projectile", "", "primary", u8"\u66ff\u6362 \u00b7 \u7834\u7247\u5f39"},
++    {"Swap \xC2\xB7 Fragmentation alternate", "ammunition.fragmentation_alternate.projectile", "", "primary", u8"\u66ff\u6362 \u00b7 \u7834\u7247\u5f39\u5907\u9009"},
++    {"Swap \xC2\xB7 Full metal jacket", "ammunition.full_metal_jacket.projectile", "", "primary", u8"\u66ff\u6362 \u00b7 \u5168\u91d1\u5c5e\u88ab\u7532\u5f39"},
++    {"Swap \xC2\xB7 High velocity", "ammunition.high_velocity.projectile", "", "primary", u8"\u66ff\u6362 \u00b7 \u9ad8\u901f\u5f39"},
++    {"Swap \xC2\xB7 High velocity sabot", "ammunition.high_velocity_sabot.projectile", "", "primary", u8"\u66ff\u6362 \u00b7 \u9ad8\u901f\u8428\u535a\u7279\u5f0f\u9730\u5f39"},
++    {"Swap \xC2\xB7 High velocity sabot alternate", "ammunition.high_velocity_sabot_alternate.projectile", "", "primary", u8"\u66ff\u6362 \u00b7 \u9ad8\u901f\u8428\u535a\u7279\u5f0f\u9730\u5f39\u5907\u9009"},
++    {"Swap \xC2\xB7 Hollow point", "ammunition.hollow_point.projectile", "", "primary", u8"\u66ff\u6362 \u00b7 \u7a7a\u5c16\u5f39"},
++    {"Swap \xC2\xB7 Liberty fire", "ammunition.liberty_fire.projectile", "", "primary", u8"\u66ff\u6362 \u00b7 \u201c\u89e3\u653e\u4e4b\u706b\u201d\u9730\u5f39"},
++    {"Swap \xC2\xB7 Liberty fire alternate", "ammunition.liberty_fire_alternate.projectile", "", "primary", u8"\u66ff\u6362 \u00b7 \u201c\u89e3\u653e\u4e4b\u706b\u201d\u9730\u5f39\u5907\u9009"},
++    {"Swap \xC2\xB7 Magnum", "ammunition.magnum.projectile", "", "primary", u8"\u66ff\u6362 \u00b7 \u9a6c\u683c\u5357\u9730\u5f39"},
++    {"Swap \xC2\xB7 Magnum alternate", "ammunition.magnum_alternate.projectile", "", "primary", u8"\u66ff\u6362 \u00b7 \u9a6c\u683c\u5357\u9730\u5f39\u5907\u9009"},
++    {"Swap \xC2\xB7 Magnum triball", "ammunition.magnum_triball.projectile", "", "primary", u8"\u66ff\u6362 \u00b7 \u9a6c\u683c\u5357\u4e09\u8fde\u5f39"},
++    {"Swap \xC2\xB7 Magnum triball alternate", "ammunition.magnum_triball_alternate.projectile", "", "primary", u8"\u66ff\u6362 \u00b7 \u9a6c\u683c\u5357\u4e09\u8fde\u5f39\u5907\u9009"},
++    {"Swap \xC2\xB7 Plasma", "ammunition.plasma.projectile", "", "primary", u8"\u66ff\u6362 \u00b7 \u7b49\u79bb\u5b50\u5f39"},
++    {"Swap \xC2\xB7 Ripper", "ammunition.ripper.projectile", "", "primary", u8"\u66ff\u6362 \u00b7 \u6495\u88c2\u5f39"},
++    {"Swap \xC2\xB7 Scatter shot", "ammunition.scatter_shot.projectile", "", "primary", u8"\u66ff\u6362 \u00b7 \u6563\u5c04\u5f39"},
++    {"Swap \xC2\xB7 Scatter shot alternate", "ammunition.scatter_shot_alternate.projectile", "", "primary", u8"\u66ff\u6362 \u00b7 \u6563\u5c04\u5f39\u5907\u9009"},
++    {"Swap \xC2\xB7 Slug", "ammunition.slug.projectile", "", "primary", u8"\u66ff\u6362 \u00b7 \u72ec\u5934\u5f39"},
++    {"Swap \xC2\xB7 Slug alternate", "ammunition.slug_alternate.projectile", "", "primary", u8"\u66ff\u6362 \u00b7 \u72ec\u5934\u5f39\u5907\u9009"},
++    {"Swap \xC2\xB7 Stun alternate", "ammunition.stun_alternate.projectile", "", "primary", u8"\u66ff\u6362 \u00b7 \u7729\u6655\u5f39\u5907\u9009"},
++    {"Swap \xC2\xB7 Thermite", "ammunition.thermite.projectile", "", "primary", u8"\u66ff\u6362 \u00b7 \u94dd\u70ed\u5f39"},
++    {"Swap \xC2\xB7 Toxic", "ammunition.toxic.projectile", "", "primary", u8"\u66ff\u6362 \u00b7 \u6bd2\u5f39"},
++    {"Swap \xC2\xB7 Tri ball", "ammunition.tri_ball.projectile", "", "primary", u8"\u66ff\u6362 \u00b7 \u4e09\u8fde\u5f39"},
++    {"Swap \xC2\xB7 Tri ball alternate", "ammunition.tri_ball_alternate.projectile", "", "primary", u8"\u66ff\u6362 \u00b7 \u4e09\u8fde\u5f39\u5907\u9009"},
++    {"Underbarrel \xC2\xB7 Swap", "attack.feed_primary.projectile", "", "primary", u8"\u4e0b\u6302 \u00b7 \u66ff\u6362"},
 +};
 +
 +struct CatalogHeading { const char* source; const char* key; const char* category; const char* translated; };
@@ -110,16 +406,43 @@ diff --git a/native/editor/app_browse.cpp b/native/editor/app_browse.cpp
 +    {"Ammunition", "c|ammo|Ammunition", "secondary", u8"\u5f39\u836f"},
 +    {"Standard", "c|ammo|Standard", "primary", u8"\u6807\u51c6"},
 +    {"Drum", "c|ammo|Drum", "primary", u8"\u5f39\u9f13"},
++    {"Explosion", "c|projectile", "secondary", u8"\u7206\u70b8"},
++    {"Projectile", "c|projectile", "primary", u8"\u6295\u5c04\u7269"},
++    {"Projectile", "c|projectile", "secondary", u8"\u6295\u5c04\u7269"},
++    {"Breaching charge", "c|projectile|Breaching charge", "secondary", u8"\u7834\u95e8\u70b8\u836f"},
++    {"Direct hit", "c|projectile|Direct hit", "primary", u8"\u76f4\u63a5\u547d\u4e2d"},
++    {"Direct hit", "c|projectile|Direct hit", "secondary", u8"\u76f4\u63a5\u547d\u4e2d"},
++    {"Direct hit \xC2\xB7 Alternate", "c|projectile|Direct hit \xC2\xB7 Alternate", "primary", u8"\u76f4\u63a5\u547d\u4e2d \u00b7 \u5907\u9009"},
++    {"Explosion \xC2\xB7 Detonation", "c|projectile|Explosion \xC2\xB7 Detonation", "secondary", u8"\u7206\u70b8 \u00b7 \u8d77\u7206"},
++    {"Explosion \xC2\xB7 Impact", "c|projectile|Explosion \xC2\xB7 Impact", "primary", u8"\u7206\u70b8 \u00b7 \u649e\u51fb"},
++    {"Explosion \xC2\xB7 Impact", "c|projectile|Explosion \xC2\xB7 Impact", "secondary", u8"\u7206\u70b8 \u00b7 \u649e\u51fb"},
++    {"Flight", "c|projectile|Flight", "primary", u8"\u98de\u884c"},
++    {"Flight", "c|projectile|Flight", "secondary", u8"\u98de\u884c"},
++    {"Flight \xC2\xB7 Alternate", "c|projectile|Flight \xC2\xB7 Alternate", "primary", u8"\u98de\u884c \u00b7 \u5907\u9009"},
++    {"Underbarrel \xC2\xB7 Direct hit", "c|projectile|Underbarrel \xC2\xB7 Direct hit", "primary", u8"\u4e0b\u6302 \u00b7 \u76f4\u63a5\u547d\u4e2d"},
++    {"Underbarrel \xC2\xB7 Explosion \xC2\xB7 Impact", "c|projectile|Underbarrel \xC2\xB7 Explosion \xC2\xB7 Impact", "primary", u8"\u4e0b\u6302 \u00b7 \u7206\u70b8 \u00b7 \u649e\u51fb"},
++    {"Underbarrel \xC2\xB7 Flight", "c|projectile|Underbarrel \xC2\xB7 Flight", "primary", u8"\u4e0b\u6302 \u00b7 \u98de\u884c"},
 +};
++
++template<size_t Count>
++static const char* CatalogLabelText(const Row& row, const std::string& source, const CatalogLabel (&entries)[Count])
++{
++    if (row.object != nullptr)
++        for (const CatalogLabel& field : entries)
++            if (source == field.source && row.key == field.key && row.unit == field.unit
++                && row.object->category == field.category)
++                return field.translated;
++    return source.c_str();
++}
 +
 +const char* CatalogFieldName(const Row& row)
 +{
-+    if (row.object != nullptr)
-+        for (const CatalogLabel& field : CATALOG_FIELDS)
-+            if (row.label == field.source && row.key == field.key && row.unit == field.unit
-+                && row.object->category == field.category)
-+                return field.translated;
-+    return row.label.c_str();
++    return CatalogLabelText(row, row.label, CATALOG_FIELDS);
++}
++
++const char* CatalogRowPrefix(const Item& item)
++{
++    return CatalogLabelText(*item.row, item.prefix, CATALOG_PREFIXES);
 +}
 +
 +/* A page's or a part's title: the catalogue key after Item.key's object id, the title, and the rows' category. */
@@ -143,33 +466,42 @@ diff --git a/native/editor/app_browse.cpp b/native/editor/app_browse.cpp
 +std::string BrowseSubtitleText(const std::string& text) { return BrowseText(text, FILTER_LABELS); }
 +
 
-@@ -422,3 +550,3 @@
+@@ -422,3 +793,3 @@
      {
 -        std::string upper = BrowseText(item.title, FIELD_GROUPS);
 +        std::string upper = CatalogHeadingText(item);
          if (upper == item.title) for (char& c : upper) c = (char)toupper((unsigned char)c);
-@@ -429,3 +557,3 @@
+@@ -429,3 +800,3 @@
      }
 -    g_cv.Text(BrowseText(item.title, FIELD_GROUPS), x + indent + 20, cy, T(SZ_LABEL, selected ? TEXT : DIM, ui::BODY, ui::LEFT, lw - indent - 150 - reserve));
 +    g_cv.Text(CatalogHeadingText(item), x + indent + 20, cy, T(SZ_LABEL, selected ? TEXT : DIM, ui::BODY, ui::LEFT, lw - indent - 150 - reserve));
      g_cv.Text(std::to_string(item.count) + u8" \u4e2a\u5b57\u6bb5", right, cy, T(SZ_TINY, FAINT, ui::BODY, ui::RIGHT));
+@@ -508,3 +879,3 @@
+     float labelMax = FX_DEFAULT_RIGHT - std::max(dw, 24.0f) - 12 - lx;
+-    g_cv.Text(BrowseRowText(item, labelMax), x + lx, cy, T(SZ_LABEL, selected ? TEXT : DIM, ui::BODY, ui::LEFT, labelMax));
++    g_cv.Text(RowLabel(item, labelMax), x + lx, cy, T(SZ_LABEL, selected ? TEXT : DIM, ui::BODY, ui::LEFT, labelMax));
+     g_cv.Text(def, x + FX_DEFAULT_RIGHT, cy, T(SZ_SMALL, FAINT, ui::BODY, ui::RIGHT, 84));
 diff --git a/native/editor/app_page.cpp b/native/editor/app_page.cpp
 --- a/native/editor/app_page.cpp
 +++ b/native/editor/app_page.cpp
-@@ -301,4 +301,5 @@
+@@ -301,9 +301,11 @@
  {
 -    if (item.prefix.empty()) return g_cv.Fit(item.row->label, max, SZ_LABEL);
 -    std::string rest = SEP + item.row->label;
 +    std::string label = CatalogFieldName(*item.row);
 +    if (item.prefix.empty()) return g_cv.Fit(label, max, SZ_LABEL);
++    std::string prefix = CatalogRowPrefix(item);
 +    std::string rest = SEP + label;
      float room = max - g_cv.Measure(rest, SZ_LABEL);
-@@ -307,3 +308,3 @@
-     std::string cut = g_cv.Fit(item.prefix, room, SZ_LABEL) + SEP;
+-    if (g_cv.Measure(item.prefix, SZ_LABEL) <= room) return item.prefix + rest;
++    if (g_cv.Measure(prefix, SZ_LABEL) <= room) return prefix + rest;
+     room = std::max(max * 0.3f, room);
+-    std::string cut = g_cv.Fit(item.prefix, room, SZ_LABEL) + SEP;
 -    return cut + g_cv.Fit(item.row->label, max - g_cv.Measure(cut, SZ_LABEL), SZ_LABEL);
++    std::string cut = g_cv.Fit(prefix, room, SZ_LABEL) + SEP;
 +    return cut + g_cv.Fit(label, max - g_cv.Measure(cut, SZ_LABEL), SZ_LABEL);
  }
-@@ -456,3 +457,3 @@
+@@ -456,3 +458,3 @@
              if (AllWords(words, hay, nav))
 -                out.push_back({o, nav.label + (o->subtitle.empty() ? "" : std::string("  \xC2\xB7  ") + o->subtitle),
 +                out.push_back({o, BrowseNavLabel(nav.label) + (o->subtitle.empty() ? "" : std::string("  \xC2\xB7  ") + BrowseSubtitleText(o->subtitle)),

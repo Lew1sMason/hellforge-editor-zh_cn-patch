@@ -1,0 +1,49 @@
+{
+  "editorVersion": "0.4.2",
+  "gameBuild": "25480438",
+  "scope": {
+    "catalogueGroupKey": "c|projectile",
+    "objects": {
+      "primary": 51,
+      "secondary": 17
+    },
+    "occurrences": 2501,
+    "records": {
+      "field_label": 157,
+      "row_prefix": 43,
+      "group_title": 2,
+      "subgroup_title": 10
+    }
+  },
+  "sourceCsvSha256": "DBB185E53DEE01064C822EDAD85BCFCA87B6398CFA00F9D58BEBBFCC08C2024D",
+  "reviewedDraftSha256": "5890190232298AAD91B36FAFD470D6FA6D6589A7E4585969E33EEC869DB72D9F",
+  "previewDllSha256": "C974B92F7B03A2AA35AA9E44FDAF344F4F773A071D8C8F550BA19519585A638D",
+  "review": {
+    "translation": "DSH 翻译会话输出 212 条。",
+    "firstReview": "独立 DSH 一审校验弹种、半径和命中角度。",
+    "finalDecisions": "沿用可对应的游戏字符串，补齐弹种来源 ID。direct 改为「直击」。保留已验收的投射物分组标题，游戏同字「投射」缺少同语境依据。",
+    "pendingNewTerms": 5
+  },
+  "verification": {
+    "csv": "UTF-8 BOM, CRLF, source metadata and occurrence counts verified",
+    "projectileFontCasesPerScale": 369,
+    "offlineScales": [
+      90,
+      100,
+      150
+    ],
+    "d3d11RenderedFrames": 10,
+    "ctrlDown": {
+      "AR-59 Suppressor": 25,
+      "P-2 Peacemaker": 17,
+      "P-34 Breacher": 12
+    },
+    "visualSamples": [
+      "P-2：替换 · 投射物、飞行、直接命中、护甲穿透：直击",
+      "P-34：爆炸、破门炸药、爆炸 · 起爆、内半径、外半径"
+    ],
+    "inGameAcceptance": "pending"
+  },
+  "remaining": "动态提示、未命名引用值、选择器说明和其他属性分组。",
+  "localPreview": "work/build/editor-0.4.2/inspection-sweep/run-equipment/open-inspection.bat"
+}

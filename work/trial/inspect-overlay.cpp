@@ -42,16 +42,17 @@ static bool EquipmentInput(HWND window, unsigned frame)
     switch (frame) {
     case 20: case 56: case 76: case 80: case 84: case 96:
     case 116: case 119: case 122: case 125: case 128:
-    case 136: case 138: case 140: case 142: case 144: case 146: case 156: case 176:
+    case 136: case 138: case 140: case 142: case 144: case 146: case 156: case 176: case 196:
         Key(window, VK_F6);
         break;
     case 25: Type(window, "AR-59"); break;
     case 149: Type(window, "Orbital Railcannon Strike"); break;
     case 162: Type(window, "A/MG-43"); break;
     case 182: Type(window, "M-105"); break;
-    case 39: case 67: case 103: case 151: case 167: case 187: Key(window, VK_RETURN); break;
-    case 43: case 69: Key(window, VK_RIGHT); break;
-    case 47: case 71: {
+    case 202: Type(window, "P-34"); break;
+    case 39: case 67: case 103: case 151: case 167: case 187: case 207: Key(window, VK_RETURN); break;
+    case 43: case 69: case 209: Key(window, VK_RIGHT); break;
+    case 47: case 71: case 211: {
         BYTE keyboard[256];
         if (!GetKeyboardState(keyboard)) return false;
         const BYTE previous = keyboard[VK_CONTROL];
@@ -63,7 +64,7 @@ static bool EquipmentInput(HWND window, unsigned frame)
         SendMessageW(window, WM_KEYUP, VK_CONTROL, 0xC0000000);
         break;
     }
-    case 59: case 148: case 159: case 179: Key(window, VK_DELETE); break;
+    case 59: case 148: case 159: case 179: case 199: Key(window, VK_DELETE); break;
     case 62: {
         wchar_t query[128];
         DWORD length = GetEnvironmentVariableW(L"HF_INSPECTION_SECONDARY_QUERY", query, sizeof query / sizeof *query);
@@ -224,7 +225,7 @@ int main(int argc, char** argv)
     const float clear[4] = {0.032f, 0.037f, 0.05f, 1.0f};
     const char* const tabs[] = {"01-browse", "02-search", "03-changes", "04-mods", "05-presets", "06-logs", "07-settings"};
     const char* const samples[] = {"01-search", "02-primary", "03-secondary", "04-mods", "05-presets", "06-changes",
-                                   "07-offensive", "08-defensive", "09-support"};
+                                   "07-offensive", "08-defensive", "09-support", "10-projectile-explosion"};
     const char* const* pages = equipment ? samples : tabs;
     const unsigned pageCount = equipment ? sizeof samples / sizeof *samples : sizeof tabs / sizeof *tabs;
     std::vector<uint64_t> pageHashes(pageCount);

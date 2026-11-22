@@ -130,6 +130,61 @@
         "native/mod-sdk/hellforge_components.h:206"
       ],
       "status": "pending_final_acceptance"
+    },
+    {
+      "id": "catalog_projectile_858e990758983401",
+      "source": "Arming delay",
+      "context": "P-34 爆炸 / fired.arming_delay",
+      "provisional": "解除保险延迟",
+      "reason": "SDK 标为未验证，实机确认延迟从何时计起。",
+      "references": [
+        "editor-catalog-secondary.json#/objects/19/page/0/subs/0/rows/0/label"
+      ],
+      "status": "pending_final_acceptance"
+    },
+    {
+      "id": "catalog_projectile_4958740296a0aec4",
+      "source": "Projectile (below heat level 1)",
+      "context": "LAS-17 投射物／attack.primary.projectile",
+      "provisional": "投射物（热量等级 1 以下）",
+      "reason": "热量阈值所对应的射弹行为待实机确认。",
+      "references": [
+        "editor-catalog-primary.json#/objects/45/page/0/subs/0/rows/0/label"
+      ],
+      "status": "pending_final_acceptance"
+    },
+    {
+      "id": "catalog_projectile_2962b3ed754b1ebe",
+      "source": "Projectile lifetime",
+      "context": "主副武器投射物 / projectile.lifetime",
+      "provisional": "投射物存续时间",
+      "reason": "暂译与 Expiry 区分，待确认后统一。",
+      "references": [
+        "editor-catalog-primary.json#/objects/40/page/0/subs/1/rows/6/label"
+      ],
+      "status": "pending_final_acceptance"
+    },
+    {
+      "id": "catalog_projectile_942012820400ae1d",
+      "source": "Shrapnel count",
+      "context": "P-34 爆炸 / explosion.detonation.shrapnel_count",
+      "provisional": "破片数",
+      "reason": "暂按内部字段译，待确认对应投射物。",
+      "references": [
+        "editor-catalog-secondary.json#/objects/19/page/0/subs/1/rows/3/label"
+      ],
+      "status": "pending_final_acceptance"
+    },
+    {
+      "id": "catalog_projectile_04c2f3e971f708c9",
+      "source": "Explosion · Detonation",
+      "context": "P-34 爆炸子组",
+      "provisional": "爆炸 · 起爆",
+      "reason": "现采用「起爆」，与撞击、到期区分。",
+      "references": [
+        "editor-catalog-secondary.json#/objects/19/page/0/subs/1/title"
+      ],
+      "status": "pending_final_acceptance"
     }
   ],
   "equipmentNames": {

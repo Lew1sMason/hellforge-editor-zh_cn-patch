@@ -4,6 +4,7 @@
 
 ## 当前接续点
 
+- 主副武器投射物／爆炸组已合入独立预览。译表 212 条覆盖 68 个目录对象的 2,501 处标签，包括字段、组标题、子组和折叠行前缀。有同义的游戏简中时沿用，例如「内半径」「外半径」「空尖弹」「飞镖弹」。一审确认穿甲的 `direct` 是命中角度档，现用「直击」。尚待实机确认的术语集中在待决表。 [投射物译表](work/trial/catalog-projectile-draft.csv) · [本批构建与核对](work/trial/catalog-projectile.json)
 - 用户再次核查后发现，上一轮取得的游戏简中对照仍有大量条目未回填到预览。现已将原 179 项中的 110 处差异及新增 75 项投掷物、强化效果、护甲强化合入同一预览。254 项中 252 项按构建 `25480438` 的游戏字符串校订，2 项沿用用户裁定。名称源表和译表按对象 ID 复核，译表记录字符串 ID。 [名称译表](work/trial/catalog-equipment-names-draft.csv) · [本机全量对照](work/build/editor-0.4.2/catalog-game-name-audit.json)
 - 委托方已裁定两个缺少独立游戏标题的载具名称。`FRV (Super Earth variant)` 用「快速侦察载具（超级地球型）」，以「型」标示变体，和炮手、炽灼型、补给型三条具名载具区分。`GATER Oil Rig` 用任务文本的「地面全地形采集钻机」。名称译表及独立预览采用这两项。 [载具裁定及名称译表](work/trial/catalog-equipment-names-draft.csv)
 - 已把游戏原文核对扩大到 254 项。原 179 项中 67 项与试译一致，110 项有差异（含标点和型号排版），2 项无同名独立标题。上一轮 24 项待定名称之外，另有 93 项旧译要对齐。新增核对的 23 项投掷物、20 项强化效果和 32 项护甲强化均有简中标题；G-6 采用标题式字符串「破片弹」，表中保留「破片手雷」异文。 [本机全量对照](work/build/editor-0.4.2/catalog-game-name-audit.json)
@@ -55,6 +56,6 @@ Excel 批注保存在对应的 [浏览首批译表](work/trial/browse-draft.csv)
 ## 从这里继续
 
 1. 新会话先确认最近提交及 `work/trial/catalog-equipment-names.json`。优先用本机对照核订名称及已有游戏术语。对照由 `work/trial/read-game-text.py <游戏 data> <字符串索引 JSON>` 与 `work/trial/prepare-game-name-concordance.py <字符串索引 JSON> <隔离目录 catalog> <对照 JSON>` 生成。读取基线约 15 MiB，与全索引试读的两种语言结果一致。预览、编译工具、二进制和原始截图在本机忽略目录，译表、构建入口和验证记录入库。
-2. 下一批在 Ctrl+↓ 全展开状态逐屏核对主副武器，先补 P-2 等非 AR-59 对象的投射物字段，再接 `ARMORY`、`MELEE`、`UNDERBARRELS`、剩余操控与弹药字段，同步检查模组、更改和选项引用。随后按同样的全展开标准补攻防战略配备、支援武器、支援背包、载具和任务装备的字段、选项限定词及提示。`catalog-labels-source.csv` 的装备优先级提供原文定位。
+2. 下一批在 Ctrl+↓ 全展开状态继续核对主副武器的 `ARMORY`、`MELEE`、`UNDERBARRELS` 和剩余操控与弹药字段。投射物组的动态提示、选择器说明和选项限定词还需逐项核对，同时检查模组与更改页。随后补攻防战略配备、支援武器、支援背包、载具和任务装备的字段。`catalog-labels-source.csv` 提供原文定位。翻译工单可直接发给用户授权的 DSH，会话内提供同版本的游戏文本和字符串 ID，确认对应后直接采用游戏简中。
 3. 整合时从现有 21 条 `trial-source` 起跑 `work/trial/Prepare-BrowseViews.ps1`，用 `work/trial/Build-BrowseDetail.ps1 -Views` 重建 DLL 和跑三档字形检查。用 `work/trial/Build-EditorInspection.ps1 -Sweep` 重建截图程序，再运行 `work/trial/Inspect-Equipment.ps1` 点验装备批次。
 4. 目录翻译推到主要路径无成片英文后，再准备关键版本的拖放测试包和总验收清单，集中向用户确认待定词、实机操作和缩放。用户的上线验收结论单独写进 Git。
