@@ -4,6 +4,7 @@
 
 ## 当前接续点
 
+- 已从基线构建 `25480438` 的本机资源中读取英文和简中字符串，以相同字符串 ID 建立名称对照。179 个目录名称中 177 个匹配到游戏内标题，`FRV (Super Earth variant)` 与 `GATER Oil Rig` 未匹配同名标题。任务文本称 GATER 为「地面全地形采集钻机」。对照同时保留上轮试译、原始简中名称、Editor 带型号写法、资源路径和字段定位。基线目录的 179 个对象共 14,672 条字段记录。已确认 `Ergonomics` 的游戏译名为「人体工学性能」，替换「人机工效」有直接依据。 [本机生成的对照表](work/build/editor-0.4.2/catalog-game-strings.json)
 - 用户反馈 Ctrl+↓ 全展开后仍有成片英文，主副武器和战略配备的名称也未翻译。上一批只验了两件样本的选定分组，本轮将名称提前，并把真正的快捷键输入和展开结果纳入装备回归。焦点需在右侧字段区，快捷键展开当前对象页。AR-59 和 P-2 分别应展开 25、17 个分组和子组。
 - 装备名称批覆盖基线目录 179 个对象。主武器 56、副武器 25、进攻战略配备 20、防御战略配备 18、支援武器 35、支援背包 13、载具 11、任务战略配备 1。浏览列表及标题、搜索、模组、更改和选择器相关名称共用译文。型号、目录键、图标查询和预设识别沿用原数据。译名待裁定项见 `terminology-pending.json` 的 `equipmentNames`。 [名称译表](work/trial/catalog-equipment-names-draft.csv) · [名称批构建及验收记录](work/trial/catalog-equipment-names.json)
 - 装备目录首批已合入独立预览。取 AR-59 Suppressor 和 P-2 Peacemaker 的操控／射击与弹药分组，共 56 条，按目录键、原文字段和单位应用至主武器、副武器的同语境标签。浏览、模组、更改页共用字段译文，搜索结果沿用现有类别及装备类型译名。[装备首批译表](work/trial/catalog-equipment-draft.csv)
@@ -50,7 +51,7 @@ Excel 批注保存在对应的 [浏览首批译表](work/trial/browse-draft.csv)
 
 ## 从这里继续
 
-1. 新会话先确认最近提交及 `work/trial/catalog-equipment-names.json`。预览、编译工具、二进制和原始截图在本机忽略目录，译表、构建入口和验证记录入库。
+1. 新会话先确认最近提交及 `work/trial/catalog-equipment-names.json`。优先用本机对照核订名称及已有游戏术语。对照由 `work/trial/read-game-text.py <游戏 data> <字符串索引 JSON>` 与 `work/trial/prepare-game-name-concordance.py <字符串索引 JSON> <隔离目录 catalog> <对照 JSON>` 生成。读取基线约 15 MiB，与全索引试读的两种语言结果一致。预览、编译工具、二进制和原始截图在本机忽略目录，译表、构建入口和验证记录入库。
 2. 下一批在 Ctrl+↓ 全展开状态逐屏核对主副武器，先补 P-2 等非 AR-59 对象的投射物字段，再接 `ARMORY`、`MELEE`、`UNDERBARRELS`、剩余操控与弹药字段，同步检查模组、更改和选项引用。随后按同样的全展开标准补攻防战略配备、支援武器、支援背包、载具和任务装备的字段、选项限定词及提示。`catalog-labels-source.csv` 的装备优先级提供原文定位。
 3. 整合时从现有 21 条 `trial-source` 起跑 `work/trial/Prepare-BrowseViews.ps1`，用 `work/trial/Build-BrowseDetail.ps1 -Views` 重建 DLL 和跑三档字形检查。用 `work/trial/Build-EditorInspection.ps1 -Sweep` 重建截图程序，再运行 `work/trial/Inspect-Equipment.ps1` 点验装备批次。
 4. 目录翻译推到主要路径无成片英文后，再准备关键版本的拖放测试包和总验收清单，集中向用户确认待定词、实机操作和缩放。用户的上线验收结论单独写进 Git。
