@@ -1,11 +1,16 @@
 # HellForge Editor 简体中文交接
 
-2026-11-21。工作仓库位于 `E:\CN Translations\HellForge_ZH-CN\DS-HFeditorWorkspace`，分支为 `main`。启动新 Codex 会话后，在这个仓库读取 `AGENTS.md`、本交接和最新 Git 提交。
+2026-11-22 更新。工作仓库位于 `E:\CN Translations\HellForge_ZH-CN\DS-HFeditorWorkspace`，分支为 `main`。最新汉化与预览验证提交为 `ea1b424`。启动新 Codex 会话后，在这个仓库读取 `AGENTS.md`、本交接和最新 Git 提交。
 
 ## 当前接续点
 
-- 装备目录首批已合入独立预览。取 AR-59 Suppressor 和 P-2 Peacemaker 的操控／射击与弹药分组，共 56 条，按目录键、原文字段和单位应用至主武器、副武器的同语境标签。浏览、模组、更改页共用字段译文，搜索结果沿用现有类别及装备类型译名。审校、字形宽度和实测记录见 [装备首批构建记录](work/trial/catalog-equipment.json)，界面见 [截图总览](work/qa/editor-0.4.2-equipment-01.png)。
-- 最新常驻预览在 `work/build/editor-0.4.2/inspection-sweep/run-equipment/open-inspection.bat`。独立 D3D11 已点验搜索及跳转、两件装备的浏览、模组字段、预设导入暂存和更改列表。射击时静止的实际表现以及游戏内 F8 总验收仍待用户确认。
+- 装备目录首批已合入独立预览。取 AR-59 Suppressor 和 P-2 Peacemaker 的操控／射击与弹药分组，共 56 条，按目录键、原文字段和单位应用至主武器、副武器的同语境标签。浏览、模组、更改页共用字段译文，搜索结果沿用现有类别及装备类型译名。[装备首批译表](work/trial/catalog-equipment-draft.csv)
+- 90%、100%、150% 三档离线字形与宽度检查，以及 1600×900 独立 D3D11 七页渲染回归均通过。已点验非空搜索及跳转、两件装备的浏览、模拟模组字段、预设导入暂存和更改列表。原安装的两份 Editor DLL 哈希均与基线一致，本机最新预览 DLL 哈希与构建记录一致。[装备首批构建记录](work/trial/catalog-equipment.json) · [截图总览](work/qa/editor-0.4.2-equipment-01.png)
+- 游戏内 F8 总验收及「射击时保持静止」的实际表现待用户确认。术语待决表共 9 项，其中本批新增 7 项，留到总验收集中裁定。[术语待决表](work/trial/terminology-pending.json)
+
+## 打开独立预览
+
+在 Windows 文件资源管理器中打开本仓库的 `work/build/editor-0.4.2/inspection-sweep/run-equipment`，双击 `open-inspection.bat`。停止 Codex 任务或关闭聊天后，也可用同一脚本打开最近一次成功构建。若窗口已打开但面板未显示，按 F8。在「搜索」页输入 `AR-59` 或 `P-2 Peacemaker`，选中结果后按 Enter 跳到浏览页，按 Alt+F4 关闭窗口。[独立预览脚本](work/build/editor-0.4.2/inspection-sweep/run-equipment/open-inspection.bat)
 
 ## 目标与基线
 
@@ -24,11 +29,11 @@
 
 Excel 批注保存在对应的 [浏览首批译表](work/trial/browse-draft.csv) 和 [浏览明细译表](work/trial/browse-detail-draft.csv)。[术语待决表](work/trial/terminology-pending.json) 记录暂译、语境、来源和裁定状态。
 
-## 本轮交付与验证
+## 上一轮六页预览记录
 
 - 独立 DSH 一审已检查六页 112 条，提出两处修改。Codex 主助手完成二审，修正房主说明的拼接，并按启动器主表的实际证据把 `STATS` 描述为「属性页面」。字体检查发现 Lua 空组提示超宽，缩短后复测通过。审校和定稿见 [一审报告](work/trial/views-review.json)、[六页译表](work/trial/views-draft.csv)。
 - 已将六页文字和最新 86 条浏览明细合入同一份独立预览 DLL。90%、100%、150% 三档离线字形和受限宽度检查通过。D3D11 在 1600×900 分别渲染七页并逐页目视检查，模组、预设、日志包含模拟数据。[构建和验证记录](work/trial/browse-views.json) · [七页截图](work/qa/editor-0.4.2-seven-tabs.png)
-- 本机预览位于 `work/build/editor-0.4.2/inspection-sweep/run-views`，含 `open-inspection.bat`、DLL、七张原始截图及运行日志。独立数据约 56.7 MB。原启动器内置 DLL 与已部署 DLL 的 SHA-256 均与项目基线一致。该构建待实机验收。
+- 上一轮预览保存在 `work/build/editor-0.4.2/inspection-sweep/run-views`，其隔离目录数据继续供装备批次验证使用。
 
 ## 关键用户对话与执行约束
 
@@ -37,6 +42,7 @@ Excel 批注保存在对应的 [浏览首批译表](work/trial/browse-draft.csv)
 - 游戏副本启动异常。用户已排除代理造成许可证检查失败的可能，并报告打开会话日志时启动器崩溃。用户要求恢复先前的拖放安装方式，在原启动器自行验证。安装流程按逐文件备份、拖放安装、可回滚设计，参考 `work/manual-package/install.bat` 和同目录的备份、卸载脚本。
 - 用户报告 CSV 双击出现乱码。交给用户在 Windows Excel 打开的译表用 UTF-8 BOM、CRLF，提交前查记录数和格式。
 - 用户希望项目负责人做好拆单、二审、需求沟通和返工决策，翻译、一审、嵌字可交给组员。后续明确「你不要在 Codex 使用子代理了」。Codex 主助手直接执行。DSH 保持用户单独授权的范围，翻译和一审使用不同会话。一审确有需要才可用一名独立 DSH 审校员。简中互联网术语检索仅开放给一审和二审，用于核实有分歧的社区译法。
+- DSH 返回 `DeepSeek Messages transport failed` 时，在原会话重发同一工单并等待结果。此要求已写入 `AGENTS.md`，见 `cb2f251`。
 - 用户希望先独立运行，测试窗口可常驻以便看错译漏译。独立窗口使用 Editor 自身的 D3D11 渲染和模拟宿主，适合静态文案、字形、布局及页签检查。游戏实机和正式验收由用户完成。
 - 「创建 Git，记录包括本轮与之后的所有工作历史」。实质进展、用户裁定及验收结果都进 Git。用户要求本轮收尾写交接，并在新的 Codex 会话继续。
 
