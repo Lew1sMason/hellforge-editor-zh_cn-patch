@@ -1,5 +1,5 @@
 ﻿id,module,source,locator,translation,note
-search_placeholder,SEARCH,"Search every primary, secondary and throwable...",app_views.cpp::DrawSearch@L18,搜索所有主武器、副武器与投掷物……,
+search_placeholder,SEARCH,"Search every primary, secondary and throwable...",app_views.cpp::DrawSearch@L18,搜索装备与目录条目……,
 search_empty_query,SEARCH,"Type to search. Every word must match, in any order.",app_views.cpp::DrawSearch@L23,输入以搜索。每个词都须匹配，顺序不限。,
 search_no_match_prefix,SEARCH,"Nothing matches """,app_views.cpp::DrawSearch@L24,无匹配“,与 search_no_match_suffix 成对拼接，引号成对。
 search_no_match_suffix,SEARCH,""".",app_views.cpp::DrawSearch@L24,”。,接在玩家输入之后，与前半段引号成对。

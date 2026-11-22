@@ -1,16 +1,18 @@
 # HellForge Editor 简体中文交接
 
-2026-11-22 更新。工作仓库位于 `E:\CN Translations\HellForge_ZH-CN\DS-HFeditorWorkspace`，分支为 `main`。最新汉化与预览验证提交为 `ea1b424`。启动新 Codex 会话后，在这个仓库读取 `AGENTS.md`、本交接和最新 Git 提交。
+2026-11-22 更新。工作仓库位于 `E:\CN Translations\HellForge_ZH-CN\DS-HFeditorWorkspace`，分支为 `main`。启动新 Codex 会话后，在这个仓库读取 `AGENTS.md`、本交接和最新 Git 提交。
 
 ## 当前接续点
 
+- 用户反馈 Ctrl+↓ 全展开后仍有成片英文，主副武器和战略配备的名称也未翻译。上一批只验了两件样本的选定分组，本轮将名称提前，并把真正的快捷键输入和展开结果纳入装备回归。焦点需在右侧字段区，快捷键展开当前对象页。AR-59 和 P-2 分别应展开 25、17 个分组和子组。
+- 装备名称批覆盖基线目录 179 个对象。主武器 56、副武器 25、进攻战略配备 20、防御战略配备 18、支援武器 35、支援背包 13、载具 11、任务战略配备 1。浏览列表及标题、搜索、模组、更改和选择器相关名称共用译文。型号、目录键、图标查询和预设识别沿用原数据。译名待裁定项见 `terminology-pending.json` 的 `equipmentNames`。 [名称译表](work/trial/catalog-equipment-names-draft.csv) · [名称批构建及验收记录](work/trial/catalog-equipment-names.json)
 - 装备目录首批已合入独立预览。取 AR-59 Suppressor 和 P-2 Peacemaker 的操控／射击与弹药分组，共 56 条，按目录键、原文字段和单位应用至主武器、副武器的同语境标签。浏览、模组、更改页共用字段译文，搜索结果沿用现有类别及装备类型译名。[装备首批译表](work/trial/catalog-equipment-draft.csv)
 - 90%、100%、150% 三档离线字形与宽度检查，以及 1600×900 独立 D3D11 七页渲染回归均通过。已点验非空搜索及跳转、两件装备的浏览、模拟模组字段、预设导入暂存和更改列表。原安装的两份 Editor DLL 哈希均与基线一致，本机最新预览 DLL 哈希与构建记录一致。[装备首批构建记录](work/trial/catalog-equipment.json) · [截图总览](work/qa/editor-0.4.2-equipment-01.png)
-- 游戏内 F8 总验收及「射击时保持静止」的实际表现待用户确认。术语待决表共 9 项，其中本批新增 7 项，留到总验收集中裁定。[术语待决表](work/trial/terminology-pending.json)
+- 游戏内 F8 总验收及「射击时保持静止」的实际表现待用户确认。属性字段与装备名称的待定术语留到总验收集中裁定。[术语待决表](work/trial/terminology-pending.json)
 
 ## 打开独立预览
 
-在 Windows 文件资源管理器中打开本仓库的 `work/build/editor-0.4.2/inspection-sweep/run-equipment`，双击 `open-inspection.bat`。停止 Codex 任务或关闭聊天后，也可用同一脚本打开最近一次成功构建。若窗口已打开但面板未显示，按 F8。在「搜索」页输入 `AR-59` 或 `P-2 Peacemaker`，选中结果后按 Enter 跳到浏览页，按 Alt+F4 关闭窗口。[独立预览脚本](work/build/editor-0.4.2/inspection-sweep/run-equipment/open-inspection.bat)
+在 Windows 文件资源管理器中打开本仓库的 `work/build/editor-0.4.2/inspection-sweep/run-equipment`，双击 `open-inspection.bat`。停止 Codex 任务或关闭聊天后，也可用同一脚本打开最近一次成功构建。若窗口已打开但面板未显示，按 F8。在「搜索」页输入 `AR-59` 或 `和平制造者`，选中结果后按 Enter 跳到浏览页，再按 → 把焦点移到右侧字段区，按 Ctrl+↓ 全展开。按 PgDn 向下检查，按 Alt+F4 关闭窗口。[独立预览脚本](work/build/editor-0.4.2/inspection-sweep/run-equipment/open-inspection.bat)
 
 ## 目标与基线
 
@@ -48,7 +50,7 @@ Excel 批注保存在对应的 [浏览首批译表](work/trial/browse-draft.csv)
 
 ## 从这里继续
 
-1. 新会话先确认最近提交及 `work/trial/catalog-equipment.json`。预览、编译工具、二进制和原始截图在本机忽略目录，译表、补丁、构建入口、验证记录及截图总览已入库。
-2. 下一批沿用 `catalog-labels-source.csv` 的装备优先级，从主副武器的 `ARMORY`、`MELEE`、`UNDERBARRELS` 与操控、弹药剩余字段接续。同步核对模组与更改页引用。截图中仍可见 `MOD` 和 `PENDING` 等界面状态，需要纳入提验前的残留英文检查。
+1. 新会话先确认最近提交及 `work/trial/catalog-equipment-names.json`。预览、编译工具、二进制和原始截图在本机忽略目录，译表、构建入口和验证记录入库。
+2. 下一批在 Ctrl+↓ 全展开状态逐屏核对主副武器，先补 P-2 等非 AR-59 对象的投射物字段，再接 `ARMORY`、`MELEE`、`UNDERBARRELS`、剩余操控与弹药字段，同步检查模组、更改和选项引用。随后按同样的全展开标准补攻防战略配备、支援武器、支援背包、载具和任务装备的字段、选项限定词及提示。`catalog-labels-source.csv` 的装备优先级提供原文定位。
 3. 整合时从现有 21 条 `trial-source` 起跑 `work/trial/Prepare-BrowseViews.ps1`，用 `work/trial/Build-BrowseDetail.ps1 -Views` 重建 DLL 和跑三档字形检查。用 `work/trial/Build-EditorInspection.ps1 -Sweep` 重建截图程序，再运行 `work/trial/Inspect-Equipment.ps1` 点验装备批次。
 4. 目录翻译推到主要路径无成片英文后，再准备关键版本的拖放测试包和总验收清单，集中向用户确认待定词、实机操作和缩放。用户的上线验收结论单独写进 Git。

@@ -131,5 +131,35 @@
       ],
       "status": "pending_final_acceptance"
     }
-  ]
+  ],
+  "equipmentNames": {
+    "draft": "work/trial/catalog-equipment-names-draft.csv",
+    "status": "pending_final_acceptance",
+    "ids": [
+      "weapons/AR-2 Coyote",
+      "weapons/AR-23C Liberator Concussive",
+      "weapons/AR-23P Liberator Penetrator",
+      "weapons/AR-59 Suppressor",
+      "weapons/AR-61 Tenderizer",
+      "weapons/AR/GL-21 One-Two",
+      "weapons/R-6 Deadeye",
+      "weapons/SMG-203 Gallant",
+      "weapons/SMG-32 Reprimand",
+      "weapons/SG-225 Breaker",
+      "weapons/SG-8S Slugger",
+      "weapons/LAS-12 Sai",
+      "weapons/R/40-K Hot-Shot Marksman Rifle",
+      "weapons/VG-70 Variable",
+      "weapons/P-2 Peacemaker",
+      "weapons/CQC-19 Stun Lance",
+      "weapons/P-72 Crisper",
+      "weapons/SG-22 Bushwhacker",
+      "stratagems/A/AC-8 Autocannon Sentry",
+      "stratagems/E/AT-12 Anti-Tank Emplacement",
+      "stratagems/40-K Meltagun",
+      "stratagems/CQC-9 Defoliation Tool",
+      "stratagems/GL-52 De-Escalator",
+      "stratagems/MS-11 Solo Silo"
+    ]
+  }
 }

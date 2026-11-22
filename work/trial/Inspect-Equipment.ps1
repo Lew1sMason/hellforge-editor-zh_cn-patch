@@ -22,14 +22,7 @@ Get-ChildItem -LiteralPath $source -File | Where-Object {
 
 $settings = @{
     ui_sounds = $false
-    open = @(
-        'weapons/AR-59 Suppressor|c|fire',
-        'weapons/AR-59 Suppressor|c|fire|Handling',
-        'weapons/AR-59 Suppressor|c|fire|Fire',
-        'weapons/AR-59 Suppressor|c|fire|Fire mode',
-        'weapons/P-2 Peacemaker|c|ammo',
-        'weapons/P-2 Peacemaker|c|ammo|Ammunition'
-    )
+    open = @()
 }
 $settings | ConvertTo-Json -Compress |
     Set-Content -LiteralPath (Join-Path $catalog 'editor-settings.json') -Encoding utf8NoBOM
@@ -45,4 +38,32 @@ $preset = @{
 $preset | ConvertTo-Json -Depth 4 -Compress |
     Set-Content -LiteralPath (Join-Path $presets 'editor-equipment.hd2rpreset.json') -Encoding utf8NoBOM
 
-& (Join-Path $run 'inspect-overlay.exe') (Join-Path $run 'hellforge_editor.dll') $catalog $screenshots --equipment
+$nameDraft = Import-Csv -LiteralPath (Join-Path $PSScriptRoot 'catalog-equipment-names-draft.csv')
+$secondary = $nameDraft | Where-Object id -CEQ 'weapons/P-2 Peacemaker'
+$previousQuery = $env:HF_INSPECTION_SECONDARY_QUERY
+try {
+    $env:HF_INSPECTION_SECONDARY_QUERY = $secondary.translation.Split(' ', 2)[1]
+    & (Join-Path $run 'inspect-overlay.exe') (Join-Path $run 'hellforge_editor.dll') $catalog $screenshots --equipment
+} finally {
+    $env:HF_INSPECTION_SECONDARY_QUERY = $previousQuery
+}
+
+$open = (Get-Content -Raw -LiteralPath (Join-Path $catalog 'editor-settings.json') | ConvertFrom-Json).open
+foreach ($sample in @(@('primary', 'weapons/AR-59 Suppressor'), @('secondary', 'weapons/P-2 Peacemaker'))) {
+    $category, $id = $sample
+    $objects = (Get-Content -Raw -LiteralPath (Join-Path $catalog "editor-catalog-$category.json") | ConvertFrom-Json).objects
+    $object = $objects | Where-Object id -CEQ $id
+    if (!$object) { throw "Inspection catalog is missing $id." }
+    $keys = foreach ($group in $object.page) {
+        if ($group.plain) { continue }
+        "$id|$($group.key)"
+        if (!$group.flat) {
+            foreach ($part in $group.subs) {
+                if (!$part.fold) { "$id|$($part.key)" }
+            }
+        }
+    }
+    $missing = @($keys | Where-Object { $_ -cnotin $open })
+    if ($missing.Count) { throw "Ctrl+Down did not open $($missing -join ', ')." }
+    Write-Output "Ctrl+Down opened $(@($keys).Count) groups and subgroups for $id."
+}

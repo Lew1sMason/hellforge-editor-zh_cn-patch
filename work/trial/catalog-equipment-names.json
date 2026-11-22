@@ -1,0 +1,44 @@
+{
+  "editorVersion": "0.4.2",
+  "gameBuild": "25480438",
+  "upstreamCommit": "d8a8b46ea830d0a3b8811199180563a803a79bbb",
+  "catalogueObjectsByCategory": {
+    "primary": 56,
+    "secondary": 25,
+    "offensive": 20,
+    "defensive": 18,
+    "support": 35,
+    "backpacks": 13,
+    "vehicles": 11,
+    "mission": 1
+  },
+  "sourceCsvSha256": "B629BF39C8BD9E002B3ADC93E000ED0817DD872199B3B7BB122D11361FBC4773",
+  "reviewedDraftSha256": "26E1EFCF43D23E4B5B89B50C74013E7A8E29C53E5EB108F368C55CECE50621B1",
+  "previewDllSha256": "FE31103BB5E40A372FC6899EEBEEFB5F8DFB4089834A70F07BEFE03BDFEE5F5E",
+  "review": {
+    "translated": 178,
+    "preservedModelName": "AX/ARC-3 K-9",
+    "displayAliases": 367,
+    "firstReview": "独立 DSH 一审核对 179 条对象名及型号，标出 EAT、FX-12 与 R-63CS 的改译项。",
+    "secondReview": "二审核对有分歧的简中名称，修订 EAT-17、EAT-700、FX-12、R-63CS、M-1000、P-11、AX/TX-13 与 B-100。资料链接见译表。",
+    "pendingNames": 24,
+    "pendingList": "work/trial/terminology-pending.json#equipmentNames"
+  },
+  "checks": {
+    "csv": "179 rows, all IDs and source locators match the baseline directory data, UTF-8 BOM and CRLF",
+    "offlineScales": [90, 100, 150],
+    "nameAndAliasFontCasesPerScale": 725,
+    "renderer": "Direct3D 11, standalone fixture, 1600×900",
+    "renderedFrames": ["English-model search", "primary fully expanded", "secondary fully expanded", "mods", "preset staging", "changes"],
+    "chineseSearch": "Searched for 和平制造者 by Chinese name alone, pressed Enter and reached P-2 Peacemaker.",
+    "ctrlDown": {
+      "AR-59 Suppressor": 25,
+      "P-2 Peacemaker": 17
+    },
+    "catalogueFilesMatchingExistingFixture": 26,
+    "bundledAndInstalledDllSha256": "73989B7828219A86E8C562247C78DCD56AA1C3077D284C825A9F221429221FB3",
+    "inGameAcceptance": "pending"
+  },
+  "remainingExpandedContent": "P-2 与其他装备的投射物、军械库、近战、下挂及追加属性，战略配备的字段、选项限定词和说明仍需分批补齐。",
+  "localPreview": "work/build/editor-0.4.2/inspection-sweep/run-equipment/open-inspection.bat"
+}

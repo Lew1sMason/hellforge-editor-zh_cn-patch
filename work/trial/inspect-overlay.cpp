@@ -29,7 +29,15 @@ static int EquipmentLive(HfMod* mod, HfRef ref, const HfField* field, HfLiveValu
     return applies;
 }
 
-static void EquipmentInput(HWND window, unsigned frame)
+static int EquipmentStat(HfMod* mod, const HfStat* stat, HfLiveValue* out)
+{
+    int applies = GetStat(mod, stat, out);
+    if (stat->resource == 0x70564BCA8BDD43D1ull && stat->record == 51 && stat->offset == 162128)
+        out->base.number = out->now.number = 337; // P-2 Peacemaker: its original projectile
+    return applies;
+}
+
+static bool EquipmentInput(HWND window, unsigned frame)
 {
     switch (frame) {
     case 20: case 56: case 76: case 80: case 84: case 96:
@@ -38,9 +46,29 @@ static void EquipmentInput(HWND window, unsigned frame)
         break;
     case 25: Type(window, "AR-59"); break;
     case 39: case 67: case 103: Key(window, VK_RETURN); break;
-    case 59: Key(window, VK_DELETE); break;
-    case 62: Type(window, "P-2 Peacemaker"); break;
+    case 43: case 69: Key(window, VK_RIGHT); break;
+    case 47: case 71: {
+        BYTE keyboard[256];
+        if (!GetKeyboardState(keyboard)) return false;
+        const BYTE previous = keyboard[VK_CONTROL];
+        keyboard[VK_CONTROL] |= 0x80;
+        if (!SetKeyboardState(keyboard)) return false;
+        Key(window, VK_DOWN);
+        keyboard[VK_CONTROL] = previous;
+        if (!SetKeyboardState(keyboard)) return false;
+        SendMessageW(window, WM_KEYUP, VK_CONTROL, 0xC0000000);
+        break;
     }
+    case 59: Key(window, VK_DELETE); break;
+    case 62: {
+        wchar_t query[128];
+        DWORD length = GetEnvironmentVariableW(L"HF_INSPECTION_SECONDARY_QUERY", query, sizeof query / sizeof *query);
+        if (!length || length >= sizeof query / sizeof *query) return false;
+        for (DWORD i = 0; i < length; ++i) SendMessageW(window, WM_CHAR, query[i], 0);
+        break;
+    }
+    }
+    return true;
 }
 
 static bool SaveFrame(const char* path, ID3D11Device* device, ID3D11DeviceContext* context,
@@ -120,7 +148,7 @@ int main(int argc, char** argv)
     g_api.set_live = SetLive;
     g_api.get_live = equipment ? EquipmentLive : GetLive;
     g_api.record = Record;
-    g_api.get_stat = GetStat;
+    g_api.get_stat = equipment ? EquipmentStat : GetStat;
     g_api.session = Session;
     g_api.content = Content;
     if (sweep) {
@@ -206,7 +234,10 @@ int main(int argc, char** argv)
         if (!IsWindow(window)) break;
         if (!sweep && IsIconic(window)) { Sleep(80); continue; }
         if (frame == 8) Key(window, VK_F8);
-        if (equipment) EquipmentInput(window, frame);
+        if (equipment && !EquipmentInput(window, frame)) {
+            fputs("Could not send the scripted search or Ctrl+Down to the inspection window.\n", stderr);
+            return 1;
+        }
         context->OMSetRenderTargets(1, &view, nullptr);
         context->ClearRenderTargetView(view, clear);
         const HRESULT shown = chain->Present(1, 0);

@@ -1,0 +1,180 @@
+﻿id,category,source,locator,translation,note
+weapons/AR-11 Arbitrator,primary,AR-11 Arbitrator,editor-catalog-primary.json#/objects/0/name,AR-11 仲裁者,
+weapons/AR-2 Coyote,primary,AR-2 Coyote,editor-catalog-primary.json#/objects/1/name,AR-2 野狼,本地术语待决表引社区 wiki 作「野狼」；官方简中未核实，待裁定。
+weapons/AR-23 Liberator,primary,AR-23 Liberator,editor-catalog-primary.json#/objects/2/name,AR-23 解放者,
+weapons/AR-23A Liberator Carbine,primary,AR-23A Liberator Carbine,editor-catalog-primary.json#/objects/3/name,AR-23A 解放者卡宾枪,
+weapons/AR-23C Liberator Concussive,primary,AR-23C Liberator Concussive,editor-catalog-primary.json#/objects/4/name,AR-23C 解放者震荡型,暂用「震荡型」；备选「解放者震荡」，待裁定。
+weapons/AR-23P Liberator Penetrator,primary,AR-23P Liberator Penetrator,editor-catalog-primary.json#/objects/5/name,AR-23P 解放者穿透型,暂用「穿透型」；备选「解放者穿透」，待裁定。
+weapons/AR-32 Pacifier,primary,AR-32 Pacifier,editor-catalog-primary.json#/objects/6/name,AR-32 安抚者,
+weapons/AR-59 Suppressor,primary,AR-59 Suppressor,editor-catalog-primary.json#/objects/7/name,AR-59 消音器,本地术语待决表引社区 wiki 作「消音器」；官方简中未核实，待裁定。
+weapons/AR-61 Tenderizer,primary,AR-61 Tenderizer,editor-catalog-primary.json#/objects/8/name,AR-61 肉锤,Tenderizer 指厨房肉锤；备选「嫩肉锤」「松肉锤」，待裁定。
+weapons/AR/GL-21 One-Two,primary,AR/GL-21 One-Two,editor-catalog-primary.json#/objects/9/name,AR/GL-21 连击,One-Two 指拳击一二连击；备选「一二式」，待裁定。
+weapons/BR-14 Adjudicator,primary,BR-14 Adjudicator,editor-catalog-primary.json#/objects/10/name,BR-14 裁决者,
+weapons/MA5C Assault Rifle,primary,MA5C Assault Rifle,editor-catalog-primary.json#/objects/11/name,MA5C 突击步枪,
+weapons/StA-52 Assault Rifle,primary,StA-52 Assault Rifle,editor-catalog-primary.json#/objects/12/name,StA-52 突击步枪,
+weapons/R-2 Amendment,primary,R-2 Amendment,editor-catalog-primary.json#/objects/13/name,R-2 修正案,
+weapons/R-2124 Constitution,primary,R-2124 Constitution,editor-catalog-primary.json#/objects/14/name,R-2124 宪法,
+weapons/R-4 Hyena,primary,R-4 Hyena,editor-catalog-primary.json#/objects/15/name,R-4 鬣狗,
+weapons/R-6 Deadeye,primary,R-6 Deadeye,editor-catalog-primary.json#/objects/16/name,R-6 死眼,Deadeye 字面「死眼」；备选「神枪手」，待裁定。
+weapons/R-63 Diligence,primary,R-63 Diligence,editor-catalog-primary.json#/objects/17/name,R-63 勤勉,
+weapons/R-63CS Diligence Counter Sniper,primary,R-63CS Diligence Counter Sniper,editor-catalog-primary.json#/objects/18/name,R-63CS 反狙击“勤勉”,沿用 R-63「勤勉」系列名。社区用法 https://helldivers.wiki.gg/zh/wiki/R-63CS_Diligence_Counter_Sniper
+weapons/R-72 Censor,primary,R-72 Censor,editor-catalog-primary.json#/objects/19/name,R-72 审查官,
+weapons/M7S SMG,primary,M7S SMG,editor-catalog-primary.json#/objects/20/name,M7S 冲锋枪,
+weapons/MP-98 Knight,primary,MP-98 Knight,editor-catalog-primary.json#/objects/21/name,MP-98 骑士,
+weapons/SMG-203 Gallant,primary,SMG-203 Gallant,editor-catalog-primary.json#/objects/22/name,SMG-203 豪侠,Gallant 义为英勇；备选「勇士」「骁勇」，待裁定。
+weapons/SMG-32 Reprimand,primary,SMG-32 Reprimand,editor-catalog-primary.json#/objects/23/name,SMG-32 训诫,备选「训斥」，待裁定。
+weapons/SMG-37 Defender,primary,SMG-37 Defender,editor-catalog-primary.json#/objects/24/name,SMG-37 防卫者,
+weapons/SMG-72 Pummeler,primary,SMG-72 Pummeler,editor-catalog-primary.json#/objects/25/name,SMG-72 痛击者,
+weapons/SMG/FLAM-34 Stoker,primary,SMG/FLAM-34 Stoker,editor-catalog-primary.json#/objects/26/name,SMG/FLAM-34 司炉,
+weapons/StA-11 SMG,primary,StA-11 SMG,editor-catalog-primary.json#/objects/27/name,StA-11 冲锋枪,
+weapons/DBS-2 Double Freedom,primary,DBS-2 Double Freedom,editor-catalog-primary.json#/objects/28/name,DBS-2 双重自由,
+weapons/M90A Shotgun,primary,M90A Shotgun,editor-catalog-primary.json#/objects/29/name,M90A 霰弹枪,
+weapons/SG-20 Halt,primary,SG-20 Halt,editor-catalog-primary.json#/objects/30/name,SG-20 止步,
+weapons/SG-225 Breaker,primary,SG-225 Breaker,editor-catalog-primary.json#/objects/31/name,SG-225 破坏者,暂译「破坏者」；官方简中未核实，待裁定。
+weapons/SG-225IE Breaker Incendiary,primary,SG-225IE Breaker Incendiary,editor-catalog-primary.json#/objects/32/name,SG-225IE 燃烧破坏者,
+weapons/SG-225SP Breaker Spray&Pray,primary,SG-225SP Breaker Spray&Pray,editor-catalog-primary.json#/objects/33/name,SG-225SP 扫射破坏者,
+weapons/SG-451 Cookout,primary,SG-451 Cookout,editor-catalog-primary.json#/objects/34/name,SG-451 烧烤,与 AX/FLAM-75 热狗同为食物类名称，注意区分。
+weapons/SG-8 Punisher,primary,SG-8 Punisher,editor-catalog-primary.json#/objects/35/name,SG-8 惩罚者,
+weapons/SG-8S Slugger,primary,SG-8S Slugger,editor-catalog-primary.json#/objects/36/name,SG-8S 猛击者,Slugger 指独头弹或重击；备选「独头弹」，待裁定。
+weapons/SG-97 Sweeper,primary,SG-97 Sweeper,editor-catalog-primary.json#/objects/37/name,SG-97 清扫者,
+weapons/CB-9 Exploding Crossbow,primary,CB-9 Exploding Crossbow,editor-catalog-primary.json#/objects/38/name,CB-9 爆炸弩,
+weapons/GL-15 Evictor,primary,GL-15 Evictor,editor-catalog-primary.json#/objects/39/name,GL-15 驱逐者,
+weapons/R-36 Eruptor,primary,R-36 Eruptor,editor-catalog-primary.json#/objects/40/name,R-36 喷发者,
+weapons/ARC-12 Blitzer,primary,ARC-12 Blitzer,editor-catalog-primary.json#/objects/41/name,ARC-12 闪击者,
+weapons/LAS-12 Sai,primary,LAS-12 Sai,editor-catalog-primary.json#/objects/42/name,LAS-12 三叉刺,Sai 为三叉刺类短兵器；社区译名未核实，待裁定。
+weapons/LAS-13 Trident,primary,LAS-13 Trident,editor-catalog-primary.json#/objects/43/name,LAS-13 三叉戟,
+weapons/LAS-16 Sickle,primary,LAS-16 Sickle,editor-catalog-primary.json#/objects/44/name,LAS-16 镰刀,与 LAS-5 大镰刀同属镰刃名，靠型号区分。
+weapons/LAS-17 Double-Edge Sickle,primary,LAS-17 Double-Edge Sickle,editor-catalog-primary.json#/objects/45/name,LAS-17 双刃镰刀,
+weapons/LAS-22 Shear,primary,LAS-22 Shear,editor-catalog-primary.json#/objects/46/name,LAS-22 剪切者,
+weapons/LAS-5 Scythe,primary,LAS-5 Scythe,editor-catalog-primary.json#/objects/47/name,LAS-5 大镰刀,与 LAS-16 镰刀区分。
+weapons/PLAS-1 Scorcher,primary,PLAS-1 Scorcher,editor-catalog-primary.json#/objects/48/name,PLAS-1 灼烧者,
+weapons/PLAS-101 Purifier,primary,PLAS-101 Purifier,editor-catalog-primary.json#/objects/49/name,PLAS-101 净化者,
+weapons/PLAS-39 Accelerator Rifle,primary,PLAS-39 Accelerator Rifle,editor-catalog-primary.json#/objects/50/name,PLAS-39 加速步枪,
+weapons/R/40-K Hot-Shot Marksman Rifle,primary,R/40-K Hot-Shot Marksman Rifle,editor-catalog-primary.json#/objects/51/name,R/40-K 热射射手步枪,战锤 40K 联动；Hot-Shot 采用 40K 简中「热射」；备选「神射手步枪」，待裁定。
+weapons/SG-8P Punisher Plasma,primary,SG-8P Punisher Plasma,editor-catalog-primary.json#/objects/52/name,SG-8P 等离子惩罚者,
+weapons/FLAM-66 Torcher,primary,FLAM-66 Torcher,editor-catalog-primary.json#/objects/53/name,FLAM-66 火炬手,
+weapons/JAR-5 Dominator,primary,JAR-5 Dominator,editor-catalog-primary.json#/objects/54/name,JAR-5 支配者,
+weapons/VG-70 Variable,primary,VG-70 Variable,editor-catalog-primary.json#/objects/55/name,VG-70 变量,Variable 字面「变量」；备选「可变式」，待裁定。
+weapons/M6C/SOCOM Pistol,secondary,M6C/SOCOM Pistol,editor-catalog-secondary.json#/objects/0/name,M6C/SOCOM 手枪,
+weapons/P-113 Verdict,secondary,P-113 Verdict,editor-catalog-secondary.json#/objects/1/name,P-113 裁决,
+weapons/P-19 Redeemer,secondary,P-19 Redeemer,editor-catalog-secondary.json#/objects/2/name,P-19 救赎者,
+weapons/P-2 Peacemaker,secondary,P-2 Peacemaker,editor-catalog-secondary.json#/objects/3/name,P-2 和平制造者,暂译「和平制造者」；官方简中未核实，待裁定。
+weapons/P-4 Senator,secondary,P-4 Senator,editor-catalog-secondary.json#/objects/4/name,P-4 参议员,
+weapons/P-69 Veto,secondary,P-69 Veto,editor-catalog-secondary.json#/objects/5/name,P-69 否决,
+weapons/P-92 Warrant,secondary,P-92 Warrant,editor-catalog-secondary.json#/objects/6/name,P-92 逮捕令,
+weapons/CQC-19 Stun Lance,secondary,CQC-19 Stun Lance,editor-catalog-secondary.json#/objects/7/name,CQC-19 眩晕长枪,备选「眩晕长矛」，待裁定。
+weapons/CQC-2 Saber,secondary,CQC-2 Saber,editor-catalog-secondary.json#/objects/8/name,CQC-2 军刀,
+weapons/CQC-30 Stun Baton,secondary,CQC-30 Stun Baton,editor-catalog-secondary.json#/objects/9/name,CQC-30 眩晕警棍,
+weapons/CQC-42 Machete,secondary,CQC-42 Machete,editor-catalog-secondary.json#/objects/10/name,CQC-42 砍刀,
+weapons/CQC-5 Combat Hatchet,secondary,CQC-5 Combat Hatchet,editor-catalog-secondary.json#/objects/11/name,CQC-5 战斗手斧,
+weapons/CQC-73 Entrenchment Tool,secondary,CQC-73 Entrenchment Tool,editor-catalog-secondary.json#/objects/12/name,CQC-73 掘壕工具,与支援武器 CQC-72 英文名相同，中文暂同译，靠型号区分。
+weapons/GP-20 Ultimatum,secondary,GP-20 Ultimatum,editor-catalog-secondary.json#/objects/13/name,GP-20 最后通牒,
+weapons/GP-31 Grenade Pistol,secondary,GP-31 Grenade Pistol,editor-catalog-secondary.json#/objects/14/name,GP-31 榴弹手枪,
+weapons/LAS-58 Talon,secondary,LAS-58 Talon,editor-catalog-secondary.json#/objects/15/name,LAS-58 利爪,
+weapons/LAS-7 Dagger,secondary,LAS-7 Dagger,editor-catalog-secondary.json#/objects/16/name,LAS-7 匕首,
+weapons/P-11 Stim Pistol,secondary,P-11 Stim Pistol,editor-catalog-secondary.json#/objects/17/name,P-11 治疗剂手枪,治疗剂语境。社区用法 https://helldivers.wiki.gg/zh/wiki/P-11_Stim_Pistol
+weapons/P-33 Missile Pistol,secondary,P-33 Missile Pistol,editor-catalog-secondary.json#/objects/18/name,P-33 导弹手枪,
+weapons/P-34 Breacher,secondary,P-34 Breacher,editor-catalog-secondary.json#/objects/19/name,P-34 破门者,与 SG-225 破坏者、CQC-20 破门锤近名，注意区分。
+weapons/P-35 Re-Educator,secondary,P-35 Re-Educator,editor-catalog-secondary.json#/objects/20/name,P-35 再教育者,
+weapons/P-72 Crisper,secondary,P-72 Crisper,editor-catalog-secondary.json#/objects/21/name,P-72 脆化者,备选「酥脆者」，待裁定。
+weapons/P/40-K Bolt Pistol,secondary,P/40-K Bolt Pistol,editor-catalog-secondary.json#/objects/22/name,P/40-K 爆弹手枪,战锤 40K 联动；Bolt 采用 40K 简中「爆弹」。
+weapons/PLAS-15 Loyalist,secondary,PLAS-15 Loyalist,editor-catalog-secondary.json#/objects/23/name,PLAS-15 忠诚者,
+weapons/SG-22 Bushwhacker,secondary,SG-22 Bushwhacker,editor-catalog-secondary.json#/objects/24/name,SG-22 伏击者,Bushwhacker 指伏击者或游击者；社区译名未核实，待裁定。
+stratagems/Orbital 120mm HE Barrage,offensive,Orbital 120mm HE Barrage,editor-catalog-offensive.json#/objects/0/name,轨道 120mm 高爆弹幕,
+stratagems/Orbital 380mm HE Barrage,offensive,Orbital 380mm HE Barrage,editor-catalog-offensive.json#/objects/1/name,轨道 380mm 高爆弹幕,
+stratagems/Orbital Airburst Strike,offensive,Orbital Airburst Strike,editor-catalog-offensive.json#/objects/2/name,轨道空爆打击,
+stratagems/Orbital EMS Strike,offensive,Orbital EMS Strike,editor-catalog-offensive.json#/objects/3/name,轨道电磁打击,
+stratagems/Orbital Gas Strike,offensive,Orbital Gas Strike,editor-catalog-offensive.json#/objects/4/name,轨道毒气打击,
+stratagems/Orbital Gatling Barrage,offensive,Orbital Gatling Barrage,editor-catalog-offensive.json#/objects/5/name,轨道加特林弹幕,
+stratagems/Orbital Laser,offensive,Orbital Laser,editor-catalog-offensive.json#/objects/6/name,轨道激光,
+stratagems/Orbital Napalm Barrage,offensive,Orbital Napalm Barrage,editor-catalog-offensive.json#/objects/7/name,轨道凝固汽油弹幕,
+stratagems/Orbital Precision Strike,offensive,Orbital Precision Strike,editor-catalog-offensive.json#/objects/8/name,轨道精准打击,
+stratagems/Orbital Railcannon Strike,offensive,Orbital Railcannon Strike,editor-catalog-offensive.json#/objects/9/name,轨道磁轨炮打击,与 RS-422 磁轨炮同词根；「打击」区分两者。
+stratagems/Orbital Smoke Strike,offensive,Orbital Smoke Strike,editor-catalog-offensive.json#/objects/10/name,轨道烟雾打击,
+stratagems/Orbital Walking Barrage,offensive,Orbital Walking Barrage,editor-catalog-offensive.json#/objects/11/name,轨道游走弹幕,
+stratagems/Eagle 110mm Rocket Pods,offensive,Eagle 110mm Rocket Pods,editor-catalog-offensive.json#/objects/12/name,鹰式 110mm 火箭巢,
+stratagems/Eagle 500kg Bomb,offensive,Eagle 500kg Bomb,editor-catalog-offensive.json#/objects/13/name,鹰式 500kg 炸弹,
+stratagems/Eagle Airstrike,offensive,Eagle Airstrike,editor-catalog-offensive.json#/objects/14/name,鹰式空袭,
+stratagems/Eagle Cluster Bomb,offensive,Eagle Cluster Bomb,editor-catalog-offensive.json#/objects/15/name,鹰式集束炸弹,
+stratagems/Eagle Gas Airstrike,offensive,Eagle Gas Airstrike,editor-catalog-offensive.json#/objects/16/name,鹰式毒气空袭,
+stratagems/Eagle Napalm Airstrike,offensive,Eagle Napalm Airstrike,editor-catalog-offensive.json#/objects/17/name,鹰式凝固汽油空袭,
+stratagems/Eagle Smoke Strike,offensive,Eagle Smoke Strike,editor-catalog-offensive.json#/objects/18/name,鹰式烟雾打击,
+stratagems/Eagle Strafing Run,offensive,Eagle Strafing Run,editor-catalog-offensive.json#/objects/19/name,鹰式扫射,
+stratagems/A/AC-8 Autocannon Sentry,defensive,A/AC-8 Autocannon Sentry,editor-catalog-defensive.json#/objects/0/name,A/AC-8 机炮哨戒塔,Sentry 暂译「哨戒塔」；社区亦见「哨戒炮」，待裁定。
+stratagems/A/ARC-3 Tesla Tower,defensive,A/ARC-3 Tesla Tower,editor-catalog-defensive.json#/objects/1/name,A/ARC-3 特斯拉塔,
+stratagems/A/FLAM-40 Flame Sentry,defensive,A/FLAM-40 Flame Sentry,editor-catalog-defensive.json#/objects/2/name,A/FLAM-40 火焰哨戒塔,
+stratagems/A/G-16 Gatling Sentry,defensive,A/G-16 Gatling Sentry,editor-catalog-defensive.json#/objects/3/name,A/G-16 加特林哨戒塔,
+stratagems/A/GM-17 Gas Mortar Sentry,defensive,A/GM-17 Gas Mortar Sentry,editor-catalog-defensive.json#/objects/4/name,A/GM-17 毒气迫击炮哨戒塔,
+stratagems/A/LAS-98 Laser Sentry,defensive,A/LAS-98 Laser Sentry,editor-catalog-defensive.json#/objects/5/name,A/LAS-98 激光哨戒塔,
+stratagems/A/M-12 Mortar Sentry,defensive,A/M-12 Mortar Sentry,editor-catalog-defensive.json#/objects/6/name,A/M-12 迫击炮哨戒塔,
+stratagems/A/M-23 EMS Mortar Sentry,defensive,A/M-23 EMS Mortar Sentry,editor-catalog-defensive.json#/objects/7/name,A/M-23 电磁迫击炮哨戒塔,
+stratagems/A/MG-43 Machine Gun Sentry,defensive,A/MG-43 Machine Gun Sentry,editor-catalog-defensive.json#/objects/8/name,A/MG-43 机枪哨戒塔,
+stratagems/A/MLS-4X Rocket Sentry,defensive,A/MLS-4X Rocket Sentry,editor-catalog-defensive.json#/objects/9/name,A/MLS-4X 火箭哨戒塔,
+stratagems/E/AT-12 Anti-Tank Emplacement,defensive,E/AT-12 Anti-Tank Emplacement,editor-catalog-defensive.json#/objects/10/name,E/AT-12 反坦克炮台,Emplacement 暂译「炮台」；社区亦见「阵地」，待裁定。
+stratagems/E/GL-21 Grenadier Battlement,defensive,E/GL-21 Grenadier Battlement,editor-catalog-defensive.json#/objects/11/name,E/GL-21 掷弹兵堡垒,与 TD-220 堡垒近名，注意区分。
+stratagems/E/MG-101 HMG Emplacement,defensive,E/MG-101 HMG Emplacement,editor-catalog-defensive.json#/objects/12/name,E/MG-101 重机枪炮台,
+stratagems/FX-12 Shield Generator Relay,defensive,FX-12 Shield Generator Relay,editor-catalog-defensive.json#/objects/13/name,FX-12 防护罩生成中继器,补回 Relay，区分固定防御与 SH-32 背包。社区用法 https://helldivers.wiki.gg/zh/wiki/FX-12_Shield_Generator_Relay?variant=zh-hans
+stratagems/MD-17 Anti-Tank Mines,defensive,MD-17 Anti-Tank Mines,editor-catalog-defensive.json#/objects/14/name,MD-17 反坦克地雷,
+stratagems/MD-6 Anti-Personnel Minefield,defensive,MD-6 Anti-Personnel Minefield,editor-catalog-defensive.json#/objects/15/name,MD-6 反步兵雷区,
+stratagems/MD-8 Gas Mines,defensive,MD-8 Gas Mines,editor-catalog-defensive.json#/objects/16/name,MD-8 毒气地雷,
+stratagems/MD-I4 Incendiary Mines,defensive,MD-I4 Incendiary Mines,editor-catalog-defensive.json#/objects/17/name,MD-I4 燃烧地雷,
+stratagems/40-K Meltagun,support,40-K Meltagun,editor-catalog-support.json#/objects/0/name,40-K 热熔枪,战锤 40K 联动；Meltagun 采用 40K 简中「热熔枪」，待裁定。
+stratagems/AC-8 Autocannon,support,AC-8 Autocannon,editor-catalog-support.json#/objects/1/name,AC-8 机炮,
+stratagems/APW-1 Anti-Materiel Rifle,support,APW-1 Anti-Materiel Rifle,editor-catalog-support.json#/objects/2/name,APW-1 反器材步枪,
+stratagems/ARC-3 Arc Thrower,support,ARC-3 Arc Thrower,editor-catalog-support.json#/objects/3/name,ARC-3 电弧发射器,
+stratagems/B/FLAM-80 Cremator,support,B/FLAM-80 Cremator,editor-catalog-support.json#/objects/4/name,B/FLAM-80 火化者,与 M-104 焚化者 FRV 近名，注意区分。
+stratagems/B/MD C4 Pack,support,B/MD C4 Pack,editor-catalog-support.json#/objects/5/name,B/MD C4 炸药包,
+stratagems/CQC-1 One True Flag,support,CQC-1 One True Flag,editor-catalog-support.json#/objects/6/name,CQC-1 唯一真旗,One True Flag 为宣传式名称，直译。
+stratagems/CQC-20 Breaching Hammer,support,CQC-20 Breaching Hammer,editor-catalog-support.json#/objects/7/name,CQC-20 破门锤,与 P-34 破门者近名，注意区分。
+stratagems/CQC-9 Defoliation Tool,support,CQC-9 Defoliation Tool,editor-catalog-support.json#/objects/8/name,CQC-9 除叶工具,Defoliation 指去叶或落叶剂；暂直译「除叶工具」，待裁定。
+stratagems/EAT-17 Expendable Anti-Tank,support,EAT-17 Expendable Anti-Tank,editor-catalog-support.json#/objects/9/name,EAT-17 消耗性反坦克武器,一审指出「炮」误导类别。社区用法 https://helldivers.wiki.gg/zh/wiki/EAT-17_消耗性反坦克武器
+stratagems/EAT-411 Leveller,support,EAT-411 Leveller,editor-catalog-support.json#/objects/10/name,EAT-411 夷平者,
+stratagems/EAT-700 Expendable Napalm,support,EAT-700 Expendable Napalm,editor-catalog-support.json#/objects/11/name,EAT-700 消耗性凝固汽油弹,与 EAT-17 统一「消耗性」，保留可核实的社区名称。https://helldivers.wiki.gg/zh/wiki/EAT-700_消耗性凝固汽油弹
+stratagems/FAF-14 Spear,support,FAF-14 Spear,editor-catalog-support.json#/objects/12/name,FAF-14 长矛,
+stratagems/FLAM-40 Flamethrower,support,FLAM-40 Flamethrower,editor-catalog-support.json#/objects/13/name,FLAM-40 火焰喷射器,
+stratagems/GL-21 Grenade Launcher,support,GL-21 Grenade Launcher,editor-catalog-support.json#/objects/14/name,GL-21 榴弹发射器,
+stratagems/GL-28 Belt-Fed Grenade Launcher,support,GL-28 Belt-Fed Grenade Launcher,editor-catalog-support.json#/objects/15/name,GL-28 弹链榴弹发射器,
+stratagems/GL-52 De-Escalator,support,GL-52 De-Escalator,editor-catalog-support.json#/objects/16/name,GL-52 缓和器,De-Escalator 字面「降级器」；暂取「缓和器」，待裁定。
+stratagems/GR-8 Recoilless Rifle,support,GR-8 Recoilless Rifle,editor-catalog-support.json#/objects/17/name,GR-8 无后坐力炮,
+stratagems/LAS-98 Laser Cannon,support,LAS-98 Laser Cannon,editor-catalog-support.json#/objects/18/name,LAS-98 激光炮,
+stratagems/LAS-99 Quasar Cannon,support,LAS-99 Quasar Cannon,editor-catalog-support.json#/objects/19/name,LAS-99 类星体炮,
+stratagems/M-1000 Maxigun,support,M-1000 Maxigun,editor-catalog-support.json#/objects/20/name,M-1000 重装机枪,避免与马克沁/马克西姆机枪混淆。社区用法 https://helldivers.wiki.gg/zh/wiki/M-1000_重装机枪
+stratagems/M-105 Stalwart,support,M-105 Stalwart,editor-catalog-support.json#/objects/21/name,M-105 坚定者,
+stratagems/MG-206 Heavy Machine Gun,support,MG-206 Heavy Machine Gun,editor-catalog-support.json#/objects/22/name,MG-206 重机枪,
+stratagems/MG-43 Machine Gun,support,MG-43 Machine Gun,editor-catalog-support.json#/objects/23/name,MG-43 机枪,
+stratagems/MGX-42 Bullet Storm,support,MGX-42 Bullet Storm,editor-catalog-support.json#/objects/24/name,MGX-42 弹雨,
+stratagems/MLS-4X Commando,support,MLS-4X Commando,editor-catalog-support.json#/objects/25/name,MLS-4X 突击队,
+stratagems/MS-11 Solo Silo,support,MS-11 Solo Silo,editor-catalog-support.json#/objects/26/name,MS-11 单兵发射井,Solo Silo 直译「单兵发射井」，待裁定。
+stratagems/PLAS-45 Epoch,support,PLAS-45 Epoch,editor-catalog-support.json#/objects/27/name,PLAS-45 纪元,
+stratagems/RL-77 Airburst Rocket Launcher,support,RL-77 Airburst Rocket Launcher,editor-catalog-support.json#/objects/28/name,RL-77 空爆火箭发射器,
+stratagems/RS-422 Railgun,support,RS-422 Railgun,editor-catalog-support.json#/objects/29/name,RS-422 磁轨炮,与轨道磁轨炮打击同词根，注意区分。
+stratagems/S-11 Speargun,support,S-11 Speargun,editor-catalog-support.json#/objects/30/name,S-11 鱼叉枪,与 FAF-14 长矛区分。
+stratagems/StA-X3 W.A.S.P. Launcher,support,StA-X3 W.A.S.P. Launcher,editor-catalog-support.json#/objects/31/name,StA-X3 W.A.S.P. 发射器,W.A.S.P. 缩写保留未译。
+stratagems/TX-41 Sterilizer,support,TX-41 Sterilizer,editor-catalog-support.json#/objects/32/name,TX-41 消毒器,
+weapons/CQC-72 Entrenchment Tool,support,CQC-72 Entrenchment Tool,editor-catalog-support.json#/objects/33/name,CQC-72 掘壕工具,与副武器 CQC-73 同名同译，靠型号区分。
+weapons/SG-88 Break-Action Shotgun,support,SG-88 Break-Action Shotgun,editor-catalog-support.json#/objects/34/name,SG-88 折管霰弹枪,
+stratagems/AX/AR-23 Guard Dog,backpacks,AX/AR-23 Guard Dog,editor-catalog-backpacks.json#/objects/0/name,AX/AR-23 护卫犬,
+stratagems/AX/ARC-3 K-9,backpacks,AX/ARC-3 K-9,editor-catalog-backpacks.json#/objects/1/name,AX/ARC-3 K-9,保留型号式装备名称。社区用法 https://helldivers.wiki.gg/zh/wiki/AX/ARC-3_K-9
+stratagems/AX/FLAM-75 Hot Dog,backpacks,AX/FLAM-75 Hot Dog,editor-catalog-backpacks.json#/objects/2/name,AX/FLAM-75 热狗,与 SG-451 烧烤同为食物类名称，注意区分。
+stratagems/AX/LAS-5 Rover,backpacks,AX/LAS-5 Rover,editor-catalog-backpacks.json#/objects/3/name,AX/LAS-5 漫游者,
+stratagems/AX/TX-13 Dog Breath,backpacks,AX/TX-13 Dog Breath,editor-catalog-backpacks.json#/objects/4/name,AX/TX-13 腐息,社区用法 https://helldivers.wiki.gg/zh/wiki/Equipment_Traits?variant=zh-cn
+stratagems/B-1 Supply Pack,backpacks,B-1 Supply Pack,editor-catalog-backpacks.json#/objects/5/name,B-1 补给包,
+stratagems/B-100 Portable Hellbomb,backpacks,B-100 Portable Hellbomb,editor-catalog-backpacks.json#/objects/6/name,B-100 便携式地狱火炸弹,社区用法 https://helldivers.wiki.gg/zh/wiki/Equipment_Traits?variant=zh-cn
+stratagems/LIFT-182 Warp Pack,backpacks,LIFT-182 Warp Pack,editor-catalog-backpacks.json#/objects/7/name,LIFT-182 跃迁背包,
+stratagems/LIFT-850 Jump Pack,backpacks,LIFT-850 Jump Pack,editor-catalog-backpacks.json#/objects/8/name,LIFT-850 跳跃背包,
+stratagems/LIFT-860 Hover Pack,backpacks,LIFT-860 Hover Pack,editor-catalog-backpacks.json#/objects/9/name,LIFT-860 悬浮背包,
+stratagems/SH-20 Ballistic Shield Backpack,backpacks,SH-20 Ballistic Shield Backpack,editor-catalog-backpacks.json#/objects/10/name,SH-20 弹道护盾背包,
+stratagems/SH-32 Shield Generator Pack,backpacks,SH-32 Shield Generator Pack,editor-catalog-backpacks.json#/objects/11/name,SH-32 护盾发生器背包,
+stratagems/SH-51 Directional Shield,backpacks,SH-51 Directional Shield,editor-catalog-backpacks.json#/objects/12/name,SH-51 定向护盾,
+stratagems/EXO-45 Patriot Exosuit,vehicles,EXO-45 Patriot Exosuit,editor-catalog-vehicles.json#/objects/0/name,EXO-45 爱国者外骨骼,
+stratagems/EXO-49 Emancipator Exosuit,vehicles,EXO-49 Emancipator Exosuit,editor-catalog-vehicles.json#/objects/1/name,EXO-49 解放者外骨骼,与 AR-23 解放者中文同名，靠型号区分。
+stratagems/EXO-51 Lumberer Exosuit,vehicles,EXO-51 Lumberer Exosuit,editor-catalog-vehicles.json#/objects/2/name,EXO-51 伐木者外骨骼,
+stratagems/EXO-55 Breakthrough Exosuit,vehicles,EXO-55 Breakthrough Exosuit,editor-catalog-vehicles.json#/objects/3/name,EXO-55 突破者外骨骼,
+stratagems/M-102 Gunner FRV,vehicles,M-102 Gunner FRV,editor-catalog-vehicles.json#/objects/4/name,M-102 炮手 FRV,FRV 为车型缩写，保留原文。
+stratagems/M-103 Supply FRV,vehicles,M-103 Supply FRV,editor-catalog-vehicles.json#/objects/5/name,M-103 补给 FRV,
+stratagems/M-104 Incinerator FRV,vehicles,M-104 Incinerator FRV,editor-catalog-vehicles.json#/objects/6/name,M-104 焚化者 FRV,
+stratagems/TD-110 Maelstrom,vehicles,TD-110 Maelstrom,editor-catalog-vehicles.json#/objects/7/name,TD-110 大漩涡,
+stratagems/TD-220 Bastion MK XVI,vehicles,TD-220 Bastion MK XVI,editor-catalog-vehicles.json#/objects/8/name,TD-220 堡垒 MK XVI,MK XVI 保留。
+vehicles/FRV (Super Earth variant),vehicles,FRV (Super Earth variant),editor-catalog-vehicles.json#/objects/9/name,FRV（超级地球型）,FRV 保留；括号改为全角。
+vehicles/GATER Oil Rig,vehicles,GATER Oil Rig,editor-catalog-vehicles.json#/objects/10/name,GATER 石油钻井平台,GATER 未在本地资料核实，疑为代号，保留原文。
+stratagems/Resupply,mission,Resupply,editor-catalog-mission.json#/objects/0/name,补给,与 B-1 补给包、M-103 补给 FRV 区分。
