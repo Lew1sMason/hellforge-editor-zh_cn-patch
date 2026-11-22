@@ -178,3 +178,78 @@ stratagems/TD-220 Bastion MK XVI,vehicles,TD-220 Bastion MK XVI,editor-catalog-v
 vehicles/FRV (Super Earth variant),vehicles,FRV (Super Earth variant),editor-catalog-vehicles.json#/objects/9/name
 vehicles/GATER Oil Rig,vehicles,GATER Oil Rig,editor-catalog-vehicles.json#/objects/10/name
 stratagems/Resupply,mission,Resupply,editor-catalog-mission.json#/objects/0/name
+throwables/G-10 Incendiary,throwables,G-10 Incendiary,editor-catalog-throwables.json#/objects/0/name
+throwables/G-12 High Explosive,throwables,G-12 High Explosive,editor-catalog-throwables.json#/objects/1/name
+throwables/G-6 Frag,throwables,G-6 Frag,editor-catalog-throwables.json#/objects/2/name
+throwables/G-7 Pineapple,throwables,G-7 Pineapple,editor-catalog-throwables.json#/objects/3/name
+throwables/TED-63 Dynamite,throwables,TED-63 Dynamite,editor-catalog-throwables.json#/objects/4/name
+throwables/G-109 Urchin,throwables,G-109 Urchin,editor-catalog-throwables.json#/objects/5/name
+throwables/G-123 Thermite,throwables,G-123 Thermite,editor-catalog-throwables.json#/objects/6/name
+throwables/G-13 Incendiary Impact,throwables,G-13 Incendiary Impact,editor-catalog-throwables.json#/objects/7/name
+throwables/G-142 Pyrotech,throwables,G-142 Pyrotech,editor-catalog-throwables.json#/objects/8/name
+throwables/G-16 Impact,throwables,G-16 Impact,editor-catalog-throwables.json#/objects/9/name
+throwables/G-23 Stun,throwables,G-23 Stun,editor-catalog-throwables.json#/objects/10/name
+throwables/G-3 Smoke,throwables,G-3 Smoke,editor-catalog-throwables.json#/objects/11/name
+throwables/G-31 Arc,throwables,G-31 Arc,editor-catalog-throwables.json#/objects/12/name
+throwables/G-4 Gas,throwables,G-4 Gas,editor-catalog-throwables.json#/objects/13/name
+throwables/G-48 Giga Grenade,throwables,G-48 Giga Grenade,editor-catalog-throwables.json#/objects/14/name
+throwables/G-50 Seeker,throwables,G-50 Seeker,editor-catalog-throwables.json#/objects/15/name
+throwables/G-60 Anti-Tank Seeker,throwables,G-60 Anti-Tank Seeker,editor-catalog-throwables.json#/objects/16/name
+throwables/G-8 Immolation,throwables,G-8 Immolation,editor-catalog-throwables.json#/objects/17/name
+throwables/G-89 Smokescreen,throwables,G-89 Smokescreen,editor-catalog-throwables.json#/objects/18/name
+throwables/G/40-K Melta Mine,throwables,G/40-K Melta Mine,editor-catalog-throwables.json#/objects/19/name
+throwables/G/SH-39 Shield,throwables,G/SH-39 Shield,editor-catalog-throwables.json#/objects/20/name
+throwables/K-2 Throwing Knife,throwables,K-2 Throwing Knife,editor-catalog-throwables.json#/objects/21/name
+throwables/TM-1 Lure Mine,throwables,TM-1 Lure Mine,editor-catalog-throwables.json#/objects/22/name
+boosters/Armed Resupply Pods,boosters,Armed Resupply Pods,editor-catalog-boosters.json#/objects/0/name
+boosters/Concealed Insertion,boosters,Concealed Insertion,editor-catalog-boosters.json#/objects/1/name
+boosters/Dead Sprint,boosters,Dead Sprint,editor-catalog-boosters.json#/objects/2/name
+boosters/Experimental Infusion,boosters,Experimental Infusion,editor-catalog-boosters.json#/objects/3/name
+boosters/Expert Extraction Pilot,boosters,Expert Extraction Pilot,editor-catalog-boosters.json#/objects/4/name
+boosters/Firebomb Hellpods,boosters,Firebomb Hellpods,editor-catalog-boosters.json#/objects/5/name
+boosters/Flexible Reinforcement Budget,boosters,Flexible Reinforcement Budget,editor-catalog-boosters.json#/objects/6/name
+boosters/Hellpod Space Optimization,boosters,Hellpod Space Optimization,editor-catalog-boosters.json#/objects/7/name
+boosters/Increased Reinforcement Budget,boosters,Increased Reinforcement Budget,editor-catalog-boosters.json#/objects/8/name
+boosters/Integrated Extinguishers,boosters,Integrated Extinguishers,editor-catalog-boosters.json#/objects/9/name
+boosters/Localization Confusion,boosters,Localization Confusion,editor-catalog-boosters.json#/objects/10/name
+boosters/Motivational Shocks,boosters,Motivational Shocks,editor-catalog-boosters.json#/objects/11/name
+boosters/Muscle Enhancement,boosters,Muscle Enhancement,editor-catalog-boosters.json#/objects/12/name
+boosters/Sample Extricator,boosters,Sample Extricator,editor-catalog-boosters.json#/objects/13/name
+boosters/Sample Scanner,boosters,Sample Scanner,editor-catalog-boosters.json#/objects/14/name
+boosters/Stamina Enhancement,boosters,Stamina Enhancement,editor-catalog-boosters.json#/objects/15/name
+boosters/Stun Pods,boosters,Stun Pods,editor-catalog-boosters.json#/objects/16/name
+boosters/Surplus EAT Allocation,boosters,Surplus EAT Allocation,editor-catalog-boosters.json#/objects/17/name
+boosters/UAV Recon Booster,boosters,UAV Recon Booster,editor-catalog-boosters.json#/objects/18/name
+boosters/Vitality Enhancement,boosters,Vitality Enhancement,editor-catalog-boosters.json#/objects/19/name
+perks/Acclimated,perks,Acclimated,editor-catalog-perks.json#/objects/0/name
+perks/Adreno-Defibrillator,perks,Adreno-Defibrillator,editor-catalog-perks.json#/objects/1/name
+perks/Advanced Filtration,perks,Advanced Filtration,editor-catalog-perks.json#/objects/2/name
+perks/Ballistic Padding,perks,Ballistic Padding,editor-catalog-perks.json#/objects/3/name
+perks/Blunt-Force Mitigation,perks,Blunt-Force Mitigation,editor-catalog-perks.json#/objects/4/name
+"perks/Concussive Padding, Grenadier",perks,"Concussive Padding, Grenadier",editor-catalog-perks.json#/objects/5/name
+"perks/Concussive Padding, Hazmat",perks,"Concussive Padding, Hazmat",editor-catalog-perks.json#/objects/6/name
+"perks/Concussive Padding, Reinforced",perks,"Concussive Padding, Reinforced",editor-catalog-perks.json#/objects/7/name
+perks/Democracy Protects,perks,Democracy Protects,editor-catalog-perks.json#/objects/8/name
+perks/Desert Stormer,perks,Desert Stormer,editor-catalog-perks.json#/objects/9/name
+perks/Electrical Conduit,perks,Electrical Conduit,editor-catalog-perks.json#/objects/10/name
+perks/Engineering Kit,perks,Engineering Kit,editor-catalog-perks.json#/objects/11/name
+perks/Extra Padding,perks,Extra Padding,editor-catalog-perks.json#/objects/12/name
+perks/Feet First,perks,Feet First,editor-catalog-perks.json#/objects/13/name
+perks/Fortified,perks,Fortified,editor-catalog-perks.json#/objects/14/name
+perks/Gunslinger,perks,Gunslinger,editor-catalog-perks.json#/objects/15/name
+perks/Inflammable,perks,Inflammable,editor-catalog-perks.json#/objects/16/name
+perks/Integrated Explosives,perks,Integrated Explosives,editor-catalog-perks.json#/objects/17/name
+perks/Kinetic Displacement Mitigation,perks,Kinetic Displacement Mitigation,editor-catalog-perks.json#/objects/18/name
+perks/Med-Kit,perks,Med-Kit,editor-catalog-perks.json#/objects/19/name
+perks/Oxygenator,perks,Oxygenator,editor-catalog-perks.json#/objects/20/name
+perks/Peak Physique,perks,Peak Physique,editor-catalog-perks.json#/objects/21/name
+perks/Reduced Signature,perks,Reduced Signature,editor-catalog-perks.json#/objects/22/name
+perks/Reinforced Epaulettes,perks,Reinforced Epaulettes,editor-catalog-perks.json#/objects/23/name
+perks/Rock-Solid,perks,Rock-Solid,editor-catalog-perks.json#/objects/24/name
+perks/Scout,perks,Scout,editor-catalog-perks.json#/objects/25/name
+perks/Servo-Assisted,perks,Servo-Assisted,editor-catalog-perks.json#/objects/26/name
+perks/Siege-Ready,perks,Siege-Ready,editor-catalog-perks.json#/objects/27/name
+perks/Standard Issue,perks,Standard Issue,editor-catalog-perks.json#/objects/28/name
+perks/Supplemental Adrenaline,perks,Supplemental Adrenaline,editor-catalog-perks.json#/objects/29/name
+perks/True Grit,perks,True Grit,editor-catalog-perks.json#/objects/30/name
+perks/Unflinching,perks,Unflinching,editor-catalog-perks.json#/objects/31/name

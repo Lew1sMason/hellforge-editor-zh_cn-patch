@@ -134,7 +134,7 @@
   ],
   "equipmentNames": {
     "draft": "work/trial/catalog-equipment-names-draft.csv",
-    "status": "pending_final_acceptance",
+    "status": "resolved_against_game_text",
     "ids": [
       "weapons/AR-2 Coyote",
       "weapons/AR-23C Liberator Concussive",

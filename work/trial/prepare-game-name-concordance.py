@@ -27,14 +27,16 @@ with (trial / 'catalog-equipment-names-draft.csv').open(encoding='utf-8-sig', ne
 
 objects = {}
 extra_categories = ('throwables', 'boosters', 'perks')
-categories = list(dict.fromkeys(row['category'] for row in draft)) + list(extra_categories)
+categories = list(dict.fromkeys(row['category'] for row in draft))
+missing_categories = tuple(category for category in extra_categories if category not in categories)
+categories.extend(missing_categories)
 for category in categories:
     path = catalogue / f'editor-catalog-{category}.json'
     data = json.loads(path.read_bytes())
     if data['build'] != build:
         raise ValueError(f'Unexpected build in {path.name}: {data["build"]}')
     objects.update((obj['id'], obj) for obj in data['objects'])
-    if category in extra_categories:
+    if category in missing_categories:
         draft.extend(dict(id=obj['id'], category=category, source=obj['name'], translation=obj['name'],
                           locator=f'{path.name}#/objects/{index}/name')
                      for index, obj in enumerate(data['objects']))
@@ -63,7 +65,7 @@ for row in draft:
         f'{prefix} {matched["zhCN"]}' if search == suffix else matched['zhCN'])
     if matched is None:
         status = 'unmatched_title'
-    elif obj['category'] in extra_categories:
+    elif obj['category'] in missing_categories:
         status = 'new_category'
     elif suggested == row['translation']:
         status = 'matches_preview'

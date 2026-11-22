@@ -10,30 +10,36 @@
     "support": 35,
     "backpacks": 13,
     "vehicles": 11,
-    "mission": 1
+    "mission": 1,
+    "throwables": 23,
+    "boosters": 20,
+    "perks": 32
   },
-  "sourceCsvSha256": "B629BF39C8BD9E002B3ADC93E000ED0817DD872199B3B7BB122D11361FBC4773",
-  "reviewedDraftSha256": "5B270AFCCB4B25405F27A2678396BA41D0477C5D07FD7A4E9BD5A78CE14716F2",
-  "previewDllSha256": "CD7086C163F07E47761D19844C84E52AE20B5A62A5E6658CC98F56739E36D8F9",
+  "sourceCsvSha256": "19DE336921BF3D2D141B227C5982282D07D7DA4BBD9777DFDFD9FECEAAEB9A8A",
+  "reviewedDraftSha256": "C1F8E610B34DC88CBC7DE47A704A58DB77F3C2AF66EDC4F2F90C3DD26B17B559",
+  "previewDllSha256": "173B9D8F64D4E9AE64F9FB4482A3ADC6719DA5AB4FF0CB9DB63D584E50A2C9C5",
   "review": {
-    "translated": 178,
+    "translated": 253,
     "preservedModelName": "AX/ARC-3 K-9",
-    "displayAliases": 367,
+    "displayAliases": 466,
     "firstReview": "独立 DSH 一审核对 179 条对象名及型号，标出 EAT、FX-12 与 R-63CS 的改译项。",
     "secondReview": "二审核对有分歧的简中名称，修订 EAT-17、EAT-700、FX-12、R-63CS、M-1000、P-11、AX/TX-13 与 B-100。资料链接见译表。",
-    "pendingNames": 24,
+    "pendingNames": 0,
     "pendingList": "work/trial/terminology-pending.json#equipmentNames",
     "vehicleNameDecisions": {
       "FRV (Super Earth variant)": "快速侦察载具（超级地球型）",
       "GATER Oil Rig": "地面全地形采集钻机"
-    }
+    },
+    "gameStringMatches": 252,
+    "previousPreviewCorrections": 110,
+    "newCategoryNames": 75
   },
   "checks": {
-    "csv": "179 rows, all IDs and source locators match the baseline directory data, UTF-8 BOM and CRLF",
+    "csv": "254 rows, all IDs and source locators match the baseline directory data, UTF-8 BOM and CRLF",
     "offlineScales": [90, 100, 150],
-    "nameAndAliasFontCasesPerScale": 725,
+    "nameAndAliasFontCasesPerScale": 974,
     "renderer": "Direct3D 11, standalone fixture, 1600×900",
-    "renderedFrames": ["English-model search", "primary fully expanded", "secondary fully expanded", "mods", "preset staging", "changes"],
+    "renderedFrames": ["English-model search", "primary fully expanded", "secondary fully expanded", "mods", "preset staging", "changes", "offensive stratagem", "defensive stratagem", "support weapon"],
     "chineseSearch": "Searched for 和平制造者 by Chinese name alone, pressed Enter and reached P-2 Peacemaker.",
     "ctrlDown": {
       "AR-59 Suppressor": 25,
@@ -41,7 +47,19 @@
     },
     "catalogueFilesMatchingExistingFixture": 26,
     "bundledAndInstalledDllSha256": "73989B7828219A86E8C562247C78DCD56AA1C3077D284C825A9F221429221FB3",
-    "inGameAcceptance": "pending"
+    "inGameAcceptance": "pending",
+    "allDisplayNamesInPreviewDll": 254,
+    "steamCrossCheck": {
+      "gameBuild": "26568081",
+      "identicalBilingualStrings": 252
+    },
+    "visualNameSamples": [
+      "AR-59 消音器",
+      "P-2 和平制造者",
+      "轨道炮攻击",
+      "A/MG-43 哨戒机枪",
+      "M-105 盟友"
+    ]
   },
   "remainingExpandedContent": "P-2 与其他装备的投射物、军械库、近战、下挂及追加属性，战略配备的字段、选项限定词和说明仍需分批补齐。",
   "localPreview": "work/build/editor-0.4.2/inspection-sweep/run-equipment/open-inspection.bat"
