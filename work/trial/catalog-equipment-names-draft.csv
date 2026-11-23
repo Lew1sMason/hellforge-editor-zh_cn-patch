@@ -154,7 +154,7 @@ stratagems/TX-41 Sterilizer,support,TX-41 Sterilizer,editor-catalog-support.json
 weapons/CQC-72 Entrenchment Tool,support,CQC-72 Entrenchment Tool,editor-catalog-support.json#/objects/33/name,CQC-72 堑壕工具,游戏构建 25480438，字符串 ID 0x32d96bce。
 weapons/SG-88 Break-Action Shotgun,support,SG-88 Break-Action Shotgun,editor-catalog-support.json#/objects/34/name,SG-88 中折式霰弹枪,游戏构建 25480438，字符串 ID 0xb1201fe6。
 stratagems/AX/AR-23 Guard Dog,backpacks,AX/AR-23 Guard Dog,editor-catalog-backpacks.json#/objects/0/name,AX/AR-23 “护卫犬”,游戏构建 25480438，字符串 ID 0xeacb70fc。
-stratagems/AX/ARC-3 K-9,backpacks,AX/ARC-3 K-9,editor-catalog-backpacks.json#/objects/1/name,AX/ARC-3 K-9,游戏构建 25480438，字符串 ID 0xa0b450b9。
+stratagems/AX/ARC-3 K-9,backpacks,AX/ARC-3 K-9,editor-catalog-backpacks.json#/objects/1/name,AX/ARC-3 电狗,按用户裁定，K-9 显示为「电狗」。
 stratagems/AX/FLAM-75 Hot Dog,backpacks,AX/FLAM-75 Hot Dog,editor-catalog-backpacks.json#/objects/2/name,AX/FLAM-75 热狗,游戏构建 25480438，字符串 ID 0x82365b56。
 stratagems/AX/LAS-5 Rover,backpacks,AX/LAS-5 Rover,editor-catalog-backpacks.json#/objects/3/name,AX/LAS-5 漫游车,游戏构建 25480438，字符串 ID 0xad05810b。
 stratagems/AX/TX-13 Dog Breath,backpacks,AX/TX-13 Dog Breath,editor-catalog-backpacks.json#/objects/4/name,AX/TX-13 腐息,游戏构建 25480438，字符串 ID 0xaf296673。

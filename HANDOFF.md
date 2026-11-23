@@ -4,6 +4,7 @@
 
 ## 当前接续点
 
+- 用户裁定将 `K-9` 显示为「电狗」。装备名和绝地喷射舱选项统一为「AX/ARC-3 电狗」。 [名称译表](work/trial/catalog-equipment-names-draft.csv)
 - 支援武器和支援背包合并完成一批。支援武器 35 项、支援背包 13 项，共 1,029 条译文，覆盖 47,156 处显示位置。四个绝地喷射舱槽位共用选项译文，按组显示并支持中文筛选。按原版舱的槽位和资源键核对了「机炮背包」「飞矛背包」「W.A.S.P.发射器背包」的对应关系。飞矛和突击兵的投射物限制说明也已补入。90%、100%、150% 三档离线检查和 31 帧独立 D3D11 回归通过。游戏内 F8 总验收待续。 [译表](work/trial/catalog-support-fields-draft.csv) · [构建与回归](work/trial/catalog-support-fields.json) · [绝地喷射舱筛选截图](work/qa/editor-0.4.2-support-hellpod.png)
 - 进攻与防御战略配备合并完成一批。进攻 20 项、防御 18 项，共 180 条译文，覆盖 1,872 处字段、说明、选项、分组和副标题。按游戏用语统一「呼叫时间」「冷却时间」「绝地喷射舱」「防护罩」和「重新武装“飞鹰”」。补充方式选择器以「任务独立冷却」「飞鹰重新武装」区分两种用法，次数变更的生效时机写为「下次任务」。`Targeting` 暂用「瞄准」，已登记总验收裁定。 [译表](work/trial/catalog-stratagem-fields-draft.csv) · [构建与回归](work/trial/catalog-stratagem-fields.json)
 - 已合入主副武器目录剩余 226 条，覆盖 420 处伤害、热量、激光束、电弧、特殊武器和投射物字段或说明。P-33 的副功能分组按游戏「智能弹药」命名。P-2 的默认投射物说明沿用目录的 9x20mm 空尖弹，弹匣键中的 12x20mm 留待实机核对。 [余下字段译表](work/trial/catalog-weapon-remaining-draft.csv)

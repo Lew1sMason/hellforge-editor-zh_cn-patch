@@ -34,8 +34,7 @@ for key in ('id', 'source'):
         raise ValueError(f'Duplicate equipment name {key}')
 for row in draft:
     name = row['translation']
-    preserved = row['id'] == 'stratagems/AX/ARC-3 K-9' and name == row['source']
-    if name != name.strip() or not (preserved or any('\u3400' <= char <= '\u9fff' for char in name)):
+    if name != name.strip() or not any('\u3400' <= char <= '\u9fff' for char in name):
         raise ValueError(f'Invalid equipment translation for {row["id"]}')
 
 def table(variable, pairs):
