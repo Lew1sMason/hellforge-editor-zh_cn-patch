@@ -63,7 +63,7 @@ static bool EquipmentInput(HWND window, unsigned frame)
     case 444: Type(window, "Orbital Gas Strike"); break;
     case 438: Key(window, VK_ESCAPE); break;
     case 39: case 67: case 103: case 151: case 167: case 187: case 207: case 227: case 260: case 280:
-    case 352: case 366: case 385: case 403: case 419: case 441:
+    case 352: case 366: case 385: case 403: case 419: case 441: case 458:
         Key(window, VK_RETURN); break;
     case 43: case 69: case 209: case 229: case 354: case 405: Key(window, VK_RIGHT); break;
     case 47: case 71: case 211: case 231: case 356: case 360: case 407: {
@@ -247,7 +247,7 @@ int main(int argc, char** argv)
                                    "07-offensive", "08-defensive", "09-support", "10-projectile-explosion",
                                    "11-armory", "12-armor-penetration-picker", "13-melee", "14-underbarrel",
                                    "15-armory-change", "16-projectile-picker", "17-donor-projectile", "18-explosion-warning",
-                                   "19-explosion-warnings"};
+                                   "19-explosion-warnings", "20-borrowed-explosion"};
     const char* const* pages = equipment ? samples : tabs;
     const unsigned pageCount = equipment ? sizeof samples / sizeof *samples : sizeof tabs / sizeof *tabs;
     std::vector<uint64_t> pageHashes(pageCount);

@@ -197,7 +197,61 @@ edit('app_browse.cpp', [
      lit('field_keys')),
 ])
 
+# A borrowed row can come from any catalogue category. Use the approved field
+# name for its component and offset in this view, independently of its owner.
+borrowed_fields = {
+    'ProjectileSettings': {
+        28: 'Pellet count', 32: 'Projectile velocity', 36: 'Projectile mass',
+        40: 'Projectile drag', 44: 'Projectile gravity', 52: 'Projectile lifetime',
+        64: 'Penetration slowdown', 144: 'Impact payload', 156: 'Expiry payload',
+    },
+    'DamageInfo': {
+        4: 'Standard damage', 8: 'Durable damage', 12: 'Armor penetration: direct',
+        16: 'Armor penetration: slight angle', 20: 'Armor penetration: large angle',
+        24: 'Armor penetration: extreme angle', 28: 'Demolition', 32: 'Stagger',
+        36: 'Push force', 44: 'Status 1', 52: 'Status 2', 60: 'Status 3', 68: 'Status 4',
+    },
+    'ExplosionSettings': {16: 'Inner radius', 20: 'Outer radius', 24: 'Shockwave radius'},
+    'StatusEffectSettings': {40: 'Duration'},
+}
+projectile_fields = csv_rows('catalog-projectile-draft.csv')
+field_labels = {'Duration': '持续时间'}
+for fields in borrowed_fields.values():
+    for name in fields.values():
+        if name == 'Duration':
+            continue
+        matches = {row['translation'] for row in projectile_fields
+                   if row['kind'] == 'field_label' and row['source'] == name}
+        if len(matches) != 1:
+            raise ValueError(f'{name}: expected one approved borrowed field label')
+        field_labels[name], = matches
+
+borrowed_lookup = '''static const char* BorrowedFieldName(const Row& row)
+{
+    static const struct { const char* component; uint16_t offset; const char* name; } labels[] = {
+''' + ''.join(f'        {{{cpp(component)}, {offset}, {cpp(field_labels[name])}}},\n'
+              for component, fields in borrowed_fields.items() for offset, name in fields.items()) + '''    };
+    for (const auto& label : labels)
+        if (row.component == label.component && row.offset == label.offset) return label.name;
+    return CatalogFieldName(row);
+}
+
+'''
 edit('app_page.cpp', [
+    ('static int AddViews(', borrowed_lookup + 'static int AddViews('),
+    ('if (const Row* s = g_catalog.Setting(component, ref, offset)) { Item v; v.row = s; v.depth = depth; v.prefix = prefix; items.push_back(v); shown++; }',
+     '''if (const Row* s = g_catalog.Setting(component, ref, offset))
+        {
+            Item v;
+            v.row = s;
+            v.depth = depth;
+            v.prefix = prefix;
+            v.title = BorrowedFieldName(*s);
+            items.push_back(std::move(v));
+            shown++;
+        }'''),
+    ('std::string label = CatalogFieldName(*item.row);',
+     'std::string label = item.title.empty() ? CatalogFieldName(*item.row) : item.title;'),
     ('RefLabel(r, v.value) + " (all uses)"', join('all_uses', name='RefLabel(r, v.value)')),
     (r'"Fires " + RefLabel(r, value) + " now: its own round\'s rows are hidden until \"" + r->label + "\" is reset"'.replace("\\'", "'"),
      join('donor_hidden', name='RefLabel(r, value)', field='CatalogFieldName(*r)')),
@@ -359,4 +413,6 @@ with check.open('a', encoding='ascii', newline='\n') as output:
         body = key not in warning_keys + ['shared', 'unverified']
         size = 13 if body else 12
         output.write(f'{{"weapon_feedback_{key}", {cpp(value)}, {size}, {str(body).lower()}, {limit}}},\n')
+    for name, value in field_labels.items():
+        output.write(f'{{{cpp("borrowed_" + name)}, {cpp(value)}, 15, true, 0}},\n')
 print(f'weapon feedback: {len(draft)} reference records and {len(ui)} UI strings')

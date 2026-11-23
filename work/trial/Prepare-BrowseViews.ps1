@@ -1,6 +1,5 @@
 $ErrorActionPreference = 'Stop'
 $PSNativeCommandUseErrorActionPreference = $true
-$PSNativeCommandUseErrorActionPreference = $true
 
 $repo = (Resolve-Path -LiteralPath (Join-Path $PSScriptRoot '../..')).Path
 $builder = 'work/build/editor-0.4.2'
