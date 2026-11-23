@@ -1,9 +1,10 @@
 # HellForge Editor 简体中文交接
 
-2026-11-23 更新。工作仓库位于 `E:\CN Translations\HellForge_ZH-CN\DS-HFeditorWorkspace`，分支为 `main`。启动新 Codex 会话后，在这个仓库读取 `AGENTS.md`、本交接和最新 Git 提交。
+2026-11-24 更新。工作仓库位于 `E:\CN Translations\HellForge_ZH-CN\DS-HFeditorWorkspace`，分支为 `main`。启动新 Codex 会话后，在这个仓库读取 `AGENTS.md`、本交接和最新 Git 提交。
 
 ## 当前接续点
 
+- 载具 11 项与任务装备「重新补给」已合入独立预览。1,037 条译文覆盖 6,452 处显示位置，另有两条不可替换投射物的顶部提示。EXO-55 原版左臂选项按目录界面称为「护盾臂」。TD-110 的槽位 3、4 共用原版选项值 33，沿用目录选项名，F8 总验收时确认游戏表现。90%、100%、150% 离线检查和 35 帧独立 D3D11 回归通过。翻译与一审使用独立新 DSH 会话。 [译表](work/trial/catalog-vehicle-fields-draft.csv) · [构建与回归](work/trial/catalog-vehicle-fields.json) · [重新补给截图](work/qa/editor-0.4.2-mission-resupply.png)
 - 用户裁定将 `K-9` 显示为「电狗」。装备名和绝地喷射舱选项统一为「AX/ARC-3 电狗」。 [名称译表](work/trial/catalog-equipment-names-draft.csv)
 - 支援武器和支援背包合并完成一批。支援武器 35 项、支援背包 13 项，共 1,029 条译文，覆盖 47,156 处显示位置。四个绝地喷射舱槽位共用选项译文，按组显示并支持中文筛选。按原版舱的槽位和资源键核对了「机炮背包」「飞矛背包」「W.A.S.P.发射器背包」的对应关系。飞矛和突击兵的投射物限制说明也已补入。90%、100%、150% 三档离线检查和 31 帧独立 D3D11 回归通过。游戏内 F8 总验收待续。 [译表](work/trial/catalog-support-fields-draft.csv) · [构建与回归](work/trial/catalog-support-fields.json) · [绝地喷射舱筛选截图](work/qa/editor-0.4.2-support-hellpod.png)
 - 进攻与防御战略配备合并完成一批。进攻 20 项、防御 18 项，共 180 条译文，覆盖 1,872 处字段、说明、选项、分组和副标题。按游戏用语统一「呼叫时间」「冷却时间」「绝地喷射舱」「防护罩」和「重新武装“飞鹰”」。补充方式选择器以「任务独立冷却」「飞鹰重新武装」区分两种用法，次数变更的生效时机写为「下次任务」。`Targeting` 暂用「瞄准」，已登记总验收裁定。 [译表](work/trial/catalog-stratagem-fields-draft.csv) · [构建与回归](work/trial/catalog-stratagem-fields.json)
@@ -64,6 +65,6 @@ Excel 批注保存在对应的 [浏览首批译表](work/trial/browse-draft.csv)
 ## 从这里继续
 
 1. 新会话先确认最近提交和本交接的回归记录。优先用本机对照核订名称及已有游戏术语。对照由 `work/trial/read-game-text.py <游戏 data> <字符串索引 JSON>` 与 `work/trial/prepare-game-name-concordance.py <字符串索引 JSON> <隔离目录 catalog> <对照 JSON>` 生成。读取基线约 15 MiB，与全索引试读的两种语言结果一致。预览、编译工具、二进制和原始截图在本机忽略目录，译表、构建入口和验证记录入库。
-2. 下一批在 Ctrl+↓ 全展开状态核对载具和任务装备字段。复用同语境的武器、战略配备和选择器译文。`catalog-labels-source.csv` 提供原文定位。翻译工单可直接发给用户授权的 DSH，会话内提供同版本的游戏文本和字符串 ID，确认对应后直接采用游戏简中。
+2. 下一批在 Ctrl+↓ 全展开状态核对投掷物、强化效果和护甲强化的字段。复用同语境的武器、战略配备和选择器译文。`catalog-labels-source.csv` 提供原文定位。翻译与一审各开全新 DSH 会话，较大的工单先按语境整理重复文案，提供同版本游戏文本和字符串 ID。
 3. 整合时从现有 21 条 `trial-source` 起跑 `work/trial/Prepare-BrowseViews.ps1`，用 `work/trial/Build-BrowseDetail.ps1 -Views` 重建 DLL 和跑三档字形检查。用 `work/trial/Build-EditorInspection.ps1 -Sweep` 重建截图程序，再运行 `work/trial/Inspect-Equipment.ps1` 点验装备批次。
 4. 目录翻译推到主要路径无成片英文后，再准备关键版本的拖放测试包和总验收清单，集中向用户确认待定词、实机操作和缩放。用户的上线验收结论单独写进 Git。

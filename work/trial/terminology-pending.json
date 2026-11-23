@@ -424,6 +424,61 @@
         "editor-catalog-defensive.json#/objects/0/page/2/subs/3/title"
       ],
       "status": "pending_final_acceptance"
+    },
+    {
+      "id": "vehicle_missile_pods",
+      "source": "Missile pods (slot 3 / 4)",
+      "context": "浏览 / 载具 / TD-110 风暴漩涡 / 挂载武器",
+      "provisional": "导弹舱（槽位 3 / 4）",
+      "alternatives": [
+        "导弹发射巢",
+        "导弹吊舱"
+      ],
+      "reason": "组内同时有火箭和导弹字段，先沿用源标题的 Missile，待总验收确认部件称呼。",
+      "references": [
+        "editor-catalog-vehicles.json#/objects/7/page/1/subs/0/rows"
+      ],
+      "status": "pending_final_acceptance"
+    },
+    {
+      "id": "vehicle_mount_flm",
+      "source": "Soldier machinegun flm",
+      "context": "载具挂载武器选择器",
+      "provisional": "士兵机枪（FLM）",
+      "reason": "目录未说明 FLM 的展开形式，保留缩写。",
+      "references": [
+        "work/trial/catalog-vehicle-fields-draft.csv"
+      ],
+      "status": "pending_final_acceptance"
+    },
+    {
+      "id": "equipment_reload_duration",
+      "source": "Reload duration",
+      "context": "武器与载具弹药组",
+      "provisional": "装弹时间",
+      "alternatives": [
+        "装填时间"
+      ],
+      "reason": "沿用既有译表。游戏的支援武器装填时间说明使用「装填时间」，统一口径留到总验收。",
+      "references": [
+        "游戏构建 25480438，字符串 ID 0x09976730"
+      ],
+      "status": "pending_final_acceptance"
+    },
+    {
+      "id": "equipment_payload_world",
+      "source": "(world)",
+      "context": "支援装备与重新补给的绝地喷射舱选项",
+      "provisional": "（世界）",
+      "alternatives": [
+        "（场景）"
+      ],
+      "reason": "目录用 world 与 pod 版区分，跨批沿用当前译法，待总验收确定显示用语。",
+      "references": [
+        "work/trial/catalog-support-fields-draft.csv",
+        "work/trial/catalog-vehicle-fields-draft.csv"
+      ],
+      "status": "pending_final_acceptance"
     }
   ],
   "equipmentNames": {

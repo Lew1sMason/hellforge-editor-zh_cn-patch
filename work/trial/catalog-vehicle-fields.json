@@ -1,0 +1,68 @@
+{
+  "editorVersion": "0.4.2",
+  "gameBuild": "25480438",
+  "objectsByCategory": {
+    "vehicles": 11,
+    "mission": 1
+  },
+  "records": 1037,
+  "recordsByKind": {
+    "choice_group": 5,
+    "choice_label": 307,
+    "choice_note": 148,
+    "field_label": 308,
+    "group_title": 24,
+    "row_note": 89,
+    "row_prefix": 5,
+    "subgroup_title": 151
+  },
+  "occurrences": 6452,
+  "vehicleNoSwapNotices": 2,
+  "sourceCsvSha256": "09E7C731D1FC72BBF708E5ECE7158F2CE1A24ADDEA7FCE76103014B920E642DE",
+  "reviewedDraftSha256": "723FD2164FE5EDD678B49663772B2C12CAD8BCFA26A479AAF6625C714585D357",
+  "previewDllSha256": "9A8911044D44FF92360424106310A91B6B8AB41C42C6D42761965AAC93E9E5E4",
+  "review": {
+    "workflow": "两个全新 DSH 会话分别完成翻译和一审，负责人结合目录和游戏简中二审。",
+    "reusedRecords": 227,
+    "newlyTranslatedRecords": 810,
+    "newTranslationGroups": 215,
+    "gameStringIdsReferenced": 94,
+    "firstReviewLocalReport": "work/build/editor-0.4.2/vehicle-fields-first-review.md",
+    "decisions": [
+      "车载武器和驾驶员武器按槽位命名。TD-220 字段、标题与原版选项统一使用「同轴机枪」。",
+      "EXO-55 左臂的标题、原版选项和说明统一称为「护盾臂」。区分 HD2Runtime 的功能与 Editor 的未验证操作。",
+      "EXO-45 的提示说明替换命中数据不会改变飞行或模型。TD-110 的提示说明射击生成不由投射物系统驱动的导弹实体。",
+      "生化人步行机甲和运输炮艇沿用游戏词根。未经确认的 FLM 缩写保留。",
+      "TD-110 的槽位 3、4 均引用原版选项值 33。两处显示目录提供的「槽位 3（原版）」。"
+    ]
+  },
+  "verification": {
+    "csv": "两表均为 UTF-8 BOM、CRLF。逐条核对原始列、目录定位、数字及字符串 ID。",
+    "offlineScales": [
+      90,
+      100,
+      150
+    ],
+    "renderer": "独立模拟宿主 D3D11，1600×900",
+    "renderedDistinctFrames": 35,
+    "ctrlDown": {
+      "EXO-45 Patriot Exosuit": 28,
+      "TD-110 Maelstrom": 62,
+      "GATER Oil Rig": 21,
+      "Resupply": 3
+    },
+    "visualChecks": "目视核对四个样本。载具顶部提示完整显示。重新补给的四个槽位、原版补给箱及数量可读。部分长挂载选项在当前值栏按既有布局显示省略号。",
+    "bundledAndInstalledDllSha256": "73989B7828219A86E8C562247C78DCD56AA1C3077D284C825A9F221429221FB3",
+    "inGameAcceptance": "pending",
+    "pendingGameplayChecks": [
+      "TD-110 槽位 3 和 4 共用的原版选项在游戏内的表现",
+      "EXO-55 护盾臂替换后的表现"
+    ]
+  },
+  "screenshots": [
+    "work/qa/editor-0.4.2-vehicle-patriot.png",
+    "work/qa/editor-0.4.2-vehicle-maelstrom.png",
+    "work/qa/editor-0.4.2-mission-resupply.png"
+  ],
+  "localPreview": "work/build/editor-0.4.2/inspection-sweep/run-equipment/open-inspection.bat"
+}

@@ -55,7 +55,9 @@ foreach ($sample in @(@('primary', 'weapons/AR-59 Suppressor'), @('secondary', '
         @('defensive', 'stratagems/FX-12 Shield Generator Relay'), @('defensive', 'stratagems/MD-6 Anti-Personnel Minefield'),
         @('support', 'stratagems/M-105 Stalwart'), @('support', 'stratagems/GR-8 Recoilless Rifle'),
         @('backpacks', 'stratagems/B-1 Supply Pack'), @('backpacks', 'stratagems/LIFT-182 Warp Pack'),
-        @('support', 'stratagems/FAF-14 Spear'))) {
+        @('support', 'stratagems/FAF-14 Spear'), @('vehicles', 'stratagems/EXO-45 Patriot Exosuit'),
+        @('vehicles', 'stratagems/TD-110 Maelstrom'), @('vehicles', 'vehicles/GATER Oil Rig'),
+        @('mission', 'stratagems/Resupply'))) {
     $category, $id = $sample
     $objects = (Get-Content -Raw -LiteralPath (Join-Path $catalog "editor-catalog-$category.json") | ConvertFrom-Json).objects
     $object = $objects | Where-Object id -CEQ $id

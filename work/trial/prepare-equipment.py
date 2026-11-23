@@ -27,7 +27,7 @@ output = build / 'browse-views'
 SOURCE_COLUMNS = ['id', 'kind', 'source', 'lookup_context', 'locator', 'example_object', 'occurrences',
                   'priority', 'categories', 'trial_candidate_id', 'policy']
 COLUMNS = SOURCE_COLUMNS + ['translation', 'note']
-CATEGORIES = ('primary', 'secondary', 'offensive', 'defensive', 'support', 'backpacks')
+CATEGORIES = ('primary', 'secondary', 'offensive', 'defensive', 'support', 'backpacks', 'vehicles', 'mission')
 
 
 def rows(name):
@@ -101,7 +101,12 @@ support_draft = rows('catalog-support-fields-draft.csv')
 if ([list(row) for row in support_draft] != [COLUMNS] * len(support_source)
         or [{key: row[key] for key in SOURCE_COLUMNS} for row in support_draft] != support_source):
     raise ValueError('The support equipment draft does not match its source inventory')
-draft += projectile_draft + details_draft + remaining_draft + stratagem_draft + support_draft
+vehicle_source = rows('catalog-vehicle-fields-source.csv')
+vehicle_draft = rows('catalog-vehicle-fields-draft.csv')
+if ([list(row) for row in vehicle_draft] != [COLUMNS] * len(vehicle_source)
+        or [{key: row[key] for key in SOURCE_COLUMNS} for row in vehicle_draft] != vehicle_source):
+    raise ValueError('The vehicle and mission equipment draft does not match its source inventory')
+draft += projectile_draft + details_draft + remaining_draft + stratagem_draft + support_draft + vehicle_draft
 if len({row['id'] for row in draft}) != len(draft):
     raise ValueError('The merged equipment draft has duplicate ids')
 for row in draft:
