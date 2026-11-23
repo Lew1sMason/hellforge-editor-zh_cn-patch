@@ -1,8 +1,8 @@
 """Build the catalogue's localized equipment labels and render-point patch.
 
 Runs after views.patch (see Prepare-BrowseViews.ps1). Reads and validates
-catalog-equipment-draft.csv against catalog-equipment-source.csv, then writes
-equipment.patch: a small C++ lookup table and the render-point edits that use it
+the equipment draft CSVs against their source inventories, then writes
+equipment.patch: C++ lookup tables and the render-point edits that use them
 under build/editor-0.4.2/views-source. It also appends the labels to the existing
 offline width checks (browse-views/browse-trial-check-data.h).
 
@@ -81,7 +81,12 @@ if ([list(row) for row in projectile_draft] != [COLUMNS] * len(projectile_source
     raise ValueError('The projectile draft does not match its source inventory')
 if Counter(row['kind'] for row in projectile_draft) != {'field_label': 157, 'row_prefix': 43, 'group_title': 2, 'subgroup_title': 10}:
     raise ValueError('The projectile draft has unexpected row counts')
-draft += projectile_draft
+details_source = rows('catalog-weapon-details-source.csv')
+details_draft = rows('catalog-weapon-details-draft.csv')
+if ([list(row) for row in details_draft] != [COLUMNS] * len(details_source)
+        or [{key: row[key] for key in SOURCE_COLUMNS} for row in details_draft] != details_source):
+    raise ValueError('The weapon details draft does not match its source inventory')
+draft += projectile_draft + details_draft
 if len({row['id'] for row in draft}) != len(draft):
     raise ValueError('The merged equipment draft has duplicate ids')
 for row in draft:
@@ -91,21 +96,27 @@ for row in draft:
         raise ValueError(f'{row["id"]}: unexpected priority or categories')
 
 # ---- the lookup entries: one per (label, key, unit, category) actually shown ----
-fields = []      # (source, key, unit, category, translation, id)
-prefixes = []    # (source, key, unit, category, translation, id)
+label_kinds = {
+    'field_label': 'CATALOG_FIELDS',
+    'row_prefix': 'CATALOG_PREFIXES',
+    'row_note': 'CATALOG_NOTES',
+    'choice_label': 'CATALOG_OPTION_LABELS',
+    'choice_note': 'CATALOG_OPTION_NOTES',
+}
+label_entries = {kind: [] for kind in label_kinds}  # (source, key, unit, category, translation, id)
 headings = []    # (source, key, category, translation, id)
 for row in draft:
     categories = [category for category in row['categories'].split(';') if category in CATEGORIES]
     if not categories:
         raise ValueError(f'{row["id"]}: no primary/secondary occurrence')
     context = row['lookup_context']
-    if row['kind'] in ('field_label', 'row_prefix'):
+    if row['kind'] in label_kinds:
         if '\t' not in context:
             raise ValueError(f'{row["id"]}: a field row needs key<TAB>unit')
         key, unit = context.split('\t', 1)
         if not key or '\t' in unit:
             raise ValueError(f'{row["id"]}: unexpected lookup context')
-        entries = fields if row['kind'] == 'field_label' else prefixes
+        entries = label_entries[row['kind']]
         for category in categories:
             entries.append((row['source'], key, unit, category, row['translation'], row['id']))
     else:
@@ -113,7 +124,7 @@ for row in draft:
             raise ValueError(f'{row["id"]}: a title row needs a full catalogue key')
         for category in categories:
             headings.append((row['source'], context, category, row['translation'], row['id']))
-for entries, name in ((fields, 'field'), (prefixes, 'row prefix'), (headings, 'heading')):
+for name, entries in (*label_entries.items(), ('heading', headings)):
     seen = {}
     for entry in entries:
         key = entry[:-2]
@@ -130,8 +141,7 @@ def label_table(variable, entries):
                  lambda entry: tuple(map(plain, entry[:4])) + (cpp(entry[4]),))
 
 
-field_table = label_table('CATALOG_FIELDS', fields)
-prefix_table = label_table('CATALOG_PREFIXES', prefixes)
+label_tables = ''.join(label_table(variable, label_entries[kind]) for kind, variable in label_kinds.items())
 heading_table = table('CatalogHeading', 'CATALOG_HEADINGS', headings,
                       lambda entry: (plain(entry[0]), plain(entry[1]), plain(entry[2]), cpp(entry[3])))
 
@@ -139,7 +149,7 @@ block = '''
 /* ---- the catalogue's equipment labels ---- */
 struct CatalogLabel { const char* source; const char* key; const char* unit; const char* category; const char* translated; };
 
-''' + field_table + prefix_table + '''
+''' + label_tables + '''
 struct CatalogHeading { const char* source; const char* key; const char* category; const char* translated; };
 
 ''' + heading_table + '''
@@ -164,6 +174,22 @@ const char* CatalogRowPrefix(const Item& item)
     return CatalogLabelText(*item.row, item.prefix, CATALOG_PREFIXES);
 }
 
+const char* CatalogRowNote(const Row& row)
+{
+    return CatalogLabelText(row, row.note, CATALOG_NOTES);
+}
+
+const char* CatalogChoiceName(const Row& row, const Row::Option& option)
+{
+    const char* translated = CatalogLabelText(row, option.label, CATALOG_OPTION_LABELS);
+    return translated == option.label.c_str() && !row.choice.empty() ? CatalogEquipmentLabel(option.label) : translated;
+}
+
+const char* CatalogChoiceNote(const Row& row, const Row::Option& option)
+{
+    return CatalogLabelText(row, option.note, CATALOG_OPTION_NOTES);
+}
+
 /* A page's or a part's title: the catalogue key after Item.key's object id, the title, and the rows' category. */
 static std::string CatalogHeadingText(const Item& item)
 {
@@ -186,9 +212,12 @@ std::string BrowseSubtitleText(const std::string& text) { return BrowseText(text
 '''
 
 declarations = '''
-/* The catalogue's localized field names and folded row prefixes. */
+/* The catalogue's localized fields and options. */
 const char* CatalogFieldName(const Row& row);
 const char* CatalogRowPrefix(const Item& item);
+const char* CatalogRowNote(const Row& row);
+const char* CatalogChoiceName(const Row& row, const Row::Option& option);
+const char* CatalogChoiceNote(const Row& row, const Row::Option& option);
 /* The Browse translations of a category label and an object's subtitle, for the search results' line. */
 std::string BrowseNavLabel(const std::string& text);
 std::string BrowseSubtitleText(const std::string& text);'''
@@ -209,6 +238,13 @@ updated = replace(updated, '        std::string upper = BrowseText(item.title, F
                   '        std::string upper = CatalogHeadingText(item);', 'app_browse.cpp: page title')
 updated = replace(updated, '    g_cv.Text(BrowseText(item.title, FIELD_GROUPS), x + indent + 20,',
                   '    g_cv.Text(CatalogHeadingText(item), x + indent + 20,', 'app_browse.cpp: part title')
+updated = replace(updated, '!row->note.empty() ? row->note : o != nullptr',
+                  '!row->note.empty() ? CatalogRowNote(*row) : o != nullptr', 'app_browse.cpp: reference status')
+updated = replace(updated, 'o && !o->note.empty() ? o->label + ": " + o->note : row->note;',
+                  'o && !o->note.empty() ? std::string(CatalogChoiceName(*row, *o)) + ": " + '
+                  'CatalogChoiceNote(*row, *o) : CatalogRowNote(*row);', 'app_browse.cpp: choice status')
+updated = replace(updated, 'g_cv.Text(row->note, x + 10,', 'g_cv.Text(CatalogRowNote(*row), x + 10,',
+                  'app_browse.cpp: field status')
 edits.append(('native/editor/app_browse.cpp', browse, updated))
 
 page = (target / 'app_page.cpp').read_text(encoding='utf-8')
@@ -259,7 +295,42 @@ updated = replace(updated,
                   '        g_cv.Text(CatalogFieldName(*row), lx + nw + 12, ry + 16,'
                   ' T(SZ_LABEL, selected ? TEXT : DIM, ui::BODY, ui::LEFT, rw - 300 - (lx - rx) - nw - 12, 12));',
                   'app_views.cpp: refused field')
+updated = replace(updated, 'g_cv.Text(title, x + 24, y + 30, T(19, TEXT, ui::TITLE',
+                  'g_cv.Text(title, x + 24, y + 30, T(20, TEXT, ui::TITLE', 'app_views.cpp: picker title font')
+updated = replace(updated, 'g_cv.Text(row->note, x + 24, y + 52,',
+                  'g_cv.Text(CatalogRowNote(*row), x + 24, y + 52,', 'app_views.cpp: picker guidance')
+picker_text = [
+    ('picker_search', '"Search..."', '搜索……', 15, True, 300),
+    ('picker_matches', '(matches == 1 ? " match" : " matches")', ' 个匹配', 12, True, 85),
+    ('picker_current', '"CURRENT"', '当前值', 12, False, 80),
+    ('picker_cancel', '"CANCEL"', '取消', 15, False, 120),
+    ('picker_keys', r'"\xE2\x86\x91\xE2\x86\x93 select   Enter choose   Esc cancel"',
+     '↑↓ 选择   Enter 确认   Esc 取消', 12, True, 500),
+    ('picker_filter_keys', r'"\xE2\x86\x91\xE2\x86\x93 select   type to filter   Backspace erase   Enter choose   Esc cancel"',
+     '↑↓ 选择   输入以筛选   Backspace 删除   Enter 确认   Esc 取消', 12, True, 500),
+]
+for ident, original, localized, _, _, _ in picker_text:
+    updated = replace(updated, original, cpp(localized), f'app_views.cpp: {ident}')
 edits.append(('native/editor/app_views.cpp', views, updated))
+
+staging = (target / 'app_staging.cpp').read_text(encoding='utf-8')
+updated = replace(staging,
+                  '    for (auto& o : row->options)\n'
+                  '        if (Matches(filter, o.label)) out.push_back({false, o.value, o.label, v.hasBase && o.value == v.base ? "the game\'s own" : ""});',
+                  '    for (auto& o : row->options)\n'
+                  '    {\n'
+                  '        std::string name = CatalogChoiceName(*row, o);\n'
+                  '        if (Matches(filter, name) || Matches(filter, o.label))\n'
+                  '            out.push_back({false, o.value, name, v.hasBase && o.value == v.base ? "the game\'s own" : ""});\n'
+                  '    }', 'app_staging.cpp: named values')
+staging_text = [
+    ('picker_original', '"the game\'s own"', '游戏自带', 12, True, 500),
+    ('picker_traits_full', '"Every trait slot holds a trait: empty one first, then pick the armor penetration"',
+     '特性槽位已满。请先清空一个槽位，再选择护甲穿透。', 13, True, 520),
+]
+for ident, original, localized, _, _, _ in staging_text:
+    updated = replace(updated, original, cpp(localized), f'app_staging.cpp: {ident}')
+edits.append(('native/editor/app_staging.cpp', staging, updated))
 
 with (trial / 'equipment.patch').open('w', encoding='ascii', newline='\n') as patch:
     for path, before, after in edits:
@@ -270,15 +341,20 @@ with (trial / 'equipment.patch').open('w', encoding='ascii', newline='\n') as pa
 
 # ---- the offline width checks: every label, at the sizes its render points use ----
 check = output / 'browse-trial-check-data.h'
-layouts = {'field_label': [(15, True, 230), (13, True, 300)],
+layouts = {'field_label': [(15, True, 230), (13, True, 300), (20, False, 672)],
            'row_prefix': [(15, True, 195)],
            'group_title': [(13, False, 220)],
-           'subgroup_title': [(15, True, 220)]}
+           'subgroup_title': [(15, True, 220)],
+           'row_note': [(13, True, 672)],
+           'choice_label': [(15, True, 540), (13, True, 0)],
+           'choice_note': [(13, True, 0)]}
 lines = [line for line in check.read_text(encoding='ascii').splitlines() if not line.startswith('{"catalog_')]
 for row in draft:
     for size, body, limit in layouts[row['kind']]:
         lines.append(f'{{"{row["id"]}", {cpp(row["translation"])}, {size}, {str(body).lower()}, {limit}}},')
+for ident, _, localized, size, body, limit in picker_text + staging_text:
+    lines.append(f'{{"catalog_{ident}", {cpp(localized)}, {size}, {str(body).lower()}, {limit}}},')
 check.write_text('\n'.join(lines) + '\n', encoding='ascii', newline='\n')
 
-print(f'equipment: {len(draft)} rows, {len(fields)} field entries, {len(prefixes)} prefixes, {len(headings)} title entries, '
-      f'{sum(len(layouts[row["kind"]]) for row in draft)} glyph and width cases')
+print(f'equipment: {len(draft)} rows, {sum(map(len, label_entries.values()))} label entries, {len(headings)} title entries, '
+      f'{sum(len(layouts[row["kind"]]) for row in draft) + len(picker_text) + len(staging_text)} glyph and width cases')

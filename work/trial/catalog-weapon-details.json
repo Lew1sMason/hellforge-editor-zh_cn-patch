@@ -1,0 +1,69 @@
+{
+  "editorVersion": "0.4.2",
+  "gameBuild": "25480438",
+  "scope": {
+    "groups": [
+      "c|presentation",
+      "c|melee",
+      "c|att:underbarrel",
+      "c|att:muzzle",
+      "c|att:optics",
+      "c|fire",
+      "c|ammo"
+    ],
+    "objectsByCategory": {
+      "primary": 56,
+      "secondary": 25
+    },
+    "records": 579,
+    "recordsByKind": {
+      "choice_label": 163,
+      "choice_note": 6,
+      "field_label": 349,
+      "group_title": 5,
+      "row_note": 2,
+      "row_prefix": 2,
+      "subgroup_title": 52
+    },
+    "occurrences": 17051,
+    "selectorUiStrings": 8
+  },
+  "sourceCsvSha256": "036594452CFBEEEC50F47558CAEAA6E6D827C4CD15C31CC40067C094FF68184D",
+  "reviewedDraftSha256": "C9E06B497FB25FE5D359555798937CDB99AED3D5E4B7AC28F833D53281550651",
+  "previewDllSha256": "123D5EAF57C11B7A2803A9A0D64D91309917DC939D4A5F60321B792DC0286913",
+  "review": {
+    "workflow": "DSH 翻译、独立 DSH 一审与负责人二审。",
+    "gameStringIdsReferenced": 71,
+    "optionRowsWithDirectTraitStringIds": 120,
+    "termDecisions": "核订瞄具、等离子弹药匣、散热器和耐力术语。前批人体工学性能、摆动倍率和装弹时间同步校订。Medium 目录限定词保留为「中型」。按武器型号标示定制枪口。射击模式 Auto 0x464058c9 的「自动」已在完整索引复核。",
+    "pendingNewTerms": 7
+  },
+  "verification": {
+    "csv": "UTF-8 BOM、CRLF。579 条源数据、译文、目录定位与对象 ID 对齐，游戏字符串 ID 均可在同构建的英简索引查到。",
+    "offlineScales": [
+      90,
+      100,
+      150
+    ],
+    "newFontAndWidthCasesPerScale": 1448,
+    "generatedPatchesRepeatable": true,
+    "renderer": "Direct3D 11，独立模拟宿主，1600×900",
+    "renderedDistinctFrames": 15,
+    "ctrlDown": {
+      "AR-59 Suppressor": 25,
+      "P-2 Peacemaker": 17,
+      "P-34 Breacher": 12
+    },
+    "visualSamples": [
+      "P-2 军械库穿透档选择器的标题、整句说明和六个选项",
+      "P-2 近战与下挂展开后的标签",
+      "P-2 轻甲穿透经选择器暂存至特性 1，并在更改页显示",
+      "预设暂存和更改页仍显示 AR-59 人体工学性能"
+    ],
+    "bundledAndInstalledDllSha256": "73989B7828219A86E8C562247C78DCD56AA1C3077D284C825A9F221429221FB3",
+    "inGameAcceptance": "pending"
+  },
+  "remaining": "字段状态栏和底部快捷键提示、投射物动态提示与引用描述、余下伤害及特殊武器分组、战略配备与支援类装备字段。游戏内 F8 待总验收。",
+  "screenshot": "work/qa/editor-0.4.2-weapon-details.png",
+  "localPreview": "work/build/editor-0.4.2/inspection-sweep/run-equipment/open-inspection.bat"
+}
