@@ -1,0 +1,62 @@
+{
+  "editorVersion": "0.4.2",
+  "gameBuild": "25480438",
+  "objectsByCategory": {
+    "support": 35,
+    "backpacks": 13
+  },
+  "records": 1029,
+  "recordsByKind": {
+    "choice_group": 6,
+    "choice_label": 298,
+    "choice_note": 67,
+    "field_label": 531,
+    "group_title": 21,
+    "object_subtitle": 1,
+    "row_note": 56,
+    "row_prefix": 16,
+    "subgroup_title": 33
+  },
+  "occurrences": 47156,
+  "sourceCsvSha256": "DAAE7BF3EF1B1C3E75A7F80924615F36B19F8C5C068C17CE8EDD26576499C1FC",
+  "reviewedDraftSha256": "D24E3059AC86FA244C01DF829FE8D0418DC0D21ED9599A3AEC003291FF77A6A0",
+  "previewDllSha256": "F8384063BC3915F8396FE58FC74112579C8170DA36DB79C1E78C96F306FCF620",
+  "review": {
+    "workflow": "DSH 翻译、独立一审与负责人二审。",
+    "reusedRecords": 700,
+    "newlyTranslatedRecords": 329,
+    "gameStringIdsReferenced": 110,
+    "notes": "按原版舱槽位和资源键核对机炮、飞矛、W.A.S.P. 三款背包别名。目录原有的未测试标记继续显示。"
+  },
+  "verification": {
+    "csv": "两表为 UTF-8 BOM、CRLF，逐条核对原始列、目录定位和译文中的参数值。",
+    "offlineScales": [
+      90,
+      100,
+      150
+    ],
+    "renderer": "独立模拟宿主 D3D11，1600×900",
+    "renderedDistinctFrames": 31,
+    "ctrlDown": {
+      "M-105 Stalwart": 14,
+      "GR-8 Recoilless Rifle": 18,
+      "B-1 Supply Pack": 4,
+      "LIFT-182 Warp Pack": 4,
+      "FAF-14 Spear": 15
+    },
+    "picker": "B-1 的绝地喷射舱槽位选择器显示中文分组和说明。输入「补给背包」筛出 B-1 补给背包。",
+    "projectileReferenceNotesAdded": 2,
+    "bundledAndInstalledDllSha256": "73989B7828219A86E8C562247C78DCD56AA1C3077D284C825A9F221429221FB3",
+    "inGameAcceptance": "pending",
+    "pendingGameplayChecks": [
+      "MS-11 实体缩放对物理和命中几何的影响",
+      "绝地喷射舱的实际生成槽位数",
+      "AC-8 与 StA-X3 智能弹药投射物替换"
+    ]
+  },
+  "screenshots": [
+    "work/qa/editor-0.4.2-support-weapon.png",
+    "work/qa/editor-0.4.2-support-hellpod.png"
+  ],
+  "localPreview": "work/build/editor-0.4.2/inspection-sweep/run-equipment/open-inspection.bat"
+}

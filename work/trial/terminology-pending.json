@@ -399,6 +399,19 @@
       "status": "pending_final_acceptance"
     },
     {
+      "id": "catalog_support_91a815d8efaf813f",
+      "source": "Constitution / Constitution rate",
+      "context": "支援武器 / MS-11 单人发射井 / 实体属性和受损部位",
+      "provisional": "结构值／结构值变化率",
+      "reason": "受损部位和实体参数均以生命值为单位，变化率单位为每秒生命值。字段具体作用待总验收核对。",
+      "references": [
+        "editor-catalog-support.json#/objects/26/page/2/subs/0/rows/3/label",
+        "editor-catalog-support.json#/objects/26/page/1/subs/0/rows/2/label",
+        "editor-catalog-support.json#/objects/26/page/1/subs/0/rows/3/label"
+      ],
+      "status": "pending_final_acceptance"
+    },
+    {
       "id": "catalog_stratagem_049de4e3fdad14f4",
       "source": "Targeting",
       "context": "防御战略配备的瞄准子组及范围字段",

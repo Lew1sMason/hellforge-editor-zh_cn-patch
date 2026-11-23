@@ -23,7 +23,7 @@
   "choose_explosion": "按 Enter 选择爆炸",
   "choose_status": "按 Enter 选择状态效果",
   "mount_now": "   [立即生效]",
-  "mount_pod": "   [对之后呼叫的空降舱生效]",
+  "mount_pod": "   [对之后呼叫的绝地喷射舱生效]",
   "mount_vehicle": "   [对之后呼叫的载具生效]",
   "no_passives": "   [此 HellForge 无 set_passives]",
   "own_projectile": "自身投射物： ",

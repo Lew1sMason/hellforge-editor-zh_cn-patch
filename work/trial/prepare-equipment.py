@@ -27,7 +27,7 @@ output = build / 'browse-views'
 SOURCE_COLUMNS = ['id', 'kind', 'source', 'lookup_context', 'locator', 'example_object', 'occurrences',
                   'priority', 'categories', 'trial_candidate_id', 'policy']
 COLUMNS = SOURCE_COLUMNS + ['translation', 'note']
-CATEGORIES = ('primary', 'secondary', 'offensive', 'defensive')
+CATEGORIES = ('primary', 'secondary', 'offensive', 'defensive', 'support', 'backpacks')
 
 
 def rows(name):
@@ -96,7 +96,12 @@ stratagem_draft = rows('catalog-stratagem-fields-draft.csv')
 if ([list(row) for row in stratagem_draft] != [COLUMNS] * len(stratagem_source)
         or [{key: row[key] for key in SOURCE_COLUMNS} for row in stratagem_draft] != stratagem_source):
     raise ValueError('The stratagem draft does not match its source inventory')
-draft += projectile_draft + details_draft + remaining_draft + stratagem_draft
+support_source = rows('catalog-support-fields-source.csv')
+support_draft = rows('catalog-support-fields-draft.csv')
+if ([list(row) for row in support_draft] != [COLUMNS] * len(support_source)
+        or [{key: row[key] for key in SOURCE_COLUMNS} for row in support_draft] != support_source):
+    raise ValueError('The support equipment draft does not match its source inventory')
+draft += projectile_draft + details_draft + remaining_draft + stratagem_draft + support_draft
 if len({row['id'] for row in draft}) != len(draft):
     raise ValueError('The merged equipment draft has duplicate ids')
 for row in draft:
@@ -112,6 +117,7 @@ label_kinds = {
     'row_note': 'CATALOG_NOTES',
     'choice_label': 'CATALOG_OPTION_LABELS',
     'choice_note': 'CATALOG_OPTION_NOTES',
+    'choice_group': 'CATALOG_OPTION_GROUPS',
 }
 label_entries = {kind: [] for kind in label_kinds}  # (source, key, unit, category, translation, id)
 headings = []    # (source, key, category, translation, id)
@@ -166,11 +172,12 @@ struct CatalogHeading { const char* source; const char* key; const char* categor
 
 ''' + heading_table + '''
 template<size_t Count>
-static const char* CatalogLabelText(const Row& row, const std::string& source, const CatalogLabel (&entries)[Count])
+static const char* CatalogLabelText(const Row& row, const std::string& key, const std::string& source,
+                                    const CatalogLabel (&entries)[Count])
 {
     if (row.object != nullptr)
         for (const CatalogLabel& field : entries)
-            if (source == field.source && row.key == field.key && row.unit == field.unit
+            if (source == field.source && key == field.key && row.unit == field.unit
                 && row.object->category == field.category)
                 return field.translated;
     return source.c_str();
@@ -178,28 +185,39 @@ static const char* CatalogLabelText(const Row& row, const std::string& source, c
 
 const char* CatalogFieldName(const Row& row)
 {
-    return CatalogLabelText(row, row.label, CATALOG_FIELDS);
+    return CatalogLabelText(row, row.key, row.label, CATALOG_FIELDS);
 }
 
 const char* CatalogRowPrefix(const Item& item)
 {
-    return CatalogLabelText(*item.row, item.prefix, CATALOG_PREFIXES);
+    return CatalogLabelText(*item.row, item.row->key, item.prefix, CATALOG_PREFIXES);
 }
 
 const char* CatalogRowNote(const Row& row)
 {
-    return CatalogLabelText(row, row.note, CATALOG_NOTES);
+    return CatalogLabelText(row, row.key, row.note, CATALOG_NOTES);
+}
+
+/* The four Hellpod slots draw from the same option catalogue. */
+static const std::string& CatalogChoiceKey(const Row& row)
+{
+    return row.choice == "pod" ? row.choice : row.key;
 }
 
 const char* CatalogChoiceName(const Row& row, const Row::Option& option)
 {
-    const char* translated = CatalogLabelText(row, option.label, CATALOG_OPTION_LABELS);
+    const char* translated = CatalogLabelText(row, CatalogChoiceKey(row), option.label, CATALOG_OPTION_LABELS);
     return translated == option.label.c_str() && !row.choice.empty() ? CatalogEquipmentLabel(option.label) : translated;
 }
 
 const char* CatalogChoiceNote(const Row& row, const Row::Option& option)
 {
-    return CatalogLabelText(row, option.note, CATALOG_OPTION_NOTES);
+    return CatalogLabelText(row, CatalogChoiceKey(row), option.note, CATALOG_OPTION_NOTES);
+}
+
+const char* CatalogChoiceGroup(const Row& row, const Row::Option& option)
+{
+    return CatalogLabelText(row, CatalogChoiceKey(row), option.group, CATALOG_OPTION_GROUPS);
 }
 
 /* A page's or a part's title: the catalogue key after Item.key's object id, the title, and the rows' category. */
@@ -230,6 +248,7 @@ const char* CatalogRowPrefix(const Item& item);
 const char* CatalogRowNote(const Row& row);
 const char* CatalogChoiceName(const Row& row, const Row::Option& option);
 const char* CatalogChoiceNote(const Row& row, const Row::Option& option);
+const char* CatalogChoiceGroup(const Row& row, const Row::Option& option);
 /* The Browse translations of a category label and an object's subtitle, for the search results' line. */
 std::string BrowseNavLabel(const std::string& text);
 std::string BrowseSubtitleText(const std::string& text);'''
@@ -364,6 +383,7 @@ layouts = {'field_label': [(15, True, 230), (13, True, 300), (20, False, 672)],
            'row_note': [(13, True, 0)],
            'choice_label': [(15, True, 540), (13, True, 0)],
            'choice_note': [(13, True, 0)],
+           'choice_group': [(12, False, 540)],
            'object_subtitle': [(12, True, 150)]}
 lines = [line for line in check.read_text(encoding='ascii').splitlines() if not line.startswith('{"catalog_')]
 for row in draft:

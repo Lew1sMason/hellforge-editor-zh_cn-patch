@@ -133,7 +133,10 @@ edit('app_values.cpp', [('return o ? o->label : "?";', 'return o ? CatalogChoice
 edit('app_staging.cpp', [('        if (!Matches(filter, o.label + " " + o.group + " " + o.note)) continue;',
                           '        std::string name = CatalogChoiceName(*row, o);\n'
                           '        std::string note = CatalogChoiceNote(*row, o);\n'
-                          '        if (!Matches(filter, name + " " + o.label + " " + o.group + " " + note + " " + o.note)) continue;'),
+                          '        const char* groupName = CatalogChoiceGroup(*row, o);\n'
+                          '        if (!Matches(filter, name + " " + o.label + " " + groupName + " " + o.group + " " + note + " " + o.note)) continue;'),
+                         ('out.push_back({true, 0, group}); } /* a pod\'s pickups by kind */',
+                          'out.push_back({true, 0, groupName}); } /* a pod\'s pickups by kind */'),
                          ('{false, o.value, o.label, o.note, o.icon}', '{false, o.value, name, note, o.icon}')])
 
 canvas = (editor / 'canvas.cpp').read_text(encoding='utf-8')
