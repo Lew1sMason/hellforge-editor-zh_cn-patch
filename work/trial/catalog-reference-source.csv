@@ -1,0 +1,574 @@
+﻿kind,context,value,source,locator
+warning,warnings,very_large,"A very large blast (2000 damage or more, or an outer radius of 20 m or more): it can kill the shooter and teammates nearby.",editor-catalog.json#/references/warnings/very_large
+warning,warnings,lingering_field,"Leaves a lingering status field (gas, EMS, smoke...). The game holds at most 4096 of them and does not check the count: avoid it on fast-firing weapons.",editor-catalog.json#/references/warnings/lingering_field
+warning,warnings,fire,Leaves fire on the ground.,editor-catalog.json#/references/warnings/fire
+warning,warnings,shrapnel,Releases shrapnel or bomblets (projectiles of their own).,editor-catalog.json#/references/warnings/shrapnel
+warning,warnings,arc,Releases an electric arc.,editor-catalog.json#/references/warnings/arc
+warning,warnings,no_damage,"Deals no damage itself (its effect is a status field, smoke or a push).",editor-catalog.json#/references/warnings/no_damage
+warning,warnings,objective_packages,"Loads two objective packages of about 300 MB before the write (up to 90 s, a hitch while they load); they stay loaded for the session.",editor-catalog.json#/references/warnings/objective_packages
+label,projectile,288,AR-11 Arbitrator,editor-catalog.json#/references/projectile/0/label
+note,projectile,288,projectile 288,editor-catalog.json#/references/projectile/0/note
+group,projectile,Weapons,Weapons,editor-catalog.json#/references/projectile/0/group
+label,projectile,138,AR-2 Coyote,editor-catalog.json#/references/projectile/1/label
+note,projectile,138,projectile 138,editor-catalog.json#/references/projectile/1/note
+label,projectile,276,AR-23 Liberator,editor-catalog.json#/references/projectile/2/label
+note,projectile,276,"projectile 276, also AR-23A Liberator Carbine, StA-52 Assault Rifle +1",editor-catalog.json#/references/projectile/2/note
+label,projectile,310,AR-23C Liberator Concussive,editor-catalog.json#/references/projectile/3/label
+note,projectile,310,projectile 310,editor-catalog.json#/references/projectile/3/note
+label,projectile,7,AR-23P Liberator Penetrator,editor-catalog.json#/references/projectile/4/label
+note,projectile,7,"projectile 7, also M-103 Supply FRV / gun",editor-catalog.json#/references/projectile/4/note
+label,projectile,98,AR-32 Pacifier,editor-catalog.json#/references/projectile/5/label
+note,projectile,98,projectile 98,editor-catalog.json#/references/projectile/5/note
+label,projectile,139,AR-59 Suppressor,editor-catalog.json#/references/projectile/6/label
+note,projectile,139,projectile 139,editor-catalog.json#/references/projectile/6/note
+label,projectile,44,AR-61 Tenderizer,editor-catalog.json#/references/projectile/7/label
+note,projectile,44,projectile 44,editor-catalog.json#/references/projectile/7/note
+label,projectile,334,AR/GL-21 One-Two,editor-catalog.json#/references/projectile/8/label
+note,projectile,334,projectile 334,editor-catalog.json#/references/projectile/8/note
+label,projectile,135,BR-14 Adjudicator,editor-catalog.json#/references/projectile/9/label
+note,projectile,135,projectile 135,editor-catalog.json#/references/projectile/9/note
+label,projectile,249,CB-9 Exploding Crossbow,editor-catalog.json#/references/projectile/10/label
+note,projectile,249,projectile 249,editor-catalog.json#/references/projectile/10/note
+label,projectile,297,GL-15 Evictor,editor-catalog.json#/references/projectile/11/label
+note,projectile,297,projectile 297,editor-catalog.json#/references/projectile/11/note
+label,projectile,103,GP-20 Ultimatum,editor-catalog.json#/references/projectile/12/label
+note,projectile,103,projectile 103,editor-catalog.json#/references/projectile/12/note
+label,projectile,177,JAR-5 Dominator,editor-catalog.json#/references/projectile/13/label
+note,projectile,177,projectile 177,editor-catalog.json#/references/projectile/13/note
+label,projectile,236,LAS-12 Sai,editor-catalog.json#/references/projectile/14/label
+note,projectile,236,projectile 236,editor-catalog.json#/references/projectile/14/note
+label,projectile,149,LAS-16 Sickle,editor-catalog.json#/references/projectile/15/label
+note,projectile,149,projectile 149,editor-catalog.json#/references/projectile/15/note
+label,projectile,144,LAS-58 Talon,editor-catalog.json#/references/projectile/16/label
+note,projectile,144,projectile 144,editor-catalog.json#/references/projectile/16/note
+label,projectile,308,M6C/SOCOM Pistol,editor-catalog.json#/references/projectile/17/label
+note,projectile,308,projectile 308,editor-catalog.json#/references/projectile/17/note
+label,projectile,340,M7S SMG,editor-catalog.json#/references/projectile/18/label
+note,projectile,340,projectile 340,editor-catalog.json#/references/projectile/18/note
+label,projectile,62,M90A Shotgun,editor-catalog.json#/references/projectile/19/label
+note,projectile,62,projectile 62,editor-catalog.json#/references/projectile/19/note
+label,projectile,119,MA5C Assault Rifle,editor-catalog.json#/references/projectile/20/label
+note,projectile,119,projectile 119,editor-catalog.json#/references/projectile/20/note
+label,projectile,215,MP-98 Knight,editor-catalog.json#/references/projectile/21/label
+note,projectile,215,"projectile 215, also StA-11 SMG",editor-catalog.json#/references/projectile/21/note
+label,projectile,318,P-11 Stim Pistol,editor-catalog.json#/references/projectile/22/label
+note,projectile,318,projectile 318,editor-catalog.json#/references/projectile/22/note
+label,projectile,15,P-113 Verdict,editor-catalog.json#/references/projectile/23/label
+note,projectile,15,projectile 15,editor-catalog.json#/references/projectile/23/note
+label,projectile,343,P-35 Re-Educator,editor-catalog.json#/references/projectile/24/label
+note,projectile,343,projectile 343,editor-catalog.json#/references/projectile/24/note
+label,projectile,237,P-69 Veto,editor-catalog.json#/references/projectile/25/label
+note,projectile,237,projectile 237,editor-catalog.json#/references/projectile/25/note
+label,projectile,202,P/40-K Bolt Pistol,editor-catalog.json#/references/projectile/26/label
+note,projectile,202,projectile 202,editor-catalog.json#/references/projectile/26/note
+label,projectile,142,PLAS-1 Scorcher,editor-catalog.json#/references/projectile/27/label
+note,projectile,142,projectile 142,editor-catalog.json#/references/projectile/27/note
+label,projectile,155,PLAS-39 Accelerator Rifle,editor-catalog.json#/references/projectile/28/label
+note,projectile,155,projectile 155,editor-catalog.json#/references/projectile/28/note
+label,projectile,327,R-2 Amendment,editor-catalog.json#/references/projectile/29/label
+note,projectile,327,projectile 327,editor-catalog.json#/references/projectile/29/note
+label,projectile,40,R-36 Eruptor,editor-catalog.json#/references/projectile/30/label
+note,projectile,40,projectile 40,editor-catalog.json#/references/projectile/30/note
+label,projectile,207,R-4 Hyena,editor-catalog.json#/references/projectile/31/label
+note,projectile,207,projectile 207,editor-catalog.json#/references/projectile/31/note
+label,projectile,299,R-6 Deadeye,editor-catalog.json#/references/projectile/32/label
+note,projectile,299,projectile 299,editor-catalog.json#/references/projectile/32/note
+label,projectile,305,R-63 Diligence,editor-catalog.json#/references/projectile/33/label
+note,projectile,305,projectile 305,editor-catalog.json#/references/projectile/33/note
+label,projectile,241,R-63CS Diligence Counter Sniper,editor-catalog.json#/references/projectile/34/label
+note,projectile,241,projectile 241,editor-catalog.json#/references/projectile/34/note
+label,projectile,325,R-72 Censor,editor-catalog.json#/references/projectile/35/label
+note,projectile,325,projectile 325,editor-catalog.json#/references/projectile/35/note
+label,projectile,86,R/40-K Hot-Shot Marksman Rifle,editor-catalog.json#/references/projectile/36/label
+note,projectile,86,projectile 86,editor-catalog.json#/references/projectile/36/note
+label,projectile,179,SG-225 Breaker,editor-catalog.json#/references/projectile/37/label
+note,projectile,179,projectile 179,editor-catalog.json#/references/projectile/37/note
+label,projectile,314,SG-225IE Breaker Incendiary,editor-catalog.json#/references/projectile/38/label
+note,projectile,314,projectile 314,editor-catalog.json#/references/projectile/38/note
+label,projectile,174,SG-225SP Breaker Spray&Pray,editor-catalog.json#/references/projectile/39/label
+note,projectile,174,projectile 174,editor-catalog.json#/references/projectile/39/note
+label,projectile,57,SG-8P Punisher Plasma,editor-catalog.json#/references/projectile/40/label
+note,projectile,57,projectile 57,editor-catalog.json#/references/projectile/40/note
+label,projectile,262,SG-97 Sweeper,editor-catalog.json#/references/projectile/41/label
+note,projectile,262,projectile 262,editor-catalog.json#/references/projectile/41/note
+label,projectile,76,SMG-203 Gallant,editor-catalog.json#/references/projectile/42/label
+note,projectile,76,projectile 76,editor-catalog.json#/references/projectile/42/note
+label,projectile,123,SMG-32 Reprimand,editor-catalog.json#/references/projectile/43/label
+note,projectile,123,projectile 123,editor-catalog.json#/references/projectile/43/note
+label,projectile,157,SMG-72 Pummeler,editor-catalog.json#/references/projectile/44/label
+note,projectile,157,projectile 157,editor-catalog.json#/references/projectile/44/note
+label,projectile,38,SMG/FLAM-34 Stoker,editor-catalog.json#/references/projectile/45/label
+note,projectile,38,projectile 38,editor-catalog.json#/references/projectile/45/note
+label,projectile,94,VG-70 Variable,editor-catalog.json#/references/projectile/46/label
+note,projectile,94,projectile 94,editor-catalog.json#/references/projectile/46/note
+label,projectile,115,AC-8 Autocannon,editor-catalog.json#/references/projectile/47/label
+note,projectile,115,projectile 115,editor-catalog.json#/references/projectile/47/note
+group,projectile,Support weapons,Support weapons,editor-catalog.json#/references/projectile/47/group
+label,projectile,226,APW-1 Anti-Materiel Rifle,editor-catalog.json#/references/projectile/48/label
+note,projectile,226,projectile 226,editor-catalog.json#/references/projectile/48/note
+label,projectile,132,EAT-17 Expendable Anti-Tank,editor-catalog.json#/references/projectile/49/label
+note,projectile,132,projectile 132,editor-catalog.json#/references/projectile/49/note
+label,projectile,34,EAT-411 Leveller,editor-catalog.json#/references/projectile/50/label
+note,projectile,34,projectile 34,editor-catalog.json#/references/projectile/50/note
+label,projectile,259,EAT-700 Expendable Napalm,editor-catalog.json#/references/projectile/51/label
+note,projectile,259,projectile 259,editor-catalog.json#/references/projectile/51/note
+label,projectile,280,GL-21 Grenade Launcher,editor-catalog.json#/references/projectile/52/label
+note,projectile,280,projectile 280,editor-catalog.json#/references/projectile/52/note
+label,projectile,89,GL-28 Belt-Fed Grenade Launcher,editor-catalog.json#/references/projectile/53/label
+note,projectile,89,projectile 89,editor-catalog.json#/references/projectile/53/note
+label,projectile,222,GL-52 De-Escalator,editor-catalog.json#/references/projectile/54/label
+note,projectile,222,projectile 222,editor-catalog.json#/references/projectile/54/note
+label,projectile,153,GR-8 Recoilless Rifle,editor-catalog.json#/references/projectile/55/label
+note,projectile,153,projectile 153,editor-catalog.json#/references/projectile/55/note
+label,projectile,133,LAS-99 Quasar Cannon,editor-catalog.json#/references/projectile/56/label
+note,projectile,133,projectile 133,editor-catalog.json#/references/projectile/56/note
+label,projectile,306,M-1000 Maxigun,editor-catalog.json#/references/projectile/57/label
+note,projectile,306,projectile 306,editor-catalog.json#/references/projectile/57/note
+label,projectile,275,MG-206 Heavy Machine Gun,editor-catalog.json#/references/projectile/58/label
+note,projectile,275,"projectile 275, also FRV (Super Earth variant) / gun, M-102 Gunner FRV / gun",editor-catalog.json#/references/projectile/58/note
+label,projectile,312,RL-77 Airburst Rocket Launcher,editor-catalog.json#/references/projectile/59/label
+note,projectile,312,projectile 312,editor-catalog.json#/references/projectile/59/note
+label,projectile,186,RS-422 Railgun,editor-catalog.json#/references/projectile/60/label
+note,projectile,186,projectile 186,editor-catalog.json#/references/projectile/60/note
+label,projectile,125,S-11 Speargun,editor-catalog.json#/references/projectile/61/label
+note,projectile,125,projectile 125,editor-catalog.json#/references/projectile/61/note
+label,projectile,342,A/GM-17 Gas Mortar Sentry,editor-catalog.json#/references/projectile/62/label
+note,projectile,342,projectile 342,editor-catalog.json#/references/projectile/62/note
+group,projectile,Stratagems,Stratagems,editor-catalog.json#/references/projectile/62/group
+label,projectile,346,A/M-12 Mortar Sentry,editor-catalog.json#/references/projectile/63/label
+note,projectile,346,projectile 346,editor-catalog.json#/references/projectile/63/note
+label,projectile,154,A/M-23 EMS Mortar Sentry,editor-catalog.json#/references/projectile/64/label
+note,projectile,154,projectile 154,editor-catalog.json#/references/projectile/64/note
+label,projectile,320,A/MLS-4X Rocket Sentry,editor-catalog.json#/references/projectile/65/label
+note,projectile,320,projectile 320,editor-catalog.json#/references/projectile/65/note
+label,projectile,83,E/MG-101 HMG Emplacement,editor-catalog.json#/references/projectile/66/label
+note,projectile,83,projectile 83,editor-catalog.json#/references/projectile/66/note
+label,projectile,82,Eagle 110mm Rocket Pods,editor-catalog.json#/references/projectile/67/label
+note,projectile,82,projectile 82,editor-catalog.json#/references/projectile/67/note
+label,projectile,239,Eagle 500kg Bomb,editor-catalog.json#/references/projectile/68/label
+note,projectile,239,projectile 239,editor-catalog.json#/references/projectile/68/note
+label,projectile,170,Eagle Airstrike,editor-catalog.json#/references/projectile/69/label
+note,projectile,170,projectile 170,editor-catalog.json#/references/projectile/69/note
+label,projectile,286,Eagle Cluster Bomb,editor-catalog.json#/references/projectile/70/label
+note,projectile,286,projectile 286,editor-catalog.json#/references/projectile/70/note
+label,projectile,188,Eagle Gas Airstrike,editor-catalog.json#/references/projectile/71/label
+note,projectile,188,projectile 188,editor-catalog.json#/references/projectile/71/note
+label,projectile,141,Eagle Napalm Airstrike,editor-catalog.json#/references/projectile/72/label
+note,projectile,141,projectile 141,editor-catalog.json#/references/projectile/72/note
+label,projectile,16,Eagle Smoke Strike,editor-catalog.json#/references/projectile/73/label
+note,projectile,16,projectile 16,editor-catalog.json#/references/projectile/73/note
+label,projectile,130,Eagle Smoke Strike,editor-catalog.json#/references/projectile/74/label
+note,projectile,130,projectile 130,editor-catalog.json#/references/projectile/74/note
+label,projectile,194,Orbital 120mm HE Barrage,editor-catalog.json#/references/projectile/75/label
+note,projectile,194,projectile 194,editor-catalog.json#/references/projectile/75/note
+label,projectile,158,Orbital Airburst Strike,editor-catalog.json#/references/projectile/76/label
+note,projectile,158,projectile 158,editor-catalog.json#/references/projectile/76/note
+label,projectile,74,Orbital EMS Strike,editor-catalog.json#/references/projectile/77/label
+note,projectile,74,projectile 74,editor-catalog.json#/references/projectile/77/note
+label,projectile,197,Orbital Gas Strike,editor-catalog.json#/references/projectile/78/label
+note,projectile,197,projectile 197,editor-catalog.json#/references/projectile/78/note
+label,projectile,77,Orbital Gatling Barrage,editor-catalog.json#/references/projectile/79/label
+note,projectile,77,projectile 77,editor-catalog.json#/references/projectile/79/note
+label,projectile,234,Orbital Napalm Barrage,editor-catalog.json#/references/projectile/80/label
+note,projectile,234,projectile 234,editor-catalog.json#/references/projectile/80/note
+label,projectile,100,Orbital Precision Strike,editor-catalog.json#/references/projectile/81/label
+note,projectile,100,projectile 100,editor-catalog.json#/references/projectile/81/note
+label,projectile,277,Orbital Railcannon Strike,editor-catalog.json#/references/projectile/82/label
+note,projectile,277,projectile 277,editor-catalog.json#/references/projectile/82/note
+label,projectile,247,Orbital Smoke Strike,editor-catalog.json#/references/projectile/83/label
+note,projectile,247,projectile 247,editor-catalog.json#/references/projectile/83/note
+label,projectile,80,Orbital Walking Barrage,editor-catalog.json#/references/projectile/84/label
+note,projectile,80,projectile 80,editor-catalog.json#/references/projectile/84/note
+label,projectile,36,TD-220 Bastion MK XVI,editor-catalog.json#/references/projectile/85/label
+note,projectile,36,"projectile 36, also GR-8 Recoilless Rifle (programmable ammo)",editor-catalog.json#/references/projectile/85/note
+label,projectile,148,EXO-45 Patriot Exosuit / right_gun,editor-catalog.json#/references/projectile/86/label
+note,projectile,148,projectile 148,editor-catalog.json#/references/projectile/86/note
+group,projectile,Vehicles,Vehicles,editor-catalog.json#/references/projectile/86/group
+label,projectile,261,EXO-49 Emancipator Exosuit / left_gun,editor-catalog.json#/references/projectile/87/label
+note,projectile,261,"projectile 261, also EXO-49 Emancipator Exosuit / right_gun",editor-catalog.json#/references/projectile/87/note
+label,projectile,110,EXO-51 Lumberer Exosuit / right_gun,editor-catalog.json#/references/projectile/88/label
+note,projectile,110,projectile 110,editor-catalog.json#/references/projectile/88/note
+label,projectile,68,EXO-55 Breakthrough Exosuit / right_gun,editor-catalog.json#/references/projectile/89/label
+note,projectile,68,projectile 68,editor-catalog.json#/references/projectile/89/note
+label,projectile,120,GATER Oil Rig / turret,editor-catalog.json#/references/projectile/90/label
+note,projectile,120,projectile 120,editor-catalog.json#/references/projectile/90/note
+label,projectile,324,TD-110 Maelstrom / slot_2,editor-catalog.json#/references/projectile/91/label
+note,projectile,324,projectile 324,editor-catalog.json#/references/projectile/91/note
+label,projectile,13,TD-220 Bastion MK XVI / attach_tank_gun,editor-catalog.json#/references/projectile/92/label
+note,projectile,13,projectile 13,editor-catalog.json#/references/projectile/92/note
+label,projectile,300,S-11 Speargun (spare twin),editor-catalog.json#/references/projectile/93/label
+note,projectile,300,projectile 300,editor-catalog.json#/references/projectile/93/note
+group,projectile,Other,Other,editor-catalog.json#/references/projectile/93/group
+label,explosion,59,CB-9 Exploding Crossbow (impact),editor-catalog.json#/references/explosion/0/label
+note,explosion,59,explosion 59 · loads its package first,editor-catalog.json#/references/explosion/0/note
+group,explosion,Primary and secondary weapons,Primary and secondary weapons,editor-catalog.json#/references/explosion/0/group
+label,explosion,268,GL-15 Evictor (impact),editor-catalog.json#/references/explosion/1/label
+note,explosion,268,explosion 268 · loads its package first,editor-catalog.json#/references/explosion/1/note
+label,explosion,341,GP-20 Ultimatum (impact),editor-catalog.json#/references/explosion/2/label
+note,explosion,341,explosion 341 · loads its package first,editor-catalog.json#/references/explosion/2/note
+label,explosion,154,P-33 Missile Pistol (impact),editor-catalog.json#/references/explosion/3/label
+note,explosion,154,explosion 154 · loads its package first,editor-catalog.json#/references/explosion/3/note
+label,explosion,127,P-34 Breacher (fired detonation),editor-catalog.json#/references/explosion/4/label
+note,explosion,127,explosion 127 · loads its package first,editor-catalog.json#/references/explosion/4/note
+label,explosion,167,P-34 Breacher (impact),editor-catalog.json#/references/explosion/5/label
+note,explosion,167,explosion 167 · loads its package first,editor-catalog.json#/references/explosion/5/note
+label,explosion,388,P/40-K Bolt Pistol (impact),editor-catalog.json#/references/explosion/6/label
+note,explosion,388,explosion 388 · loads its package first,editor-catalog.json#/references/explosion/6/note
+label,explosion,155,PLAS-1 Scorcher (impact),editor-catalog.json#/references/explosion/7/label
+note,explosion,155,explosion 155 · a mission's effects (in missions),editor-catalog.json#/references/explosion/7/note
+label,explosion,195,PLAS-101 Purifier (charge 1 impact),editor-catalog.json#/references/explosion/8/label
+note,explosion,195,explosion 195 · a mission's effects (in missions),editor-catalog.json#/references/explosion/8/note
+label,explosion,191,PLAS-101 Purifier (impact),editor-catalog.json#/references/explosion/9/label
+note,explosion,191,explosion 191 · a mission's effects (in missions),editor-catalog.json#/references/explosion/9/note
+label,explosion,269,PLAS-101 Purifier (overcharge),editor-catalog.json#/references/explosion/10/label
+note,explosion,269,explosion 269 · loads its package first,editor-catalog.json#/references/explosion/10/note
+label,explosion,197,PLAS-15 Loyalist (charge 1 impact),editor-catalog.json#/references/explosion/11/label
+note,explosion,197,explosion 197 · a mission's effects (in missions),editor-catalog.json#/references/explosion/11/note
+label,explosion,126,PLAS-15 Loyalist (charge 2 impact),editor-catalog.json#/references/explosion/12/label
+note,explosion,126,explosion 126 · a mission's effects (in missions),editor-catalog.json#/references/explosion/12/note
+label,explosion,355,PLAS-15 Loyalist (impact),editor-catalog.json#/references/explosion/13/label
+note,explosion,355,explosion 355 · a mission's effects (in missions),editor-catalog.json#/references/explosion/13/note
+label,explosion,413,PLAS-39 Accelerator Rifle (impact),editor-catalog.json#/references/explosion/14/label
+note,explosion,413,explosion 413 · a mission's effects (in missions),editor-catalog.json#/references/explosion/14/note
+label,explosion,326,PLAS-39 Accelerator Rifle (overcharge),editor-catalog.json#/references/explosion/15/label
+note,explosion,326,explosion 326 · loads its package first,editor-catalog.json#/references/explosion/15/note
+label,explosion,158,R-36 Eruptor (impact),editor-catalog.json#/references/explosion/16/label
+note,explosion,158,explosion 158 · a mission's effects (in missions),editor-catalog.json#/references/explosion/16/note
+label,explosion,290,SG-8P Punisher Plasma (impact),editor-catalog.json#/references/explosion/17/label
+note,explosion,290,explosion 290 · a mission's effects (in missions),editor-catalog.json#/references/explosion/17/note
+label,explosion,321,40-K Meltagun (overcharge),editor-catalog.json#/references/explosion/18/label
+note,explosion,321,explosion 321 · loads its package first,editor-catalog.json#/references/explosion/18/note
+group,explosion,Support weapons,Support weapons,editor-catalog.json#/references/explosion/18/group
+label,explosion,380,AC-8 Autocannon (function impact),editor-catalog.json#/references/explosion/19/label
+note,explosion,380,explosion 380 · a mission's effects (in missions),editor-catalog.json#/references/explosion/19/note
+label,explosion,404,AC-8 Autocannon (impact),editor-catalog.json#/references/explosion/20/label
+note,explosion,404,explosion 404 · loads its package first,editor-catalog.json#/references/explosion/20/note
+label,explosion,166,B/MD C4 Pack (detonation),editor-catalog.json#/references/explosion/21/label
+note,explosion,166,explosion 166 · loads its package first,editor-catalog.json#/references/explosion/21/note
+label,explosion,204,EAT-17 Expendable Anti-Tank (backblast),editor-catalog.json#/references/explosion/22/label
+note,explosion,204,explosion 204 · loads its package first,editor-catalog.json#/references/explosion/22/note
+label,explosion,376,EAT-17 Expendable Anti-Tank (impact),editor-catalog.json#/references/explosion/23/label
+note,explosion,376,explosion 376 · loads its package first,editor-catalog.json#/references/explosion/23/note
+label,explosion,184,EAT-411 Leveller (impact),editor-catalog.json#/references/explosion/24/label
+note,explosion,184,explosion 184 · loads its package first,editor-catalog.json#/references/explosion/24/note
+label,explosion,316,EAT-700 Expendable Napalm (impact),editor-catalog.json#/references/explosion/25/label
+note,explosion,316,explosion 316 · loads its package first,editor-catalog.json#/references/explosion/25/note
+label,explosion,26,"EAT-700 Expendable Napalm (impact, shrapnel impact)",editor-catalog.json#/references/explosion/26/label
+note,explosion,26,explosion 26 · loads its package first,editor-catalog.json#/references/explosion/26/note
+label,explosion,304,FAF-14 Spear (impact),editor-catalog.json#/references/explosion/27/label
+note,explosion,304,explosion 304 · loads its package first,editor-catalog.json#/references/explosion/27/note
+label,explosion,361,GL-21 Grenade Launcher (impact),editor-catalog.json#/references/explosion/28/label
+note,explosion,361,explosion 361 · loads its package first,editor-catalog.json#/references/explosion/28/note
+label,explosion,393,GL-28 Belt-Fed Grenade Launcher (impact),editor-catalog.json#/references/explosion/29/label
+note,explosion,393,explosion 393 · loads its package first,editor-catalog.json#/references/explosion/29/note
+label,explosion,41,GL-52 De-Escalator (impact),editor-catalog.json#/references/explosion/30/label
+note,explosion,41,explosion 41 · loads its package first,editor-catalog.json#/references/explosion/30/note
+label,explosion,307,GR-8 Recoilless Rifle (backblast),editor-catalog.json#/references/explosion/31/label
+note,explosion,307,explosion 307 · loads its package first,editor-catalog.json#/references/explosion/31/note
+label,explosion,294,GR-8 Recoilless Rifle (function impact),editor-catalog.json#/references/explosion/32/label
+note,explosion,294,explosion 294 · loads its package first,editor-catalog.json#/references/explosion/32/note
+label,explosion,248,GR-8 Recoilless Rifle (impact),editor-catalog.json#/references/explosion/33/label
+note,explosion,248,explosion 248 · loads its package first,editor-catalog.json#/references/explosion/33/note
+label,explosion,190,LAS-98 Laser Cannon (ability),editor-catalog.json#/references/explosion/34/label
+note,explosion,190,explosion 190 · loads its package first,editor-catalog.json#/references/explosion/34/note
+label,explosion,67,LAS-99 Quasar Cannon (impact),editor-catalog.json#/references/explosion/35/label
+note,explosion,67,explosion 67 · loads its package first,editor-catalog.json#/references/explosion/35/note
+label,explosion,264,MLS-4X Commando (backblast),editor-catalog.json#/references/explosion/36/label
+note,explosion,264,explosion 264 · loads its package first,editor-catalog.json#/references/explosion/36/note
+label,explosion,148,MLS-4X Commando (impact),editor-catalog.json#/references/explosion/37/label
+note,explosion,148,explosion 148 · loads its package first,editor-catalog.json#/references/explosion/37/note
+label,explosion,172,MS-11 Solo Silo (ability),editor-catalog.json#/references/explosion/38/label
+note,explosion,172,explosion 172 · loads its package first,editor-catalog.json#/references/explosion/38/note
+label,explosion,135,MS-11 Solo Silo (detonation),editor-catalog.json#/references/explosion/39/label
+note,explosion,135,explosion 135 · loads its package first,editor-catalog.json#/references/explosion/39/note
+label,explosion,420,MS-11 Solo Silo (explosive 40),editor-catalog.json#/references/explosion/40/label
+note,explosion,420,explosion 420 · loads its package first,editor-catalog.json#/references/explosion/40/note
+label,explosion,407,PLAS-45 Epoch (charge 2 expiry),editor-catalog.json#/references/explosion/41/label
+note,explosion,407,explosion 407 · loads its package first,editor-catalog.json#/references/explosion/41/note
+label,explosion,227,PLAS-45 Epoch (impact),editor-catalog.json#/references/explosion/42/label
+note,explosion,227,explosion 227 · a mission's effects (in missions),editor-catalog.json#/references/explosion/42/note
+label,explosion,300,RL-77 Airburst Rocket Launcher (function expiry),editor-catalog.json#/references/explosion/43/label
+note,explosion,300,explosion 300 · a mission's effects (in missions),editor-catalog.json#/references/explosion/43/note
+label,explosion,7,"RL-77 Airburst Rocket Launcher (function expiry, shrapnel expiry)",editor-catalog.json#/references/explosion/44/label
+note,explosion,7,explosion 7 · loads its package first,editor-catalog.json#/references/explosion/44/note
+label,explosion,325,RL-77 Airburst Rocket Launcher (impact),editor-catalog.json#/references/explosion/45/label
+note,explosion,325,explosion 325 · a mission's effects (in missions),editor-catalog.json#/references/explosion/45/note
+label,explosion,97,S-11 Speargun (expiry),editor-catalog.json#/references/explosion/46/label
+note,explosion,97,explosion 97 · loads its package first,editor-catalog.json#/references/explosion/46/note
+label,explosion,87,StA-X3 W.A.S.P. Launcher (function impact),editor-catalog.json#/references/explosion/47/label
+note,explosion,87,explosion 87 · a mission's effects (in missions),editor-catalog.json#/references/explosion/47/note
+label,explosion,373,StA-X3 W.A.S.P. Launcher (impact),editor-catalog.json#/references/explosion/48/label
+note,explosion,373,explosion 373 · loads its package first,editor-catalog.json#/references/explosion/48/note
+label,explosion,224,G-10 Incendiary (detonation),editor-catalog.json#/references/explosion/49/label
+note,explosion,224,explosion 224 · loads its package first,editor-catalog.json#/references/explosion/49/note
+group,explosion,Grenades and throwables,Grenades and throwables,editor-catalog.json#/references/explosion/49/group
+label,explosion,369,G-109 Urchin (detonation),editor-catalog.json#/references/explosion/50/label
+note,explosion,369,explosion 369 · loads its package first,editor-catalog.json#/references/explosion/50/note
+label,explosion,175,G-12 High Explosive (detonation),editor-catalog.json#/references/explosion/51/label
+note,explosion,175,explosion 175 · loads its package first,editor-catalog.json#/references/explosion/51/note
+label,explosion,201,G-123 Thermite (detonation),editor-catalog.json#/references/explosion/52/label
+note,explosion,201,explosion 201 · loads its package first,editor-catalog.json#/references/explosion/52/note
+label,explosion,69,G-13 Incendiary Impact (detonation),editor-catalog.json#/references/explosion/53/label
+note,explosion,69,explosion 69 · loads its package first,editor-catalog.json#/references/explosion/53/note
+label,explosion,409,G-142 Pyrotech (detonation),editor-catalog.json#/references/explosion/54/label
+note,explosion,409,explosion 409 · loads its package first,editor-catalog.json#/references/explosion/54/note
+label,explosion,342,G-16 Impact (detonation),editor-catalog.json#/references/explosion/55/label
+note,explosion,342,explosion 342 · loads its package first,editor-catalog.json#/references/explosion/55/note
+label,explosion,220,G-23 Stun (detonation),editor-catalog.json#/references/explosion/56/label
+note,explosion,220,explosion 220 · loads its package first,editor-catalog.json#/references/explosion/56/note
+label,explosion,28,G-3 Smoke (detonation),editor-catalog.json#/references/explosion/57/label
+note,explosion,28,explosion 28 · loads its package first,editor-catalog.json#/references/explosion/57/note
+label,explosion,157,G-31 Arc (detonation),editor-catalog.json#/references/explosion/58/label
+note,explosion,157,explosion 157 · loads its package first,editor-catalog.json#/references/explosion/58/note
+label,explosion,177,G-4 Gas (detonation),editor-catalog.json#/references/explosion/59/label
+note,explosion,177,explosion 177 · loads its package first,editor-catalog.json#/references/explosion/59/note
+label,explosion,96,G-48 Giga Grenade (detonation),editor-catalog.json#/references/explosion/60/label
+note,explosion,96,explosion 96 · loads its package first,editor-catalog.json#/references/explosion/60/note
+label,explosion,385,G-50 Seeker (detonation),editor-catalog.json#/references/explosion/61/label
+note,explosion,385,explosion 385 · loads its package first,editor-catalog.json#/references/explosion/61/note
+label,explosion,257,G-6 Frag (detonation),editor-catalog.json#/references/explosion/62/label
+note,explosion,257,explosion 257 · loads its package first,editor-catalog.json#/references/explosion/62/note
+label,explosion,351,G-60 Anti-Tank Seeker (detonation),editor-catalog.json#/references/explosion/63/label
+note,explosion,351,explosion 351 · loads its package first,editor-catalog.json#/references/explosion/63/note
+label,explosion,8,G-7 Pineapple (detonation),editor-catalog.json#/references/explosion/64/label
+note,explosion,8,explosion 8 · loads its package first,editor-catalog.json#/references/explosion/64/note
+label,explosion,44,"G-7 Pineapple (detonation, shrapnel expiry)",editor-catalog.json#/references/explosion/65/label
+note,explosion,44,explosion 44 · loads its package first,editor-catalog.json#/references/explosion/65/note
+label,explosion,32,G-8 Immolation (detonation),editor-catalog.json#/references/explosion/66/label
+note,explosion,32,explosion 32 · loads its package first,editor-catalog.json#/references/explosion/66/note
+label,explosion,237,G-89 Smokescreen (detonation),editor-catalog.json#/references/explosion/67/label
+note,explosion,237,explosion 237 · loads its package first,editor-catalog.json#/references/explosion/67/note
+label,explosion,368,G/40-K Melta Mine (detonation),editor-catalog.json#/references/explosion/68/label
+note,explosion,368,explosion 368 · loads its package first,editor-catalog.json#/references/explosion/68/note
+label,explosion,159,G/SH-39 Shield (detonation),editor-catalog.json#/references/explosion/69/label
+note,explosion,159,explosion 159 · loads its package first,editor-catalog.json#/references/explosion/69/note
+label,explosion,80,TED-63 Dynamite (detonation),editor-catalog.json#/references/explosion/70/label
+note,explosion,80,explosion 80 · loads its package first,editor-catalog.json#/references/explosion/70/note
+label,explosion,117,TM-1 Lure Mine (detonation),editor-catalog.json#/references/explosion/71/label
+note,explosion,117,explosion 117 · loads its package first,editor-catalog.json#/references/explosion/71/note
+label,explosion,176,Orbital 120mm HE Barrage (shell impact),editor-catalog.json#/references/explosion/72/label
+note,explosion,176,explosion 176 · loads its package first,editor-catalog.json#/references/explosion/72/note
+group,explosion,Orbital strikes,Orbital strikes,editor-catalog.json#/references/explosion/72/group
+label,explosion,213,Orbital 120mm HE Barrage (shell impact) #2,editor-catalog.json#/references/explosion/73/label
+note,explosion,213,explosion 213 · loads its package first,editor-catalog.json#/references/explosion/73/note
+label,explosion,94,Orbital 380mm HE Barrage (shell impact),editor-catalog.json#/references/explosion/74/label
+note,explosion,94,explosion 94 · loads its package first,editor-catalog.json#/references/explosion/74/note
+label,explosion,301,Orbital 380mm HE Barrage (shell impact) #2,editor-catalog.json#/references/explosion/75/label
+note,explosion,301,explosion 301 · loads its package first,editor-catalog.json#/references/explosion/75/note
+label,explosion,379,Orbital Airburst Strike (shell expiry),editor-catalog.json#/references/explosion/76/label
+note,explosion,379,explosion 379 · loads its package first,editor-catalog.json#/references/explosion/76/note
+label,explosion,106,"Orbital Airburst Strike (shell expiry, shrapnel impact)",editor-catalog.json#/references/explosion/77/label
+note,explosion,106,explosion 106 · loads its package first,editor-catalog.json#/references/explosion/77/note
+label,explosion,188,Orbital EMS Strike (shell impact),editor-catalog.json#/references/explosion/78/label
+note,explosion,188,explosion 188 · loads its package first,editor-catalog.json#/references/explosion/78/note
+label,explosion,82,Orbital Gas Strike (shell impact),editor-catalog.json#/references/explosion/79/label
+note,explosion,82,explosion 82 · loads its package first,editor-catalog.json#/references/explosion/79/note
+label,explosion,266,Orbital Gatling Barrage (shell impact),editor-catalog.json#/references/explosion/80/label
+note,explosion,266,explosion 266 · loads its package first,editor-catalog.json#/references/explosion/80/note
+label,explosion,63,Orbital Napalm Barrage (shell impact),editor-catalog.json#/references/explosion/81/label
+note,explosion,63,explosion 63 · loads its package first,editor-catalog.json#/references/explosion/81/note
+label,explosion,74,Orbital Napalm Barrage (shell impact) #2,editor-catalog.json#/references/explosion/82/label
+note,explosion,74,explosion 74 · loads its package first,editor-catalog.json#/references/explosion/82/note
+label,explosion,343,Orbital Precision Strike (shell impact),editor-catalog.json#/references/explosion/83/label
+note,explosion,343,explosion 343 · loads its package first,editor-catalog.json#/references/explosion/83/note
+label,explosion,52,Orbital Railcannon Strike (orbital expiry),editor-catalog.json#/references/explosion/84/label
+note,explosion,52,explosion 52 · loads its package first,editor-catalog.json#/references/explosion/84/note
+label,explosion,50,Eagle 110mm Rocket Pods (impact),editor-catalog.json#/references/explosion/85/label
+note,explosion,50,explosion 50 · loads its package first,editor-catalog.json#/references/explosion/85/note
+group,explosion,Eagle strikes,Eagle strikes,editor-catalog.json#/references/explosion/85/group
+label,explosion,109,Eagle 110mm Rocket Pods (magazine impact),editor-catalog.json#/references/explosion/86/label
+note,explosion,109,explosion 109 · loads its package first,editor-catalog.json#/references/explosion/86/note
+label,explosion,374,Eagle 110mm Rocket Pods (magazine impact) #2,editor-catalog.json#/references/explosion/87/label
+note,explosion,374,explosion 374 · loads its package first,editor-catalog.json#/references/explosion/87/note
+label,explosion,229,Eagle 110mm Rocket Pods (payload impact),editor-catalog.json#/references/explosion/88/label
+note,explosion,229,explosion 229 · loads its package first,editor-catalog.json#/references/explosion/88/note
+label,explosion,277,Eagle 500kg Bomb (payload expiry),editor-catalog.json#/references/explosion/89/label
+note,explosion,277,explosion 277 · loads its package first,editor-catalog.json#/references/explosion/89/note
+label,explosion,193,Eagle 500kg Bomb (payload impact),editor-catalog.json#/references/explosion/90/label
+note,explosion,193,explosion 193 · loads its package first,editor-catalog.json#/references/explosion/90/note
+label,explosion,194,Eagle Airstrike (payload impact),editor-catalog.json#/references/explosion/91/label
+note,explosion,194,explosion 194 · loads its package first,editor-catalog.json#/references/explosion/91/note
+label,explosion,417,Eagle Cluster Bomb (payload expiry),editor-catalog.json#/references/explosion/92/label
+note,explosion,417,explosion 417 · loads its package first,editor-catalog.json#/references/explosion/92/note
+label,explosion,162,"Eagle Cluster Bomb (payload expiry, shrapnel impact)",editor-catalog.json#/references/explosion/93/label
+note,explosion,162,explosion 162 · loads its package first,editor-catalog.json#/references/explosion/93/note
+label,explosion,331,Eagle Gas Airstrike (payload impact),editor-catalog.json#/references/explosion/94/label
+note,explosion,331,explosion 331 · loads its package first,editor-catalog.json#/references/explosion/94/note
+label,explosion,359,Eagle Napalm Airstrike (payload impact),editor-catalog.json#/references/explosion/95/label
+note,explosion,359,explosion 359 · loads its package first,editor-catalog.json#/references/explosion/95/note
+label,explosion,75,Eagle Smoke Strike (payload impact),editor-catalog.json#/references/explosion/96/label
+note,explosion,75,explosion 75 · loads its package first,editor-catalog.json#/references/explosion/96/note
+label,explosion,125,B-100 Portable Hellbomb (behavior),editor-catalog.json#/references/explosion/97/label
+note,explosion,125,explosion 125 · loads its package first,editor-catalog.json#/references/explosion/97/note
+group,explosion,Hellbombs,Hellbombs,editor-catalog.json#/references/explosion/97/group
+label,explosion,242,NUX-223 Hellbomb (behavior),editor-catalog.json#/references/explosion/98/label
+note,explosion,242,explosion 242 · loads its package first,editor-catalog.json#/references/explosion/98/note
+label,explosion,234,A/AC-8 Autocannon Sentry (impact),editor-catalog.json#/references/explosion/99/label
+note,explosion,234,explosion 234 · loads its package first,editor-catalog.json#/references/explosion/99/note
+group,explosion,Sentries and emplacements,Sentries and emplacements,editor-catalog.json#/references/explosion/99/group
+label,explosion,185,A/GM-17 Gas Mortar Sentry (impact),editor-catalog.json#/references/explosion/100/label
+note,explosion,185,explosion 185 · loads its package first,editor-catalog.json#/references/explosion/100/note
+label,explosion,360,A/M-12 Mortar Sentry (impact),editor-catalog.json#/references/explosion/101/label
+note,explosion,360,explosion 360 · loads its package first,editor-catalog.json#/references/explosion/101/note
+label,explosion,180,A/M-23 EMS Mortar Sentry (expiry),editor-catalog.json#/references/explosion/102/label
+note,explosion,180,explosion 180 · loads its package first,editor-catalog.json#/references/explosion/102/note
+label,explosion,150,A/M-23 EMS Mortar Sentry (impact),editor-catalog.json#/references/explosion/103/label
+note,explosion,150,explosion 150 · loads its package first,editor-catalog.json#/references/explosion/103/note
+label,explosion,315,A/MLS-4X Rocket Sentry (impact),editor-catalog.json#/references/explosion/104/label
+note,explosion,315,explosion 315 · loads its package first,editor-catalog.json#/references/explosion/104/note
+label,explosion,46,E/AT-12 Anti-Tank Emplacement (impact),editor-catalog.json#/references/explosion/105/label
+note,explosion,46,explosion 46 · loads its package first,editor-catalog.json#/references/explosion/105/note
+label,explosion,178,MD-17 Anti-Tank Mines (mine),editor-catalog.json#/references/explosion/106/label
+note,explosion,178,explosion 178 · loads its package first,editor-catalog.json#/references/explosion/106/note
+group,explosion,Mines,Mines,editor-catalog.json#/references/explosion/106/group
+label,explosion,366,MD-6 Anti-Personnel Minefield (mine),editor-catalog.json#/references/explosion/107/label
+note,explosion,366,explosion 366 · loads its package first,editor-catalog.json#/references/explosion/107/note
+label,explosion,270,MD-8 Gas Mines (mine),editor-catalog.json#/references/explosion/108/label
+note,explosion,270,explosion 270 · loads its package first,editor-catalog.json#/references/explosion/108/note
+label,explosion,72,MD-I4 Incendiary Mines (mine),editor-catalog.json#/references/explosion/109/label
+note,explosion,72,explosion 72 · loads its package first,editor-catalog.json#/references/explosion/109/note
+label,explosion,119,EXO-45 Patriot Exosuit (vehicle crash),editor-catalog.json#/references/explosion/110/label
+note,explosion,119,explosion 119 · loads its package first,editor-catalog.json#/references/explosion/110/note
+group,explosion,Vehicles and exosuits,Vehicles and exosuits,editor-catalog.json#/references/explosion/110/group
+label,explosion,422,EXO-45 Patriot Exosuit (vehicle crash) #2,editor-catalog.json#/references/explosion/111/label
+note,explosion,422,explosion 422 · loads its package first,editor-catalog.json#/references/explosion/111/note
+label,explosion,416,EXO-45 Patriot Exosuit slot 0 (impact),editor-catalog.json#/references/explosion/112/label
+note,explosion,416,explosion 416 · loads its package first,editor-catalog.json#/references/explosion/112/note
+label,explosion,235,EXO-49 Emancipator Exosuit attach_turret_l (impact),editor-catalog.json#/references/explosion/113/label
+note,explosion,235,explosion 235 · loads its package first,editor-catalog.json#/references/explosion/113/note
+label,explosion,179,M-102 Gunner FRV (ability),editor-catalog.json#/references/explosion/114/label
+note,explosion,179,explosion 179 · loads its package first,editor-catalog.json#/references/explosion/114/note
+label,explosion,250,M-104 Incinerator FRV (ability),editor-catalog.json#/references/explosion/115/label
+note,explosion,250,explosion 250 · loads its package first,editor-catalog.json#/references/explosion/115/note
+label,explosion,256,M-104 Incinerator FRV (ability) #2,editor-catalog.json#/references/explosion/116/label
+note,explosion,256,explosion 256 · loads its package first,editor-catalog.json#/references/explosion/116/note
+label,explosion,38,TD-110 Maelstrom slot 2 (ability),editor-catalog.json#/references/explosion/117/label
+note,explosion,38,explosion 38 · loads its package first,editor-catalog.json#/references/explosion/117/note
+label,explosion,297,TD-110 Maelstrom slot 3 (fired ability),editor-catalog.json#/references/explosion/118/label
+note,explosion,297,explosion 297 · loads its package first,editor-catalog.json#/references/explosion/118/note
+label,explosion,11,TD-110 Maelstrom slot 3 (fired explosive 40),editor-catalog.json#/references/explosion/119/label
+note,explosion,11,explosion 11 · loads its package first,editor-catalog.json#/references/explosion/119/note
+label,explosion,267,TD-220 Bastion MK XVI attach_tank_gun (impact),editor-catalog.json#/references/explosion/120/label
+note,explosion,267,explosion 267 · loads its package first,editor-catalog.json#/references/explosion/120/note
+label,explosion,254,LIFT-182 Warp Pack (displacement),editor-catalog.json#/references/explosion/121/label
+note,explosion,254,explosion 254 · loads its package first,editor-catalog.json#/references/explosion/121/note
+group,explosion,Backpacks,Backpacks,editor-catalog.json#/references/explosion/121/group
+label,explosion,43,Gunship (behavior) #2,editor-catalog.json#/references/explosion/122/label
+note,explosion,43,explosion 43 · loads its package first,editor-catalog.json#/references/explosion/122/note
+group,explosion,Enemies,Enemies,editor-catalog.json#/references/explosion/122/group
+label,explosion,143,jet_champion (behavior),editor-catalog.json#/references/explosion/123/label
+note,explosion,143,explosion 143 · loads its package first,editor-catalog.json#/references/explosion/123/note
+label,explosion,40,lieutenant_artillery (behavior),editor-catalog.json#/references/explosion/124/label
+note,explosion,40,explosion 40 · loads its package first,editor-catalog.json#/references/explosion/124/note
+label,explosion,252,lieutenant_ivory_legion (impact),editor-catalog.json#/references/explosion/125/label
+note,explosion,252,explosion 252 · loads its package first,editor-catalog.json#/references/explosion/125/note
+label,explosion,165,Rupture Charger (ability) #2,editor-catalog.json#/references/explosion/126/label
+note,explosion,165,explosion 165 · loads its package first,editor-catalog.json#/references/explosion/126/note
+label,explosion,295,siege_engine (ability) #4,editor-catalog.json#/references/explosion/127/label
+note,explosion,295,explosion 295 · loads its package first,editor-catalog.json#/references/explosion/127/note
+label,explosion,187,soldier_rpg (behavior),editor-catalog.json#/references/explosion/128/label
+note,explosion,187,explosion 187 · loads its package first,editor-catalog.json#/references/explosion/128/note
+label,explosion,221,avatar_helldiver (behavior),editor-catalog.json#/references/explosion/129/label
+note,explosion,221,explosion 221 · loads its package first,editor-catalog.json#/references/explosion/129/note
+group,explosion,Other (world objects),Other (world objects),editor-catalog.json#/references/explosion/129/group
+label,explosion,230,caltrops_grenade (detonation),editor-catalog.json#/references/explosion/130/label
+note,explosion,230,explosion 230 · loads its package first,editor-catalog.json#/references/explosion/130/note
+label,explosion,62,caltrops_mine (detonation),editor-catalog.json#/references/explosion/131/label
+note,explosion,62,explosion 62 · loads its package first,editor-catalog.json#/references/explosion/131/note
+label,explosion,293,Cyborg Production Unit (ability),editor-catalog.json#/references/explosion/132/label
+note,explosion,293,explosion 293 · loads its package first,editor-catalog.json#/references/explosion/132/note
+label,explosion,232,eagle_missile (missile impact),editor-catalog.json#/references/explosion/133/label
+note,explosion,232,explosion 232 · loads its package first,editor-catalog.json#/references/explosion/133/note
+label,explosion,161,habs_barrel_fuel (detonation),editor-catalog.json#/references/explosion/134/label
+note,explosion,161,explosion 161 · loads its package first,editor-catalog.json#/references/explosion/134/note
+label,explosion,334,idle_sam_site (impact),editor-catalog.json#/references/explosion/135/label
+note,explosion,334,explosion 334 · loads its package first,editor-catalog.json#/references/explosion/135/note
+label,explosion,287,il_city_cannon (impact),editor-catalog.json#/references/explosion/136/label
+note,explosion,287,explosion 287 · loads its package first,editor-catalog.json#/references/explosion/136/note
+label,explosion,42,seaf_gun (impact),editor-catalog.json#/references/explosion/137/label
+note,explosion,42,explosion 42 · loads its package first,editor-catalog.json#/references/explosion/137/note
+label,explosion,244,soldier_riotgun (impact),editor-catalog.json#/references/explosion/138/label
+note,explosion,244,explosion 244 · loads its package first,editor-catalog.json#/references/explosion/138/note
+label,status,10,Acid Splash,editor-catalog.json#/references/status/0/label
+note,status,10,status 10 · unverified on a weapon (HD2R: allow_unverified_effect),editor-catalog.json#/references/status/0/note
+group,status,Acid,Acid,editor-catalog.json#/references/status/0/group
+label,status,11,Acid Stream,editor-catalog.json#/references/status/1/label
+note,status,11,status 11 · unverified on a weapon (HD2R: allow_unverified_effect),editor-catalog.json#/references/status/1/note
+label,status,2,Bleed,editor-catalog.json#/references/status/2/label
+note,status,2,status 2 · unverified on a weapon (HD2R: allow_unverified_effect),editor-catalog.json#/references/status/2/note
+group,status,Bleed,Bleed,editor-catalog.json#/references/status/2/group
+label,status,35,Electric,editor-catalog.json#/references/status/3/label
+note,status,35,status 35 · unverified on a weapon (HD2R: allow_unverified_effect),editor-catalog.json#/references/status/3/note
+group,status,Electric,Electric,editor-catalog.json#/references/status/3/group
+label,status,32,BurningHeavy,editor-catalog.json#/references/status/4/label
+note,status,32,status 32,editor-catalog.json#/references/status/4/note
+group,status,Fire,Fire,editor-catalog.json#/references/status/4/group
+label,status,31,BurningLight,editor-catalog.json#/references/status/5/label
+note,status,31,status 31 · unverified on a weapon (HD2R: allow_unverified_effect),editor-catalog.json#/references/status/5/note
+label,status,13,Cyborg Fire,editor-catalog.json#/references/status/6/label
+note,status,13,status 13 · unverified on a weapon (HD2R: allow_unverified_effect),editor-catalog.json#/references/status/6/note
+label,status,5,Fire,editor-catalog.json#/references/status/7/label
+note,status,5,status 5,editor-catalog.json#/references/status/7/note
+label,status,7,Lava,editor-catalog.json#/references/status/8/label
+note,status,7,status 7 · unverified on a weapon (HD2R: allow_unverified_effect),editor-catalog.json#/references/status/8/note
+label,status,12,Thermite,editor-catalog.json#/references/status/9/label
+note,status,12,status 12 · unverified on a weapon (HD2R: allow_unverified_effect),editor-catalog.json#/references/status/9/note
+label,status,14,Choked,editor-catalog.json#/references/status/10/label
+note,status,14,status 14 · unverified on a weapon (HD2R: allow_unverified_effect),editor-catalog.json#/references/status/10/note
+group,status,Gas,Gas,editor-catalog.json#/references/status/10/group
+label,status,43,Gas (gas 2),editor-catalog.json#/references/status/11/label
+note,status,43,status 43,editor-catalog.json#/references/status/11/note
+label,status,42,Gas (gas),editor-catalog.json#/references/status/12/label
+note,status,42,status 42,editor-catalog.json#/references/status/12/note
+label,status,45,Gas Confusion (gas confusion 2),editor-catalog.json#/references/status/13/label
+note,status,45,status 45,editor-catalog.json#/references/status/13/note
+label,status,44,Gas Confusion (gas confusion),editor-catalog.json#/references/status/14/label
+note,status,44,status 44,editor-catalog.json#/references/status/14/note
+label,status,68,Gloom,editor-catalog.json#/references/status/15/label
+note,status,68,status 68 · unverified on a weapon (HD2R: allow_unverified_effect),editor-catalog.json#/references/status/15/note
+label,status,70,Poison,editor-catalog.json#/references/status/16/label
+note,status,70,status 70 · unverified on a weapon (HD2R: allow_unverified_effect),editor-catalog.json#/references/status/16/note
+label,status,34,RadiationHeavy,editor-catalog.json#/references/status/17/label
+note,status,34,status 34 · unverified on a weapon (HD2R: allow_unverified_effect),editor-catalog.json#/references/status/17/note
+group,status,Radiation,Radiation,editor-catalog.json#/references/status/17/group
+label,status,33,RadiationLight,editor-catalog.json#/references/status/18/label
+note,status,33,status 33 · unverified on a weapon (HD2R: allow_unverified_effect),editor-catalog.json#/references/status/18/note
+label,status,1,Blind,editor-catalog.json#/references/status/19/label
+note,status,1,status 1 · unverified on a weapon (HD2R: allow_unverified_effect),editor-catalog.json#/references/status/19/note
+group,status,Sense,Sense,editor-catalog.json#/references/status/19/group
+label,status,4,Confusion,editor-catalog.json#/references/status/20/label
+note,status,4,status 4 · unverified on a weapon (HD2R: allow_unverified_effect),editor-catalog.json#/references/status/20/note
+label,status,3,Deaf,editor-catalog.json#/references/status/21/label
+note,status,3,status 3 · unverified on a weapon (HD2R: allow_unverified_effect),editor-catalog.json#/references/status/21/note
+label,status,6,Fire Panic,editor-catalog.json#/references/status/22/label
+note,status,6,status 6,editor-catalog.json#/references/status/22/note
+label,status,46,Inverted Aim Assist,editor-catalog.json#/references/status/23/label
+note,status,46,status 46 · unverified on a weapon (HD2R: allow_unverified_effect),editor-catalog.json#/references/status/23/note
+label,status,67,FlamerSlowed,editor-catalog.json#/references/status/24/label
+note,status,67,status 67,editor-catalog.json#/references/status/24/note
+group,status,Slow,Slow,editor-catalog.json#/references/status/24/group
+label,status,9,Rooted,editor-catalog.json#/references/status/25/label
+note,status,9,status 9 · unverified on a weapon (HD2R: allow_unverified_effect),editor-catalog.json#/references/status/25/note
+label,status,8,Slowed,editor-catalog.json#/references/status/26/label
+note,status,8,status 8 · unverified on a weapon (HD2R: allow_unverified_effect),editor-catalog.json#/references/status/26/note
+label,status,41,Stun Illuminate,editor-catalog.json#/references/status/27/label
+note,status,41,status 41 · unverified on a weapon (HD2R: allow_unverified_effect),editor-catalog.json#/references/status/27/note
+group,status,Stun,Stun,editor-catalog.json#/references/status/27/group
+label,status,39,Stun Large,editor-catalog.json#/references/status/28/label
+note,status,39,status 39,editor-catalog.json#/references/status/28/note
+label,status,40,Stun Massive,editor-catalog.json#/references/status/29/label
+note,status,40,status 40 · unverified on a weapon (HD2R: allow_unverified_effect),editor-catalog.json#/references/status/29/note
+label,status,38,Stun Medium,editor-catalog.json#/references/status/30/label
+note,status,38,status 38,editor-catalog.json#/references/status/30/note
+label,status,37,Stun Small,editor-catalog.json#/references/status/31/label
+note,status,37,status 37,editor-catalog.json#/references/status/31/note
+label,status,57,TornadoStun,editor-catalog.json#/references/status/32/label
+note,status,57,status 57 · unverified on a weapon (HD2R: allow_unverified_effect),editor-catalog.json#/references/status/32/note
+label,status,55,Acid Storm,editor-catalog.json#/references/status/33/label
+note,status,55,status 55 · unverified on a weapon (HD2R: allow_unverified_effect),editor-catalog.json#/references/status/33/note
+group,status,Weather,Weather,editor-catalog.json#/references/status/33/group
+label,status,52,Tremor,editor-catalog.json#/references/status/34/label
+note,status,52,status 52 · unverified on a weapon (HD2R: allow_unverified_effect),editor-catalog.json#/references/status/34/note
+no_swap,secondary,weapons/P-92 Warrant,"The shot spawns a missile entity (ProjectileWeapon +40, ProjectileEntity), not a projectile (research/wasp-rocket: 0x6143CD, 0x615B15). The missile flies by its own SeekingMissile record: edit it with the missile.* fields of this weapon. ProjectileWeapon +0 (projectile 326) reaches the missile only as its hit row (damage, impact explosion) through the shooter's spawn info (0x61604F -> 0x6414E0): a swap would change neither its flight nor its model, and how another machine's copy of the missile gets its type is not traced, so the fired projectile is not swapped.",editor-catalog-secondary.json#/objects/6/notOffered
+no_swap,secondary,weapons/P-33 Missile Pistol,"The shot spawns a missile entity (ProjectileWeapon +40, ProjectileEntity), not a projectile (research/wasp-rocket: 0x6143CD, 0x615B15). The missile flies by its own SeekingMissile record: edit it with the missile.* (and function_missile.* for the ProgrammableAmmo missile) fields of this weapon. ProjectileWeapon +0 (projectile 152) reaches the missile only as its hit row (damage, impact explosion) through the shooter's spawn info (0x61604F -> 0x6414E0): a swap would change neither its flight nor its model, and how another machine's copy of the missile gets its type is not traced, so the fired projectile is not swapped.",editor-catalog-secondary.json#/objects/18/notOffered
+no_swap,secondary,weapons/P-34 Breacher,"The shot spawns an entity (ProjectileWeapon +40, ProjectileEntity) that is not a missile (Explosive, Sticky, Throwable): no projectile row is fired, so there is nothing to swap (research/wasp-rocket).",editor-catalog-secondary.json#/objects/19/notOffered

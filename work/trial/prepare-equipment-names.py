@@ -129,29 +129,17 @@ edit('app_views.cpp', [('g_cv.Text(r.object->name,', 'g_cv.Text(CatalogObjectNam
                         ('SEP + row->object->name);', 'std::string(SEP) + CatalogObjectName(*row->object));')])
 edit('app_mods_logs.cpp', [('g_cv.Text(row->object->name,', 'g_cv.Text(CatalogObjectName(*row->object),')])
 edit('app_values.cpp', [('return o ? o->label : "?";', 'return o ? CatalogChoiceName(*row, *o) : "?";'),
-                        ('return o->label; /* else its number */', 'return CatalogChoiceName(*row, *o); /* else its number */'),
-                        ('Reference(row->pick, v)) return o->label;',
-                         'Reference(row->pick, v)) return CatalogEquipmentLabel(o->label);')])
+                        ('return o->label; /* else its number */', 'return CatalogChoiceName(*row, *o); /* else its number */')])
 edit('app_staging.cpp', [('        if (!Matches(filter, o.label + " " + o.group + " " + o.note)) continue;',
                           '        std::string name = CatalogChoiceName(*row, o);\n'
                           '        std::string note = CatalogChoiceNote(*row, o);\n'
                           '        if (!Matches(filter, name + " " + o.label + " " + o.group + " " + note + " " + o.note)) continue;'),
-                         ('{false, o.value, o.label, o.note, o.icon}', '{false, o.value, name, note, o.icon}'),
-                         ('        if (o.value == own || !Matches(filter, o.label + " " + o.group + " " + o.note)) continue;',
-                          '        std::string name = CatalogEquipmentLabel(o.label);\n'
-                          '        if (o.value == own || !Matches(filter, name + " " + o.label + " " + o.group + " " + o.note)) continue;'),
-                         ('{false, o.value, o.label, o.note, "", o.warnings}', '{false, o.value, name, o.note, "", o.warnings}'),
-                         ('std::string ownLabel = (row->pick == "projectile" ? "Own projectile: " : row->pick == "explosion" ? "Own explosion: " : "Own status: ") + RefLabel(row, own);\n'
-                          '    if (Matches(filter, ownLabel))',
-                          'const std::string prefix = row->pick == "projectile" ? "Own projectile: " : row->pick == "explosion" ? "Own explosion: " : "Own status: ";\n'
-                          '    std::string ownLabel = prefix + RefLabel(row, own);\n'
-                          '    const Row::Option* original = g_catalog.Reference(row->pick, own);\n'
-                          '    if (Matches(filter, ownLabel) || (original && Matches(filter, prefix + original->label)))')])
+                         ('{false, o.value, o.label, o.note, o.icon}', '{false, o.value, name, note, o.icon}')])
 
 canvas = (editor / 'canvas.cpp').read_text(encoding='utf-8')
 ranges = re.search(r'        static const ImWchar chineseRanges\[\] = \{[^{}]+\};', canvas).group()
 points = {int(point, 16) for point in re.findall(r'0x[0-9A-F]{4}', ranges)}
-for file in ('app_browse.cpp', 'app_views.cpp', 'app_staging.cpp'):
+for file in ('app_browse.cpp', 'app_views.cpp', 'app_staging.cpp', 'app_values.cpp', 'app_page.cpp'):
     content = (editor / file).read_text(encoding='utf-8')
     points.update(int(point, 16) for point in re.findall(r'\\u([0-9A-Fa-f]{4})', content))
 pairs = [f'0x{point:04X}, 0x{point:04X}' for point in sorted(points) if point >= 0x2000]

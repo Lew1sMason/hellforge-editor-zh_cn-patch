@@ -86,7 +86,12 @@ details_draft = rows('catalog-weapon-details-draft.csv')
 if ([list(row) for row in details_draft] != [COLUMNS] * len(details_source)
         or [{key: row[key] for key in SOURCE_COLUMNS} for row in details_draft] != details_source):
     raise ValueError('The weapon details draft does not match its source inventory')
-draft += projectile_draft + details_draft
+remaining_source = rows('catalog-weapon-remaining-source.csv')
+remaining_draft = rows('catalog-weapon-remaining-draft.csv')
+if ([list(row) for row in remaining_draft] != [COLUMNS] * len(remaining_source)
+        or [{key: row[key] for key in SOURCE_COLUMNS} for row in remaining_draft] != remaining_source):
+    raise ValueError('The remaining weapon draft does not match its source inventory')
+draft += projectile_draft + details_draft + remaining_draft
 if len({row['id'] for row in draft}) != len(draft):
     raise ValueError('The merged equipment draft has duplicate ids')
 for row in draft:
@@ -345,7 +350,7 @@ layouts = {'field_label': [(15, True, 230), (13, True, 300), (20, False, 672)],
            'row_prefix': [(15, True, 195)],
            'group_title': [(13, False, 220)],
            'subgroup_title': [(15, True, 220)],
-           'row_note': [(13, True, 672)],
+           'row_note': [(13, True, 0)],
            'choice_label': [(15, True, 540), (13, True, 0)],
            'choice_note': [(13, True, 0)]}
 lines = [line for line in check.read_text(encoding='ascii').splitlines() if not line.startswith('{"catalog_')]

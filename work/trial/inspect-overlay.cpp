@@ -47,33 +47,43 @@ static bool EquipmentInput(HWND window, unsigned frame)
     case 116: case 119: case 122: case 125: case 128:
     case 136: case 138: case 140: case 142: case 144: case 146: case 156: case 176: case 196: case 216:
     case 318: case 321:
+    case 336: case 338: case 340: case 342: case 344: case 346: case 396:
         Key(window, VK_F6);
         break;
     case 25: Type(window, "AR-59"); break;
     case 149: Type(window, "Orbital Railcannon Strike"); break;
     case 162: Type(window, "A/MG-43"); break;
     case 182: Type(window, "M-105"); break;
-    case 202: Type(window, "P-34"); break;
-    case 222: Type(window, "P-2 Peacemaker"); break;
+    case 202: case 401: Type(window, "P-34"); break;
+    case 222: case 350: Type(window, "P-2 Peacemaker"); break;
+    case 378:
+        for (const wchar_t* p = L"\u4ef2\u88c1\u8005"; *p; ++p) SendMessageW(window, WM_CHAR, *p, 0);
+        break;
+    case 421: Type(window, "GP-20"); break;
+    case 444: Type(window, "Orbital Gas Strike"); break;
+    case 438: Key(window, VK_ESCAPE); break;
     case 39: case 67: case 103: case 151: case 167: case 187: case 207: case 227: case 260: case 280:
+    case 352: case 366: case 385: case 403: case 419: case 441:
         Key(window, VK_RETURN); break;
-    case 43: case 69: case 209: case 229: Key(window, VK_RIGHT); break;
-    case 47: case 71: case 211: case 231: {
+    case 43: case 69: case 209: case 229: case 354: case 405: Key(window, VK_RIGHT); break;
+    case 47: case 71: case 211: case 231: case 356: case 360: case 407: {
         BYTE keyboard[256];
         if (!GetKeyboardState(keyboard)) return false;
         const BYTE previous = keyboard[VK_CONTROL];
         keyboard[VK_CONTROL] |= 0x80;
         if (!SetKeyboardState(keyboard)) return false;
-        Key(window, VK_DOWN);
+        Key(window, frame == 356 ? VK_UP : VK_DOWN);
         keyboard[VK_CONTROL] = previous;
         if (!SetKeyboardState(keyboard)) return false;
         SendMessageW(window, WM_KEYUP, VK_CONTROL, 0xC0000000);
         break;
     }
-    case 59: case 148: case 159: case 179: case 199: case 219: Key(window, VK_DELETE); break;
+    case 59: case 148: case 159: case 179: case 199: case 219: case 348: case 399: Key(window, VK_DELETE); break;
     case 233: case 235: case 237: case 239: case 241: case 243: case 285: case 301: case 303:
         Key(window, VK_NEXT); break;
-    case 245: case 247: case 278: Key(window, VK_DOWN); break;
+    case 358: Key(window, VK_PRIOR); break;
+    case 245: case 247: case 278: case 362: case 409: case 411: case 413: case 415: case 417:
+        Key(window, VK_DOWN); break;
     case 62: {
         wchar_t query[128];
         DWORD length = GetEnvironmentVariableW(L"HF_INSPECTION_SECONDARY_QUERY", query, sizeof query / sizeof *query);
@@ -236,7 +246,8 @@ int main(int argc, char** argv)
     const char* const samples[] = {"01-search", "02-primary", "03-secondary", "04-mods", "05-presets", "06-changes",
                                    "07-offensive", "08-defensive", "09-support", "10-projectile-explosion",
                                    "11-armory", "12-armor-penetration-picker", "13-melee", "14-underbarrel",
-                                   "15-armory-change"};
+                                   "15-armory-change", "16-projectile-picker", "17-donor-projectile", "18-explosion-warning",
+                                   "19-explosion-warnings"};
     const char* const* pages = equipment ? samples : tabs;
     const unsigned pageCount = equipment ? sizeof samples / sizeof *samples : sizeof tabs / sizeof *tabs;
     std::vector<uint64_t> pageHashes(pageCount);
@@ -262,7 +273,8 @@ int main(int argc, char** argv)
             fprintf(stderr, "Present failed (0x%08lx).\n", (unsigned long)shown);
             return 1;
         }
-        const unsigned captureFrame = 35 + captured * (equipment ? 20 : 8) + (equipment && captured >= 10 ? 20 : 0);
+        const unsigned extraFrames = equipment ? 20 * ((captured >= 10) + (captured >= 15) + (captured >= 17)) : 0;
+        const unsigned captureFrame = 35 + captured * (equipment ? 20 : 8) + extraFrames;
         if (sweep && frame == captureFrame) {
             char path[MAX_PATH];
             const int length = snprintf(path, sizeof path, "%s\\%s.bmp", argv[3], pages[captured]);

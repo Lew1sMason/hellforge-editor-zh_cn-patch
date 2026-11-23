@@ -265,6 +265,138 @@
         "work/build/editor-0.4.2/game-text-index.json"
       ],
       "status": "pending_final_acceptance"
+    },
+    {
+      "id": "catalog_weapon_remaining_0b24369e83a8d24c",
+      "source": "Armor-penetration multiplier at full overcharge",
+      "context": "weapons/PLAS-101 Purifier",
+      "provisional": "满过充护甲穿透倍率",
+      "reason": "Overcharge 暂译「过充」，待裁定。",
+      "references": [
+        "editor-catalog-primary.json#/objects/49/page/3/subs/0/rows/10/label"
+      ],
+      "status": "pending_final_acceptance"
+    },
+    {
+      "id": "catalog_weapon_remaining_0ccbe3db729bc625",
+      "source": "Function missile preferred speed",
+      "context": "weapons/P-33 Missile Pistol",
+      "provisional": "智能弹药导弹优选速度",
+      "reason": "P-33 的 ProgrammableAmmo 导弹。弹药名称沿用游戏 0x73b29b24「智能弹药」。preferred 暂译「优选」，待裁定。",
+      "references": [
+        "editor-catalog-secondary.json#/objects/18/page/3/subs/0/rows/3/label"
+      ],
+      "status": "pending_final_acceptance"
+    },
+    {
+      "id": "catalog_weapon_remaining_06d7ebdfa803596a",
+      "source": "Function missile turn blend angle",
+      "context": "weapons/P-33 Missile Pistol",
+      "provisional": "智能弹药导弹转向过渡角度",
+      "reason": "P-33 的 ProgrammableAmmo 导弹。弹药名称沿用游戏 0x73b29b24「智能弹药」。blend angle 暂译「过渡角度」，待裁定。",
+      "references": [
+        "editor-catalog-secondary.json#/objects/18/page/3/subs/0/rows/5/label"
+      ],
+      "status": "pending_final_acceptance"
+    },
+    {
+      "id": "catalog_weapon_remaining_a94404e28df87b6c",
+      "source": "Heat level 1 self-status duration",
+      "context": "weapons/LAS-17 Double-Edge Sickle",
+      "provisional": "热量等级 1 自身状态持续时间",
+      "reason": "self-status 暂译「自身状态」，待裁定。",
+      "references": [
+        "editor-catalog-primary.json#/objects/45/page/3/subs/0/rows/45/label"
+      ],
+      "status": "pending_final_acceptance"
+    },
+    {
+      "id": "catalog_weapon_remaining_f670dd785217a32a",
+      "source": "Heat level 1 status on the wielder",
+      "context": "weapons/LAS-17 Double-Edge Sickle",
+      "provisional": "热量等级 1 持用者状态",
+      "reason": "wielder 暂译「持用者」，待裁定。",
+      "references": [
+        "editor-catalog-primary.json#/objects/45/page/3/subs/0/rows/7/label"
+      ],
+      "status": "pending_final_acceptance"
+    },
+    {
+      "id": "catalog_weapon_remaining_5754969ef438e042",
+      "source": "Heat level 1 threshold",
+      "context": "weapons/LAS-17 Double-Edge Sickle",
+      "provisional": "热量等级 1 阈值",
+      "reason": "「热量等级」沿用投射物批次；待裁定是否改用「热量档」。",
+      "references": [
+        "editor-catalog-primary.json#/objects/45/page/3/subs/0/rows/6/label"
+      ],
+      "status": "pending_final_acceptance"
+    },
+    {
+      "id": "catalog_weapon_remaining_14221ee39f868353",
+      "source": "Missile preferred speed",
+      "context": "weapons/P-92 Warrant",
+      "provisional": "导弹优选速度",
+      "reason": "preferred 暂译「优选」，待裁定。",
+      "references": [
+        "editor-catalog-secondary.json#/objects/6/page/4/subs/0/rows/3/label"
+      ],
+      "status": "pending_final_acceptance"
+    },
+    {
+      "id": "catalog_weapon_remaining_7b9fc8ccd2761b8e",
+      "source": "Missile turn blend angle",
+      "context": "weapons/P-92 Warrant",
+      "provisional": "导弹转向过渡角度",
+      "reason": "blend angle 暂译「过渡角度」，待裁定。",
+      "references": [
+        "editor-catalog-secondary.json#/objects/6/page/4/subs/0/rows/5/label"
+      ],
+      "status": "pending_final_acceptance"
+    },
+    {
+      "id": "catalog_weapon_remaining_372d9f9d794a94a7",
+      "source": "Overcharge hold limit",
+      "context": "weapons/PLAS-101 Purifier",
+      "provisional": "过充保持时限",
+      "reason": "单位为 s。过充机制待实机复核。",
+      "references": [
+        "editor-catalog-primary.json#/objects/49/page/3/subs/0/rows/15/label"
+      ],
+      "status": "pending_final_acceptance"
+    },
+    {
+      "id": "catalog_weapon_remaining_605e423437badbe0",
+      "source": "Overheat release threshold",
+      "context": "weapons/LAS-17 Double-Edge Sickle",
+      "provisional": "过热解除阈值",
+      "reason": "release 暂译「解除」；待裁定。",
+      "references": [
+        "editor-catalog-primary.json#/objects/45/page/3/subs/0/rows/15/label"
+      ],
+      "status": "pending_final_acceptance"
+    },
+    {
+      "id": "catalog_weapon_remaining_d740f302a87a867a",
+      "source": "Swapped on the default ammunition (PISTOL-SMG 9x20mm. HOLLOW POINT), which every weapon that equips it shares",
+      "context": "weapons/P-2 Peacemaker",
+      "provisional": "替换默认弹药（手枪-冲锋枪 9x20mm 空尖弹），所有装备该弹药的武器共用此设置。",
+      "reason": "弹种采用游戏简中 0x236506a1「9x20mm空尖弹」。目录默认投射物说明标 9x20mm，弹匣资源键含 12x20mm，待实机核对两者关系。",
+      "references": [
+        "editor-catalog-secondary.json#/objects/3/page/0/subs/0/rows/0/note"
+      ],
+      "status": "pending_final_acceptance"
+    },
+    {
+      "id": "catalog_weapon_remaining_f7744ceeeb6286c1",
+      "source": "Swapped on the default ammunition (ROCKET 15x100mm. STANDARD ROCKET), which every weapon that equips it shares",
+      "context": "weapons/JAR-5 Dominator",
+      "provisional": "替换默认弹药（火箭 15x100mm 标准火箭弹），所有装备该弹药的武器共用此设置。",
+      "reason": "STANDARD ROCKET 无游戏字符串，暂译「标准火箭弹」；待裁定。",
+      "references": [
+        "editor-catalog-primary.json#/objects/54/page/0/subs/0/rows/0/note"
+      ],
+      "status": "pending_final_acceptance"
     }
   ],
   "equipmentNames": {
@@ -296,5 +428,11 @@
       "stratagems/GL-52 De-Escalator",
       "stratagems/MS-11 Solo Silo"
     ]
+  },
+  "referenceOptions": {
+    "draft": "work/trial/catalog-reference-draft.csv",
+    "recordCount": 26,
+    "status": "pending_final_acceptance",
+    "reason": "目录的内部生物、物件名和状态名尚待核对。译表备注标为「待裁定」的行可按引用类型与数值定位。"
   }
 }
