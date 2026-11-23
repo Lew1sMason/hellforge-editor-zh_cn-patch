@@ -397,6 +397,20 @@
         "editor-catalog-primary.json#/objects/54/page/0/subs/0/rows/0/note"
       ],
       "status": "pending_final_acceptance"
+    },
+    {
+      "id": "catalog_stratagem_049de4e3fdad14f4",
+      "source": "Targeting",
+      "context": "防御战略配备的瞄准子组及范围字段",
+      "provisional": "瞄准",
+      "alternatives": [
+        "锁定目标"
+      ],
+      "reason": "游戏 TARGETING 0x8ef1cd03 为「锁定目标」。此分组包含瞄准范围等参数，分组名待裁定。",
+      "references": [
+        "editor-catalog-defensive.json#/objects/0/page/2/subs/3/title"
+      ],
+      "status": "pending_final_acceptance"
     }
   ],
   "equipmentNames": {

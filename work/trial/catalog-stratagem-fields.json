@@ -1,0 +1,53 @@
+{
+  "editorVersion": "0.4.2",
+  "gameBuild": "25480438",
+  "objectsByCategory": {
+    "offensive": 20,
+    "defensive": 18
+  },
+  "records": 180,
+  "recordsByKind": {
+    "choice_label": 4,
+    "field_label": 128,
+    "group_title": 13,
+    "object_subtitle": 5,
+    "row_note": 8,
+    "row_prefix": 3,
+    "subgroup_title": 19
+  },
+  "occurrences": 1872,
+  "sourceCsvSha256": "075239C4F5D3B22E35E54688FE1A837DBE2DE43B7B6F65FC3F9C55CF58754DCD",
+  "reviewedDraftSha256": "D7873FAB996670AB034FA247748B144D693D219FFB0644F046E053F1241705E5",
+  "previewDllSha256": "638DC3678F8983887331C462B4AE4D36ACFD4A6B6F5A1A4B339541F412B693EB",
+  "review": {
+    "workflow": "DSH 翻译、独立一审与负责人二审。",
+    "gameStringIdsReferenced": 19,
+    "notes": "沿用游戏呼叫、冷却及重新武装用语。说明保留 (n - 1) % 5、3.4e38 和 1。瞄准子组术语待总验收。"
+  },
+  "verification": {
+    "csv": "UTF-8 BOM、CRLF，原始列和目录定位已核对。",
+    "offlineScales": [
+      90,
+      100,
+      150
+    ],
+    "fontAndWidthCasesPerScale": 440,
+    "renderer": "独立模拟宿主 D3D11，1600×900",
+    "renderedDistinctFrames": 25,
+    "ctrlDown": {
+      "Orbital Railcannon Strike": 6,
+      "Eagle Strafing Run": 6,
+      "A/MG-43 Machine Gun Sentry": 15,
+      "FX-12 Shield Generator Relay": 6,
+      "MD-6 Anti-Personnel Minefield": 4
+    },
+    "picker": "MD-6 的两种补充方式可完整显示，任务独立冷却在当前值栏无截断。",
+    "bundledAndInstalledDllSha256": "73989B7828219A86E8C562247C78DCD56AA1C3077D284C825A9F221429221FB3",
+    "inGameAcceptance": "pending"
+  },
+  "screenshots": [
+    "work/qa/editor-0.4.2-stratagem-offensive.png",
+    "work/qa/editor-0.4.2-stratagem-defensive.png"
+  ],
+  "localPreview": "work/build/editor-0.4.2/inspection-sweep/run-equipment/open-inspection.bat"
+}

@@ -6,8 +6,8 @@ equipment.patch: C++ lookup tables and the render-point edits that use them
 under build/editor-0.4.2/views-source. It also appends the labels to the existing
 offline width checks (browse-views/browse-trial-check-data.h).
 
-Matching: field rows by source + Row.key + Row.unit + the object's category
-(primary / secondary); page and part titles by the catalogue key after Item.key's
+Matching: field rows by source + Row.key + Row.unit + the object's category;
+page and part titles by the catalogue key after Item.key's
 first '|' + Item.title + the rows' object category. Unmatched labels keep the
 original English. Folded row prefixes use the same identity as fields.
 """
@@ -27,7 +27,7 @@ output = build / 'browse-views'
 SOURCE_COLUMNS = ['id', 'kind', 'source', 'lookup_context', 'locator', 'example_object', 'occurrences',
                   'priority', 'categories', 'trial_candidate_id', 'policy']
 COLUMNS = SOURCE_COLUMNS + ['translation', 'note']
-CATEGORIES = ('primary', 'secondary')
+CATEGORIES = ('primary', 'secondary', 'offensive', 'defensive')
 
 
 def rows(name):
@@ -91,7 +91,12 @@ remaining_draft = rows('catalog-weapon-remaining-draft.csv')
 if ([list(row) for row in remaining_draft] != [COLUMNS] * len(remaining_source)
         or [{key: row[key] for key in SOURCE_COLUMNS} for row in remaining_draft] != remaining_source):
     raise ValueError('The remaining weapon draft does not match its source inventory')
-draft += projectile_draft + details_draft + remaining_draft
+stratagem_source = rows('catalog-stratagem-fields-source.csv')
+stratagem_draft = rows('catalog-stratagem-fields-draft.csv')
+if ([list(row) for row in stratagem_draft] != [COLUMNS] * len(stratagem_source)
+        or [{key: row[key] for key in SOURCE_COLUMNS} for row in stratagem_draft] != stratagem_source):
+    raise ValueError('The stratagem draft does not match its source inventory')
+draft += projectile_draft + details_draft + remaining_draft + stratagem_draft
 if len({row['id'] for row in draft}) != len(draft):
     raise ValueError('The merged equipment draft has duplicate ids')
 for row in draft:
@@ -113,7 +118,9 @@ headings = []    # (source, key, category, translation, id)
 for row in draft:
     categories = [category for category in row['categories'].split(';') if category in CATEGORIES]
     if not categories:
-        raise ValueError(f'{row["id"]}: no primary/secondary occurrence')
+        raise ValueError(f'{row["id"]}: no supported catalogue category')
+    if row['kind'] == 'object_subtitle':
+        continue
     context = row['lookup_context']
     if row['kind'] in label_kinds:
         if '\t' not in context:
@@ -238,6 +245,10 @@ browse = (target / 'app_browse.cpp').read_text(encoding='utf-8')
 start = browse.index('struct BrowseField ')
 end = browse.index('    return RowLabel(item, max);\n}', start) + len('    return RowLabel(item, max);\n}')
 updated = browse[:start] + block + browse[end:]
+subtitles = [row for row in draft if row['kind'] == 'object_subtitle']
+subtitle_labels = ''.join(f'    {{{cpp(row["source"])}, {cpp(row["translation"])}}},\n' for row in subtitles)
+filter_table = 'static const BrowseLabel FILTER_LABELS[] = {\n'
+updated = replace(updated, filter_table, filter_table + subtitle_labels, 'app_browse.cpp: stratagem subtitles')
 updated = replace(updated, 'BrowseRowText(item, labelMax)', 'RowLabel(item, labelMax)', 'app_browse.cpp: field label')
 updated = replace(updated, '        std::string upper = BrowseText(item.title, FIELD_GROUPS);',
                   '        std::string upper = CatalogHeadingText(item);', 'app_browse.cpp: page title')
@@ -352,10 +363,14 @@ layouts = {'field_label': [(15, True, 230), (13, True, 300), (20, False, 672)],
            'subgroup_title': [(15, True, 220)],
            'row_note': [(13, True, 0)],
            'choice_label': [(15, True, 540), (13, True, 0)],
-           'choice_note': [(13, True, 0)]}
+           'choice_note': [(13, True, 0)],
+           'object_subtitle': [(12, True, 150)]}
 lines = [line for line in check.read_text(encoding='ascii').splitlines() if not line.startswith('{"catalog_')]
 for row in draft:
-    for size, body, limit in layouts[row['kind']]:
+    cases = layouts[row['kind']]
+    if row['kind'] == 'choice_label' and row['lookup_context'] == 'stratagem.rearm_pool\t':
+        cases = [(15, True, 104), (13, True, 84)]
+    for size, body, limit in cases:
         lines.append(f'{{"{row["id"]}", {cpp(row["translation"])}, {size}, {str(body).lower()}, {limit}}},')
 for ident, _, localized, size, body, limit in picker_text + staging_text:
     lines.append(f'{{"catalog_{ident}", {cpp(localized)}, {size}, {str(body).lower()}, {limit}}},')

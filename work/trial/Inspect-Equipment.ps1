@@ -50,7 +50,9 @@ try {
 
 $open = (Get-Content -Raw -LiteralPath (Join-Path $catalog 'editor-settings.json') | ConvertFrom-Json).open
 foreach ($sample in @(@('primary', 'weapons/AR-59 Suppressor'), @('secondary', 'weapons/P-2 Peacemaker'),
-        @('secondary', 'weapons/P-34 Breacher'))) {
+        @('secondary', 'weapons/P-34 Breacher'), @('offensive', 'stratagems/Orbital Railcannon Strike'),
+        @('offensive', 'stratagems/Eagle Strafing Run'), @('defensive', 'stratagems/A/MG-43 Machine Gun Sentry'),
+        @('defensive', 'stratagems/FX-12 Shield Generator Relay'), @('defensive', 'stratagems/MD-6 Anti-Personnel Minefield'))) {
     $category, $id = $sample
     $objects = (Get-Content -Raw -LiteralPath (Join-Path $catalog "editor-catalog-$category.json") | ConvertFrom-Json).objects
     $object = $objects | Where-Object id -CEQ $id
