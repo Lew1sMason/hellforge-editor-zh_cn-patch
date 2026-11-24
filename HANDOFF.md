@@ -113,7 +113,7 @@ Excel 批注保存在对应的 [浏览首批译表](work/trial/browse-draft.csv)
 
 负责人在每次交接时覆写本节。保留当前在途和待收成果即可，已完成事项以 Git 和验证记录为准。
 
-- **位置与状态**：四板块计划已更新，等待开工。本次只补中断预防流程。
-- **最近通过验证的成果**：`8a8bd9e` 的载具与「重新补给」预览，见[构建与回归记录](work/trial/catalog-vehicle-fields.json)。
-- **在途工单与进程**：本轮没有。开工后按「工单名／职责／输入版本／结果路径／会话与操作 ID／状态」登记。构建记清输出路径、实际完成的检查和可用的进程标识。
-- **唯一下一步**：恢复汉化执行时，从板块 1 核对强化效果、绝地潜兵和护甲强化的可复用译文，整理第一份翻译工单。
+- **位置与状态**：板块 1 已盘点强化效果、绝地潜兵、护甲强化和投掷物的可见字段与说明。源表共 642 条、2,288 处显示位置，289 条已匹配同字段译文或游戏简中，353 条归并为 220 组待译。
+- **最近通过验证的成果**：`8a8bd9e` 的载具与「重新补给」预览，见[构建与回归记录](work/trial/catalog-vehicle-fields.json)。已核对 `inspection-sweep/run-equipment/hellforge_editor.dll` 的 SHA-256 为 `9A8911044D44FF92360424106310A91B6B8AB41C42C6D42761965AAC93E9E5E4`。
+- **在途工单与进程**：`editor_helldiver_translation` ／翻译／`work/build/editor-0.4.2/catalog-helldiver-fields-work-order.json`，SHA-256 `06E0793292117B95392928ED488D410D63F54DEADC8293E0CCF0FE1A419D376A`／同目录 `catalog-helldiver-fields-translated.json`／DSH 会话 `session-5d823bdf-8809-4dc3-8fac-5d9d2728bc92`，操作 `op-1`，请求 `814e2e86-19fb-4e28-8554-c82365ca00e5`，运行中。委托方已再次确认可派发 DSH 翻译和一审。
+- **唯一下一步**：收取并核验板块 1 的 220 组译文，回填全部 642 条后派发独立一审。
