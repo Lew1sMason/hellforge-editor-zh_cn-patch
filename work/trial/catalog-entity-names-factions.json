@@ -1,0 +1,32 @@
+{
+  "editorVersion": "0.4.2",
+  "gameBuild": "25480438",
+  "objectCounts": {"terminids": 44, "automatons": 87, "illuminate": 27},
+  "officialBaseNamesVerified": 138,
+  "sourceCsvSha256": "A15EF1904B800DF81E838238E1521C5BEDD6FE26F5151628E0F94B95A88C4CC1",
+  "reviewedDraftSha256": "863AA1E30D63C883BD422ACC3E0F7CD8E54442675F03A2B7CC085521FAAB22CD",
+  "previewDllSha256": "E9B81F0106DB8C7BB2AC8BE49613DA01379AFE1A9C95460F7D2CD8841015DA28",
+  "review": {
+    "firstReview": "work/trial/catalog-entity-names-factions-first-review.md",
+    "secondReview": "按一审统一 Walker Scout、Burrower 及 Gloom 后缀。保留目录型号、变体序号和无法确认的内部代号。",
+    "open": "20 个名称暂无同版本候选，暂译及内部标签见译表备注。Walker 和 Conscript 的跨批用语随实体板块集中核对。"
+  },
+  "verification": {
+    "csv": "UTF-8 BOM、CRLF。158 个 ID 唯一且对应源表，无重复显示名，原数字和前导零逐项一致。",
+    "offlineScales": [90, 100, 150],
+    "renderer": "独立模拟宿主 D3D11，1600×900",
+    "chineseSearch": ["阿尔法指挥官", "战争纵步者", "新月监视者"],
+    "ctrlDown": {
+      "enemies/warrior_big_tier2": 10,
+      "enemies/assault_walker": 32,
+      "enemies/beamer_champion": 30
+    },
+    "bundledAndInstalledDllSha256": "73989B7828219A86E8C562247C78DCD56AA1C3077D284C825A9F221429221FB3"
+  },
+  "screenshots": [
+    "work/qa/editor-0.4.2-name-terminid.png",
+    "work/qa/editor-0.4.2-name-automaton.png",
+    "work/qa/editor-0.4.2-name-illuminate.png"
+  ],
+  "localPreview": "work/build/editor-0.4.2/inspection-sweep/run-faction-names/open-inspection.bat"
+}

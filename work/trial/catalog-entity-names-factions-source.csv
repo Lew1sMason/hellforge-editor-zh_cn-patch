@@ -1,0 +1,159 @@
+﻿id,category,source,locator
+enemies/warrior_big_tier2,terminids,Alpha Commander - Warrior Big Tier2,editor-catalog-terminids.json#/objects/0/name
+enemies/boomer,terminids,Bile Spewer - Boomer,editor-catalog-terminids.json#/objects/1/name
+enemies/boomer_tier_2,terminids,Bile Spewer - Boomer Tier 2,editor-catalog-terminids.json#/objects/2/name
+enemies/scavenger_spitter,terminids,Bile Spitter - Scavenger Spitter,editor-catalog-terminids.json#/objects/3/name
+enemies/Bile Titan,terminids,Bile Titan - Strider,editor-catalog-terminids.json#/objects/4/name
+enemies/warrior_acid,terminids,Bile Warrior - Warrior Acid,editor-catalog-terminids.json#/objects/5/name
+enemies/warrior_big,terminids,Brood Commander - Warrior Big,editor-catalog-terminids.json#/objects/6/name
+enemies/Charger,terminids,Charger,editor-catalog-terminids.json#/objects/7/name
+enemies/charger_bull,terminids,Charger Behemoth - Charger Bull,editor-catalog-terminids.json#/objects/8/name
+enemies/charger_tier2,terminids,Charger Behemoth - Charger Tier2,editor-catalog-terminids.json#/objects/9/name
+enemies/dragon,terminids,Dragonroach - Dragon,editor-catalog-terminids.json#/objects/10/name
+enemies/Hive Guard,terminids,Hive Guard - Warrior Plus,editor-catalog-terminids.json#/objects/11/name
+enemies/hive_lord,terminids,Hive Lord,editor-catalog-terminids.json#/objects/12/name
+enemies/hunter_base,terminids,Hunter - Hunter Base,editor-catalog-terminids.json#/objects/13/name
+enemies/hunter_tier_1,terminids,Hunter - Hunter Tier 1,editor-catalog-terminids.json#/objects/14/name
+enemies/hunter_tier_2,terminids,Hunter - Hunter Tier 2,editor-catalog-terminids.json#/objects/15/name
+enemies/Impaler,terminids,Impaler,editor-catalog-terminids.json#/objects/16/name
+enemies/impaler_tentacle,terminids,Impaler - Impaler Tentacle,editor-catalog-terminids.json#/objects/17/name
+enemies/boomer_nurser,terminids,Nursing Spewer - Boomer Nurser,editor-catalog-terminids.json#/objects/18/name
+enemies/boomer_nurser_mission,terminids,Nursing Spewer - Boomer Nurser Mission,editor-catalog-terminids.json#/objects/19/name
+enemies/scavenger_predator,terminids,Pouncer - Scavenger Predator,editor-catalog-terminids.json#/objects/20/name
+enemies/Predator Hunter,terminids,Predator Hunter - Hunter Tier 3,editor-catalog-terminids.json#/objects/21/name
+enemies/Rupture Charger,terminids,Rupture Charger - Charger Burrower,editor-catalog-terminids.json#/objects/22/name
+enemies/Rupture Spewer,terminids,Rupture Spewer - Boomer Burrower,editor-catalog-terminids.json#/objects/23/name
+enemies/warrior_burrower,terminids,Rupture Warrior - Warrior Burrower,editor-catalog-terminids.json#/objects/24/name
+enemies/scavenger_base,terminids,Scavenger - Scavenger Base,editor-catalog-terminids.json#/objects/25/name
+enemies/scavenger_tier_1,terminids,Scavenger - Scavenger Tier 1,editor-catalog-terminids.json#/objects/26/name
+enemies/scavenger_tier_1_captive,terminids,Scavenger - Scavenger Tier 1 Captive,editor-catalog-terminids.json#/objects/27/name
+enemies/scavenger_tier_2,terminids,Scavenger - Scavenger Tier 2,editor-catalog-terminids.json#/objects/28/name
+enemies/shrieker,terminids,Shrieker,editor-catalog-terminids.json#/objects/29/name
+enemies/shrieker_gloom,terminids,Shrieker - Shrieker Gloom,editor-catalog-terminids.json#/objects/30/name
+enemies/Spore Burst Bile Titan,terminids,Spore Burst Bile Titan - Strider Gloom,editor-catalog-terminids.json#/objects/31/name
+enemies/Spore Burst Hunter,terminids,Spore Burst Hunter - Hunter Gloom,editor-catalog-terminids.json#/objects/32/name
+enemies/scavenger_gloom,terminids,Spore Burst Scavenger - Scavenger Gloom,editor-catalog-terminids.json#/objects/33/name
+enemies/Spore Burst Warrior,terminids,Spore Burst Warrior - Warrior Gloom,editor-catalog-terminids.json#/objects/34/name
+enemies/Spore Charger,terminids,Spore Charger - Charger Acid,editor-catalog-terminids.json#/objects/35/name
+enemies/Stalker,terminids,Stalker,editor-catalog-terminids.json#/objects/36/name
+enemies/warrior_base,terminids,Warrior - Warrior Base,editor-catalog-terminids.json#/objects/37/name
+enemies/warrior_tier_1,terminids,Warrior - Warrior Tier 1,editor-catalog-terminids.json#/objects/38/name
+enemies/warrior_tier_1_captive,terminids,Warrior - Warrior Tier 1 Captive,editor-catalog-terminids.json#/objects/39/name
+enemies/warrior_tier_2,terminids,Warrior - Warrior Tier 2,editor-catalog-terminids.json#/objects/40/name
+enemies/warrior_tier_2_guard,terminids,Warrior - Warrior Tier 2 Guard,editor-catalog-terminids.json#/objects/41/name
+enemies/unnamed_entity_1169,terminids,Charger Behemoth - Entry 1169,editor-catalog-terminids.json#/objects/42/name
+enemies/unnamed_entity_0957,terminids,Predator Stalker - Entry 0957,editor-catalog-terminids.json#/objects/43/name
+enemies/turret_autocannons,automatons,AA Emplacement - Turret Autocannons,editor-catalog-automatons.json#/objects/0/name
+enemies/cyborg_elite,automatons,Agitator - Elite,editor-catalog-automatons.json#/objects/1/name
+enemies/cyborg_elite_female,automatons,Agitator - Elite Female,editor-catalog-automatons.json#/objects/2/name
+enemies/tank_base,automatons,Annihilator Tank - Tank Base,editor-catalog-automatons.json#/objects/3/name
+enemies/tank_heavycannon,automatons,Annihilator Tank - Tank Heavycannon,editor-catalog-automatons.json#/objects/4/name
+enemies/conscript_jump_melee,automatons,Assault Raider - Conscript Jump Melee,editor-catalog-automatons.json#/objects/5/name
+enemies/turret_mortar,automatons,Automaton Mortar Emplacement - Turret Mortar,editor-catalog-automatons.json#/objects/6/name
+enemies/tank_turret_rocketlauncher,automatons,Ballistic Missile - Tank Turret Rocketlauncher,editor-catalog-automatons.json#/objects/7/name
+enemies/tank_rocketlauncher,automatons,Barrager Tank - Tank Rocketlauncher,editor-catalog-automatons.json#/objects/8/name
+enemies/berserker,automatons,Berserker,editor-catalog-automatons.json#/objects/9/name
+enemies/berserker_iron_fleet,automatons,Berserker - Berserker Iron Fleet,editor-catalog-automatons.json#/objects/10/name
+enemies/berserker_ivory_legion,automatons,Berserker - Berserker Ivory Legion,editor-catalog-automatons.json#/objects/11/name
+enemies/berserker_jumppack,automatons,Berserker - Berserker Jumppack,editor-catalog-automatons.json#/objects/12/name
+enemies/conscript_melee,automatons,Brawler - Conscript Melee,editor-catalog-automatons.json#/objects/13/name
+enemies/turret_command_bunker_hmg,automatons,Bunker Turret - Turret Command Bunker HMG,editor-catalog-automatons.json#/objects/14/name
+enemies/cyborg_turret_small_autocannon,automatons,Bunker Turret - Turret Small Autocannon,editor-catalog-automatons.json#/objects/15/name
+enemies/big_walker_turret_cannon,automatons,Cannon Turret - Big Walker Turret Cannon,editor-catalog-automatons.json#/objects/16/name
+enemies/turret_base,automatons,Cannon Turret - Turret Base,editor-catalog-automatons.json#/objects/17/name
+enemies/turret_heavycannon,automatons,Cannon Turret - Turret Heavycannon,editor-catalog-automatons.json#/objects/18/name
+enemies/conscript_commander,automatons,Commissar - Conscript Commander,editor-catalog-automatons.json#/objects/19/name
+enemies/conscript_commander_jump,automatons,Commissar - Conscript Commander Jump,editor-catalog-automatons.json#/objects/20/name
+enemies/soldier_shotgun_ivory_legion,automatons,Conflagration Devastator - Soldier Shotgun Ivory Legion,editor-catalog-automatons.json#/objects/21/name
+enemies/conscript_backpack_lmg,automatons,Conscript Backpack Lmg,editor-catalog-automatons.json#/objects/22/name
+enemies/conscript_jumppack,automatons,Conscript Jumppack,editor-catalog-automatons.json#/objects/23/name
+enemies/soldier,automatons,Devastator - Soldier,editor-catalog-automatons.json#/objects/24/name
+enemies/soldier_iron_fleet,automatons,Devastator - Soldier Iron Fleet,editor-catalog-automatons.json#/objects/25/name
+enemies/soldier_ivory_legion,automatons,Devastator - Soldier Ivory Legion,editor-catalog-automatons.json#/objects/26/name
+enemies/cha_soldier.cha_soldier_jumppack,automatons,Devastator - Soldier Jumppack,editor-catalog-automatons.json#/objects/27/name
+enemies/Dropship,automatons,Dropship,editor-catalog-automatons.json#/objects/28/name
+enemies/spawner,automatons,Factory Strider - Spawner,editor-catalog-automatons.json#/objects/29/name
+enemies/spawner_jammer,automatons,Factory Strider - Spawner Jammer,editor-catalog-automatons.json#/objects/30/name
+enemies/tank_turret_autocannons,automatons,Fusion Autocannon - Tank Turret Autocannons,editor-catalog-automatons.json#/objects/31/name
+enemies/tank_hull_mg,automatons,Fusion Repeater - Tank Hull MG,editor-catalog-automatons.json#/objects/32/name
+enemies/Gunship,automatons,Gunship,editor-catalog-automatons.json#/objects/33/name
+enemies/soldier_mg,automatons,Heavy Devastator - Soldier MG,editor-catalog-automatons.json#/objects/34/name
+enemies/soldier_mg_assassinate,automatons,Heavy Devastator - Soldier MG Assassinate,editor-catalog-automatons.json#/objects/35/name
+enemies/tank_turret_heavycannon,automatons,Heavy Fusion Cannon - Tank Turret Heavycannon,editor-catalog-automatons.json#/objects/36/name
+enemies/lieutenant_base,automatons,Hulk - Lieutenant Base,editor-catalog-automatons.json#/objects/37/name
+enemies/lieutenant_suppressor,automatons,Hulk Bruiser - Lieutenant Suppressor,editor-catalog-automatons.json#/objects/38/name
+enemies/lieutenant_ivory_legion,automatons,Hulk Firebomber - Lieutenant Ivory Legion,editor-catalog-automatons.json#/objects/39/name
+enemies/lieutenant_artillery,automatons,Hulk Obliterator - Lieutenant Artillery,editor-catalog-automatons.json#/objects/40/name
+enemies/lieutenant_assault,automatons,Hulk Scorcher - Lieutenant Assault,editor-catalog-automatons.json#/objects/41/name
+enemies/lieutenant_ivory_legion_assault,automatons,Hulk Scorcher - Lieutenant Ivory Legion Assault,editor-catalog-automatons.json#/objects/42/name
+enemies/soldier_mg_ivory_legion,automatons,Incendiary MG Devastator - Soldier MG Ivory Legion,editor-catalog-automatons.json#/objects/43/name
+enemies/lieutenant_flag,automatons,Lieutenant Flag,editor-catalog-automatons.json#/objects/44/name
+enemies/lieutenant_flag_ivory_legion,automatons,Lieutenant Flag Ivory Legion,editor-catalog-automatons.json#/objects/45/name
+enemies/lieutenant_jetpack,automatons,Lieutenant Jetpack,editor-catalog-automatons.json#/objects/46/name
+enemies/Marauder,automatons,Marauder - Conscript Tier 3,editor-catalog-automatons.json#/objects/47/name
+enemies/conscript_flamer,automatons,Pyro Trooper - Conscript Flamer,editor-catalog-automatons.json#/objects/48/name
+enemies/cyborg_elite_rusher,automatons,Radical - Elite Rusher,editor-catalog-automatons.json#/objects/49/name
+enemies/cyborg_elite_rusher_female,automatons,Radical - Elite Rusher Female,editor-catalog-automatons.json#/objects/50/name
+enemies/conscript_ivory_legion_tier_2,automatons,Raider - Conscript Ivory Legion Tier 2,editor-catalog-automatons.json#/objects/51/name
+enemies/conscript_tier_2,automatons,Raider - Conscript Tier 2,editor-catalog-automatons.json#/objects/52/name
+enemies/soldier_rpg,automatons,Rocket Devastator - Soldier RPG,editor-catalog-automatons.json#/objects/53/name
+enemies/soldier_rpg_assassinate,automatons,Rocket Devastator - Soldier RPG Assassinate,editor-catalog-automatons.json#/objects/54/name
+enemies/soldier_rpg_ivory_legion,automatons,Rocket Devastator - Soldier RPG Ivory Legion,editor-catalog-automatons.json#/objects/55/name
+enemies/conscript_scout,automatons,Scout Raider - Conscript Scout,editor-catalog-automatons.json#/objects/56/name
+enemies/walker_scout,automatons,Scout Strider - Walker Scout,editor-catalog-automatons.json#/objects/57/name
+enemies/tank_autocannons,automatons,Shredder Tank - Tank Autocannons,editor-catalog-automatons.json#/objects/58/name
+enemies/equipment.backpacks.soldier_jumppack.soldier_jumppack,automatons,Soldier Jumppack,editor-catalog-automatons.json#/objects/59/name
+enemies/soldier_shield,automatons,Soldier Shield,editor-catalog-automatons.json#/objects/60/name
+enemies/soldier_shield_ivory_legion,automatons,Soldier Shield Ivory Legion,editor-catalog-automatons.json#/objects/61/name
+enemies/tank_turret_base,automatons,Tank Turret Base,editor-catalog-automatons.json#/objects/62/name
+enemies/conscript_base,automatons,Trooper - Conscript Base,editor-catalog-automatons.json#/objects/63/name
+enemies/conscript_elite,automatons,Trooper - Conscript Elite,editor-catalog-automatons.json#/objects/64/name
+enemies/conscript_ivory_legion,automatons,Trooper - Conscript Ivory Legion,editor-catalog-automatons.json#/objects/65/name
+enemies/conscript_jump,automatons,Trooper - Conscript Jump,editor-catalog-automatons.json#/objects/66/name
+enemies/conscript_scout_walker_rider,automatons,Trooper - Conscript Scout Walker Rider,editor-catalog-automatons.json#/objects/67/name
+enemies/conscript_shotgun,automatons,Trooper - Conscript Shotgun,editor-catalog-automatons.json#/objects/68/name
+enemies/conscript_tier_1,automatons,Trooper - Conscript Tier 1,editor-catalog-automatons.json#/objects/69/name
+enemies/siege_engine,automatons,Vox Engine - Siege Engine,editor-catalog-automatons.json#/objects/70/name
+enemies/assault_walker,automatons,War Strider - Assault Walker,editor-catalog-automatons.json#/objects/71/name
+enemies/unnamed_entity_0121,automatons,Commissar - Entry 0121,editor-catalog-automatons.json#/objects/72/name
+enemies/unnamed_entity_0658,automatons,Devastator - Entry 0658,editor-catalog-automatons.json#/objects/73/name
+enemies/unnamed_entity_1166,automatons,Devastator - Entry 1166,editor-catalog-automatons.json#/objects/74/name
+enemies/unnamed_entity_0235,automatons,Hulk Bruiser - Entry 0235,editor-catalog-automatons.json#/objects/75/name
+enemies/unnamed_entity_1059,automatons,Hulk Scorcher - Entry 1059,editor-catalog-automatons.json#/objects/76/name
+enemies/unnamed_entity_0034,automatons,MG Raider - Entry 0034,editor-catalog-automatons.json#/objects/77/name
+enemies/unnamed_entity_0747,automatons,MG Raider - Entry 0747,editor-catalog-automatons.json#/objects/78/name
+enemies/unnamed_entity_0831,automatons,MG Raider - Entry 0831,editor-catalog-automatons.json#/objects/79/name
+enemies/unnamed_entity_0654,automatons,Reinforced Scout Strider - Entry 0654,editor-catalog-automatons.json#/objects/80/name
+enemies/unnamed_entity_0185,automatons,Rocket Raider - Entry 0185,editor-catalog-automatons.json#/objects/81/name
+enemies/unnamed_entity_0040,automatons,Trooper - Entry 0040,editor-catalog-automatons.json#/objects/82/name
+enemies/unnamed_entity_0396,automatons,Trooper - Entry 0396,editor-catalog-automatons.json#/objects/83/name
+enemies/unnamed_entity_0790,automatons,Trooper - Entry 0790,editor-catalog-automatons.json#/objects/84/name
+enemies/unnamed_entity_0806,automatons,Trooper - Entry 0806,editor-catalog-automatons.json#/objects/85/name
+enemies/unnamed_entity_0459,automatons,Vox Engine - Entry 0459,editor-catalog-automatons.json#/objects/86/name
+enemies/beamer_champion,illuminate,Crescent Overseer - Beamer Champion,editor-catalog-illuminate.json#/objects/0/name
+enemies/Crusher,illuminate,Crusher - Bodyhorror Helmetguy,editor-catalog-illuminate.json#/objects/1/name
+enemies/jet_champion,illuminate,Elevated Overseer - Jet Champion,editor-catalog-illuminate.json#/objects/2/name
+enemies/Fleshmob,illuminate,Fleshmob - Meatglue,editor-catalog-illuminate.json#/objects/3/name
+enemies/Gatekeeper,illuminate,Gatekeeper - Exomech Ranged,editor-catalog-illuminate.json#/objects/4/name
+enemies/il_obj_asset_orbital_cannon,illuminate,Gazer Spire - Orbital Cannon,editor-catalog-illuminate.json#/objects/5/name
+enemies/tripod,illuminate,Harvester - Tripod,editor-catalog-illuminate.json#/objects/6/name
+enemies/tripod_tier_2,illuminate,Harvester - Tripod Tier 2,editor-catalog-illuminate.json#/objects/7/name
+enemies/hexagon_shield,illuminate,Hexagon Shield,editor-catalog-illuminate.json#/objects/8/name
+enemies/illuminate_war_machine,illuminate,Leviathan - War Machine,editor-catalog-illuminate.json#/objects/9/name
+enemies/illuminate_guy_staff,illuminate,Overseer - Guy Staff,editor-catalog-illuminate.json#/objects/10/name
+enemies/illuminate_guy_staff_fake,illuminate,Overseer - Guy Staff Fake,editor-catalog-illuminate.json#/objects/11/name
+enemies/shield_forcefield_outcast,illuminate,Shield Forcefield Outcast,editor-catalog-illuminate.json#/objects/12/name
+enemies/illuminate_attack_ship,illuminate,Stingray - Attack Ship,editor-catalog-illuminate.json#/objects/13/name
+enemies/illuminate_turret_wm_cannon,illuminate,Turret Wm Cannon,editor-catalog-illuminate.json#/objects/14/name
+enemies/illuminate_turret_wm_cannon_head_l,illuminate,Turret Wm Cannon Head L,editor-catalog-illuminate.json#/objects/15/name
+enemies/illuminate_turret_wm_cannon_head_r,illuminate,Turret Wm Cannon Head R,editor-catalog-illuminate.json#/objects/16/name
+enemies/Veracitor,illuminate,Veracitor - Exomech Melee,editor-catalog-illuminate.json#/objects/17/name
+enemies/corrupted,illuminate,Voteless - Corrupted,editor-catalog-illuminate.json#/objects/18/name
+enemies/corrupted_v2,illuminate,Voteless - Corrupted V2,editor-catalog-illuminate.json#/objects/19/name
+enemies/corrupted_v3,illuminate,Voteless - Corrupted V3,editor-catalog-illuminate.json#/objects/20/name
+enemies/illuminate_warmachine_bombball,illuminate,Warmachine Bombball,editor-catalog-illuminate.json#/objects/21/name
+enemies/illuminate_dropship,illuminate,Warp Ship - Dropship,editor-catalog-illuminate.json#/objects/22/name
+enemies/Watcher,illuminate,Watcher - Observer,editor-catalog-illuminate.json#/objects/23/name
+enemies/bodyhorror_bladed,illuminate,Wretch - Bodyhorror Bladed,editor-catalog-illuminate.json#/objects/24/name
+enemies/illuminate_guy_staff_tier_2,illuminate,Xenobite Ardent - Guy Staff Tier 2,editor-catalog-illuminate.json#/objects/25/name
+enemies/unnamed_entity_0673,illuminate,Cannon Turret - Entry 0673,editor-catalog-illuminate.json#/objects/26/name

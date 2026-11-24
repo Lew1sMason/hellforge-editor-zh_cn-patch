@@ -1,6 +1,7 @@
 param(
     [string]$Dll,
-    [ValidatePattern('^run-[a-z0-9-]+$')][string]$RunName = 'run-equipment'
+    [ValidatePattern('^run-[a-z0-9-]+$')][string]$RunName = 'run-equipment',
+    [switch]$FactionNames
 )
 
 $ErrorActionPreference = 'Stop'
@@ -46,13 +47,19 @@ $secondary = $nameDraft | Where-Object id -CEQ 'weapons/P-2 Peacemaker'
 $previousQuery = $env:HF_INSPECTION_SECONDARY_QUERY
 try {
     $env:HF_INSPECTION_SECONDARY_QUERY = $secondary.translation.Split(' ', 2)[1]
-    & (Join-Path $run 'inspect-overlay.exe') (Join-Path $run 'hellforge_editor.dll') $catalog $screenshots --equipment
+    $mode = if ($FactionNames) { '--faction-names' } else { '--equipment' }
+    & (Join-Path $run 'inspect-overlay.exe') (Join-Path $run 'hellforge_editor.dll') $catalog $screenshots $mode
 } finally {
     $env:HF_INSPECTION_SECONDARY_QUERY = $previousQuery
 }
 
 $open = (Get-Content -Raw -LiteralPath (Join-Path $catalog 'editor-settings.json') | ConvertFrom-Json).open
-foreach ($sample in @(@('primary', 'weapons/AR-59 Suppressor'), @('secondary', 'weapons/P-2 Peacemaker'),
+$samples = if ($FactionNames) {
+    ,@('terminids', 'enemies/warrior_big_tier2')
+    ,@('automatons', 'enemies/assault_walker')
+    ,@('illuminate', 'enemies/beamer_champion')
+} else {
+    @(@('primary', 'weapons/AR-59 Suppressor'), @('secondary', 'weapons/P-2 Peacemaker'),
         @('secondary', 'weapons/P-34 Breacher'), @('offensive', 'stratagems/Orbital Railcannon Strike'),
         @('offensive', 'stratagems/Eagle Strafing Run'), @('defensive', 'stratagems/A/MG-43 Machine Gun Sentry'),
         @('defensive', 'stratagems/FX-12 Shield Generator Relay'), @('defensive', 'stratagems/MD-6 Anti-Personnel Minefield'),
@@ -62,7 +69,9 @@ foreach ($sample in @(@('primary', 'weapons/AR-59 Suppressor'), @('secondary', '
         @('vehicles', 'stratagems/TD-110 Maelstrom'), @('vehicles', 'vehicles/GATER Oil Rig'),
         @('mission', 'stratagems/Resupply'), @('boosters', 'boosters/Armed Resupply Pods'),
         @('helldiver', 'helldiver/Helldiver'), @('perks', 'perks/Adreno-Defibrillator'),
-        @('throwables', 'throwables/G-10 Incendiary'))) {
+        @('throwables', 'throwables/G-10 Incendiary'))
+}
+foreach ($sample in $samples) {
     $category, $id = $sample
     $objects = (Get-Content -Raw -LiteralPath (Join-Path $catalog "editor-catalog-$category.json") | ConvertFrom-Json).objects
     $object = $objects | Where-Object id -CEQ $id

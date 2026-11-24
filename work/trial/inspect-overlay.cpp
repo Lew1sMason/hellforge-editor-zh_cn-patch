@@ -42,6 +42,20 @@ static int EquipmentStat(HfMod* mod, const HfStat* stat, HfLiveValue* out)
     return applies;
 }
 
+static bool ControlKey(HWND window, int key)
+{
+    BYTE keyboard[256];
+    if (!GetKeyboardState(keyboard)) return false;
+    const BYTE previous = keyboard[VK_CONTROL];
+    keyboard[VK_CONTROL] |= 0x80;
+    if (!SetKeyboardState(keyboard)) return false;
+    Key(window, key);
+    keyboard[VK_CONTROL] = previous;
+    if (!SetKeyboardState(keyboard)) return false;
+    SendMessageW(window, WM_KEYUP, VK_CONTROL, 0xC0000000);
+    return true;
+}
+
 static bool EquipmentInput(HWND window, unsigned frame)
 {
     switch (frame) {
@@ -97,18 +111,8 @@ static bool EquipmentInput(HWND window, unsigned frame)
         Key(window, VK_RIGHT); break;
     case 47: case 71: case 154: case 171: case 211: case 231: case 356: case 360: case 407:
     case 191: case 486: case 506: case 526: case 546: case 588: case 606: case 668: case 686:
-    case 706: case 726: case 746: case 766: case 786: case 806: case 826: case 846: {
-        BYTE keyboard[256];
-        if (!GetKeyboardState(keyboard)) return false;
-        const BYTE previous = keyboard[VK_CONTROL];
-        keyboard[VK_CONTROL] |= 0x80;
-        if (!SetKeyboardState(keyboard)) return false;
-        Key(window, frame == 356 ? VK_UP : VK_DOWN);
-        keyboard[VK_CONTROL] = previous;
-        if (!SetKeyboardState(keyboard)) return false;
-        SendMessageW(window, WM_KEYUP, VK_CONTROL, 0xC0000000);
-        break;
-    }
+    case 706: case 726: case 746: case 766: case 786: case 806: case 826: case 846:
+        return ControlKey(window, frame == 356 ? VK_UP : VK_DOWN);
     case 59: case 148: case 159: case 179: case 199: case 219: case 348: case 399:
     case 478: case 498: case 518: case 538: case 580: case 598: case 660: case 678:
     case 698: case 718: case 738: case 758: case 778: case 798: case 818: case 838:
@@ -127,6 +131,28 @@ static bool EquipmentInput(HWND window, unsigned frame)
         for (DWORD i = 0; i < length; ++i) SendMessageW(window, WM_CHAR, query[i], 0);
         break;
     }
+    }
+    return true;
+}
+
+static bool FactionInput(HWND window, unsigned frame)
+{
+    const wchar_t* const search[] = {
+        L"\u963f\u5c14\u6cd5\u6307\u6325\u5b98", // Alpha Commander
+        L"\u6218\u4e89\u7eb5\u6b65\u8005", // War Strider
+        L"\u65b0\u6708\u76d1\u89c6\u8005", // Crescent Overseer
+    };
+    if (frame < 20 || frame >= 20 + 20 * (sizeof search / sizeof *search)) return true;
+    const unsigned step = frame - 20;
+    switch (step % 20) {
+    case 0: Key(window, VK_F6); break;
+    case 2: Key(window, VK_DELETE); break;
+    case 4:
+        for (const wchar_t* p = search[step / 20]; *p; ++p) SendMessageW(window, WM_CHAR, *p, 0);
+        break;
+    case 7: Key(window, VK_RETURN); break;
+    case 9: Key(window, VK_RIGHT); break;
+    case 11: return ControlKey(window, VK_DOWN);
     }
     return true;
 }
@@ -184,11 +210,12 @@ static bool SaveFrame(const char* path, ID3D11Device* device, ID3D11DeviceContex
 int main(int argc, char** argv)
 {
     const bool equipment = argc == 5 && strcmp(argv[4], "--equipment") == 0;
-    const bool sweep = equipment || (argc == 5 && strcmp(argv[4], "--sweep") == 0);
+    const bool factionNames = argc == 5 && strcmp(argv[4], "--faction-names") == 0;
+    const bool sweep = equipment || factionNames || (argc == 5 && strcmp(argv[4], "--sweep") == 0);
     if ((argc != 4 && !sweep) || strlen(argv[2]) >= sizeof g_folder ||
         (sweep && strlen(argv[3]) >= sizeof g_logsFolder)) {
         fputs("Usage: inspect-overlay.exe <editor.dll> <test catalogue folder> <initial.bmp>\n"
-              "       inspect-overlay.exe <editor.dll> <isolated catalogue folder> <output directory> --sweep|--equipment\n", stderr);
+              "       inspect-overlay.exe <editor.dll> <isolated catalogue folder> <output directory> --sweep|--equipment|--faction-names\n", stderr);
         return 2;
     }
     setvbuf(stdout, nullptr, _IONBF, 0);
@@ -279,6 +306,7 @@ int main(int argc, char** argv)
         FAILED(device->CreateRenderTargetView(target, nullptr, &view))) return 1;
     const float clear[4] = {0.032f, 0.037f, 0.05f, 1.0f};
     const char* const tabs[] = {"01-browse", "02-search", "03-changes", "04-mods", "05-presets", "06-logs", "07-settings"};
+    const char* const factions[] = {"01-terminid", "02-automaton", "03-illuminate"};
     const char* const samples[] = {"01-search", "02-primary", "03-secondary", "04-mods", "05-presets", "06-changes",
                                    "07-offensive", "08-defensive", "09-support", "10-projectile-explosion",
                                    "11-armory", "12-armor-penetration-picker", "13-melee", "14-underbarrel",
@@ -289,8 +317,9 @@ int main(int argc, char** argv)
                                    "30-warp-pack", "31-spear-fields", "32-patriot-fields", "33-maelstrom-fields",
                                    "34-gater-fields", "35-resupply-fields", "36-booster-fields", "37-helldiver-fields",
                                    "38-armor-perk-detail", "39-throwable-fields"};
-    const char* const* pages = equipment ? samples : tabs;
-    const unsigned pageCount = equipment ? sizeof samples / sizeof *samples : sizeof tabs / sizeof *tabs;
+    const char* const* pages = equipment ? samples : factionNames ? factions : tabs;
+    const unsigned pageCount = equipment ? sizeof samples / sizeof *samples :
+        factionNames ? sizeof factions / sizeof *factions : sizeof tabs / sizeof *tabs;
     std::vector<uint64_t> pageHashes(pageCount);
     unsigned captured = 0;
     unsigned frame = 0;
@@ -303,7 +332,7 @@ int main(int argc, char** argv)
         if (!IsWindow(window)) break;
         if (!sweep && IsIconic(window)) { Sleep(80); continue; }
         if (frame == 8) Key(window, VK_F8);
-        if (equipment && !EquipmentInput(window, frame)) {
+        if ((equipment && !EquipmentInput(window, frame)) || (factionNames && !FactionInput(window, frame))) {
             fputs("Could not send the scripted search or Ctrl+Down to the inspection window.\n", stderr);
             return 1;
         }
@@ -315,7 +344,7 @@ int main(int argc, char** argv)
             return 1;
         }
         const unsigned extraFrames = equipment ? 20 * ((captured >= 10) + (captured >= 15) + (captured >= 17)) : 0;
-        const unsigned captureFrame = 35 + captured * (equipment ? 20 : 8) + extraFrames;
+        const unsigned captureFrame = 35 + captured * (equipment || factionNames ? 20 : 8) + extraFrames;
         if (sweep && frame == captureFrame) {
             char path[MAX_PATH];
             const int length = snprintf(path, sizeof path, "%s\\%s.bmp", argv[3], pages[captured]);
@@ -336,7 +365,7 @@ int main(int argc, char** argv)
                    check.contrastingPixels);
             pageHashes[captured++] = check.rgbHash;
             if (captured == pageCount) break;
-            if (!equipment) Key(window, VK_F6);
+            if (!equipment && !factionNames) Key(window, VK_F6);
         } else if (!sweep && frame == 35) {
             if (g_drawing && SaveFrame(argv[3], device, context, target))
                 printf("Inspection ready: %u x %u, screenshot saved.\n", width, height);

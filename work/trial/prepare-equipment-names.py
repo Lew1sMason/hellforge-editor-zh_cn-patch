@@ -3,6 +3,7 @@
 import csv
 import json
 import re
+from collections import defaultdict
 from pathlib import Path
 
 
@@ -11,10 +12,10 @@ build = trial.parent / 'build/editor-0.4.2'
 editor = build / 'views-source/native/editor'
 
 
-def read_csv(name):
-    data = (trial / f'catalog-equipment-names-{name}.csv').read_bytes()
+def read_csv(batch, name):
+    data = (trial / f'{batch}-{name}.csv').read_bytes()
     if not data.startswith(b'\xef\xbb\xbf') or data.count(b'\r\n') != data.count(b'\n'):
-        raise ValueError(f'Equipment names {name} must use UTF-8 BOM and CRLF')
+        raise ValueError(f'{batch}-{name} must use UTF-8 BOM and CRLF')
     return list(csv.DictReader(data.decode('utf-8-sig').splitlines(), strict=True))
 
 
@@ -22,16 +23,18 @@ def cpp(text):
     return 'u8' + json.dumps(text, ensure_ascii=True)
 
 
-source = read_csv('source')
-draft = read_csv('draft')
 metadata = ['id', 'category', 'source', 'locator']
-if len(source) != len(draft) or [list(row) for row in draft] != [metadata + ['translation', 'note']] * len(source):
-    raise ValueError('Equipment name draft has unexpected columns or row count')
-if source != [{key: row[key] for key in metadata} for row in draft]:
-    raise ValueError('Equipment name draft does not match the source inventory')
-for key in ('id', 'source'):
-    if len({row[key] for row in draft}) != len(draft):
-        raise ValueError(f'Duplicate equipment name {key}')
+draft = []
+for batch in ('catalog-equipment-names', 'catalog-entity-names-factions'):
+    source = read_csv(batch, 'source')
+    reviewed = read_csv(batch, 'draft')
+    if len(source) != len(reviewed) or [list(row) for row in reviewed] != [metadata + ['translation', 'note']] * len(source):
+        raise ValueError(f'{batch}: unexpected columns or row count')
+    if source != [{key: row[key] for key in metadata} for row in reviewed]:
+        raise ValueError(f'{batch}: draft does not match the source inventory')
+    draft.extend(reviewed)
+if len({row['id'] for row in draft}) != len(draft):
+    raise ValueError('Duplicate catalogue object ID in name drafts')
 for row in draft:
     name = row['translation']
     if name != name.strip() or not any('\u3400' <= char <= '\u9fff' for char in name):
@@ -42,7 +45,11 @@ def table(variable, pairs):
     return f'static const EquipmentName {variable}[] = {{\n{entries}\n}};\n'
 
 
-by_source = {row['source']: row['translation'] for row in draft}
+translations_by_source = defaultdict(set)
+for row in draft:
+    translations_by_source[row['source']].add(row['translation'])
+by_source = {source: next(iter(translations)) for source, translations in translations_by_source.items()
+             if len(translations) == 1}
 longest_first = sorted(by_source, key=len, reverse=True)
 qualifiers = {' (vanilla)': '（原版）', ' (pod)': '（空降舱）', ' (impact)': '（撞击）',
               ' (shell impact)': '（炮弹撞击）', ' (payload impact)': '（载荷撞击）',
