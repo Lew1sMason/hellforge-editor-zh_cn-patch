@@ -115,10 +115,9 @@ Excel 批注保存在对应的 [浏览首批译表](work/trial/browse-draft.csv)
 
 负责人在每次交接时覆写本节。保留当前在途和待收成果即可，已完成事项以 Git 和验证记录为准。
 
-- **位置与状态**：板块 1 已完成，进到板块 2 敌人与实体。委托方已确认可派发 DSH 翻译和一审，并要求同一工单报错时先在原会话续做。
-- **最近通过验证的成果**：板块 2 [三阵营名称预览](work/trial/catalog-entity-names-factions.json)，入口在 `inspection-sweep/run-faction-names`，DLL SHA-256 `E9B81F0106DB8C7BB2AC8BE49613DA01379AFE1A9C95460F7D2CD8841015DA28`。三阵营译文以 `op-2` 落盘版本为初稿，独立一审 `op-5` 已结案。此前完整板块 1 为 `ff9fc1f`，其入口 `inspection-sweep/run-helldiver` 也可使用。
-- **板块 2 共用字段工单**：源表 1,861 条、55,380 处。匹配字段键后缀、原文和单位后有 781 条可复用。工单均位于 `work/build/editor-0.4.2`，`catalog-entity-fields-queue-map.json` 保留展开关系。
-  - `editor_entity_labels_translation` ／146 组字段与说明／`catalog-entity-fields-labels-queue.tsv`，SHA-256 `75FF911364B8D302865B5A197758DC90CCFE90896E63C2FF279B0BD26B96902B`／`catalog-entity-fields-labels-translated.tsv`／DSH 会话 `session-f64b1c07-76d9-4113-8c94-1c1c89b344f0`，操作 `op-6`，运行中。
-  - `editor_entity_parts_translation` ／314 组部位与攻击子组／`catalog-entity-fields-parts-queue.tsv`，SHA-256 `9FB9A7D09FCF003CD8855CFA47319D29DF61BB16F6D5FE881CC8FE433ED8AFBA`／`catalog-entity-fields-parts-translated.tsv`／DSH 会话 `session-0f991f7d-5d80-407c-87f1-38778d9336de`，操作 `op-7`，运行中。
-- **板块 2 建筑名称工单**：`editor_structure_names_1_translation` ／建筑名称首批 110 组／`work/build/editor-0.4.2/catalog-entity-names-structures-1-queue.tsv`，SHA-256 `81BBE5AB3636452357467786DCDC420B05084113443282FC297DEEE20A63689F`／同目录 `catalog-entity-names-structures-1-translated.tsv`／DSH 会话 `session-e3b78bc2-6bbb-463d-a098-9c13745755c2`，操作 `op-8`，运行中。
-- **唯一下一步**：收取板块 2 共用字段两批，按原定位展开并派独立一审；并行处理建筑与其他实体余下名称工单。
+- **位置与状态**：按委托方要求在板块 2 收件处暂停。板块 1 已交付独立预览，板块 2 三阵营名称已合入预览。共用字段译稿已齐，独立一审尚未派发。委托方要求同一工单报错时先在原会话续做。
+- **最近通过验证的成果**：`7e824b5` 的板块 2 [三阵营名称预览](work/trial/catalog-entity-names-factions.json)，入口在 `inspection-sweep/run-faction-names`，DLL SHA-256 `E9B81F0106DB8C7BB2AC8BE49613DA01379AFE1A9C95460F7D2CD8841015DA28`。三阵营译文以 `op-2` 落盘版本为初稿，独立一审 `op-5` 已结案。此前完整板块 1 为 `ff9fc1f`，其入口 `inspection-sweep/run-helldiver` 也可使用。
+- **板块 2 共用字段已收**：[源表](work/trial/catalog-entity-fields-source.csv)与[待审译稿](work/trial/catalog-entity-fields-draft.csv)共 1,861 条、55,380 处。已逐条核对目录定位、ID、合并覆盖及 CSV 格式，译稿 SHA-256 为 `B5326795BC1142CE675D18037FF67C4779B8F33618FAA0CEE319170DB747E1E9`。781 条复用，146 组新字段由 `op-6`（`session-f64b1c07-76d9-4113-8c94-1c1c89b344f0`）交齐，314 组部位与攻击子组由 `op-7`（`session-0f991f7d-5d80-407c-87f1-38778d9336de`）交齐。原工单、结果和编号展开关系保留在 `work/build/editor-0.4.2`。
+- **板块 2 建筑名称暂停点**：第 1 批已验收件完整性，待一审 [110/110 组](work/trial/catalog-entity-names-structures-1-draft.tsv)。会话 `session-e3b78bc2-6bbb-463d-a098-9c13745755c2`（`op-8`），暂停指令 `op-11`。第 2 批保存并核验 [35/110 组](work/trial/catalog-entity-names-structures-2-draft.tsv)，余 75 组。原会话 `session-ef14ed94-926e-407e-ad24-871ebead4763`（`op-9`），暂停指令 `op-10`。第 3、4 批和其他实体名称仍待派发。各批源队列可用 `work/trial/collect-entity-names.py` 重建。
+- **在途状态**：已复查 DSH 会话列表，Editor 工作区没有运行中的工单。构建和回归进程均已结束。
+- **唯一下一步**：委托方恢复工作后，按已存版本给共用字段派独立一审，接着在建筑名称第 2 批原会话补齐剩余 75 组。

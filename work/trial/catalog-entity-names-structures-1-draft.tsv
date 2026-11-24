@@ -1,0 +1,111 @@
+﻿source	translation	note
+Access Codes - Generic Intel Bunker	访问代码 - 通用情报碉堡	前半沿用同版本游戏简中「访问代码」（0x61e1f324）；后半 Generic Intel Bunker 为内部对象名，按通用情报碉堡译，Bunker 与同版本「指挥碉堡」一致用「碉堡」。
+Acquire Soil Scan Data - Prospecting Drill	获取土壤扫描数据 - 勘探钻机	前半沿用同版本「获取土壤扫描数据」（0xfa7cfb97）；后半「Prospecting Drill」沿用「勘探钻机」（0x072fd0c5，另一 ID 0x9cd57c67）。
+Activate Oil Pumps - Oilpump	启动油泵	前半沿用同版本「启动油泵」（0x8765c752）；后半 Oilpump 与前段同指油泵，无额外区分信息，合并为一条。
+Activate Tcs+ Station - Bug TCS 01	启动TCS+站 - 虫族 TCS 01	前半沿用同版本「启动TCS+站」（0x70f8c1e4，另一 ID 0xec8196d9）；TCS 为设备系统缩写，保留；后半为内部站点编号，Bug 按同版本游戏简中「虫族」译，编号保留。
+Activation Codes Cache Button	激活码储藏箱按钮	无同版本名称候选；Activation Codes 按激活码，Cache 指存放激活码的储藏处，按储藏箱译；Button 为交互按钮。
+Alarmlight	警报灯	无同版本名称候选；Alarmlight 为连写内部资源名，按警报灯直译。
+Ammunition Stockpile	弹药储备	无同版本名称候选；Ammunition 同版本作「弹药」，Stockpile 按储备译。
+Anti-air Emplacement - AA Emplacement	防空炮台	前后两段均沿用同版本「防空炮台」（base 0x931fddff；variant 0xb0400295，另一 ID 0xf0fb0136）；两段同义，合并为一条。
+Armory Button	军械库按钮	无同版本名称候选；Armory 同版本作「军械库」，Button 为交互按钮。
+Armory Generator - Armory Generator	军械库发电机	无同版本名称候选；两段相同，合并译「军械库发电机」；Armory 沿用同版本「军械库」。
+Assembly Site Clamp	组装场夹具	无同版本名称候选；同版本任务文本把 Assembly 作「组装」（0xb4199822「摧毁生化人的组装单元」），Site 按场地译；Clamp 为固定夹具部件。
+Assembly Site Control Room Light 01	组装场控制室照明灯 01	无同版本名称候选；Assembly 依同版本「组装」，Control Room 控制室，Light 照明灯，编号保留。
+Assembly Site Control Room Light 02	组装场控制室照明灯 02	无同版本名称候选；Assembly 依同版本「组装」，Control Room 控制室，Light 照明灯，编号保留。
+Assembly Site Crank	组装场曲柄	无同版本名称候选；Assembly 依同版本「组装」，Crank 曲柄。
+Assembly Site Speakers	组装场扬声器	无同版本名称候选；Assembly 依同版本「组装」，Speakers 扬声器。
+Assembly Site Steam Trigger Area	组装场蒸汽触发区	无同版本名称候选；Assembly 依同版本「组装」，Steam 蒸汽，Trigger Area 触发区。
+Assembly Site Terminal - Assembly Site Terminal	组装场终端	无同版本名称候选；两段相同合并；Assembly 依同版本「组装」，Terminal 同版本作「终端」。
+Assembly Site Terminal Small	组装场小型终端	无同版本名称候选；Assembly 依同版本「组装」，Terminal 终端，Small 为尺寸变体，译小型。
+Auto Night Light	自动夜灯	无同版本名称候选；Auto 自动，Night Light 夜灯，按内部灯具名直译。
+Automaton Dropship - Landed Dropship	机器人运输舰 - 已降落运输舰	前半沿用同版本「机器人运输舰」（0x0019716c，另一 ID 0x5886bbca）；后半 Landed Dropship 指已降落状态，按已降落运输舰区分。
+Base Light 01 Head	基地照明 01 灯头	无同版本名称候选；Base Light 为基地照明灯具，Head 指灯头部件，编号保留。
+Black Box	黑匣子	沿用同版本游戏简中「黑匣子」（0x7d3c7c39）。
+Black Box - Black Box 01	黑匣子 - 黑匣子 01	前半和后半均沿用「黑匣子」（0x7d3c7c39，另 0xc77681d0、0xf1384ee2）；后半编号 01 保留以区分对象。
+Blocking Chunk	阻挡块	无同版本名称候选；为不可见的碰撞阻挡体，按内部对象名直译。
+Blue Corp Tool Rack 01	Blue Corp 工具架 01	无同版本名称候选；同版本有「SUPER EARTH ISSUED TOOL RACK」→「超级地球常规工具架」（0x9ff318e3），Tool Rack 按工具架；Blue Corp 为未能确认的厂商或内部代号，保留原字，编号保留。
+Bridge Hologram Map 01	舰桥全息地图 01	无同版本名称候选；Bridge 同版本作「舰桥」，Hologram 同版本有「全息图像」，Map 地图，编号保留。
+Bridge Ship Video System	舰桥视频系统	无同版本名称候选；Bridge 同版本作「舰桥」，Ship 指所在舰船，Video System 视频系统，按内部对象名译。
+Briefcase	公文包	沿用同版本游戏简中「公文包」（0x77807e61）。
+Bug Central Core Hole	虫族中央核心洞	无同版本名称候选；Bug 按同版本「虫族」译，Central Core 中央核心，Hole 洞，为虫巢中央核心洞对象。
+Bug Destroy Stratagem Blocker	虫族 Destroy 战略配备屏蔽装置	无同版本名称候选；Stratagem Blocker 依同版本「关闭战略配备屏蔽装置」作「战略配备屏蔽装置」（0x23adf9cb），Bug 作「虫族」；Destroy 变体含义未能确认，同批另有不带该词的同类对象，按内部标签保留原字，待二审。
+Bug Hole - Bug Spawner Base	虫穴 - 基础型	前半「Bug Hole」沿用同版本「虫穴」（0x5c675569，另一 ID 0xc35c9c56）；后半 Bug Spawner Base 为内部生成器类型，按基础型简译，以便与同族生成器区分。
+Bug Hole - Bug Spawner Bile Titan	虫穴 - 吐酸泰坦型	前半「Bug Hole」沿用同版本「虫穴」（0x5c675569，另一 ID 0xc35c9c56）；后半内部生成器类型按同版本实体名「吐酸泰坦」简译。
+Bug Hole - Bug Spawner Boomer	虫穴 - Boomer 型	前半「Bug Hole」沿用同版本「虫穴」（0x5c675569，另一 ID 0xc35c9c56）；Boomer 为胆汁喷涌虫（0x2ac60eba）的内部族名，同版本无对应中文实体名，按内部代号保留原字并加「型」标明生成器类型，以区分同族对象。
+Bug Hole - Bug Spawner Hiveguard	虫穴 - 虫窝护卫型	前半「Bug Hole」沿用同版本「虫穴」（0x5c675569，另一 ID 0xc35c9c56）；后半 Hiveguard 按同版本实体名「虫窝护卫」简译。
+Bug Hole - Bug Spawner Hunter	虫穴 - 追猎虫型	前半「Bug Hole」沿用同版本「虫穴」（0x5c675569，另一 ID 0xc35c9c56）；后半 Hunter 按同版本实体名「追猎虫」简译。
+Bug Hole - Bug Spawner Prowler	虫穴 - 潜掠虫型	前半「Bug Hole」沿用同版本「虫穴」（0x5c675569，另一 ID 0xc35c9c56）；后半 Prowler 按同版本实体名「潜掠虫」（0x7de7e937）简译。
+Bug Hole - Bug Spawner Scavenger	虫穴 - 食腐虫型	前半「Bug Hole」沿用同版本「虫穴」（0x5c675569，另一 ID 0xc35c9c56）；后半 Scavenger 按同版本实体名「食腐虫」简译。
+Bug Hole - Bug Spawner Scavenger Captive	虫穴 - 捕获食腐虫型	前半「Bug Hole」沿用同版本「虫穴」（0x5c675569，另一 ID 0xc35c9c56）；后半 Scavenger Captive 为捕获变体，Captive 按捕获简译，保留以区分同级生成器。
+Bug Hole - Bug Spawner Spitter	虫穴 - 吐沫虫型	前半「Bug Hole」沿用同版本「虫穴」（0x5c675569，另一 ID 0xc35c9c56）；后半 Spitter 按同版本实体名「胆汁吐沫虫」的词干简译「吐沫虫」。
+Bug Hole - Bug Spawner Warrior	虫穴 - 武斗虫型	前半「Bug Hole」沿用同版本「虫穴」（0x5c675569，另一 ID 0xc35c9c56）；后半 Warrior 按同版本实体名「武斗虫」简译。
+Bug Hole - Bug Spawner Warrior Captive	虫穴 - 捕获武斗虫型	前半「Bug Hole」沿用同版本「虫穴」（0x5c675569，另一 ID 0xc35c9c56）；后半 Captive 指捕获变体，按捕获简译，保留以区分同级生成器。
+Bug Hole - Bug Spawner Warrior Ceiling	虫穴 - 洞顶武斗虫型	前半「Bug Hole」沿用同版本「虫穴」（0x5c675569，另一 ID 0xc35c9c56）；后半 Ceiling 指生成位置在洞顶，按洞顶简译，具体含义待二审确认。
+Bug Hole - Bug Spawner Warrior Tutorial	虫穴 - 教程武斗虫型	前半「Bug Hole」沿用同版本「虫穴」（0x5c675569，另一 ID 0xc35c9c56）；后半 Tutorial 指教程关变体，按教程简译。
+Bug Hole - Bug TCS Spawner	虫穴 - TCS 型	前半「Bug Hole」沿用同版本「虫穴」（0x5c675569，另一 ID 0xc35c9c56）；后半 Bug TCS Spawner 为内部生成器类型，TCS 为设备系统缩写，保留；按 TCS 型简译。
+Bug Hole - Mechanical Bughole	虫穴 - 机械型	前半「Bug Hole」沿用同版本「虫穴」（0x5c675569，另一 ID 0xc35c9c56）；后半 Mechanical Bughole 为内部机械虫穴变体（该对象归超级地球），按机械型简译。
+Bug Hole - Mechanical Bughole Scavenger	虫穴 - 机械食腐虫型	前半「Bug Hole」沿用同版本「虫穴」（0x5c675569，另一 ID 0xc35c9c56）；后半为机械虫穴变体的食腐虫生成器，按机械加食腐虫简译。
+Bug Stratagem Blocker	虫族战略配备屏蔽装置	无同版本名称候选；Stratagem Blocker 依同版本「关闭战略配备屏蔽装置」作「战略配备屏蔽装置」（0x23adf9cb），Bug 按同版本「虫族」译。
+Bug TCS 01 Terminal - Bug TCS 01 Terminal	虫族 TCS 01 终端	无同版本名称候选；两段相同，合并为一条；TCS 缩写和编号 01 保留，Terminal 同版本作「终端」，Bug 按「虫族」译。
+Bug TCS 01 Terminal Screen	虫族 TCS 01 终端屏幕	无同版本名称候选；TCS 缩写和编号保留，Terminal 终端，Screen 屏幕，Bug 作「虫族」。
+Bug TCS 01 Terminal Screen A	虫族 TCS 01 终端屏幕 A	无同版本名称候选；A 为屏幕分区标识，保留原字以区分 A、B、C。
+Bug TCS 01 Terminal Screen B	虫族 TCS 01 终端屏幕 B	无同版本名称候选；B 为屏幕分区标识，保留原字以区分 A、B、C。
+Bug TCS 01 Terminal Screen C	虫族 TCS 01 终端屏幕 C	无同版本名称候选；C 为屏幕分区标识，保留原字以区分 A、B、C。
+Bug TCS 02 Terminal - Bug TCS 02 Terminal	虫族 TCS 02 终端	无同版本名称候选；两段相同，合并为一条；TCS 缩写和编号 02 保留，Terminal 终端，Bug 作「虫族」。
+Bug TCS 02 Terminal Screen	虫族 TCS 02 终端屏幕	无同版本名称候选；TCS 缩写和编号保留，Terminal 终端，Screen 屏幕，Bug 作「虫族」。
+Bulk Fabricator - Colony Spawner Base	巨型构筑者 - 拓殖地生成点	前半沿用同版本「巨型构筑者」（0x26683cae，另一 ID 0x58836877）；后半 Colony Spawner Base 为内部生成器类型，Colony 同版本作「拓殖地」，按拓殖地生成点简译。
+Bunker Activation Codes	碉堡激活码	无同版本名称候选；Bunker 按同版本「碉堡」（指挥碉堡、碉堡炮台）译，Activation Codes 按激活码。
+Bunker Cache	碉堡储藏箱	无同版本名称候选；Bunker 按「碉堡」，Cache 指碉堡内储藏处，按储藏箱译。
+Bureau Terminal	办公终端	无同版本名称候选；Terminal 同版本作「终端」，Bureau 指未能确认的城市办公设施，暂按办公译，待二审。
+Button	按钮	无同版本名称候选；交互按钮，按按钮直译。
+Cache Button	储藏箱按钮	无同版本名称候选；Cache 指储藏箱，Button 交互按钮；与同批「激活码储藏箱按钮」以激活码限定区分。
+Cache Button Left	储藏箱按钮（左）	无同版本名称候选；Left 指示方位变体，按左侧简化，与同批「储藏箱按钮」区分。
+Cache Interactable Box	可互动储藏箱	无同版本名称候选；Interactable 依同版本「INTERACT」作「互动」，Cache 储藏箱；按可互动的储藏箱译。
+Cannon Crank Vertical	加农炮垂直曲柄	无同版本名称候选；Cannon 同版本有「加农炮台」，Crank 曲柄，Vertical 垂直；为光能者城市加农炮的摇柄部件。
+Cape Dispenser	披肩发放机	无同版本名称候选；Cape 同版本作「披肩」，Dispenser 按发放机译；该城市设施名无既有译法，待二审。
+Capital Defense Building	首都防御建筑	无同版本名称候选；Capital 按首都，Defense 参照同版本「城市保卫状态」用「防御」，Building 建筑；属首都城市防御设施。
+Capital Defense Pillar	首都防御支柱	无同版本名称候选；同「首都防御建筑」，Pillar 支柱。
+Capital Defense Tower	首都防御塔	无同版本名称候选；同「首都防御建筑」，Tower 塔。
+Cargo Container	货物集装箱	沿用同版本游戏简中「货物集装箱」（0xfe86c989）。
+Cctv Camera	监控摄像头	无同版本名称候选；CCTV 为监控摄像的通用缩写，Camera 按摄像头译；按监控摄像头意译，如须保留缩写可改「CCTV 摄像头」，待二审。
+Central Core Hole Plug	中央核心洞封堵	无同版本名称候选；参照同批「虫族中央核心洞」，Plug 按封堵体译，用于封闭中央核心洞。
+Central Core Hole Plug Nav	中央核心洞封堵导航	无同版本名称候选；Nav 为导航网格版本，按导航译以与封堵体区分。
+Chemical Backpack - Bug Darkfluid Backpack	装有化学武器的背包 - 虫族暗液体背包	前半沿用同版本「装有化学武器的背包」（0xb6122be8）；后半为虫族变体，Darkfluid 同版本作「暗液体」（如「暗液体容器」0x8d4f1d16），Bug 作「虫族」。
+Chemical Backpack - Chemicals Backpack	装有化学武器的背包 - 化学品背包	前半沿用「装有化学武器的背包」（0xb6122be8）；后半 Chemicals Backpack 指化学品变体，按化学品背包译，以与虫族暗液体背包区分。
+City Cannon	行星防御加农炮	无本对象名称候选；同版本任务文本把城市中由终端抬升的同类加农炮称「行星防御加农炮」（0xcb38cfd9「使用终端抬升行星防御加农炮」），据此沿用该名。
+City Cannon Lock	行星防御加农炮锁定装置	无本对象名称候选；Cannon 名沿用同批「行星防御加农炮」，Lock 按锁定装置译。
+City Cannon Terminal - City Cannon Terminal	行星防御加农炮终端	无本对象名称候选；两段相同，合并为一条；Cannon 名沿用「行星防御加农炮」，Terminal 终端。
+City Car	城市汽车	无同版本名称候选；为城市民用车辆道具，按城市汽车直译。
+Civilian Spawner	平民生成器	无同版本名称候选；Civilian 同版本作「平民」（0x9ba27878），Spawner 按生成器译，属内部生成点。
+Cognitive Disruptor Battery - Scrambler Battery	感知干扰器电池 - 扰频器电池	前半 Cognitive Disruptor 同版本作「感知干扰器」（0x6869dcee）；后半 Scrambler 同版本作「扰频器」（0x6d9d72f8）；两段为同类装备的不同叫法，保留以区分。
+Collect Black Box - Factory World Access Point Icon	收集黑匣子 - 工厂星球接入点图标	前半沿用「收集黑匣子」（0xd2b2cd04）；后半 Factory World Access Point Icon 为工厂星球接入点图标，属内部对象名，按语义简译。
+Collect Black Box Terminal - Collect Black Box Terminal	黑匣子收集终端	无同版本名称候选；两段相同，合并为一条；Collect Black Box 同版本有「收集黑匣子」，Terminal 终端。
+Collect Data Drop Off	数据收集交付点	无同版本名称候选；Collect Data 按数据收集，Drop Off 依同版本「Delivery Point」→「交付点」（0xe9370050）译交付点。
+Collect Data Terminal - Collect Data Terminal	数据收集终端	无同版本名称候选；两段相同，合并为一条；Terminal 同版本作「终端」。
+Collect Encrypted Hard Drive - Collect Data	收集加密硬盘 - 收集数据	前半沿用同版本「收集加密硬盘」（0xc1edb443）；后半 Collect Data 为内部任务或对象标签，按收集数据保留以区分。
+Colony Relay Alarm Light	拓殖地中继警报灯	无本对象名称候选；Colony 同版本作「拓殖地」，Relay 中继，Alarm Light 警报灯；同版本任务文本把 Colony Relay 目标基础名作「中继塔」（0x5c55ca21）。
+Colony Relay Terminal - Colony Relay Terminal	拓殖地中继终端	无本对象名称候选；两段相同，合并为一条；Colony 拓殖地，Relay 中继，Terminal 终端；与「拓殖地中继塔终端」以是否有 Tower 区分。
+Colony Relay Tower Light	拓殖地中继塔灯	无本对象名称候选；Tower 塔，Light 灯；按中继塔灯译，以与同批「拓殖地中继警报灯」区分。
+Colony Relay Tower Terminal	拓殖地中继塔终端	无本对象名称候选；Tower 塔，Terminal 终端；与「拓殖地中继终端」以中继塔区分。
+Colony Sign 01	拓殖地标牌 01	无同版本名称候选；Colony 拓殖地，Sign 依同版本「WELCOME SIGN」→「欢迎标牌」（0xb6c981e8）作标牌，编号保留。
+Command Bunker	指挥碉堡	沿用同版本游戏简中「指挥碉堡」（0x0ea99e32）。
+Command Bunker Side	指挥碉堡侧面	无同版本名称候选；Bunker 沿用同版本「指挥碉堡」（0x0ea99e32），Side 为侧面部件。
+Command Bunker Spawner	指挥碉堡生成器	无同版本名称候选；Bunker 沿用「指挥碉堡」，Spawner 按生成器译，为内部生成点对象。
+Command Bunker Top	指挥碉堡顶部	无同版本名称候选；Bunker 沿用「指挥碉堡」，Top 为顶部部件。
+Common Sample - Artifact Sample 01	普通样本 - 古物样本 01	前半沿用同版本「普通样本」（0x2925099b，另一 ID 0xc8db2673）；后半 Artifact 同版本作「古物」，Sample 样本，编号保留。
+Common Sample - Automaton Enemy Sample 01	普通样本 - 机器人敌人样本 01	前半沿用同版本「普通样本」（0x2925099b，另一 ID 0xc8db2673）；后半 Automaton 按「机器人」，Enemy 敌人，Sample 样本，编号保留。
+Common Sample - Automaton Sample 01	普通样本 - 机器人样本 01	前半沿用同版本「普通样本」（0x2925099b，另一 ID 0xc8db2673）；后半 Automaton Sample 按机器人样本译，编号保留。
+Common Sample - Bio Sample 01	普通样本 - 生物样本 01	前半沿用同版本「普通样本」（0x2925099b，另一 ID 0xc8db2673）；后半 Bio Sample 同版本有「生物样本」，编号保留。
+Common Sample - Bug Enemy Sample 01	普通样本 - 虫族敌人样本 01	前半沿用同版本「普通样本」（0x2925099b，另一 ID 0xc8db2673）；后半 Bug 按同版本「虫族」，Enemy 敌人，Sample 样本，编号保留。
+Common Sample - Bug Sample 01	普通样本 - 虫族样本 01	前半沿用同版本「普通样本」（0x2925099b，另一 ID 0xc8db2673）；后半 Bug Sample 按虫族样本译，编号保留。
+Common Sample - Enemy Sample 01	普通样本 - 敌人样本 01	前半沿用同版本「普通样本」（0x2925099b，另一 ID 0xc8db2673）；该对象为光能者敌方样本（示例 ID illuminate_enemy_sample_01），后半 Enemy Sample 按敌人样本译，未加阵营以免与机器人、虫族样本混淆。
+Common Sample - Tech Sample 01	普通样本 - 科技样本 01	前半沿用同版本「普通样本」（0x2925099b，另一 ID 0xc8db2673）；后半 Tech Sample 同版本有「科技样本」，编号保留。
+Communications Relay	通信中继站	无本对象名称候选；同版本任务文本「将黑匣子转移至通信中继站」把 Communications Relay 作「通信中继站」（0xbb090f3f），据此沿用。
+Computer Tablet	平板电脑	无同版本名称候选；Computer Tablet 按平板电脑译，属城市道具名，待二审。
+Condemn Illicit Experiments - Flesh Labs	谴责非法实验 - 血肉实验室	前半沿用同版本「谴责非法实验」（0x35548234）；后半 Flesh Labs 为内部对象名，按血肉实验室简译。
+Confidential Data - Automaton Super Sample 01	机密数据 - 机器人超级样本 01	前半沿用「机密数据」（0x23e53403，另 0x6977a6e1、0xa6eba814、0xe4d5c424）；后半 Super Sample 同版本作「超级样本」（0xdc199a0e），Automaton 按「机器人」，编号保留。
+Control Tower	控制塔	无本对象名称候选；同版本任务文本「使用终端破坏控制塔」把 Control Tower 作「控制塔」（0x3e7faa0f），据此沿用。
+Control Tower Delivery Drop Off	控制塔交付点	无同版本名称候选；Control Tower 同版本作「控制塔」，Delivery Drop Off 参照「Delivery Point」→「交付点」（0xe9370050）译交付点。
+Control Tower Terminal - Control Tower Terminal	控制塔终端	无同版本名称候选；两段相同，合并为一条；Control Tower 控制塔，Terminal 终端。
+Convoy End Marker	车队终点标记	无同版本名称候选；Convoy 同版本作「车队」（0x2e539111「车队目的地」），End Marker 按终点标记译。
+Cooling Pipe	冷却管道	无同版本名称候选；Cooling Pipe 按冷却管道直译，属机器人物体部件。

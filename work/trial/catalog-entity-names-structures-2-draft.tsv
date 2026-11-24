@@ -1,0 +1,36 @@
+﻿source	translation	note
+Cooling Pipe Assembly Site	冷却管道组装场	无同版本名称候选；Cooling Pipe 按冷却管道，Assembly 依同版本「组装」译，Site 场地；属机器人冷却设施部件。
+Cooling Pipe Large	大型冷却管道	无同版本名称候选；Cooling Pipe 按冷却管道，Large 为尺寸变体按大型前置；属机器人冷却设施部件。
+Cooling Pipe Medium	中型冷却管道	无同版本名称候选；Cooling Pipe 按冷却管道，Medium 为尺寸变体按中型前置；属机器人冷却设施部件。
+Cooling Tower - Cooling Structure	冷却塔 - 冷却结构	无同版本名称候选；前半 Cooling Tower 按冷却塔译，后半 Cooling Structure 为内部对象名按冷却结构译；两段分别指塔体与结构件，保留以区分。
+Cooling Valve	冷却阀	无同版本名称候选；Cooling 冷却，Valve 阀；属机器人冷却设施部件。
+Core Production Button	核心生产按钮	无同版本名称候选；Core Production 核心生产，Button 为交互按钮。
+Crashed Harvester	坠毁猎杀器	Harvester 沿用同版本「猎杀器」（0x24bb3f2d）；Crashed 按坠毁译，属光能者残骸对象。
+Cryo Chamber	低温室	无同版本名称候选；Cryo 按低温译，Chamber 室；与同批「低温舱」以室/舱区分。
+Cryo Pod	低温舱	无同版本名称候选；Cryo 低温，Pod 舱；与同批「低温室」以舱/室区分。
+Cryo Rocket	低温火箭	无同版本名称候选；Cryo 低温，Rocket 火箭；属超级地球内部对象名。
+Deactivate Termicide Tower - Bug TCS 02	关闭灭虫终结塔 - 虫族 TCS 02	前半沿用同版本「关闭灭虫终结塔」（0xe9bb27d3）；后半 Bug TCS 02 为内部对象标识，TCS 为设备系统缩写保留，Bug 按同版本「虫族」译，编号 02 保留。
+Debug Store Screen	调试商店屏幕	无同版本名称候选；Debug 调试，Store 商店，Screen 屏幕；为编辑器调试用界面对象。
+Defend Horde Silo	防守虫潮发射井	无同版本名称候选；Defend 按防守译，Silo 依同版本「MS-11 单人发射井」用发射井；Horde 为内部任务分类词，暂按虫潮意译，待二审。
+Defend Horde Terminal - Defend Horde Terminal	防守虫潮终端	两段相同合并；无同版本名称候选；Horde 暂按虫潮，Terminal 终端；待二审。
+Delivery Drop Off	交付点	无同版本名称候选；Drop Off 依同版本「Delivery Point」→「交付点」（0xe9370050）译交付点。
+Delivery Drop Off Upload	交付点上传	无同版本名称候选；Drop Off 依「交付点」（0xe9370050），Upload 上传；指交付点的上传交互。
+Delivery Dropoff Blackbox	黑匣子交付点	前半 Blackbox 沿用同版本「黑匣子」（0x7d3c7c39）；后半 Dropoff 依「交付点」（0xe9370050）；属光能者任务对象。
+Delivery Location	交付地点	无同版本名称候选；Delivery 交付，Location 地点。
+Deploy Flag Area Marker	部署旗帜区域标记	无同版本名称候选；Deploy 部署，Flag 旗帜，Area Marker 区域标记。
+Deploy Flag Area Marker Bot Base	部署旗帜区域标记（机器人基地）	无同版本名称候选；Bot Base 为内部变体标识，Bot 按「机器人」、Base 基地译，括号保留以区分其余变体。
+Deploy Flag Area Marker Bug Hive	部署旗帜区域标记（虫族巢穴）	无同版本名称候选；Bug Hive 为内部变体标识，Bug 按同版本「虫族」、Hive 按巢穴译，括号保留以区分。
+Deploy Flag Area Marker Tut Intro	部署旗帜区域标记（教程开场）	无同版本名称候选；Tut Intro 为 Tutorial Intro 内部缩写，按教程开场译，括号保留以区分。
+Deploy Seismic Probe - Seismic Probe	部署地震探测仪 - 地震探测仪	前半沿用「部署地震探测仪」（0x2f45aeaa）；后半 Seismic Probe 沿用同版本「地震探测仪」（0x135cf4fc、0x8c4f940b）；两段分别对应任务提示与对象名，保留以便区分。
+Destroy Air Base Control Tower - Destroy Control Tower	摧毁航空基地控制塔 - 摧毁控制塔	前半沿用「摧毁航空基地控制塔」（0x6245006f）；后半 Destroy Control Tower 为变体显示名，Control Tower 沿用同版本「控制塔」（0x3e7faa0f）。
+Destroy Automaton Command Bunker - Destroy Command Bunker	摧毁机器人指挥碉堡 - 摧毁指挥碉堡	前半沿用「摧毁机器人指挥碉堡」（0x85dd3f76）；后半沿用「摧毁指挥碉堡」（0xf3351bde）；两段分别为基地与变体显示名，保留区分。
+Destroy Bio-processors - Shutdown Grinder	摧毁生物处理器 - 关闭研磨机	前半沿用「摧毁生物处理器」（0x3f57eae3）；后半 Shutdown Grinder 为内部变体名，Grinder 按同批「研磨机」译，Shutdown 关闭。
+Destroy Communication Terminal - Destroy Communication Terminal	摧毁通信终端	两段相同合并；无同版本名称候选；Communication 通信，Terminal 同版本作「终端」。
+Destroy Counter-orbital Cannon - Orbital Cannon	摧毁反轨道加农炮 - 轨道加农炮	前半沿用「摧毁反轨道加农炮」（0x01ede324）；后半 Orbital Cannon 为同类对象变体显示名，按轨道加农炮译以区分。
+Destroy Dropships - Destroy Airbase	摧毁运输舰 - 摧毁航空基地	前半沿用「摧毁运输舰」（0xdd3db6a8）；后半 Destroy Airbase 为内部任务变体名，Airbase 按航空基地译（参照同批「航空基地控制塔」），保留区分。
+Destroy Eggs - Bug Purge Hatchery	摧毁虫卵 - 虫族清除孵化场	前半沿用「摧毁虫卵」（0x67bbd785）；后半 Bug Purge Hatchery 为内部目标变体名，Bug 按同版本「虫族」，Purge 清除，Hatchery 孵化场。
+Destroy Factories	摧毁工厂	无同版本名称候选；Destroy 摧毁，Factories 工厂（复数）；属机器人设施目标。
+Destroy Factory Terminal - Destroy Factory Terminal	摧毁工厂终端	两段相同合并；无同版本名称候选；Factory 工厂，Terminal 终端。
+Destroy Fuel Reserves - Destroy Fuel	销毁燃料储备 - 销毁燃料	前半沿用「销毁燃料储备」（0x02b0f1b4）；后半 Destroy Fuel 为变体显示名，动词随前段用「销毁」，Fuel 燃料。
+Destroy Rogue Research Station - Destroy Research Station	摧毁叛变科研站 - 摧毁科研站	前半沿用「摧毁叛变科研站」（0xf2a20ae2）；后半 Destroy Research Station 为变体显示名，按摧毁科研站译以区分。
+Destroy Stockpiled Ammunition - Destroy Ammo	摧毁库存弹药 - 摧毁弹药	前半沿用「摧毁库存弹药」（0xcb4ecd2b）；后半 Destroy Ammo 为变体显示名，Ammo 弹药，按摧毁弹药以区分。

@@ -1,5 +1,6 @@
-"""Inventory the equipment and Helldiver pages and prepare the translation work order."""
+"""Inventory catalogue fields and prepare the translation work order."""
 
+import argparse
 import csv
 import hashlib
 import json
@@ -11,8 +12,15 @@ from pathlib import Path
 trial = Path(__file__).resolve().parent
 build = trial.parent / 'build/editor-0.4.2'
 catalog = build / 'inspection-sweep/run-views/catalog'
-categories = ('boosters', 'helldiver', 'perks', 'throwables')
-batch = 'catalog-helldiver-fields'
+category_sets = {
+    'helldiver': ('boosters', 'helldiver', 'perks', 'throwables'),
+    'entity': ('terminids', 'automatons', 'illuminate', 'structures', 'entities'),
+}
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('batch', choices=category_sets, nargs='?', default='helldiver')
+selection = parser.parse_args().batch
+categories = category_sets[selection]
+batch = f'catalog-{selection}-fields'
 
 
 def read_csv(path):
@@ -81,15 +89,22 @@ for category in categories:
 
 inventory = [dict(row, categories=';'.join(row['categories']))
              for _, row in sorted(records.items(), key=lambda item: (item[0][0], item[0][1].casefold(), item[0][2]))]
-write_csv(trial / f'{batch}-source.csv', inventory)
+write_csv((trial if selection == 'helldiver' else build) / f'{batch}-source.csv', inventory)
 
 exact = defaultdict(dict)
-for name in ('equipment', 'projectile', 'weapon-details', 'weapon-remaining',
-             'stratagem-fields', 'support-fields', 'vehicle-fields'):
+shared_field = defaultdict(dict)
+earlier_batches = ['equipment', 'projectile', 'weapon-details', 'weapon-remaining',
+                   'stratagem-fields', 'support-fields', 'vehicle-fields']
+if selection == 'entity':
+    earlier_batches.append('helldiver-fields')
+for name in earlier_batches:
     path = trial / f'catalog-{name}-draft.csv'
     for row in read_csv(path):
         key = row['kind'], row['source'], row['lookup_context']
-        exact[key][row['translation']] = f'沿用 {path.name} 的 {row["id"]}。{row["note"]}'
+        note = f'沿用 {path.name} 的 {row["id"]}。{row["note"]}'
+        exact[key][row['translation']] = note
+        if row['kind'] in ('field_label', 'row_note'):
+            shared_field[key[:2] + (key[2].rsplit(':', 1)[-1],)][row['translation']] = note
 
 tags = re.compile(r'<c=[^<>]+>|</c>', flags=re.IGNORECASE)
 
@@ -116,6 +131,8 @@ names = {row['source']: (row['translation'], row['note'])
 for row in inventory:
     kind, source, context = (row[key] for key in ('kind', 'source', 'lookup_context'))
     candidates = exact[kind, source, context]
+    if not candidates and selection == 'entity' and kind in ('field_label', 'row_note'):
+        candidates = shared_field[kind, source, context.rsplit(':', 1)[-1]]
     if len(candidates) == 1:
         translation, note = next(iter(candidates.items()))
         reused.append(dict(row, translation=translation, note=note))
@@ -156,3 +173,30 @@ work_order = dict(gameBuild=index['gameBuild'], groups=[
 write_csv(build / f'{batch}-reused.csv', reused)
 print(f'{len(inventory)} records, {sum(row["occurrences"] for row in inventory)} occurrences; '
       f'{len(reused)} reused, {len(pending)} pending in {len(groups)} groups')
+
+if selection == 'entity':
+    # Zone indices identify the same raw catalogue slots in each language.
+    zone_suffix = re.compile(r'( #[0-9]+)? \(zone_[0-9]+\)$')
+    grouped = defaultdict(list)
+    mapping = []
+    for (kind, source), matches in groups.items():
+        suffix = zone_suffix.search(source) if kind == 'subgroup_title' else None
+        original = source[:suffix.start()] if suffix else source
+        grouped[kind, original].extend(matches)
+        for row_id, _, _, _ in matches:
+            mapping.append(dict(id=row_id, kind=kind, source=original, suffix=suffix[0] if suffix else ''))
+
+    for part in ('labels', 'parts'):
+        path = build / f'{batch}-{part}-queue.tsv'
+        with path.open('w', encoding='utf-8-sig', newline='') as file:
+            writer = csv.writer(file, delimiter='\t')
+            writer.writerow(('kind', 'source', 'example_object', 'example_key', 'game_text_candidates'))
+            for (kind, source), matches in grouped.items():
+                if (kind == 'subgroup_title') != (part == 'parts'):
+                    continue
+                _, key, obj, _ = matches[0]
+                candidates = ' | '.join(f'{term["translation"]} {term["id"]}' for term in hints.get(source, []))
+                writer.writerow((kind, source, obj, key.replace('\t', ' / '), candidates))
+        print(f'{part}: {path.stat().st_size} bytes')
+    (build / f'{batch}-queue-map.json').write_text(
+        json.dumps(mapping, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
