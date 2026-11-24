@@ -52,6 +52,7 @@ static bool EquipmentInput(HWND window, unsigned frame)
     case 336: case 338: case 340: case 342: case 344: case 346: case 396:
     case 476: case 496: case 516: case 536:
     case 578: case 596: case 658: case 676: case 696: case 716: case 736: case 756:
+    case 776: case 796: case 816: case 836:
         Key(window, VK_F6);
         break;
     case 25: Type(window, "AR-59"); break;
@@ -68,6 +69,10 @@ static bool EquipmentInput(HWND window, unsigned frame)
     case 720: Type(window, "TD-110"); break;
     case 740: Type(window, "GATER Oil Rig"); break;
     case 760: Type(window, "Resupply"); break;
+    case 780: Type(window, "Armed Resupply Pods"); break;
+    case 800: Type(window, "Helldiver"); break;
+    case 820: Type(window, "Adreno-Defibrillator"); break;
+    case 840: Type(window, "G-10 Incendiary"); break;
     case 182: Type(window, "M-105"); break;
     case 202: case 401: Type(window, "P-34"); break;
     case 222: case 350: Type(window, "P-2 Peacemaker"); break;
@@ -84,14 +89,15 @@ static bool EquipmentInput(HWND window, unsigned frame)
     case 352: case 366: case 385: case 403: case 419: case 441: case 458:
     case 482: case 502: case 522: case 542: case 566:
     case 584: case 602: case 621: case 664: case 682: case 702: case 722: case 742: case 762:
+    case 782: case 802: case 822: case 842:
         Key(window, VK_RETURN); break;
     case 43: case 69: case 153: case 169: case 209: case 229: case 354: case 405:
     case 189: case 484: case 504: case 524: case 544: case 586: case 604: case 666: case 684:
-    case 704: case 724: case 744: case 764:
+    case 704: case 724: case 744: case 764: case 784: case 804: case 824: case 844:
         Key(window, VK_RIGHT); break;
     case 47: case 71: case 154: case 171: case 211: case 231: case 356: case 360: case 407:
     case 191: case 486: case 506: case 526: case 546: case 588: case 606: case 668: case 686:
-    case 706: case 726: case 746: case 766: {
+    case 706: case 726: case 746: case 766: case 786: case 806: case 826: case 846: {
         BYTE keyboard[256];
         if (!GetKeyboardState(keyboard)) return false;
         const BYTE previous = keyboard[VK_CONTROL];
@@ -105,7 +111,7 @@ static bool EquipmentInput(HWND window, unsigned frame)
     }
     case 59: case 148: case 159: case 179: case 199: case 219: case 348: case 399:
     case 478: case 498: case 518: case 538: case 580: case 598: case 660: case 678:
-    case 698: case 718: case 738: case 758:
+    case 698: case 718: case 738: case 758: case 778: case 798: case 818: case 838:
         Key(window, VK_DELETE); break;
     case 233: case 235: case 237: case 239: case 241: case 243: case 285: case 301: case 303:
     case 488: case 490: case 492: case 494: case 618: case 670: case 672:
@@ -281,7 +287,8 @@ int main(int argc, char** argv)
                                    "22-eagle-fields", "23-shield-fields", "24-minefield-fields", "25-stratagem-pool-picker",
                                    "26-recoilless-fields", "27-supply-pack", "28-hellpod-picker", "29-hellpod-chinese-filter",
                                    "30-warp-pack", "31-spear-fields", "32-patriot-fields", "33-maelstrom-fields",
-                                   "34-gater-fields", "35-resupply-fields"};
+                                   "34-gater-fields", "35-resupply-fields", "36-booster-fields", "37-helldiver-fields",
+                                   "38-armor-perk-detail", "39-throwable-fields"};
     const char* const* pages = equipment ? samples : tabs;
     const unsigned pageCount = equipment ? sizeof samples / sizeof *samples : sizeof tabs / sizeof *tabs;
     std::vector<uint64_t> pageHashes(pageCount);

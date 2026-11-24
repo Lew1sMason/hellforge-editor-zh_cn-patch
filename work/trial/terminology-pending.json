@@ -479,6 +479,18 @@
         "work/trial/catalog-vehicle-fields-draft.csv"
       ],
       "status": "pending_final_acceptance"
+    },
+    {
+      "id": "helldiver_damage_tiers",
+      "source": "Critical / Reduced / Symbolic / Inherit",
+      "context": "绝地潜兵 / 部位 / 伤害倍率与持续伤害倍率选项",
+      "provisional": "致命／降低／象征性／继承",
+      "reason": "四项是目录中的具名倍率档。实际倍率与持续伤害档的继承行为需要在游戏内确认。",
+      "references": [
+        "editor-catalog-helldiver.json#/objects/0/page/6/subs/2/rows/0/values",
+        "editor-catalog-helldiver.json#/objects/0/page/6/subs/2/rows/1/values"
+      ],
+      "status": "pending_final_acceptance"
     }
   ],
   "equipmentNames": {

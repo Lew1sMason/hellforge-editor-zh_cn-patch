@@ -4,6 +4,7 @@
 
 ## 当前接续点
 
+- 板块 1 已合入独立预览。强化效果、绝地潜兵、护甲强化及投掷物共 642 条译文，覆盖 2,288 处显示位置，其中含 32 条护甲强化详情。两条绝地潜兵页面名称也已汉化。90%、100%、150% 离线检查和 39 帧独立 D3D11 回归通过。下一步是板块 2 的三阵营名称与共用字段。 [定稿及构建验证](work/trial/catalog-helldiver-fields.json) · [护甲强化截图](work/qa/editor-0.4.2-armor-perk-detail.png)
 - 剩余初步汉化按本交接末尾的[四板块执行计划](#剩余初步汉化执行计划)推进。各板块和内部工单由负责人连续调度，集中提交一次游戏内 F8 总验收。本次更新只调整计划。
 - 负责人开工和续接时按[中断预防与恢复](#中断预防与恢复)操作。活跃工单、已验证成果和唯一下一步统一记录在本文件的[当前执行断点](#当前执行断点)。
 - 载具 11 项与任务装备「重新补给」已合入独立预览。1,037 条译文覆盖 6,452 处显示位置，另有两条不可替换投射物的顶部提示。EXO-55 原版左臂选项按目录界面称为「护盾臂」。TD-110 的槽位 3、4 共用原版选项值 33，沿用目录选项名，F8 总验收时确认游戏表现。90%、100%、150% 离线检查和 35 帧独立 D3D11 回归通过。翻译与一审使用独立新 DSH 会话。 [译表](work/trial/catalog-vehicle-fields-draft.csv) · [构建与回归](work/trial/catalog-vehicle-fields.json) · [重新补给截图](work/qa/editor-0.4.2-mission-resupply.png)
@@ -28,7 +29,7 @@
 
 ## 打开独立预览
 
-在 Windows 文件资源管理器中打开本仓库的 `work/build/editor-0.4.2/inspection-sweep/run-equipment`，双击 `open-inspection.bat`。停止 Codex 任务或关闭聊天后，也可用同一脚本打开最近一次成功构建。若窗口已打开但面板未显示，按 F8。在「搜索」页输入 `AR-59` 或 `和平制造者`，选中结果后按 Enter 跳到浏览页，再按 → 把焦点移到右侧字段区，按 Ctrl+↓ 全展开。按 PgDn 向下检查，按 Alt+F4 关闭窗口。[独立预览脚本](work/build/editor-0.4.2/inspection-sweep/run-equipment/open-inspection.bat)
+在 Windows 文件资源管理器中打开本仓库的 `work/build/editor-0.4.2/inspection-sweep/run-helldiver`，双击 `open-inspection.bat`。停止 Codex 任务或关闭聊天后，也可用同一脚本打开最近一次成功构建。若窗口已打开但面板未显示，按 F8。在「搜索」页输入 `AR-59`、`绝地潜兵` 或 `肾上腺素除颤器`，选中结果后按 Enter 跳到浏览页，再按 → 把焦点移到右侧字段区，按 Ctrl+↓ 全展开。按 PgDn 向下检查，按 Alt+F4 关闭窗口。[独立预览脚本](work/build/editor-0.4.2/inspection-sweep/run-helldiver/open-inspection.bat)
 
 ## 目标与基线
 
@@ -113,9 +114,8 @@ Excel 批注保存在对应的 [浏览首批译表](work/trial/browse-draft.csv)
 
 负责人在每次交接时覆写本节。保留当前在途和待收成果即可，已完成事项以 Git 和验证记录为准。
 
-- **位置与状态**：板块 1 已收到强化效果、绝地潜兵、护甲强化和投掷物的完整译稿。642 条覆盖 2,288 处显示位置，289 条复用、353 条新译。逐条核对了 ID、覆盖及 `#BONUS` 占位。待核定的一审输入为 `work/build/editor-0.4.2/catalog-helldiver-fields-merged.csv`，SHA-256 `E296BF31568ACBE239C5E699650270E93FCA8DCE5E42176C0FF72086698ADA84`。
-- **最近通过验证的成果**：`8a8bd9e` 的载具与「重新补给」预览，见[构建与回归记录](work/trial/catalog-vehicle-fields.json)。已核对 `inspection-sweep/run-equipment/hellforge_editor.dll` 的 SHA-256 为 `9A8911044D44FF92360424106310A91B6B8AB41C42C6D42761965AAC93E9E5E4`。
-- **已收工单与构建**：`editor_helldiver_translation` 已完成，DSH 会话 `session-5d823bdf-8809-4dc3-8fac-5d9d2728bc92`、操作 `op-1`。输出 `work/build/editor-0.4.2/catalog-helldiver-fields-translated.json`，SHA-256 `0E434B50058E3F4FD945EFA30D1C980AEE0A72B3F54DC7B7A7D35E7B6CACD1C6`。最终译稿较一审输入仅改 `catalog_helldiver_258e24bc8c08e93d` 为「四肢受伤规避值」，由负责人二审。候选译稿通过 90%、100%、150% 检查及 39 帧 D3D11 回归，隔离在 `inspection-sweep/run-helldiver-candidate`，DLL SHA-256 `9FC6328FBC56477106C5113865D60A509CCCCC5B630BD3080B62174A2367D7A7`。已验证的 `run-equipment` 仍可运行，待一审后重建定稿。委托方已再次确认可派发 DSH 翻译和一审。
-- **一审工单**：`editor_helldiver_first_review` 的会话 `session-fb92724a-81bb-4955-a75a-45c0077aa282`（`op-3`）返回 `errored`，未落盘。补审工单 `editor_helldiver_compact_review` ／`work/build/editor-0.4.2/catalog-helldiver-fields-review-input.tsv`（250 组，SHA-256 `11B1D874A3DED49CA4263B5802527A57F0FFD1E92C5188A4FD537C076A5A13C2`）／同目录 `catalog-helldiver-fields-compact-review.md`／DSH 会话 `session-63d9a774-fbfa-4d37-91e5-b7a6e2c547e0`，操作 `op-4`，请求 `ee47ee65-d774-4ad4-a3b4-e153ae627097`，运行中。
+- **位置与状态**：板块 1 已完成，进到板块 2 敌人与实体。委托方已确认可派发 DSH 翻译和一审，并要求同一工单报错时先在原会话续做。
+- **最近通过验证的成果**：板块 1 的 [定稿预览与验证记录](work/trial/catalog-helldiver-fields.json)，入口在 `inspection-sweep/run-helldiver`。DLL SHA-256 为 `4F9B0E643ACECC53887C4258DECF59C5460DFEAD47DCED96D479554717AC8CD8`。板块 1 旧一审报错后由补审会话 `session-63d9a774-fbfa-4d37-91e5-b7a6e2c547e0`（`op-4`）交齐 250 组报告。
 - **后续工单**：`editor_faction_names_translation` ／板块 2 三阵营名称翻译／`work/build/editor-0.4.2/catalog-entity-names-factions-candidates.json`，SHA-256 `D6DACF93FF61277561D5E78A2E54BCAD9C4BC69BD0EC5693BE558682180D7648`／同目录 `catalog-entity-names-factions-translated.json` 已核对 158 个 ID、数字和同类显示名区分，收件 SHA-256 `3586EBC4BBEB2CB49F2DBC1F2E67A19B0249F797EE754EB0CE364EF3395EBCBF`／DSH 会话 `session-51136a49-15ed-4f08-9c47-0752291f1d90`，`op-2` 在完整产物落盘后报错，已收译表，待独立一审。DSH 显示标题为「HFeditor简中一审2」，以会话 ID 和实际派发工单为准。板块 1 合入后再集成板块 2。
-- **唯一下一步**：收取独立一审报告，按问题修订后运行板块 1 预览回归。
+- **板块 2 一审工单**：`editor_faction_names_first_review` ／三阵营名称一审／`work/build/editor-0.4.2/catalog-entity-names-factions-review-input.tsv`，SHA-256 `E5F09F28A4BCBBB9C33ACF27836EDA79C5A52B0B08D88343A6D137031793E72C`／同目录 `catalog-entity-names-factions-first-review.md`／DSH 会话 `session-8e85dd61-9326-484b-a28c-d00cac0dab4c`，操作 `op-5`，请求 `f5fa34d6-c2e5-4af9-8c54-f79c9e2296aa`，运行中。
+- **唯一下一步**：收取板块 2 三阵营名称一审并复核裁定，继续准备同板块的建筑、其他实体名称和共用字段工单。

@@ -253,3 +253,5 @@ perks/Standard Issue,perks,Standard Issue,editor-catalog-perks.json#/objects/28/
 perks/Supplemental Adrenaline,perks,Supplemental Adrenaline,editor-catalog-perks.json#/objects/29/name
 perks/True Grit,perks,True Grit,editor-catalog-perks.json#/objects/30/name
 perks/Unflinching,perks,Unflinching,editor-catalog-perks.json#/objects/31/name
+helldiver/Helldiver,helldiver,Helldiver,editor-catalog-helldiver.json#/objects/0/name
+helldiver/armor-perks,helldiver,Armor perks,editor-catalog-helldiver.json#/objects/1/name

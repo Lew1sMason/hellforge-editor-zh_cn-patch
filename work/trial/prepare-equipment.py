@@ -107,6 +107,15 @@ if ([list(row) for row in vehicle_draft] != [COLUMNS] * len(vehicle_source)
         or [{key: row[key] for key in SOURCE_COLUMNS} for row in vehicle_draft] != vehicle_source):
     raise ValueError('The vehicle and mission equipment draft does not match its source inventory')
 draft += projectile_draft + details_draft + remaining_draft + stratagem_draft + support_draft + vehicle_draft
+supported_categories = {row['id']: CATEGORIES for row in draft}
+helldiver_categories = ('boosters', 'helldiver', 'perks', 'throwables')
+helldiver_source = rows('catalog-helldiver-fields-source.csv')
+helldiver_draft = rows('catalog-helldiver-fields-draft.csv')
+if ([list(row) for row in helldiver_draft] != [COLUMNS] * len(helldiver_source)
+        or [{key: row[key] for key in SOURCE_COLUMNS} for row in helldiver_draft] != helldiver_source):
+    raise ValueError('The Helldiver equipment draft does not match its source inventory')
+supported_categories.update({row['id']: helldiver_categories for row in helldiver_draft})
+draft += helldiver_draft
 if len({row['id'] for row in draft}) != len(draft):
     raise ValueError('The merged equipment draft has duplicate ids')
 for row in draft:
@@ -127,10 +136,10 @@ label_kinds = {
 label_entries = {kind: [] for kind in label_kinds}  # (source, key, unit, category, translation, id)
 headings = []    # (source, key, category, translation, id)
 for row in draft:
-    categories = [category for category in row['categories'].split(';') if category in CATEGORIES]
+    categories = [category for category in row['categories'].split(';') if category in supported_categories[row['id']]]
     if not categories:
         raise ValueError(f'{row["id"]}: no supported catalogue category')
-    if row['kind'] == 'object_subtitle':
+    if row['kind'] in ('object_subtitle', 'object_detail'):
         continue
     context = row['lookup_context']
     if row['kind'] in label_kinds:
@@ -288,6 +297,20 @@ updated = replace(updated, 'g_cv.Text(row->note, x + 10,', 'g_cv.Text(CatalogRow
 edits.append(('native/editor/app_browse.cpp', browse, updated))
 
 page = (target / 'app_page.cpp').read_text(encoding='utf-8')
+object_details = [row for row in helldiver_draft if row['kind'] == 'object_detail']
+detail_table = table('CatalogDetail', 'CATALOG_DETAILS', object_details,
+                     lambda row: (plain(row['lookup_context']), cpp(row['translation'])))
+detail_lookup = '''
+struct CatalogDetail { const char* id; const char* translated; };
+''' + detail_table + '''
+static const char* CatalogObjectDetail(const Object& object)
+{
+    for (const CatalogDetail& detail : CATALOG_DETAILS)
+        if (object.id == detail.id) return detail.translated;
+    return object.detail.c_str();
+}
+
+'''
 row_label_old = '''std::string RowLabel(const Item& item, float max)
 {
     if (item.prefix.empty()) return g_cv.Fit(item.row->label, max, SZ_LABEL);
@@ -311,6 +334,16 @@ row_label_new = '''std::string RowLabel(const Item& item, float max)
     return cut + g_cv.Fit(label, max - g_cv.Measure(cut, SZ_LABEL), SZ_LABEL);
 }'''
 updated = replace(page, row_label_old, row_label_new, 'app_page.cpp: RowLabel')
+updated = replace(updated, 'static std::vector<Item> ItemsNow(const Object* object)\n{',
+                  detail_lookup + 'static std::vector<Item> ItemsNow(const Object* object)\n{',
+                  'app_page.cpp: catalogue details')
+updated = replace(updated,
+                  '        Item it;\n        it.note = object->detail;\n        it.detail = true;\n        items.push_back(it);',
+                  '        const float width = PANEL_W - CAT_W - OBJ_W - FX_LABEL - 24;\n'
+                  '        for (const auto& line : g_cv.Wrap(CatalogObjectDetail(*object), width, SZ_SMALL))\n'
+                  '        {\n            Item it;\n            it.note = line;\n            it.detail = true;\n'
+                  '            items.push_back(it);\n        }',
+                  'app_page.cpp: show complete catalogue details')
 updated = replace(updated,
                   '                out.push_back({o, nav.label + (o->subtitle.empty() ? "" : std::string("  \\xC2\\xB7  ") + o->subtitle),',
                   '                out.push_back({o, BrowseNavLabel(nav.label) + (o->subtitle.empty() ? "" : std::string("  \\xC2\\xB7  ") + BrowseSubtitleText(o->subtitle)),',
@@ -389,7 +422,8 @@ layouts = {'field_label': [(15, True, 230), (13, True, 300), (20, False, 672)],
            'choice_label': [(15, True, 540), (13, True, 0)],
            'choice_note': [(13, True, 0)],
            'choice_group': [(12, False, 540)],
-           'object_subtitle': [(12, True, 150)]}
+           'object_subtitle': [(12, True, 150)],
+           'object_detail': [(13, True, 0)]}
 lines = [line for line in check.read_text(encoding='ascii').splitlines() if not line.startswith('{"catalog_')]
 for row in draft:
     cases = layouts[row['kind']]

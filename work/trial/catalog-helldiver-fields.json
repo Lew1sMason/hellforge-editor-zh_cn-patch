@@ -1,0 +1,53 @@
+{
+  "editorVersion": "0.4.2",
+  "gameBuild": "25480438",
+  "objectsByCategory": {
+    "boosters": 20,
+    "helldiver": 2,
+    "perks": 32,
+    "throwables": 23
+  },
+  "records": 642,
+  "occurrences": 2288,
+  "perkDescriptions": 32,
+  "newObjectNames": 2,
+  "sourceCsvSha256": "C5CDB3F6EA640D1F0672EF4CF0C61155F46FA705AC8787F1F2A74E8586D2F689",
+  "reviewedDraftSha256": "A6C44211A576A14C24155FF520870B5F347CD819CB85E4528D76A2F77746ACCF",
+  "previewDllSha256": "4F9B0E643ACECC53887C4258DECF59C5460DFEAD47DCED96D479554717AC8CD8",
+  "review": {
+    "reusedRecords": 289,
+    "newlyTranslatedRecords": 353,
+    "newTranslationGroups": 220,
+    "gameStringIdsVerified": 152,
+    "firstReview": "work/trial/catalog-helldiver-fields-first-review.md",
+    "firstReviewGroups": 250,
+    "decisions": [
+      "选择器统一「护甲强化效果」「第二项护甲强化」，玩家强化说明用「出生时」。",
+      "修正民主护佑的存活几率和出血条件，保留固定数值与 #BONUS 占位符。",
+      "护甲详情直接采用有效的游戏简中说明，Editor 自带选项说明统一护甲与装弹用语。",
+      "Constitution 与 Health 分属两个字段。沿用已登记的「结构值」，具体行为及倍率档留待实机核对。"
+    ]
+  },
+  "verification": {
+    "csv": "UTF-8 BOM、CRLF。逐条核对源表定位、显示上下文、翻译覆盖及占位符。",
+    "offlineScales": [90, 100, 150],
+    "renderer": "独立模拟宿主 D3D11，1600×900",
+    "renderedDistinctFrames": 39,
+    "ctrlDown": {
+      "boosters/Armed Resupply Pods": 1,
+      "helldiver/Helldiver": 11,
+      "perks/Adreno-Defibrillator": 1,
+      "throwables/G-10 Incendiary": 2
+    },
+    "visualChecks": "目视核对四个新增页面。护甲说明分行显示，保留原有 #BONUS 占位符。原单位仍显示，较长单位在现有列宽中省略。",
+    "bundledAndInstalledDllSha256": "73989B7828219A86E8C562247C78DCD56AA1C3077D284C825A9F221429221FB3",
+    "inGameAcceptance": "pending"
+  },
+  "screenshots": [
+    "work/qa/editor-0.4.2-booster-fields.png",
+    "work/qa/editor-0.4.2-helldiver-fields.png",
+    "work/qa/editor-0.4.2-armor-perk-detail.png",
+    "work/qa/editor-0.4.2-throwable-fields.png"
+  ],
+  "localPreview": "work/build/editor-0.4.2/inspection-sweep/run-helldiver/open-inspection.bat"
+}

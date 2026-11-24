@@ -253,3 +253,5 @@ perks/Standard Issue,perks,Standard Issue,editor-catalog-perks.json#/objects/28/
 perks/Supplemental Adrenaline,perks,Supplemental Adrenaline,editor-catalog-perks.json#/objects/29/name,肾上腺素补充剂,游戏构建 25480438，字符串 ID 0x31656dfd。
 perks/True Grit,perks,True Grit,editor-catalog-perks.json#/objects/30/name,坚韧不拔,游戏构建 25480438，字符串 ID 0xfbdfe32c。
 perks/Unflinching,perks,Unflinching,editor-catalog-perks.json#/objects/31/name,毫不畏缩,游戏构建 25480438，字符串 ID 0xe596e9cc。
+helldiver/Helldiver,helldiver,Helldiver,editor-catalog-helldiver.json#/objects/0/name,绝地潜兵,游戏构建 25480438，字符串 ID 0x7e63cc72。
+helldiver/armor-perks,helldiver,Armor perks,editor-catalog-helldiver.json#/objects/1/name,护甲强化效果,沿用浏览页护甲强化类别译名 nav_perks。

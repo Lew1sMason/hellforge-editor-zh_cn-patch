@@ -1,11 +1,14 @@
-param([string]$Dll)
+param(
+    [string]$Dll,
+    [ValidatePattern('^run-[a-z0-9-]+$')][string]$RunName = 'run-equipment'
+)
 
 $ErrorActionPreference = 'Stop'
 $PSNativeCommandUseErrorActionPreference = $true
 
 $build = (Resolve-Path -LiteralPath (Join-Path $PSScriptRoot '../build/editor-0.4.2')).Path
 $inspection = Join-Path $build 'inspection-sweep'
-$run = Join-Path $inspection 'run-equipment'
+$run = Join-Path $inspection $RunName
 $source = Join-Path $inspection 'run-views/catalog'
 $catalog = Join-Path $run 'catalog'
 $presets = Join-Path $catalog 'presets'
@@ -57,7 +60,9 @@ foreach ($sample in @(@('primary', 'weapons/AR-59 Suppressor'), @('secondary', '
         @('backpacks', 'stratagems/B-1 Supply Pack'), @('backpacks', 'stratagems/LIFT-182 Warp Pack'),
         @('support', 'stratagems/FAF-14 Spear'), @('vehicles', 'stratagems/EXO-45 Patriot Exosuit'),
         @('vehicles', 'stratagems/TD-110 Maelstrom'), @('vehicles', 'vehicles/GATER Oil Rig'),
-        @('mission', 'stratagems/Resupply'))) {
+        @('mission', 'stratagems/Resupply'), @('boosters', 'boosters/Armed Resupply Pods'),
+        @('helldiver', 'helldiver/Helldiver'), @('perks', 'perks/Adreno-Defibrillator'),
+        @('throwables', 'throwables/G-10 Incendiary'))) {
     $category, $id = $sample
     $objects = (Get-Content -Raw -LiteralPath (Join-Path $catalog "editor-catalog-$category.json") | ConvertFrom-Json).objects
     $object = $objects | Where-Object id -CEQ $id
