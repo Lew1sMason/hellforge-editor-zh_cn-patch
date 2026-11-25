@@ -1,4 +1,4 @@
-﻿source	translation	note
+source	translation	note
 Cooling Pipe Assembly Site	冷却管道组装场	无同版本名称候选；Cooling Pipe 按冷却管道，Assembly 依同版本「组装」译，Site 场地；属机器人冷却设施部件。
 Cooling Pipe Large	大型冷却管道	无同版本名称候选；Cooling Pipe 按冷却管道，Large 为尺寸变体按大型前置；属机器人冷却设施部件。
 Cooling Pipe Medium	中型冷却管道	无同版本名称候选；Cooling Pipe 按冷却管道，Medium 为尺寸变体按中型前置；属机器人冷却设施部件。
@@ -34,3 +34,78 @@ Destroy Factory Terminal - Destroy Factory Terminal	摧毁工厂终端	两段相
 Destroy Fuel Reserves - Destroy Fuel	销毁燃料储备 - 销毁燃料	前半沿用「销毁燃料储备」（0x02b0f1b4）；后半 Destroy Fuel 为变体显示名，动词随前段用「销毁」，Fuel 燃料。
 Destroy Rogue Research Station - Destroy Research Station	摧毁叛变科研站 - 摧毁科研站	前半沿用「摧毁叛变科研站」（0xf2a20ae2）；后半 Destroy Research Station 为变体显示名，按摧毁科研站译以区分。
 Destroy Stockpiled Ammunition - Destroy Ammo	摧毁库存弹药 - 摧毁弹药	前半沿用「摧毁库存弹药」（0xcb4ecd2b）；后半 Destroy Ammo 为变体显示名，Ammo 弹药，按摧毁弹药以区分。
+Destroy Transmission Network - Destroy Communication	摧毁传输网络 - 摧毁通信	前半沿用「摧毁传输网络」（0xfb9027ca）；后半 Destroy Communication 为内部变体名，按摧毁通信译以区分；与同批「摧毁通信终端」非同一对象。
+Destroyer Supportcannon Missile Launcher	驱逐舰支援加农炮导弹发射器	无同版本名称候选；Destroyer 按同版本「超级驱逐舰」的驱逐舰译；Supportcannon 为连写内部部件名，按支援加农炮拆译；Missile Launcher 导弹发射器；待裁定。
+Detector Tower	探测塔	沿用同版本游戏简中「探测塔」（0xa3a58ef0）。
+Detector Tower - Destroy Detector Tower	探测塔 - 摧毁探测塔	前半沿用「探测塔」（0xa3a58ef0）；后半 Destroy Detector Tower 为摧毁任务显示名，按摧毁探测塔译以区分。
+Door 01	门 01	无同版本名称候选；Door 门，01 为编号保留；属超级地球内部建筑部件；与同批「大门 01」以门/大门区分。
+Door Light	门灯	无同版本名称候选；Door 门，Light 灯；与同批「大门灯 01」以门/大门区分。
+Drone Camera	无人机摄像头	无同版本名称候选；Drone 无人机，Camera 摄像头。
+Earn Your Helldiver Cape - Tut Intro Mission	努力赢得绝地潜兵披肩 - 教程开场任务	前半沿用「努力赢得绝地潜兵披肩」（0x40542c99）；后半 Tut Intro Mission 为内部任务标识，Tut Intro 按教程开场、Mission 任务译。
+Eliminate Bile Titan - Bug Assassinate Striders	消灭吐酸泰坦 - 虫族刺杀 Striders	前半沿用「消灭吐酸泰坦」（0x1106b59e）；后半 Bug Assassinate Striders 为内部任务对象名，Bug 按同版本「虫族」，Assassinate 按刺杀译以与前半区分；Striders 未能确认对应实体，保留原字；待裁定。
+Eliminate Brood Commander - Bug Assassinate Commander	消灭虫族指挥官 - 虫族刺杀指挥官	前半沿用「消灭虫族指挥官」（0x39611ee3）；后半为内部任务对象名，Bug 按同版本「虫族」，Assassinate 按刺杀译以区分。
+Eliminate Charger - Bug Assassinate Chargers	消灭强袭虫 - 虫族刺杀强袭虫	前半沿用「消灭强袭虫」（0xb64588df）；后半为内部任务对象名，Chargers 按同版本「强袭虫」，Assassinate 刺杀。
+Eliminate Devastator - Assassinate Devastator	消灭蹂躏者 - 刺杀蹂躏者	前半沿用「消灭蹂躏者」（0x2493d364）；后半 Assassinate Devastator 为内部任务名，按刺杀蹂躏者译以区分。
+Eliminate Factory Strider - Assassinate Fabricator	消灭移动工厂 - 刺杀 Fabricator	前半沿用「消灭移动工厂」（0x43f25767）；后半 Assassinate Fabricator 为内部任务名，Fabricator 在此指移动工厂目标，与建筑「构筑者」（0x3d58e32f）同名不同物，保留原字以免混淆；待裁定。
+Eliminate Hulk - Assassinate Lt	消灭巨型者 - 刺杀 Lt	前半沿用「消灭巨型者」（0x7223d202）；后半 Assassinate Lt 为内部任务名，Lt 为未能确认的内部缩写，保留原字；待裁定。
+Embryo 01	胚胎 01	无同版本名称候选；Embryo 胚胎，01 编号保留；属终结族巢穴内部对象。
+Embryo 01 Cluster X6	胚胎 01 集群 X6	无同版本名称候选；Embryo 胚胎，Cluster 集群，X6 为对象代号保留。
+Embryo 01 Cluster X6 Destroyed	胚胎 01 集群 X6（已摧毁）	无同版本名称候选；Destroyed 为已摧毁状态变体，括号保留以区分未摧毁对象。
+Emplacement HMG	HMG 炮台	无本对象名称候选；HMG 为 Heavy Machine Gun 缩写按项目约定保留；Emplacement 依同版本「防空炮台」用「炮台」。
+Emplacement MG	MG 炮台	无本对象名称候选；MG 为 Machine Gun 缩写保留；Emplacement 依同版本「防空炮台」用「炮台」。
+Encounter Ship Landed Door Shield	遭遇飞船降落舱门护盾	无同版本名称候选；Encounter 遭遇，Ship 飞船，Landed 降落状态，Door Shield 舱门护盾；为光能者遭遇飞船内部对象名；待裁定。
+Energy Core Station	能量核心站	无同版本名称候选；Energy Core 能量核心，Station 站；属机器人设施。
+Eradicate Automaton Forces - Kill	彻底消灭机器人部队 - 击杀	前半沿用「彻底消灭机器人部队」（0x17482b4e）；后半 Kill 为内部对象标签，按击杀译以区分。
+Eradicate Mutated Nests - Bug TCS 02 Destroy Eggs	彻底摧毁变异巢穴 - 虫族 TCS 02 摧毁虫卵	前半沿用「彻底摧毁变异巢穴」（0x03e983cd）；后半 Bug TCS 02 Destroy Eggs 为内部对象标识，Bug 按同版本「虫族」，TCS 为设备系统缩写及编号保留，Destroy Eggs 摧毁虫卵。
+Escape Pod	逃生舱	无同版本名称候选；Escape 逃生，Pod 舱；按逃生舱直译。
+Establish Communication Uplink - Military Uplink	建立通信上行链路 - 军用上行链路	前半沿用「建立通信上行链路」（0xfe6e4d1c）；后半 Military Uplink 为变体对象名，按军用上行链路译以区分。
+Evacuate Button	疏散按钮	无同版本名称候选；Evacuate 依同版本「疏散优先级公民」用「疏散」，Button 交互按钮。
+Evacuate Civilians Main Terminal - Evacuate Civilians Main Terminal	疏散平民主终端	两段相同合并；无同版本名称候选；Evacuate 疏散，Civilian 同版本「平民」（0x9ba27878），Main Terminal 主终端。
+Evacuate Priority Citizens - Evacuate Civilians	疏散优先级公民 - 疏散平民	前半沿用「疏散优先级公民」（0xb55c223f）；后半 Evacuate Civilians 为变体显示名，Civilian 同版本「平民」（0x9ba27878），按疏散平民译以区分。
+Exospire Battery - Weather Device Battery	Exospire 电池 - 天气装置电池	Exospire 无同版本简中候选，为光能者天气装置系列内部造名，按原字保留；Weather Device 天气装置，Battery 电池；两段同指该系列对象，保留以区分部件；待裁定。
+Exospire Core - Weather Device Core	Exospire 核心 - 天气装置核心	同前；Exospire 按原字保留，Weather Device 天气装置，Core 核心；待裁定。
+Exospire Shield - Weather Device Generic Shield	Exospire 护盾 - 天气装置通用护盾	同前；Exospire 原字保留，Generic Shield 通用护盾；待裁定。
+Exospire Tower - Weather Device Tower	Exospire 塔 - 天气装置塔	同前；Exospire 原字保留，Tower 塔；待裁定。
+Exploration Reward Generic	探索奖励（通用）	无同版本名称候选；Exploration Reward 探索奖励，Generic 为通用型变体，括号保留以区分具体奖励变体。
+Explosive Barrel - Canister	爆炸桶 - 罐体	前半沿用「爆炸桶」（0x6c601eb7）；后半 Canister 为桶类变体，按罐体译以区分。
+Explosive Barrel - Habs Barrel Fuel	爆炸桶 - 居住区燃料桶	前半沿用「爆炸桶」（0x6c601eb7）；后半 Habs Barrel Fuel 为内部变体名，Habs 为超级地球居住区内部简称按居住区译，Barrel 桶，Fuel 燃料；待裁定。
+Exterminate Terminids - Bug Kill	消灭终结族 - 虫族击杀	前半沿用「消灭终结族」（0x8e9a2218）；后半 Bug Kill 为内部对象名，Bug 按同版本「虫族」，Kill 按击杀译以区分；Terminids 依项目术语作「终结族」。
+Extract Civilians Rescue Point	撤离平民救援点	无同版本名称候选；Extract 按撤离译，Civilian 同版本「平民」（0x9ba27878），Rescue Point 救援点。
+Extract Oil Hive World Terminal - Extract Oil Hive World Terminal	虫巢世界原油提取终端	两段相同合并；无同版本名称候选；Extract Oil 原油提取，Hive World 虫巢世界，Terminal 终端；待裁定。
+Extract Oil Hive World Valve	虫巢世界原油提取阀	无同版本名称候选；Extract Oil 原油提取，Hive World 虫巢世界，Valve 阀；待裁定。
+Extract Organic Soup Terminal - Extract Organic Soup Terminal	提取有机浓汤终端	两段相同合并；无同版本名称候选；Extract 提取，Organic Soup 有机浓汤，Terminal 终端；待裁定。
+Fabricator - Spawner Factory Conscript Airborne	构筑者 - 空降征召兵型	前半沿用「构筑者」（0x3d58e32f）；后半为内部生成器类型，Conscript 按征召兵暂译，Airborne 空降，按空降征召兵型简译以与同级生成器区分；待裁定。
+Fabricator - Spawner Factory Conscript Assault	构筑者 - 突击征召兵型	前半沿用「构筑者」（0x3d58e32f）；后半 Assault 突击，Conscript 征召兵暂译，按突击征召兵型简译；待裁定。
+Fabricator - Spawner Factory Conscript Base	构筑者 - 基础征召兵型	前半沿用「构筑者」（0x3d58e32f）；后半 Base 为内部基础变体，按基础征召兵型简译；待裁定。
+Fabricator - Spawner Factory Conscript Phalanx	构筑者 - 方阵征召兵型	前半沿用「构筑者」（0x3d58e32f）；后半 Phalanx 方阵，按方阵征召兵型简译；待裁定。
+Fabricator - Spawner Factory Conscript Standard	构筑者 - 标准征召兵型	前半沿用「构筑者」（0x3d58e32f）；后半 Standard 标准，按标准征召兵型简译；待裁定。
+Factory World Gate Icon	工厂星球大门图标	无同版本名称候选；Factory World 依同批「工厂星球接入点图标」用工厂星球，Gate 大门，Icon 图标。
+Filling Station	加油站	无同版本名称候选；Filling Station 按加油站译；属机器人设施；待裁定。
+Filling Station Barrel	加油站油桶	无同版本名称候选；Filling Station 加油站，Barrel 桶；指加油站油桶；待裁定。
+Filling Station Terminal - Filling Station Terminal	加油站终端	两段相同合并；无同版本名称候选；Filling Station 加油站，Terminal 终端；待裁定。
+Flag - Carry Flag	旗帜 - 携带旗帜	前半沿用「旗帜」（0xa29d1fbf）；后半 Carry Flag 为携带状态变体，按携带旗帜译以区分。
+Flag Hanging 01	悬挂旗帜 01	无同版本名称候选；Flag 旗帜，Hanging 悬挂，01 编号保留。
+Flag Hanging 02	悬挂旗帜 02	无同版本名称候选；同「悬挂旗帜 01」，编号 02 保留。
+Flag Wall 01	墙面旗帜 01	无同版本名称候选；Flag 旗帜，Wall 墙面（安装方式），01 编号保留。
+Fleet Ship 01	舰队舰船 01	无同版本名称候选；Fleet 舰队，Ship 舰船，01 编号保留；属机器人舰队内部对象。
+Footage Volume	拍摄区域	无同版本名称候选；Footage 拍摄影像，Volume 为编辑器触发体积，按拍摄区域译；待裁定。
+Fusion Battery - Carry Battery Core	聚变电池 - 携带电池核心	前半沿用「聚变电池」（0x10b89e2c）；后半 Carry Battery Core 为携带状态变体，按携带电池核心译以区分。
+Galactic Campaign Interact Point	银河战役互动点	无同版本名称候选；Galactic 按同版本「银河战争」用「银河」，Campaign 战役，Interact Point 互动点；待裁定。
+Gate 01	大门 01	无同版本名称候选；Gate 大门，01 编号保留；属超级地球内部建筑部件；与同批「门 01」以门/大门区分。
+Gate 02	大门 02	无同版本名称候选；同「大门 01」，编号 02 保留。
+Gate Light 01	大门灯 01	无同版本名称候选；Gate 大门，Light 灯，01 编号保留；与同批「门灯」以门/大门区分。
+Gazer - Turret 01	凝视者 - 炮塔 01	前半沿用「凝视者」（0x0a112583）；后半 Turret 01 为炮塔变体，编号保留。
+Gazer Spire - Turret Tactical Obj	凝视者尖塔 - 炮塔战术目标	前半沿用「凝视者尖塔」（0x819127d6）；后半 Turret Tactical Obj 为内部对象名，Turret 炮塔，Tactical Obj 为 Tactical Objective 缩写，按战术目标展开。
+Generator	发电机	沿用同版本游戏简中「发电机」（0x020aa333）。
+Grinder	研磨机	无同版本名称候选；Grinder 按同批「关闭研磨机」用研磨机译；属机器人设施。
+Grinder Terminal - Grinder Terminal	研磨机终端	两段相同合并；无同版本名称候选；Grinder 研磨机，Terminal 终端。
+Gunship Fabricator - Gunship Spawner	炮舰构筑者 - 炮舰生成器	前半 Gunship Fabricator 按炮舰（0x3d628c07「炮舰设施」）+「构筑者」（0x3d58e32f）译；后半 Gunship Spawner 按炮舰生成器译以区分；与同批「刺杀 Fabricator」（指移动工厂）同名不同物。
+Gunship Facility - Destroy Gunship	炮舰设施 - 摧毁炮舰	前半沿用「炮舰设施」（0x3d628c07）；后半 Destroy Gunship 为摧毁任务显示名，按摧毁炮舰译以区分。
+Habs Forklift 01	居住区叉车 01	无同版本名称候选；Habs 为超级地球居住区内部简称按居住区译，Forklift 叉车，01 编号保留；待裁定。
+Habs Lamp Wall 01	居住区灯具墙 01	无同版本名称候选；Habs 居住区，Lamp Wall 指墙面灯具，按灯具墙译，01 编号保留；待裁定。
+Hack Turrets Dropoff	骇入炮塔交付点	无同版本名称候选；Hack 骇入，Turrets 炮塔，Dropoff 依同版本「交付点」（0xe9370050）译交付点；待裁定。
+Hack Turrets Terminal - Hack Turrets Terminal	骇入炮塔终端	两段相同合并；无同版本名称候选；Hack 骇入，Turrets 炮塔，Terminal 终端。
+Hangar Basic Customisation	机库基础定制	无同版本名称候选；Hangar 机库，Basic 基础，Customisation 定制；疑为编辑器机库分类名；待裁定。
+Hangar Diagonal Elevator 01	机库斜向升降机 01	无同版本名称候选；Hangar 机库，Diagonal Elevator 斜向升降机，01 编号保留。
+Harvester	猎杀器	沿用同版本游戏简中「猎杀器」（0x24bb3f2d）。
+Hazard Vent 01	危险排气口 01	无同版本名称候选；Hazard 危险，Vent 排气口，01 编号保留；属机器人设施部件。
