@@ -1,0 +1,111 @@
+source	translation	note
+A/AC-8 Autocannon Sentry	A/AC-8 自动哨戒炮	沿用装备译表与同版本游戏简中「A/AC-8 自动哨戒炮」（0x92a769c2；AUTOCANNON SENTRY 0xe1f8bc98）。
+A/ARC-3 Tesla Tower - Tesla Turret	A/ARC-3 特斯拉塔 - 特斯拉炮塔	前半沿用装备译表「A/ARC-3 特斯拉塔」（0xf1649720）；后半 Tesla Turret 为内部炮塔对象名，Tesla 沿「特斯拉」，Turret 与建筑批「Gazer - Turret 01」一致作「炮塔」。
+A/FLAM-40 Flame Sentry - Flamethrower Turret	A/FLAM-40 火焰喷射哨戒炮 - 火焰喷射器炮塔	前半沿用装备译表「A/FLAM-40 火焰喷射哨戒炮」（0x779f93e0）；后半 Flamethrower Turret 为内部炮塔对象名，Flamethrower 同版本作「火焰喷射器」，Turret 作「炮塔」。
+A/G-16 Gatling Sentry - Gatling Turret	A/G-16 加特林哨戒炮 - 加特林炮塔	前半沿用装备译表「A/G-16 加特林哨戒炮」（0x23ca4df2）；后半 Gatling Turret 为内部炮塔对象名，Gatling 沿「加特林」，Turret 作「炮塔」。
+A/G-16 Gatling Sentry - Power Generated Gatling Turret	A/G-16 加特林哨戒炮 - 电力驱动加特林炮塔	前半沿用装备译表 0x23ca4df2；后半 Power Generated 为供电方式变体，暂译「电力驱动」以与教程炮塔区分；待二审。
+A/G-16 Gatling Sentry - Tutorial Turret	A/G-16 加特林哨戒炮 - 教程炮塔	前半沿用装备译表 0x23ca4df2；后半 Tutorial 同版本作「教程」（0x96ff96e6「教程任务」），按教程炮塔译以区分变体。
+A/GM-17 Gas Mortar Sentry	A/GM-17 瓦斯迫击哨戒炮	沿用装备译表与同版本游戏简中「A/GM-17 瓦斯迫击哨戒炮」（0x645e8b3f）。
+A/LAS-98 Laser Sentry - Laser Cannon Turret	A/LAS-98 激光哨戒炮 - 激光炮塔	前半沿用装备译表「A/LAS-98 激光哨戒炮」（0x8933b0fa）；后半 Laser Cannon 同版本作「激光大炮」（0x7c9181ba），此处为内部炮塔对象名，简作「激光炮塔」，待二审。
+A/M-12 Mortar Sentry - Mortar Turret	A/M-12 迫击哨戒炮 - 迫击炮塔	前半沿用装备译表「A/M-12 迫击哨戒炮」（0x110fbff8）；后半 Mortar Turret 为内部炮塔对象名，Turret 作「炮塔」，Mortar 沿「迫击」。
+A/M-23 EMS Mortar Sentry - Mortar Turret Staticfield	A/M-23 电磁冲击波迫击哨戒炮 - 静电场迫击炮塔	前半沿用装备译表「A/M-23 电磁冲击波迫击哨戒炮」（0xdea8a3b4）；后半 Staticfield 同版本说明作「静电场发生器」（0x3688bcf3），按静电场迫击炮塔译。
+A/MG-43 Machine Gun Sentry - Turret Machinegun Gpmg	A/MG-43 哨戒机枪 - 炮塔机枪（GPMG）	前半沿用装备译表「A/MG-43 哨戒机枪」（0xf023e365）；后半 GPMG 为通用机枪内部缩写，参照载具表「士兵机枪（FLM）」保留缩写并加括号。
+A/MLS-4X Rocket Sentry - Rocket Turret	A/MLS-4X 火箭哨戒炮 - 火箭炮塔	前半沿用装备译表「A/MLS-4X 火箭哨戒炮」（0xb3672a89）；后半 Rocket Turret 为内部炮塔对象名，按火箭炮塔译。
+AA Turret	防空炮台	无同版本同名标题；AA 指防空，同版本「AA EMPLACEMENT」作「防空炮台」（0xb0400295；0xbe90060b 任务文本亦作防空炮台）；Turret 随游戏用「炮台」，与建筑批「炮塔」并存的差异待二审统一。
+Admiral M	上将（男）	无同版本名称候选；Admiral 同版本作「上将」（0xf811fabe）；M 为男性角色模型标记，参照同批 crew 命名以「（男）」标示；待二审。
+Ammo Rack	弹药架	无同版本同名标题；Rack 与共用字段「生命包架」一致作「架」；同版本另有「SEAF Artillery Ammo Rack」→「超级地球武装部队炮弹挂架」（0x4abb470d），是否同一对象未能确认，暂按弹药架译；待核。
+Aquifer Drill	含水层钻机	沿用同版本游戏简中「含水层钻机」（0x559ed17d）。
+Avatar Helldiver	绝地潜兵化身	无同版本名称候选；Avatar 指玩家化身角色模型，Helldiver 同版本作「绝地潜兵」（0x38748b7f「绝地潜兵假人」等）；暂译「绝地潜兵化身」，待二审。
+Backpack - Ballistic Shield Backpack Mk2	背包 - 防弹护盾背包 Mk2	前半沿用同版本「背包」（0x0758b0df）；后半 Ballistic Shield Backpack 同版本作「防弹护盾背包」（0xc2a8ab13、0x19ab0715），Mk2 为型号标记保留；候选「装有化学武器的背包」（0x8a008870）非本对象。
+Battlefront SEAF	前线武装部队	无同版本名称候选；Battlefront 按「前线」（0xe358dc88「战斗前线」），SEAF 沿用同版本「超级地球武装部队」（0xa9cc6b83 等）简称武装部队；具名变体保留编号，待二审。
+Battlefront SEAF 2	前线武装部队 2	基名同「前线武装部队」；2 为同名变体编号，保留。
+Battlefront SEAF 3	前线武装部队 3	基名同「前线武装部队」；3 为同名变体编号，保留。
+Battlefront SEAF 4	前线武装部队 4	基名同「前线武装部队」；4 为同名变体编号，保留。
+Battlefront SEAF Leader	前线武装部队队长	基名同「前线武装部队」；Leader 按队长译，与「Leader 2」变体区分。
+Battlefront SEAF Leader 2	前线武装部队队长 2	基名同「前线武装部队」；Leader 按队长译，2 为变体编号，保留。
+Battlefront SEAF Medic	前线武装部队医疗兵	基名同「前线武装部队」；Medic 同版本作「医疗兵」（0x7ceece98「CM-06“医疗兵”」、0x54538873）。
+Battlefront SEAF Medic 2	前线武装部队医疗兵 2	基名同「前线武装部队医疗兵」；2 为变体编号，保留。
+Battlefront SEAF Medic 3	前线武装部队医疗兵 3	基名同「前线武装部队医疗兵」；3 为变体编号，保留。
+Battlefront SEAF Specialist	前线武装部队专家	基名同「前线武装部队」；Specialist 同版本作「专家」（0x230c1d72）。
+Battlefront SEAF Specialist 2	前线武装部队专家 2	基名同「前线武装部队专家」；2 为变体编号，保留。
+Bug Hole	虫穴	沿用同版本「虫穴」（0x5c675569、0xc35c9c56）。
+Bug TCS Support Base Charger 01	虫族 TCS 支援基地强袭虫 01	无同版本名称候选；Bug 按同版本「虫族」，TCS 为终结族遏制体系缩写保留（0x3377eeb0「TCS+」），Charger 同版本作「强袭虫」（0x4d7811ff），Support Base 按支援基地，编号 01 保留；待二审。
+C4 Pack - C4 Charge	C4背包 - C4炸药	前半沿用同版本「C4背包」（0xa542131e）；后半 C4 Charge 为内部炸药对象名，C4 保留，Charge 按炸药译；待二审。
+Cannon Turret	加农炮台	沿用同版本「加农炮台」（0x1c80c492、0xc88eddba）。
+Cargo Truck - Cargo Car	货车 - 货运车	前半沿用同版本「货车」（0x22aaa59c）；后半 Cargo Car 为内部载具对象名，按货运车译以区分。
+Cargo Worker Male	货运工人（男）	无同版本名称候选；Cargo 按货运，Worker 同版本作「工人」，Male 为男性模型标记，以「（男）」标示；待二审。
+Combat Walker Anti Tank Cannon	战斗步行机甲反坦克炮	Combat Walker 沿用同版本「战斗步行机甲」（0xc2ce84c2）；Anti Tank Cannon 按反坦克炮；属外骨骼装甲武器部件；待二审。
+Combat Walker Autocannon Left	战斗步行机甲机炮（左）	Combat Walker 沿用「战斗步行机甲」（0xc2ce84c2）；Autocannon 同版本作「机炮」（0x2b564d8e），Left 指左臂挂载，括号标示以区分右臂。
+Combat Walker Autocannon Right	战斗步行机甲机炮（右）	Combat Walker 沿用「战斗步行机甲」（0xc2ce84c2）；Autocannon 同版本作「机炮」（0x2b564d8e），Right 指右臂挂载，括号标示以区分左臂。
+Combat Walker Flak Cannon	战斗步行机甲高射炮	Combat Walker 沿用「战斗步行机甲」（0xc2ce84c2）；Flak Cannon 依同版本外骨骼说明「高射炮」（0x3a956c28）。
+Combat Walker Flamethrower	战斗步行机甲火焰喷射器	Combat Walker 沿用「战斗步行机甲」（0xc2ce84c2）；Flamethrower 同版本作「火焰喷射器」。
+Combat Walker Missle Launcher	战斗步行机甲导弹发射器	Combat Walker 沿用「战斗步行机甲」（0xc2ce84c2）；源文 Missle 为 Missile 笔误，按导弹发射器译。
+Combat Walker Shield	战斗步行机甲护盾	Combat Walker 沿用「战斗步行机甲」（0xc2ce84c2）；Shield 采用「护盾」，与游戏「防弹护盾背包」「定向护盾」等一致。
+Combat Walker Turret	战斗步行机甲炮塔	Combat Walker 沿用「战斗步行机甲」（0xc2ce84c2）；Turret 与建筑批一致作「炮塔」。
+Common Sample	普通样本	沿用同版本「普通样本」（0x2925099b、0xc8db2673）。
+Damage Test	伤害测试	无同版本名称候选；属开发测试对象，按伤害测试直译；待二审。
+Deckofficer F 01	舱面事务官（女）01	无同版本名称候选；Deck Officer 同版本作「舱面事务官」（0x4ebdc5b7）；F 为女性角色模型标记，01 编号保留。
+Deckofficer M 01	舱面事务官（男）01	同「舱面事务官（女）01」；M 为男性角色模型标记，01 编号保留。
+Deckofficer Spawntask F 01	舱面事务官生成任务（女）01	基名沿用「舱面事务官」（0x4ebdc5b7）；Spawntask 为内部生成任务标记，按生成任务译，F 与 01 保留；待二审。
+Directional Energy Shield	定向能量护盾	无同版本同名标题；定向沿用同版本「定向护盾」（0xb5e2098b），Energy Shield 按能量护盾译；游戏另有 FX-12 防护罩、能量护盾等用语，待二审统一。
+Drilling Charge	强钻炸药	沿用同版本「强钻炸药」（0x2ab17685、0x58088a07）。
+Drone Assault Rifle	无人机突击步枪	无同版本名称候选；Drone 同版本说明作「无人机」，Assault Rifle 同版本作「突击步枪」（0xfa5ffa6e「“解放者”突击步枪」）；待二审。
+Drone Base	无人机基础型	无同版本名称候选；Drone 按无人机，Base 指基础型号，参照建筑批「Bug Spawner Base→基础型」的变体译法；待二审。
+Drone Flamethrower	无人机火焰喷射器	无同版本名称候选；Drone 按无人机，Flamethrower 同版本作「火焰喷射器」。
+Drone Gas Projector	无人机毒气投射器	无同版本名称候选；Drone 按无人机，Gas 同版本作「毒气」（0x7a07a5a6「110mm毒气炮弹」），Projector 按投射器；待二审。
+Drone Laser Rifle	无人机激光步枪	无同版本名称候选；Drone 按无人机，Laser Rifle 同版本作「激光步枪」（0x462b340b）。
+Drone MG	无人机机枪	无同版本名称候选；Drone 按无人机，MG 即 Machine Gun，同版本作「机枪」（0x58ecfe35）。
+Drone Stun	无人机眩晕弹	无同版本名称候选；Drone 按无人机，Stun 同版本作「眩晕弹」（0x0332f4a6），暂按武器类型译；待二审。
+Dropship	运输舰	沿用同版本「运输舰」（0x17ea3b79、0x210af825）；对象阵营为机器人，未另加「机器人」前缀，以免与「机器人运输舰」条目重复。
+E/AT-12 Anti-Tank Emplacement - Antitank Emplacement	E/AT-12 反坦克炮台	前半沿用装备译表「E/AT-12 反坦克炮台」（0x52b8a256）；后半 Antitank Emplacement 为同义内部对象名，两段同指一物故合并（参照「Military Uplink Terminal - Military Uplink Terminal」处理）。
+E/GL-21 Grenadier Battlement - Expandable Cover Grenade Launcher	E/GL-21 掷弹兵防卫墙 - 可展开掩体榴弹发射器	前半沿用装备译表「E/GL-21 掷弹兵防卫墙」（0xd8134b68）；后半指架设在可展开掩体上的榴弹发射器，Expandable Cover 按可展开掩体，Grenade Launcher 按榴弹发射器。
+E/MG-101 HMG Emplacement - Manned Turret	E/MG-101 重机枪部署支架 - 有人炮塔	前半沿用装备译表「E/MG-101 重机枪部署支架」（0x055e41b8）；后半 Manned 按有人操作，Turret 作炮塔。
+E/MG-101 HMG Emplacement - Manned Turret Discoverable	E/MG-101 重机枪部署支架 - 有人炮塔（可发现）	基名同 0x055e41b8；Discoverable 为可被发现变体，括号保留以区分；待二审。
+EXO-45 Patriot Exosuit - Combat Walker	EXO-45 “爱国者”外骨骼装甲 - 战斗步行机甲	前半沿用装备译表「EXO-45 “爱国者”外骨骼装甲」（0x2bceac30）；后半 Combat Walker 同版本作「战斗步行机甲」（0xc2ce84c2）。
+EXO-49 Emancipator Exosuit - Combat Walker Obsidian	EXO-49 “解放者”外骨骼装甲 - 黑曜石战斗步行机甲	前半沿用装备译表「EXO-49 “解放者”外骨骼装甲」（0x0af4407c）；后半 Obsidian 为内部型号代号，暂译「黑曜石」；待核。
+EXO-51 Lumberer Exosuit - Combat Walker Lumberer	EXO-51 “伐木者”外骨骼装甲 - 伐木者战斗步行机甲	前半沿用装备译表「EXO-51 “伐木者”外骨骼装甲」（0xda54cca2）；后半 Lumberer 同版本作「伐木者」（0x318a2ce1）。
+EXO-55 Breakthrough Exosuit - Combat Walker Breacher	EXO-55 “突破”外骨骼装甲 - 爆破者战斗步行机甲	前半沿用装备译表「EXO-55 “突破”外骨骼装甲」（0x896fc827）；后半 Breacher 同版本作「爆破者」（0xec24375a）；待二审。
+Eagle Storm	“飞鹰”风暴	沿用同版本「“飞鹰”风暴」（0x74cdc664、0x19573ab4、0xc63ec26b）。
+Eagle Storm - Eagle Airstrike	“飞鹰”风暴 - “飞鹰”空袭	前半沿用同版本「“飞鹰”风暴」（0x74cdc664）；后半沿用同版本「“飞鹰”空袭」（0x5846c517）。
+Eagle Storm - Eagle Airstrike Smoke	“飞鹰”风暴 - “飞鹰”烟雾攻击	前半沿用同版本「“飞鹰”风暴」（0x74cdc664）；后半内部对象名 Airstrike Smoke 指烟雾空袭，同版本「Eagle Smoke Strike」作「“飞鹰”烟雾攻击」（0x7c6bd375），据此复用；待二审。
+Eagle Storm - Eagle Base	“飞鹰”风暴 - “飞鹰”基地	前半沿用同版本「“飞鹰”风暴」（0x74cdc664）；后半 Eagle Base 为“飞鹰”返航基地的内部对象名，按“飞鹰”基地译；待二审。
+Eagle Storm - Eagle Bomb	“飞鹰”风暴 - “飞鹰”炸弹	前半沿用同版本「“飞鹰”风暴」（0x74cdc664）；后半 Eagle Bomb 为炸弹载荷内部对象名，同系游戏标题作「“飞鹰”500KG炸弹」（0x3f0bd05a），此处为通用载荷名，按“飞鹰”炸弹译；待核。
+Eagle Storm - Eagle Gunpods	“飞鹰”风暴 - “飞鹰”机炮吊舱	前半沿用同版本「“飞鹰”风暴」（0x74cdc664）；后半 Gunpods 按机炮吊舱译，参照同版本「“飞鹰”110mm火箭巢」（0x28671978）的 pod 译法；待二审。
+Eagle Storm - Eagle Missile	“飞鹰”风暴 - “飞鹰”导弹	前半沿用同版本「“飞鹰”风暴」（0x74cdc664）；后半 Missile 按导弹，同版本「Eagle Air-to-Air Missiles」作「“飞鹰”空对空导弹」（0x17568c81），此处为通用载荷名。
+Eagle Storm - Eagle Napalm	“飞鹰”风暴 - “飞鹰”凝固汽油弹	前半沿用同版本「“飞鹰”风暴」（0x74cdc664）；后半 Napalm 同版本作「凝固汽油弹」（0x4c390788「“飞鹰”凝固汽油弹空袭」）。
+Eagle Storm - Eagle Rocket	“飞鹰”风暴 - “飞鹰”火箭	前半沿用同版本「“飞鹰”风暴」（0x74cdc664）；后半 Rocket 按火箭，同版本「“飞鹰”110mm火箭巢」（0x28671978）为火箭载荷标题，此处为通用载荷名；待二审。
+Eaglepilot F	飞鹰飞行员（女）	无同版本名称候选；Eaglepilot 按游戏「飞鹰飞行员」（0x2c9db943）译，F 为女性角色模型标记；待二审。
+Embryo 01	胚胎 01	无同版本名称候选；对象阵营为终结族，Embryo 按胚胎译，编号 01 保留；具体对象用途待核。
+Encounter Ship Landed Shield	遭遇战飞船降落护盾	无同版本名称候选；Encounter 同版本作「遭遇战」（0x1c4c784f），Ship 按飞船（0x03be9af2「光能者舰船」），Landed Shield 按降落护盾；对象为光能者遭遇战飞船着陆时的护盾，待核。
+Expandable Cover	可展开掩体	无同版本名称候选；Expandable 按可展开，Cover 同版本作「掩体」（0xad7decdc「藏于掩体后方」）；E/GL-21 掷弹兵防卫墙即架设于该掩体，待二审。
+Explosive Gas Chimney	爆炸性气体烟囱	无同版本名称候选；Explosive 同版本「爆炸桶」用爆炸（0x6c601eb7），Gas 按气体，Chimney 按烟囱；暂译爆炸性气体烟囱，待核。
+FX-12 Shield Generator Relay - Energy Shield	FX-12 防护罩生成中继器 - 能量护盾	前半沿用装备译表「FX-12 防护罩生成中继器」（0xfa3dc109）；后半 Energy Shield 为内部护盾对象名，按能量护盾译。
+Factory Strider	移动工厂	沿用同版本「移动工厂」（0x44c36f68、0x5488b47f）。
+Firsup F 01	火力支援员（女）01	无同版本名称候选；Firsup 为 Fire Support 内部缩写，同版本 Fire Support 作「火力支援」（0x808e91af）；暂按火力支援员译，F 与 01 保留；待核。
+Firsup M 01	火力支援员（男）01	同「火力支援员（女）01」；M 为男性角色模型标记，01 编号保留。
+Frv Supply Rack	快速侦察载具补给架	无同版本名称候选；FRV 按委托方已定「快速侦察载具」；Supply Rack 同版本说明作「挂载式补给架」（0xd44d6baf），按补给架译。
+Fusion Repeater	聚变连发器	无同版本名称候选（游戏字符串 0x31e7b18c 无简中）；Fusion 同版本作「聚变」（0x10b89e2c「聚变电池」），Repeater 暂译「连发器」；待核。
+G/40-K Melta Mine - Mine Shark	G/40-K 热熔地雷 - Mine Shark	前半沿用装备译表「G/40-K 热熔地雷」（0xe8675710）；后半 Mine Shark 为地雷实体内部代号，同版本无对应中文，按「保留必要内部标识」保留原文；待核。
+G/SH-39 Shield - Energy Shield Grenade	G/SH-39 盾雷 - 能量护盾手雷	前半沿用装备译表「G/SH-39 盾雷」（0xd893d644）；后半 Energy Shield Grenade 为内部手雷对象名，按能量护盾手雷译。
+Game Mode	游戏模式	无同版本名称候选；属目录内部系统对象，按游戏模式直译；待二审。
+Gate	大门	无同版本名称候选；设施批 Gate 01/02 作「大门 01/02」，本对象阵营为光能者，按大门译；是否为光能者传送门待核（同版本 Warp Gateway 作「传送门」0x04961292）。
+Gatling Sentry	加特林哨戒炮	沿用同版本「加特林哨戒炮」（0x23ca4df2、0x43f36057）。
+Generic Human	通用人类	无同版本名称候选；属通用人形占位对象，Generic 同版本「通用情报」用通用，按通用人类译；待二审。
+Ground All-terrain Extraction Rig	地面全地形采集钻机	沿用同版本「地面全地形采集钻机」（0xb43d10db、0x021674f7），与委托方对 GATER 的裁定一致。
+Ground All-terrain Extraction Rig - Oil Rig	地面全地形采集钻机 - 石油钻机	前半沿用同版本「地面全地形采集钻机」（0xd8776d50、0xb43d10db）；后半 Oil Rig 同版本作「石油钻机」（0xf1f08f2f），保留以区分基础采集钻机对象。
+Habs Barrel Fuel	栖地燃料桶	无同版本名称候选；Habs 为栖息舱/栖地内部简写（同版本 HABITAT 作「栖地」0x49ca4fc6），Barrel Fuel 按燃料桶译；待核。
+Health Pack Rack	生命包架	无同版本同名标题；医疗物与共用字段统一用「生命包」「生命包架」（共用字段译稿），同版本动作提示「Give/Take Health Pack」作「给出/获得生命包」（0xd48e8ebd、0x10f3dffd）可佐证；暂无更直接的同对象游戏标题，待总验收确认。
+Heavy Fusion Repeater	重型聚变连发器	基名同「聚变连发器」；Heavy 同版本作「重型」（0x307e834c 等），按重型聚变连发器译；待核。
+Hellbomb	地狱火炸弹	沿用同版本「地狱火炸弹」（0xef0d2866、0x0772bedb）。
+Helldiver Dummy	绝地潜兵假人	沿用同版本「绝地潜兵假人」（0x38748b7f）。
+Helldiver Dummy Hatch Adjusted	绝地潜兵假人（舱口调整）	基名沿用「绝地潜兵假人」（0x38748b7f）；Hatch Adjusted 为舱口调整变体，按舱口调整译；待二审。
+Helldiver Dummy Rts	绝地潜兵假人（RTS）	基名沿用「绝地潜兵假人」（0x38748b7f）；Rts 为内部标记，含义未确认，按保留必要内部标识保留 RTS；待核。
+Helldiver Dummy Shouting	绝地潜兵假人（喊叫）	基名沿用「绝地潜兵假人」（0x38748b7f）；Shouting 为喊叫状态变体，按喊叫译；待二审。
+Helm F 01	舵手（女）01	无同版本名称候选；Helm 同版本有「船舵」（0x575ff91a），此处为舰桥舵手角色模型，按舵手译，F 与 01 保留；待核。
+Helm M 01	舵手（男）01	同「舵手（女）01」；M 为男性角色模型标记，01 编号保留。
+Hive Breaker Drill	“虫窝破裂者”钻机	沿用同版本「“虫窝破裂者”钻机」（0x250dac28、0x771b7bfa）。
+Intel	情报	沿用同版本「情报」（0x1b8af4e8、0x66b8d20a）。
+Lav Autocannon	轻甲载具机炮	无同版本名称候选；LAV 同版本作「轻甲载具」（0xe8adb2c4、0x499e935d），Autocannon 同版本作「机炮」（0x2b564d8e），按轻甲载具机炮译；待二审。
+Lightning Spire	闪电尖塔	沿用同版本「闪电尖塔」（0x1d722190、0x4bc6d48a）。
+Logistic Officer Female	后勤事务官（女）	无同版本名称候选；Logistic 同版本作「后勤」（0x74ffd492），Officer 参照「舱面事务官」「忠诚事务官」用事务官；Female 以「（女）」标示；待二审。
+M-102 Gunner Frv - Frv	M-102 炮手快速侦察载具 - 快速侦察载具	前半沿用装备译表与同版本「M-102 炮手快速侦察载具」（0x0bba93e8）；后半 Frv 为内部载具对象名，按委托方已定「快速侦察载具」译；另一变体 Frv Superearth 在实体第 2 批另作「快速侦察载具（超级地球型）」。
