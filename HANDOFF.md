@@ -122,4 +122,8 @@ Excel 批注保存在对应的 [浏览首批译表](work/trial/browse-draft.csv)
 - **本轮恢复核对（2026-11-26）**：Git 起点 `de19899`。共用字段译稿、三阵营预览 DLL 的 SHA-256 均与交接相符。DSH 无在途任务。建筑名称第 2 批的原工作成果与入库快照均为 35 组，源队列 110 组，余 75 组。
 - **已派工单**：`entity_fields_first_review`，板块 2 共用字段独立一审。会话 `session-59707bb1-1773-4eea-a846-a95d8b8c7ab3`，操作 `op-1`，起始序号 `3`。输入为 `de19899` 的源表、译稿和本机组号映射，译稿 SHA-256 见上文。独立输出 `work/trial/catalog-entity-fields-first-review.md`。
 - **已结翻译工单**：建筑名称第 2 批已在原会话 `session-ef14ed94-926e-407e-ad24-871ebead4763` 补齐 75 组（本轮操作 `op-2`）。核对原 35 组逐条保留、源队列 110 组逐项一致、TSV 格式及非空与唯一性。完整译稿 SHA-256 `27103496651A1E51A7B4031F1C2FE0F96F1AFD8099532F1825CDD4CF453289EB`。
-- **唯一下一步**：收共用字段一审，推进建筑名称前两批独立审校。
+- **已派工单**：`entity_structures_1_2_first_review`，建筑名称第 1、2 批独立一审。会话 `session-37637c0a-805f-4e5a-bc10-c73f653c6ad2`。`op-3`、`op-5` 报错，核对无落盘后在原会话发出分段续做 `op-7`，序号 `443`，先审第 1 批前 30 组并落盘。输入两份已入库的 `catalog-entity-names-structures-*-draft.tsv` 和对应构建目录源队列，输出 `work/trial/catalog-entity-names-structures-1-2-first-review.md`。
+- **共用字段预跑**：审前译稿已接入隔离构建，90%、100%、150% 检查通过。`inspection-sweep/run-entity-fields-draft` 的独立 D3D11 回归通过 3 帧，三阵营样本 Ctrl+↓ 分别打开 10、32、30 个分组和子组。两份源安装 DLL 哈希仍与基线一致。Zig 的缓存重命名在沙箱外可成功运行。预跑 DLL SHA-256 `49912641F86177E664B0F2CCFD76FE5FA85C191DB3882D5C206A76F8A444E675`，待审定后重建。
+- **建筑第 3、4 批翻译工单**：第 3 批 `session-8833a68b-ccb2-4f51-b091-951a982fa880`（`op-4`）已结翻译，核对 [110 组](work/trial/catalog-entity-names-structures-3-draft.tsv) 与源队列逐项一致。稿件 SHA-256 `C8439C0896A22F4802CE5CB34AD3A768357CD094489B5BFF1B329A81DA39D579`。第 4 批 `entity_structures_4_translate` 在 `session-bd62caf6-a5ae-4583-ae4d-9d5afbb09188`，操作 `op-6`，起始序号 `3`。输入 `work/build/editor-0.4.2/catalog-entity-names-structures-4-queue.tsv`（94 组），输出同目录 `-translated.tsv`。
+- **其他实体名称工单**：`entity_other_1_translate` 已派至 `session-e4da2b3f-abcf-4c7a-8231-6d8341a7dc3a`，操作 `op-8`，起始序号 `3`。输入 `work/build/editor-0.4.2/catalog-entity-names-entities-1-queue.tsv`（110 组），输出同目录 `-translated.tsv`。第 2、3 批待派。
+- **唯一下一步**：收共用字段独立一审并完成二审及预览验证，随后接收建筑的在途成果。

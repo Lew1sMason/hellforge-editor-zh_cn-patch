@@ -1,0 +1,111 @@
+source	translation	note
+Headstone 01	墓碑 01	无同版本名称候选；Headstone 为超级地球公墓或纪念设施道具，按墓碑直译，编号 01 保留；待二审。
+Hellpod Delivery System	绝地喷射舱投送系统	无同版本名称候选；Hellpod 沿用同版本游戏简中「绝地喷射舱」（0x7c998da2，另 0x939853ed、0xe89a91ef）；Delivery System 投送系统。
+Hellpod Delivery System Hellpod	绝地喷射舱投送系统 绝地喷射舱	无同版本名称候选；原文无「 - 」分隔，为设施名与所投送对象名直接相连，译文按原序以空格保留两段；Hellpod 沿用「绝地喷射舱」（0x7c998da2）。
+Hellpod Flag	绝地喷射舱旗帜	无同版本名称候选；Hellpod 沿用「绝地喷射舱」（0x7c998da2）；Flag 同版本作「旗帜」（0xa29d1fbf）。
+Hellpod Launcher	绝地喷射舱发射器	无同版本名称候选；Hellpod 沿用「绝地喷射舱」（0x7c998da2）；Launcher 发射器（参照同版本「地对空导弹发射器」0x5d383686）。
+Hellpod Warning Light	绝地喷射舱警示灯	无同版本名称候选；Hellpod 沿用「绝地喷射舱」（0x7c998da2）；Warning Light 按警示灯译，与同批「警报灯」区分。
+Hijack Tech Hub Nexus Machine	劫持科技枢纽中枢机	无同版本名称候选；Hijack 劫持，Tech Hub 科技枢纽（Hub 同版本有「工厂枢纽」0xa45ec197），Nexus 按中枢（任务文本 0x698bcc21「指挥中枢」），Machine 机器；整名用途未能确认，暂译待裁定。
+Hive Breaker Drill - Central Core Drill 01	“虫窝破裂者”钻机 - 中央核心钻机 01	前半沿用同版本「“虫窝破裂者”钻机」（0x250dac28，另一 ID 0x771b7bfa）；后半 Central Core Drill 为内部对象名，Central Core 依同批「虫族中央核心洞」用中央核心，Drill 钻机，编号 01 保留。
+Hive World Oil Pump Valve	虫窝世界油泵阀	无同版本名称候选；Hive World 沿用同版本「虫窝世界」（0xc5d4d1b1；第二批暂译「虫巢世界」未定，本批统一为游戏文本）；Oil Pump 沿用「油泵」（0x8765c752）；Valve 沿用第二批设施用语「阀」。
+Horde Collect	群袭收集	无同版本名称候选；Horde 同版本作「群袭」（0x5d1faae6「虫族群袭」、0xb082311e「机器人群袭」；第二批暂译「虫潮」未定，本批统一为游戏文本）；Collect 收集；具体用途未能确认，待裁定。
+ICBM Lock	洲际弹道导弹锁定装置	无同版本名称候选；ICBM 沿用同版本「洲际弹道导弹」（0x26640928「发射洲际弹道导弹」）；Lock 按锁定装置译。
+ICBM Silo	洲际弹道导弹发射井	ICBM 沿用「洲际弹道导弹」（0x26640928）；Silo 依同版本任务文本「洲际弹道导弹发射井」（0xa0826176、0x6d00ea63）用发射井。
+ICBM Silo Tutorial	洲际弹道导弹发射井教程	ICBM 沿用「洲际弹道导弹」；Silo 发射井（0x6d00ea63）；Tutorial 教程，指教程关变体。
+ICBM Silo Wide	洲际弹道导弹发射井（宽体）	ICBM 沿用「洲际弹道导弹」；Silo 发射井；Wide 为尺寸变体按宽体译，括号保留以区分。
+ICBM Terminal - ICBM Terminal	洲际弹道导弹终端	两段相同合并；无同版本名称候选；ICBM 沿用「洲际弹道导弹」（0x26640928），Terminal 同版本作「终端」。
+Illuminate Artifact - Artifact 01	光能者古物 - 古物 01	前半沿用同版本「光能者古物」（0x77c6dcc8）；后半 Artifact 同版本作「古物」（0xaa4c322d「古物到手了」），编号 01 保留。
+Incubation Tank	孵化罐	无同版本名称候选；Incubation 孵化，Tank 罐；属光能者孵化设施，待二审。
+Infested Tower - Bug Spawner City Mega Shrieker	侵染塔巢 - 城市巨型尖啸虫型	前半沿用同版本「侵染塔巢」（0x3b9eeb0d）；后半为内部生成器类型，Bug 按「虫族」、Spawner 生成器、City 城市、Mega 巨型、Shrieker 沿用实体名「尖啸虫」（0x2f44a0e9），按城市巨型尖啸虫型简译。
+Infiltration Hellpod	潜入绝地喷射舱	无同版本名称候选；Infiltration 依同版本任务文本「潜入该区域」（0x886cfd18）用潜入；Hellpod 沿用「绝地喷射舱」（0x7c998da2）。
+Intel - Automaton Intel Sample 01	情报 - 机器人情报样本 01	前半沿用同版本「情报」（0x1b8af4e8）；后半为内部样本名，Automaton 按「机器人」，Sample 同版本作「样本」（0x863ad191），编号保留。
+Intel - Bug Intel Sample 01	情报 - 虫族情报样本 01	前半沿用「情报」（0x1b8af4e8）；后半 Bug 按「虫族」，Sample 样本（0x863ad191），编号保留。
+Intel - Intel Sample 01	情报 - 情报样本 01	前半沿用「情报」（0x1b8af4e8）；后半为内部样本名，按原词重复译作情报样本，编号 01 保留以区分。
+Intel Package - Infiltration Package	情报包裹 - 潜入包裹	前半沿用同版本「情报包裹」（0x198288a2）；后半 Infiltration 依同版本任务文本「潜入该区域」（0x886cfd18）用潜入，Package 包裹。
+Investigate Crashed Harvester	调查坠毁猎杀器	无同版本名称候选；Harvester 沿用同版本「猎杀器」（0x24bb3f2d）；Crashed 坠毁，Investigate 调查。
+Investigate Point Upload Data Common	调查点上传数据（通用）	无同版本名称候选；Investigate 调查，Point 点，Upload Data 依同版本「上传数据」（0x7c68602a），Common 通用，括号保留以区分变体；待二审。
+Investigate Rogue Research Station - Investigate Research Station	调查叛变科研站 - 调查科研站	前半沿用同版本「调查叛变科研站」（0x6039f7bd）；后半 Investigate Research Station 为内部变体名，按调查科研站译以区分。
+Kit Outerwall Gate	外墙大门组件	无同版本名称候选；Outerwall 外墙，Gate 同版本任务文本作「基地大门」（0x11fd8c55）；Kit 为资源组前缀，暂按组件译，待裁定。
+Landing Zone	降落区	无同版本名称候选；同版本任务文本「Clear landing zone」作「请肃清降落点」「清空降落区」（0xb4242d76、0xbd66c19e），统一按降落区。
+Landing Zone No Lights	降落区（无灯光）	依同批「降落区」（0xbd66c19e）；No Lights 为无灯光变体，括号保留以区分。
+Larva Container - Bug Larva Container Backpack	幼虫储存器 - 虫族幼虫储存器背包	前半沿用同版本「幼虫储存器」（0x58eee3cd）；后半为虫族背包变体，Bug 按「虫族」，Backpack 背包。
+Launch Codes - Generic Intel	发射代码 - 通用情报	前半沿用同版本「发射代码」（0x2dc3894f）；后半 Generic Intel 为内部对象名，按通用情报译，Intel 同版本作「情报」（0x1b8af4e8）。
+Launch ICBM - ICBM	发射洲际弹道导弹 - 洲际弹道导弹	前半沿用同版本「发射洲际弹道导弹」（0x26640928）；后半 ICBM 同版本作「洲际弹道导弹」，保留以区分。
+Liberty Day Poster 01	解放日海报 01	无同版本名称候选；Liberty Day 同版本作「解放日」（0xe4083c4d「解放日庆典」）；Poster 海报，编号保留。
+Lidar Station - Radar Station	激光雷达站 - 雷达站	前半沿用同版本「激光雷达站」（0xb30f6d32）；后半 Radar Station 为内部对象名，Radar 同版本作「雷达」（0x6b444106），Station 站。
+Media Drone	媒体无人机	无同版本名称候选；Media 媒体，Drone 无人机；属超级地球媒体设备，待二审。
+Military Uplink Drop Off	军用上行链路交付点	无同版本名称候选；Uplink 同版本作「上行链路」（0xfe6e4d1c）；Military 军用（参照第二批「军用上行链路」）；Drop Off 依同版本「Delivery Point」→「交付点」（0xe9370050）。
+Military Uplink Terminal - Military Uplink Terminal	军用上行链路终端	两段相同合并；无同版本名称候选；Uplink 上行链路（0xfe6e4d1c），Military 军用，Terminal 终端。
+Mining Site Coordinates - Coordinates	采矿点坐标 - 坐标	前半沿用同版本「采矿点坐标」（0x120774a3）；后半 Coordinates 为内部对象名，按坐标译以区分。
+Module Shield Small	小型模块护盾	无同版本名称候选；Module 依同版本「舰船模块」（0x87c287b3）用模块，Shield 护盾，Small 尺寸变体按小型前置。
+Monolith	巨石	沿用同版本游戏简中「巨石」（0xba6f3b36「摧毁巨石」，另 0xa9c9e3b5「光能者巨石」）。
+Mortar Emplacement	迫击炮台	沿用同版本游戏简中「迫击炮台」（0x6cb645d6；另 0x9de58f87「机器人的迫击炮台」）。
+Mothership Shield	统御舰护盾	无同版本名称候选；Mothership 与同批 Overship 同指光能者统御舰，沿用「统御舰」（0x845b0090）；Shield 护盾。
+Mothership Tentacles	统御舰触手	同前；Mothership 沿用「统御舰」（0x845b0090）；Tentacles 触手（0x9f066a0c）。
+Mothership Tentacles Vista	统御舰触手景观	同前；Tentacles 触手，Vista 按景观译；具体指远景版或观景点未能确认，待裁定。
+Mutated Egg - Bug Egg Super Sample 01	变异虫卵 - 虫族虫卵超级样本 01	前半沿用同版本「变异虫卵」（0x212302aa）；后半 Bug 按「虫族」，Egg 虫卵，Super Sample 同版本作「超级样本」（0xdc199a0e），编号保留。
+Neutralize Orbital Cannon - Neutralize Cannon	阻止敌方使用轨道加农炮 - 瘫痪加农炮	前半沿用同版本「阻止敌方使用轨道加农炮」（0xf87712aa）；后半为内部变体名，Neutralize 按瘫痪，Cannon 同版本作「加农炮」。
+Non Objective Oil Pump Animated	非目标油泵（动态）	无同版本名称候选；Oil Pump 沿用同版本「油泵」（0x8765c752）；Non Objective 指非任务目标的装饰对象，Animated 指带动画版本，括号保留以区分。
+Nuclear Missile - Defend Horde Rocket	核导弹 - 防守群袭火箭	前半沿用同版本「核导弹」（0xff2a6b8e）；后半为内部变体名，Defend 防守，Horde 同版本作「群袭」（0x5d1faae6），Rocket 火箭；具体用途未能确认，待裁定。
+Nuclear Missile - ICBM Rocket	核导弹 - 洲际弹道导弹火箭	前半沿用「核导弹」（0xff2a6b8e）；后半 ICBM 同版本作「洲际弹道导弹」（0x26640928），Rocket 火箭。
+Nuke Nursery Chamber - Bug Central Core	用核武器炸毁繁育腔室 - 虫族中央核心	前半沿用同版本「用核武器炸毁繁育腔室」（0x77034791）；后半为内部对象名，Bug 按「虫族」，Central Core 依同批「虫族中央核心洞」用中央核心。
+Oil Extractor - Oil Pump	采油机 - 油泵	前半沿用同版本「采油机」（0xcf4a0bc9）；后半 Oil Pump 同版本作「油泵」（0x8765c752），保留以区分。
+Oil Extractor - Oil Pump Active	采油机 - 油泵（运行中）	前半沿用「采油机」（0xcf4a0bc9）；后半为油泵运行状态变体，Active 按运行中，括号保留以区分。
+Oil Field Plane	油田平面	无同版本名称候选；Oil Field 油田，Plane 暂按平整面片译；是否指飞机未能确认，待裁定。
+Oil Pickup Hose Connection	集油软管接头	无同版本名称候选；Hose 同版本作「软管」（0x55a7e42a「卸除软管」）；Oil Pickup 按集油，Connection 接头。
+Oil Pickup Tank	集油罐	无同版本名称候选；Oil Pickup 集油，Tank 罐（参照第二批「罐体」）。
+Oil Pickup Terminal - Oil Pickup Terminal	集油终端	两段相同合并；无同版本名称候选；Oil Pickup 集油，Terminal 同版本作「终端」。
+Oil Pump Terminal - Oil Pump Terminal	油泵终端	两段相同合并；无同版本名称候选；Oil Pump 沿用同版本「油泵」（0x8765c752），Terminal 终端。
+Oil Pump Valve	油泵阀	无同版本名称候选；Oil Pump 沿用「油泵」（0x8765c752）；Valve 沿用第二批设施用语「阀」。
+Oil Tank	油罐	无同版本名称候选；Oil 油，Tank 罐。
+Orbital Cannon Ammo Dispenser	轨道加农炮弹药分配器	无同版本名称候选；Orbital Cannon 同版本作「轨道加农炮」（0xf87712aa），Ammo 同版本作「弹药」（0x59671e6e），Dispenser 分配器。
+Orbital Cannon Terminal - Orbital Cannon Terminal	轨道加农炮终端	两段相同合并；无同版本名称候选；Orbital Cannon 轨道加农炮（0xf87712aa），Terminal 终端。
+Organic Soup Hose Connection	有机浓汤软管接头	无同版本名称候选；Organic Soup 沿用第二批设施用语「有机浓汤」（暂译待裁定）；Hose 软管（0x55a7e42a），Connection 接头。
+Overship - Mothership	统御舰	前半沿用同版本「统御舰」（0x845b0090）；后半 Mothership 与前半同指该舰，游戏简中统一作统御舰，两段合并为一条。
+PA Speaker	广播扬声器	无同版本名称候选；PA 为 Public Address 公共广播缩写，Speaker 同版本有「电视喇叭」（0x95f7dfe7），同批设施用「扬声器」，按广播扬声器译；待二审。
+PA Speaker 01	广播扬声器 01	同「广播扬声器」；PA 公共广播缩写，Speaker 扬声器，编号 01 保留以区分。
+PA Speaker Npc	广播扬声器（NPC）	同「广播扬声器」；Npc 指非玩家角色版变体，括号保留原缩写以区分。
+Platinum Bar	铂金条	沿用同版本游戏简中「铂金条」（0x948a0219；另 0xb6769dd7「将铂金条装入货物集装箱」）。
+Power Generated Gate	电力大门	无同版本名称候选；Power 同版本作「电力」（0x056dc018），Gate 大门；按电力驱动的大门译；待二审。
+Power Generator	发电机	沿用同版本游戏简中「发电机」（0x020aa333；另 0x769865af「重新启动发电机」）。
+Power Generator Button	发电机按钮	Power Generator 沿用「发电机」（0x020aa333），Button 交互按钮。
+Power Station	发电站	无同版本名称候选；Power 电力，Station 站；按发电站译；待二审。
+Power Station Prime	主发电站	同「发电站」；Prime 为内部主要变体标识，按主译；待裁定。
+Prevent Invasion Foothold Landing Zone	阻止入侵立足点降落区	无同版本名称候选；Landing Zone 依同批「降落区」；Prevent Invasion 阻止入侵，Foothold 按立足点（任务文本 0x88a14ab8「据点」）；语序待二审。
+Radar Station Terminal	雷达站终端	无同版本名称候选；Radar 同版本作「雷达」（0x6b444106），Station 站，Terminal 终端。
+Radar Station Terminal - Radar Terminal	雷达站终端 - 雷达终端	前半同「雷达站终端」；后半 Radar Terminal 为内部变体名，按雷达终端译以区分。
+Raise Flag	升起旗帜	无本对象名称候选；同版本有「Flag raising」→「升起旗帜」（0xce538542），据此沿用；属光能者任务对象。
+Raise Flag Of Super Earth - Raise Flag	升起超级地球旗帜 - 升起旗帜	前半沿用同版本「升起超级地球旗帜」（0x40a88fd5）；后半 Raise Flag 为内部变体名，按升起旗帜译以区分。
+Rare Sample - Blacksaffron Sample 01	稀有样本 - 番黑花样本 01	前半沿用同版本「稀有样本」（0x06ab2c5d）；后半 Black Saffron 同版本作「番黑花」（0xd3e433fe），Sample 样本，编号保留。
+Rare Sample - Crystalized E710 Sample 01	稀有样本 - 710元素晶体样本 01	前半沿用「稀有样本」（0x06ab2c5d）；后半 Crystallized E-710 同版本作「710元素晶体」（0x83cda22c），Sample 样本，编号保留。
+Rare Sample - Legendarium Sample 01	稀有样本 - 传说矿物样本 01	前半沿用「稀有样本」（0x06ab2c5d）；后半 Legendarium 同版本拾取文本作「传说矿物」（0x57d4a621），Sample 样本，编号保留。
+Reactivate Power Generator - Restore Power	重新启动发电机 - 恢复供电	前半沿用同版本「重新启动发电机」（0x769865af）；后半 Restore Power 为内部变体名，按恢复供电译以区分。
+Refinery	精炼厂	沿用同版本游戏简中「精炼厂」（0x02fc9be1「占领精炼厂」，另 0x641bd1d9「精炼厂中央控制」）。
+Refinery Alarmlight	精炼厂警报灯	Refinery 沿用「精炼厂」（0x02fc9be1）；Alarmlight 依第一批连写名「警报灯」译。
+Refinery Speakers	精炼厂扬声器	Refinery 沿用「精炼厂」（0x02fc9be1）；Speakers 依第一批「扬声器」译。
+Refinery Terminal - Refinery Terminal	精炼厂终端	两段相同合并；Refinery 精炼厂（0x02fc9be1），Terminal 终端。
+Refueling Terminal - Refueling Terminal	加油终端	两段相同合并；无同版本名称候选；Refueling 加油，Terminal 终端；待二审。
+Relay Alignment Switch	中继校准开关	无同版本名称候选；Relay 中继（0x5c55ca21「中继塔」），Alignment 依激光雷达任务文本「校准」（0xa0c04f3e），Switch 开关。
+Relay Tower - Colony Relay	中继塔 - 拓殖地中继	前半沿用同版本「中继塔」（0x5c55ca21）；后半 Colony Relay 为内部对象名，Colony 同版本作「拓殖地」，Relay 中继。
+Rescue Science Teams - Extract Civilians	救援科学团队 - 撤离平民	前半沿用同版本「救援科学团队」（0x0682bcb8）；后半 Extract Civilians 为内部变体名，Civilian 同版本作「平民」（0x9ba27878），Extract 撤离。
+Research Station Destroy	科研站摧毁	无同版本名称候选；Research Station 依同版本「调查叛变科研站」用科研站；Destroy 为内部变体后缀，按原序译以与「摧毁科研站」区分。
+Research Station Upload	科研站上传	无同版本名称候选；Research Station 科研站；Upload 依同版本「上传数据」（0x7c68602a）用上传。
+Respawn Point Hellpod	复活点绝地喷射舱	无同版本名称候选；Respawn 依同版本「RESPAWN IN」→「复活倒计时」（0x5300f915）用复活，Point 点；Hellpod 沿用「绝地喷射舱」（0x7c998da2）。
+Restore Power Terminal - Restore Power Terminal	恢复供电终端	两段相同合并；无同版本名称候选；Restore Power 恢复供电，Terminal 终端。
+Retracting Pole	伸缩杆	无同版本名称候选；Retracting 可伸缩，Pole 杆；属超级地球内部构件，待二审。
+Retrieve Artifact	取回古物	无同版本名称候选；Artifact 同版本作「古物」（0x77c6dcc8）；Retrieve 依同版本任务名用「取回」（0x2cdb3cc5）。
+Retrieve Launch Codes - Retrieve Codes	取回发射代码 - 取回代码	前半沿用同版本「取回发射代码」（0x2cdb3cc5）；后半 Retrieve Codes 为内部变体名，按取回代码译以区分。
+Retrieve Mutant Larva - Bug Retrieve Larva	取回变异幼虫 - 虫族取回幼虫	前半沿用同版本「取回变异幼虫」（0xa1b1b1f7）；后半 Bug Retrieve Larva 为内部变体名，Bug 按「虫族」，按虫族取回幼虫译以区分。
+Retrieve The Chemicals - Chemicals	回收化学原料 - 化学原料	前半沿用同版本「回收化学原料」（0x3df3f836）；后半 Chemicals 为内部变体名，按化学原料译以区分。
+Robotics Module Hellpods	机器人模块绝地喷射舱	无同版本名称候选；Robotics 机器人技术，Module 依同版本「舰船模块」（0x87c287b3）用模块；Hellpods 沿用「绝地喷射舱」（0x7c998da2）；具体设施待确认，待裁定。
+Rocket Walkway	火箭走道	无同版本名称候选；Rocket 火箭，Walkway 走道；属超级地球内部建筑，待二审。
+SAM Launcher - Idle SAM Site	地对空导弹发射器 - 待机地对空导弹基地	前半沿用同版本「地对空导弹发射器」（0x5d383686）；后半为内部变体名，SAM Site 依同版本「SEAF SAM-SITE」→「超级地球武装部队地对空导弹基地」（0xc6bd28b4）用地对空导弹基地，Idle 待机。
+SAM Launcher - SAM Site	地对空导弹发射器 - 地对空导弹基地	前半沿用「地对空导弹发射器」（0x5d383686）；后半 SAM Site 依同版本「SEAF SAM-SITE」（0xc6bd28b4）用地对空导弹基地，保留以区分。
+SAM Site Foundation	地对空导弹基地基座	SAM Site 依同版本「SEAF SAM-SITE」（0xc6bd28b4）用地对空导弹基地；Foundation 基座。
+SAM Site Launcher Terminal - SAM Site Launcher Terminal	地对空导弹基地发射器终端	两段相同合并；SAM Site 地对空导弹基地（0xc6bd28b4），Launcher 发射器（0x5d383686），Terminal 终端。
+SEAF Artillery - SEAF Gun	超级地球武装部队大炮	SEAF 沿用同版本「超级地球武装部队」（0xa9cc6b83）；Artillery 与 Gun 的游戏简中均为「超级地球武装部队大炮」（0x1c2b614f、0x9a792a3d），两段同名合并为一条。
+SEAF Artillery Terminal - SEAF Gun Terminal	超级地球武装部队大炮终端	前半 SEAF Artillery 沿用「超级地球武装部队大炮」（0x1c2b614f）；后半 SEAF Gun 同版本亦作「超级地球武装部队大炮」（0x9a792a3d）；两段均加 Terminal 终端，合并为一条。
+SEAF Drop Off	超级地球武装部队交付点	SEAF 沿用「超级地球武装部队」（0xa9cc6b83）；Drop Off 依同版本「Delivery Point」→「交付点」（0xe9370050）。
+SEAF Gun Ammo	超级地球武装部队大炮弹药	SEAF Gun 沿用「超级地球武装部队大炮」（0x9a792a3d）；Ammo 同版本作「弹药」（0x59671e6e）。
+SEAF Mobile Radar - Radar Wagon	超级地球武装部队移动雷达 - 雷达车	前半 SEAF 超级地球武装部队，Mobile Radar 同版本作「移动雷达」（0xcf37bc75）；后半 Radar Wagon 同版本作「雷达车」（0x36490d9e，另一 ID 0x327b62cc）。
+SEAF Mobile Radar Button - Radar Wagon Button	超级地球武装部队移动雷达按钮 - 雷达车按钮	前半同「超级地球武装部队移动雷达」（0xcf37bc75）；后半 Radar Wagon 雷达车（0x36490d9e）；Button 交互按钮。
