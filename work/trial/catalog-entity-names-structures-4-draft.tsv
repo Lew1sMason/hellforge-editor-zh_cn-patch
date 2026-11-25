@@ -1,0 +1,95 @@
+﻿source	translation	note
+SEAF Sam-site - Samsite	超级地球武装部队地对空导弹基地	前半沿用同版本游戏简中「超级地球武装部队地对空导弹基地」（0xc6bd28b4）；后半 Samsite 为 SAM site 的内部连写，与前段同指，合并为一条；第 3 批 SAM Site 亦作「地对空导弹基地」。
+SEAF Shell	超级地球武装部队炮弹	无本对象名称候选；SEAF 沿用同版本「超级地球武装部队」（0xad6b7418）；Shell 按炮弹译，参照同版本「SEAF Artillery Ammo Rack」→「超级地球武装部队炮弹挂架」（0x4abb470d）；属武装部队炮兵阵地弹药对象。
+SSSD Hard Drive - Carry Data	超级固态硬盘 - 携带数据	前半沿用同版本「超级固态硬盘」（0x2a9d4dc1）；后半 Carry Data 为携带状态变体，参照第二批「Flag - Carry Flag」→「旗帜 - 携带旗帜」译携带数据。
+SSSD Hard Drive - Carry Data Stratagem	超级固态硬盘 - 携带数据战略配备	前半沿用同版本「超级固态硬盘」（0x2a9d4dc1）；后半 Carry Data Stratagem 为与战略配备关联的携带状态变体，Stratagem 沿用「战略配备」；具体用途待二审。
+Sample - Crystal Sample 01	样本 - 水晶样本 01	前半沿用同版本「样本」（0x863ad191，另一 ID 0x044d672a）；后半 Crystal Sample 为内部样本类型，按水晶样本译，编号 01 保留；待二审。
+Sample - Mineral Sample 01	样本 - 矿物样本 01	前半沿用同版本「样本」（0x863ad191，另一 ID 0x044d672a）；后半 Mineral Sample 为内部样本类型，按矿物样本译，编号 01 保留；待二审。
+Sample - Plant Sample 01	样本 - 植物样本 01	前半沿用同版本「样本」（0x863ad191，另一 ID 0x044d672a）；后半 Plant Sample 为内部样本类型，按植物样本译，编号 01 保留；待二审。
+Sample - Research Artifact Sample 01	样本 - 研究古物样本 01	前半沿用同版本「样本」（0x863ad191，另一 ID 0x044d672a）；后半 Research Artifact Sample 为内部样本类型，Artifact 同版本作「古物」（0x77c6dcc8），按研究古物样本译，编号 01 保留。
+Sample - Research Bio Sample 01	样本 - 研究生物样本 01	前半沿用同版本「样本」（0x863ad191，另一 ID 0x044d672a）；后半 Bio 依第一批「Bio Sample」→「生物样本」译生物，按研究生物样本译，编号 01 保留。
+Sample - Research Sample 01	样本 - 研究样本 01	前半沿用同版本「样本」（0x863ad191，另一 ID 0x044d672a）；后半 Research Sample 为内部样本类型，按研究样本直译，编号 01 保留；与同批机器人、虫族情报样本区分。
+Sample - Research Tech Sample 01	样本 - 研究科技样本 01	前半沿用同版本「样本」（0x863ad191，另一 ID 0x044d672a）；后半 Tech 依第一批「Tech Sample」→「科技样本」译科技，按研究科技样本译，编号 01 保留。
+Sarcophagus	石棺	无同版本名称候选；Sarcophagus 按石棺直译，属光能者遗迹建筑对象；具体用途未能进一步确认，暂译待裁定。
+Seize The Civilian Satellite Towers - Colony Relay	夺取民用卫星塔 - 拓殖地中继	前半沿用同版本「夺取民用卫星塔」（0x5ed8d8ba）；后半 Colony Relay 为内部对象名，Colony 同版本作「拓殖地」，Relay 中继（同版本「中继塔」0x5c55ca21）。
+Ship Destroyer	超级驱逐舰	无本对象名称候选；该对象为舰船模型，同版本玩家座舰作「超级驱逐舰」（如 0x389217cf），单词条 DESTROYER 作「驱逐舰」（0x3037817b）；暂按超级驱逐舰译，待二审确认是否仅指舰体。
+Ship Hub Arcade Terminal	舰船枢纽街机终端	无同版本名称候选；Hub 依同版本「FACTORY HUB」→「工厂枢纽」（0xa45ec197）用枢纽；Arcade 无同版本字符串，舰上街机游戏同版本作《战略配备英雄》（0xc8453525），按街机终端译；待二审。
+Ship Hub Character Customization	舰船枢纽角色自定义	无同版本名称候选；Hub 依「FACTORY HUB」→「工厂枢纽」（0xa45ec197）用枢纽；Character 同版本作「角色」（0x199c5b53），Customization 依「WEAPON CUSTOMIZATION」→「武器自定义」（0xb1bba1af）用自定义。
+Ship Hub Stratagem Armory	舰船枢纽战略配备军械库	无同版本名称候选；Hub 用枢纽（0xa45ec197）；Stratagem 同版本作「战略配备」，Armory 同版本作「军械库」（0x6eb67420）。
+Shrieker Nest - Bug Shrieker Nest	尖啸虫巢穴	前半沿用同版本「尖啸虫巢穴」（0xd06cb9ce，另一 ID 0xf2d245a2）；后半 Bug Shrieker Nest 与前段同指，合并为一条。
+Shrieker Nest - Bug Spawner Shrieker	尖啸虫巢穴 - 尖啸虫型	前半沿用同版本「尖啸虫巢穴」（0xd06cb9ce，另一 ID 0xf2d245a2）；后半 Bug Spawner Shrieker 为内部生成器类型，Bug 按「虫族」，Shrieker 沿用实体名「尖啸虫」（0x2f44a0e9），依第一批 Bug Hole 体例按尖啸虫型简译。
+Shuttle Escape Entrance	运输船逃生入口	无同版本名称候选；Shuttle 同版本作「运输船」（0xc1dacae6），Escape 逃生，Entrance 入口；与同批「运输船逃生舱门」以入口/舱门区分。
+Shuttle Escape Hatch	运输船逃生舱门	无同版本名称候选；Shuttle 同版本作「运输船」（0xc1dacae6），Escape 逃生，Hatch 同版本作「舱门」（0x1c2da925）。
+Sign Welcome Cape	欢迎披肩标牌	无同版本名称候选；Sign 依同版本「WELCOME SIGN」→「欢迎标牌」（0xb6c981e8），Cape 同版本作「披肩」（0x2afe5e0a）；该对象为带披肩图案的欢迎标牌，语序暂定，待裁定。
+Smuggler Cache	走私者储藏箱	无同版本名称候选；Smuggler 走私者，Cache 依第一批「储藏箱」用语（碉堡储藏箱、激活码储藏箱按钮）；属超级地球场景储藏点。
+Spawner Guy Staff	Guy Staff 生成器	无同版本名称候选；Guy Staff 为光能者开发期内部代号，三阵营名称表保留原字（Overseer - Guy Staff）；Spawner 按生成器译，属内部生成点对象。
+Spore Lung	孢肺	沿用同版本游戏简中「孢肺」（0x3aff990a）；属终结族巢穴部件。
+Spore Spewer - Bug Fog Generator	孢子喷涌虫 - 虫族雾气生成器	前半沿用同版本「孢子喷涌虫」（0xbb27cd7d）；后半 Bug Fog Generator 为内部对象名，Bug 按「虫族」，Fog Generator 同版本作「雾气生成器」（0xc0242de4）。
+Spore Spewer - Bug Fog Generator Large	孢子喷涌虫 - 虫族大型雾气生成器	前半沿用同版本「孢子喷涌虫」（0xbb27cd7d）；Fog Generator 依「雾气生成器」（0xc0242de4），Large 为尺寸变体按大型，参照第二批「Cooling Pipe Large」→「大型冷却管道」体例；待二审。
+Spore Spewer - Bug Fog Generator TCS	孢子喷涌虫 - 虫族 TCS 雾气生成器	前半沿用同版本「孢子喷涌虫」（0xbb27cd7d）；Fog Generator 雾气生成器（0xc0242de4）；TCS 为终结族遏制体系（Terminid Control System，0x9985d6d2）缩写，依第一批体例保留。
+Spore Spewer - Bug Foggenerator	孢子喷涌虫 - 虫族雾气生成器	前半沿用同版本「孢子喷涌虫」（0xbb27cd7d）；后半 Bug Foggenerator 与同批「Bug Fog Generator」仅空格差异，按同一内部名译；译文与前者相同，对象区分由对象 ID 承担。
+Spring Rocker	弹簧摇马	无同版本名称候选；Spring 弹簧，Rocker 摇马（儿童游乐弹簧摇椅），属超级地球城市游乐设施道具；用途未能完全确认，暂译待裁定。
+Sprint Room Terminal	冲刺室终端	无同版本名称候选；Sprint 同版本任务文本作「冲刺」（0x74704570），Room 室，Terminal 同版本作「终端」（0xfc6b34ed）；属舰内或教程场景设施，待二审。
+Stalker Lair - Bug Destroy Stalker Lair	追踪虫巢穴 - 虫族摧毁追踪虫巢穴	前半沿用同版本「追踪虫巢穴」（0xdae8d100）；后半 Bug Destroy Stalker Lair 为摧毁任务变体名，Bug 按「虫族」，Destroy 摧毁，Stalker Lair 沿用追踪虫巢穴；两段保留以区分对象。
+Stalker Lair Bug Hole - Bug Spawner Stalker	追踪虫巢穴虫洞 - 追踪虫型	前半由同版本「追踪虫巢穴」（0xdae8d100）与 Bug Hole 意译「虫洞」组合；后半 Bug Spawner Stalker 为内部生成器类型，Stalker 沿用实体名「追踪虫」（0x07ba90c3），依第一批 Bug Hole 体例按追踪虫型简译；待二审。
+Start Fuel Pumps - Refueling Station	启动燃料泵 - 加油补给站	前半沿用同版本「启动燃料泵」（0x2dcefda6）；后半 Refueling 依第三批「Refueling Terminal」→「加油终端」用加油，Station 按补给站译，与第二批「Filling Station」→「加油站」区分；待二审。
+Statue	雕像	沿用同版本游戏简中「雕像」（0x72a8941b）；属机器人占领区纪念物。
+Stratagem Jammer - Destroy Stratagem Blocker	战略配备干扰装置 - 摧毁战略配备屏蔽装置	前半沿用同版本「战略配备干扰装置」（0xcfcfdeb7）；后半 Destroy Stratagem Blocker 为摧毁任务变体名，Stratagem Blocker 依同版本「Disable Stratagem Blocker」→「关闭战略配备屏蔽装置」（0x23adf9cb）作屏蔽装置；两段保留以区分。
+Stratagem Jammer - Stratagem Blocker	战略配备干扰装置 - 战略配备屏蔽装置	前半沿用同版本「战略配备干扰装置」（0xcfcfdeb7）；后半 Stratagem Blocker 依同版本「关闭战略配备屏蔽装置」（0x23adf9cb）作战略配备屏蔽装置；Jammer 与 Blocker 同指干扰设备的不同内部叫法，保留以区分。
+Stratagem Jammer Terminal - Stratagem Blocker Terminal	战略配备干扰装置终端 - 战略配备屏蔽装置终端	前半沿用同版本「战略配备干扰装置」（0xcfcfdeb7）加 Terminal 终端（0xfc6b34ed）；后半 Stratagem Blocker 依「战略配备屏蔽装置」（0x23adf9cb）；两段为同类装置终端的两种叫法，保留以区分。
+Super Earth Cache	超级地球储藏箱	无同版本名称候选；Super Earth 超级地球，Cache 依第一批「储藏箱」用语；属超级地球场景储藏点。
+Super Earth Cache Lid	超级地球储藏箱盖	同「超级地球储藏箱」；Lid 盖，指储藏箱盖部件，与箱体区分。
+Super Sample - Super Uranium Sample 01	超级样本 - 超铀样本 01	前半沿用同版本「超级样本」（0xdc199a0e）；Super Uranium 同版本作「超铀」（0xfc024f79），Sample 样本，编号 01 保留。
+TCS 02 Button	TCS 02 按钮	无同版本名称候选；TCS 为终结族遏制体系（Terminid Control System，0x9985d6d2）缩写，依第一批体例保留，编号 02 保留；Button 交互按钮。
+TCS Button	TCS 按钮	无同版本名称候选；TCS 缩写保留（0x9985d6d2）；Button 交互按钮。
+TCS Main Tower	TCS 主塔	无同版本名称候选；TCS 缩写保留（0x9985d6d2）；Main Tower 按主塔译。
+TCS Main Tower 02	TCS 主塔 02	同「TCS 主塔」；编号 02 保留以区分对象。
+TCS Support Damageable	TCS 支撑结构（可损坏）	无同版本名称候选；同版本任务文本「Tower supports demolished」→「塔巢支撑结构已摧毁」（0xae1ab944）用支撑结构；Damageable 指带受损判定的变体，按可损坏译，括号保留以区分；待二审。
+TCS Support Damageable 02	TCS 支撑结构（可损坏）02	同「TCS 支撑结构（可损坏）」；编号 02 保留以区分对象；待二审。
+TCS Support Pillar	TCS 支撑柱	无同版本名称候选；Support 支撑，Pillar 同版本作「支柱」（0x701500e6「深渊支柱」），与 Support 连用按支撑柱译；待二审。
+TCS Support Pillar 01 Static	TCS 支撑柱 01（静态）	同「TCS 支撑柱」；编号 01 保留；Static 指非动态版本，依第三批「Non Objective Oil Pump Animated」→「非目标油泵（动态）」体例按静态，括号保留以区分。
+Tactical Video Camera - Shoulder Mounted Camera	战术摄像机 - 肩挂式摄像机	前半沿用同版本「战术摄像机」（0x7b75f2ca）；后半 Shoulder Mounted Camera 为内部变体名，Shoulder 同版本作「肩」（0x343bd77b），Mounted 按挂载译，按肩挂式摄像机译以区分；待二审。
+Teleporter	传送器	无同版本名称候选；同版本任务文本把光能者传送作「传送」（0x4295f997），Teleporter 按传送器译；待二审。
+Terminate Illegal Broadcast - Truth Transmitter	关停非法广播 - 真相广播塔	前半沿用同版本「关停非法广播」（0x66ae4e0f）；后半 Truth Transmitter 为非法广播发射装置，同版本任务文本把同类设施作「广播塔」（0x7cee586f），Transmitter 单词条作「发射器」（0xccd062d1），此处按广播塔译；待二审。
+Transfer Oil To Shuttle - Oil Pickup	将油输送至运输船 - 集油	前半沿用同版本「将油输送至运输船」（0xaa2081db）；后半 Oil Pickup 依第三批「集油」用语；两段保留以区分任务与对象。
+Trigger Box	触发盒	无同版本名称候选；Trigger 同版本单词条仅指枪械「扳机」（0x31e84d40），此处为编辑器触发体积，参照第一批「蒸汽触发区」用触发，Box 盒；待二审。
+Truth Transmitter Tower Screen 03	真相广播塔屏幕 03	Truth Transmitter 名依同批「真相广播塔」；Tower 与前段同指塔体，合并不重复译；Screen 屏幕，编号 03 保留。
+Truth Transmitter Tower Speakers	真相广播塔扬声器	同「真相广播塔」；Speakers 依第一批及第三批设施用语「扬声器」。
+Truth Transmitter Tower Terminal	真相广播塔终端	同「真相广播塔」；Terminal 同版本作「终端」（0xfc6b34ed）。
+Turret	炮塔	沿用同版本用语「炮塔」（0x6f6440d1 毒气炮塔说明、0x310b1e4e）；属光能者炮塔对象。
+Tut Intro Mission End Sequence	教程开场任务结束序列	无同版本名称候选；Tut Intro 依第二批体例作「教程开场」，Mission 任务，End Sequence 结束序列；属教程关内部对象。
+Tut Intro Mission Segment Bug Pit	教程开场任务片段（虫坑）	同「教程开场任务片段」；Segment 为教程关分段按片段译；Bug 按「虫族」，Pit 坑；括号保留以区分各分段。
+Tut Intro Mission Segment Fake Objective	教程开场任务片段（假目标）	同「教程开场任务片段」；Fake 假，Objective 目标。
+Tut Intro Mission Segment Loadout Room	教程开场任务片段（武装配置室）	同「教程开场任务片段」；Loadout 同版本作「武装配置」（0x23168f40），Room 室。
+Tut Intro Mission Segment Obstacle Course	教程开场任务片段（障碍训练场）	同「教程开场任务片段」；Obstacle 同版本作「障碍」（0x7a1df956），Course 按训练场译。
+Tut Intro Mission Segment Resupply Area	教程开场任务片段（补给区）	同「教程开场任务片段」；Resupply 同版本作「重新补给」（0x2638775b），Area 区，按补给区译。
+Tut Intro Mission Segment Sprint Corridor	教程开场任务片段（冲刺走廊）	同「教程开场任务片段」；Sprint 同版本作「冲刺」（0x74704570），Corridor 走廊。
+Tut Intro Mission Segment Stim	教程开场任务片段（治疗剂）	同「教程开场任务片段」；Stim 同版本作「治疗剂」（0x4f079bd9）。
+Tut Intro Mission Segment Template	教程开场任务片段（模板）	同「教程开场任务片段」；Template 模板，指教程分段模板对象。
+Tut Intro Mission Segment Zoo 1	教程开场任务片段（动物园 1）	同「教程开场任务片段」；Zoo 为教程关内展示敌人的区域内部名，按字面译动物园，编号 1 保留；暂译待裁定。
+Tut Intro Mission Segment Zoo 2	教程开场任务片段（动物园 2）	同「教程开场任务片段」；Zoo 按字面译动物园，编号 2 保留；暂译待裁定。
+Tut Intro Mission Segment Zoo 3	教程开场任务片段（动物园 3）	同「教程开场任务片段」；Zoo 按字面译动物园，编号 3 保留；暂译待裁定。
+Tut Intro Mission Terminal - Tut Intro Mission Terminal	教程开场任务终端	两段相同合并；无同版本名称候选；Tut Intro 教程开场，Mission 任务，Terminal 同版本作「终端」（0xfc6b34ed）。
+Tut Intro Mission Vo	教程开场任务语音	无同版本名称候选；Vo 为 Voice Over 缩写，按语音译；待裁定。
+Tutorial Trigger Area	教程触发区	无同版本名称候选；Tutorial 同版本作「教程」，Trigger Area 依第一批「组装场蒸汽触发区」用触发区。
+Unclog Pipe Hive World Valve	虫窝世界管道疏通阀	Unclog Pipe 指该对象的用途（疏通管道），同版本任务文本作「清除堵塞管道…让管道恢复运作」（0x463af1dd）；Hive World 沿用同版本「虫窝世界」（0xc5d4d1b1）；Valve 同版本作「阀门」（0x2d4c2686），按阀译；语序待二审。
+Upload Data	上传数据	沿用同版本「上传数据」（0x548d7baa，另 0x7c68602a）；属光能者任务对象。
+Upload Data Interact Common	上传数据互动（通用）	无同版本名称候选；Upload Data 同版本作「上传数据」（0x548d7baa），Interact 同版本作「互动」（0x3c774186），Common 通用，括号保留以区分变体。
+Upload Data Main Terminal - Upload Data Main Terminal	上传数据主终端	两段相同合并；无同版本名称候选；Upload Data 上传数据（0x548d7baa），Main Terminal 主终端。
+Upload Data Via Local Relay - Upload Data	通过当地转接设备上传数据 - 上传数据	前半沿用同版本「通过当地转接设备上传数据」（0xcca92d40）；后半沿用「上传数据」（0x548d7baa）；两段保留以区分任务与对象。
+Upload Escape Pod Data - Find Escape Pod	上传逃生舱的数据 - 找到逃生舱	前半沿用同版本「上传逃生舱的数据」（0x8b5c92ee）；后半 Find Escape Pod 为内部变体名，Find 依同版本「找到广播塔」（0x7cee586f）用找到，Escape Pod 逃生舱；两段保留以区分。
+Utilities Speakers 01	公用设施扬声器 01	无同版本名称候选；Utilities 指城市公用设施区，按公用设施译；Speakers 依第一批及第三批「扬声器」；编号 01 保留。
+Vending Machine Democracy 01	民主自动售货机 01	无同版本名称候选；Vending Machine 自动售货机，Democracy 同版本作「民主」，为城市道具主题变体，编号 01 保留；待二审。
+Vending Machine Freedom 01	自由自动售货机 01	同「民主自动售货机」；Freedom 同版本作「自由」，与「民主自动售货机 01」以主题区分。
+Void Blossom - Corrupted Growth	寂域之花 - 腐化增生	前半沿用同版本「寂域之花」（0x947e30be）；后半 Corrupted Growth 为内部对象名，Corrupted 依三阵营名称表作「腐化」（无票者 - 腐化型），Growth 按增生译；待二审。
+Warhead - Orbital Cannon Ammo Carry	弹头 - 轨道加农炮弹药搬运	前半沿用同版本「弹头」（0x309741b9）；后半为内部变体名，Orbital Cannon 同版本作「轨道加农炮」（0xf87712aa），Ammo 同版本作「弹药」（0x59671e6e），Carry 按搬运译；待二审。
+Warhead 01	弹头 01	沿用同版本「弹头」（0x309741b9）；编号 01 保留以区分。
+Warning Lamp 01	警示灯 01	无同版本名称候选；Warning Light 依第三批「Hellpod Warning Light」→「绝地喷射舱警示灯」用警示灯，与第一批「警报灯」区分；编号 01 保留。
+Warp Gateway - Spawner Portal	传送门 - 生成器型	前半沿用同版本「传送门」（0x04961292）；后半 Spawner Portal 为光能者生成传送门变体，Spawner 依第一、三批生成器体例简译生成器型；待二审。
+Warp Ship - Invasionship	穿梭舰 - 入侵舰	前半沿用同版本「穿梭舰」（0x09ef7440）；后半 Invasionship 为入侵舰队舰船变体，按入侵舰译；三阵营名称表把 Warp Ship - Dropship 作「穿梭舰 - 运输舰」，体例一致。
+Warp Ship - Spawner Ship	穿梭舰 - 生成器型	前半沿用同版本「穿梭舰」（0x09ef7440）；后半 Spawner Ship 为生成器变体，Spawner 依第一、三批体例简译生成器型；待二审。
+Water Plane	水面平面	无同版本名称候选；Water 水，Plane 依第三批「Oil Field Plane」→「油田平面」用平面，指水面网格对象；待二审。
+Water Temple Well	水神殿水井	无同版本名称候选；Water Temple 按水神殿译，属光能者遗迹建筑，Well 水井；待裁定。
+Water Temple Well Lid	水神殿水井盖	同「水神殿水井」；Lid 盖，与水井区分。
+Waterfall	瀑布	无同版本名称候选；Waterfall 瀑布，属光能者遗迹场景对象。
+Weapon Dispenser	武器分配器	无同版本名称候选；Weapon 武器，Dispenser 依第三批「Orbital Cannon Ammo Dispenser」→「轨道加农炮弹药分配器」用分配器，与第一批「披肩发放机」用语不同，待二审统一。
