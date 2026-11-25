@@ -1,0 +1,111 @@
+source	translation	note
+M-102 Gunner Frv - Frv Superearth	M-102 炮手快速侦察载具 - 快速侦察载具（超级地球型）	前半沿用装备译表「M-102 炮手快速侦察载具」（0x0bba93e8）；后半 Frv Superearth 指同版本「FRV (Super Earth variant)」→「快速侦察载具（超级地球型）」，按委托方裁定名保留变体标识。
+M-103 Supply FRV - Frv Supply	M-103 补给型快速侦察载具	整名沿用装备译表「M-103 补给型快速侦察载具」（0xe2eb2f93）；后半 Frv Supply 与前段同指该车，合并为一条。
+M-104 Incinerator FRV - Frv Flamer	M-104 炽灼型快速侦察载具	整名沿用装备译表「M-104 炽灼型快速侦察载具」（0xf3dc6df1）；后半 Frv Flamer 与前段同指该车，合并为一条。
+MD-17 Anti-tank Mines	MD-17 反坦克地雷	整名沿用装备译表「MD-17 反坦克地雷」（0x6824719c），与同版本爆炸引用名「MD-17 反坦克地雷（地雷）」一致。
+MD-6 Anti-Personnel Minefield - Mine Launcher	MD-6 反步兵雷区 - 地雷发射器	前半沿用装备译表「MD-6 反步兵雷区」（0x14fb0c57）；后半 Mine Launcher 指投放地雷的发射器实体，按地雷发射器译以区分已部署雷区。
+MD-8 Gas Mines - Mine Launcher Gas	MD-8 毒气地雷 - 毒气地雷发射器	前半沿用装备译表「MD-8 毒气地雷」（0x3a14e5d9）；后半 Mine Launcher Gas 按毒气地雷发射器译。
+MS-11 Solo Silo	MS-11 单兵导弹发射井	整名沿用装备译表「MS-11 单兵导弹发射井」（0x21e0a814）。
+Manned Turret	载人炮塔	无同版本名称候选；同版本 MANNED 作「载人」（0x1352ca38），Turret 炮塔；该对象为使用 LAS-98 激光武器的载人炮塔实体。
+Marker Enemy Target	敌人目标标记	无同版本名称候选；Marker 标记，Enemy Target 敌人目标；为敌人目标标记用内部实体，暂译待核。
+Md-i4 Incendiary Mines - Mine Launcher Incendiary	MD-I4 燃烧地雷 - 燃烧地雷发射器	前半沿用装备译表「MD-I4 燃烧地雷」（0x010c40e0）；后半 Mine Launcher Incendiary 按燃烧地雷发射器译；源写 Md-i4，型号按游戏写法作 MD-I4。
+Mec F 01	技工（女）01	无同版本名称候选；Mec 为 Mechanic 内部缩写，按技工译；F 为女性模型，编号 01 保留；暂译待核。
+Mec F 02	技工（女）02	无同版本名称候选；Mec 按技工，F 为女性模型，编号 02 保留；暂译待核。
+Mec F 03	技工（女）03	无同版本名称候选；Mec 按技工，F 为女性模型，编号 03 保留；暂译待核。
+Mec M 01	技工（男）01	无同版本名称候选；Mec 按技工，M 为男性模型，编号 01 保留；暂译待核。
+Mec M 02	技工（男）02	无同版本名称候选；Mec 按技工，M 为男性模型，编号 02 保留；暂译待核。
+Mec M 03	技工（男）03	无同版本名称候选；Mec 按技工，M 为男性模型，编号 03 保留；暂译待核。
+Module Shield	模块护盾	无同版本名称候选；Module 依同版本「舰船模块」（0x87c287b3）用模块；同批建筑已有「Module Shield Small」→「小型模块护盾」，此处统一作模块护盾。
+Objective	目标	整名沿用同版本游戏简中「目标」（0xf466200f）。
+Observer	观察者	无同版本名称候选；同版本「Watcher - Observer」译「守望者 - 观察者」，此处光能者观察者实体取观察者；待核。
+Obtruder	突入者	整名沿用同版本游戏简中「突入者」（0x0b885d3f，另 0xd7d5d86e）。
+Oilrig Tank	石油钻机油罐	无同版本名称候选；Oilrig 依同版本「石油钻机」（0xf1f08f2f）；Tank 依同批建筑「Oil Tank」→「油罐」用油罐；为钻油场景内可引爆油罐实体，暂译待核。
+PA Speaker 01	广播系统喇叭 01	无同版本名称候选；PA System 同版本作「广播系统」（0x2773441b），Speaker 依「电视喇叭」（0x95f7dfe7）用喇叭，编号 01 保留。
+Particle Unit	粒子单元	无同版本名称候选；Particle 同版本作「粒子」（0x69d05842），Unit 单元；为内部粒子单位名，暂译待核。
+Per F 01	人员（女）01	无同版本名称候选；Per 为 Personnel 内部缩写，按人员译；F 为女性模型，编号 01 保留；暂译待核。
+Per F 02	人员（女）02	无同版本名称候选；Per 按人员，F 为女性模型，编号 02 保留；暂译待核。
+Per F 03	人员（女）03	无同版本名称候选；Per 按人员，F 为女性模型，编号 03 保留；暂译待核。
+Per F 04	人员（女）04	无同版本名称候选；Per 按人员，F 为女性模型，编号 04 保留；暂译待核。
+Poi Text Battlefield Medium 01	探索点文本 战场中型 01	无同版本名称候选；Poi 为 Point of Interest 缩写，同版本游戏简中作「探索点」（0x8b951f6d 等）；Text 文本；Battlefield Medium 按战场中型译，编号 01 保留，待核。
+Poi Text Botremains 01 01	探索点文本 机器人遗骸 01 01	Poi Text 为探索点文本实体；Botremains 依同版本「AUTOMATON REMAINS」→「机器人的遗骸」（0x0750e894）作机器人遗骸，编号保留。
+Poi Text Bug Research 01 01	探索点文本 虫族研究 01 01	Poi Text 为探索点文本实体；Bug 依同版本「虫族」，Research 研究，编号 01 01 保留。
+Poi Text Colony Sign 01	探索点文本 拓殖地标牌 01	Poi Text 为探索点文本实体；Colony 依同版本「拓殖地」，Sign 依「WELCOME SIGN」→「欢迎标牌」用标牌，编号保留。
+Poi Text Crashedbomb 01 01	探索点文本 坠毁炸弹 01 01	Poi Text 为探索点文本实体；Crashedbomb 按坠毁炸弹译，编号 01 01 保留。
+Poi Text Crashedbomb 01 02	探索点文本 坠毁炸弹 01 02	Poi Text 为探索点文本实体；Crashedbomb 按坠毁炸弹译，编号 01 02 保留以区分变体。
+Poi Text Cy Explosive Battery 01	探索点文本 生化人爆炸电池 01	Poi Text 为探索点文本实体；Cy 为 Cyborg 缩写，同版本作「生化人」；Explosive Battery 爆炸电池，编号保留，待核。
+Poi Text Cy Robot Arm 01	探索点文本 生化人机械臂 01	Poi Text 为探索点文本实体；Cy 生化人，Robot Arm 机械臂，编号保留，待核。
+Poi Text Driving Accident 01 01	探索点文本 交通事故 01 01	Poi Text 为探索点文本实体；Driving Accident 交通事故，编号 01 01 保留。
+Poi Text Grave 01 01	探索点文本 坟墓 01 01	Poi Text 为探索点文本实体；Grave 依同版本「EDWARD'S GRAVE」→「爱德华之墓」用坟墓，编号保留。
+Poi Text Grave 01 02	探索点文本 坟墓 01 02	Poi Text 为探索点文本实体；Grave 按坟墓，编号 01 02 保留以区分变体。
+Poi Text Habs Plantationbox 6m 01	探索点文本 栖地种植箱 6m 01	Poi Text 为探索点文本实体；Habs 依同版本「HABITAT」→「栖地」（0x49ca4fc6），Plantationbox 按种植箱；尺寸 6m 与编号 01 保留，待核。
+Poi Text Helldiver Statue 01	探索点文本 绝地潜兵雕像 01	Poi Text 为探索点文本实体；Helldiver 同版本「绝地潜兵」，Statue 雕像（0x72a8941b），编号保留。
+Poi Text Hidden Storage 01	探索点文本 隐藏储藏点 01	Poi Text 为探索点文本实体；Hidden Storage 隐藏储藏点，编号保留。
+Poi Text Hidden Storage 01 02	探索点文本 隐藏储藏点 01 02	Poi Text 为探索点文本实体；Hidden Storage 隐藏储藏点，编号 01 02 保留以区分变体。
+Poi Text Mine 01	探索点文本 矿场 01	Poi Text 为探索点文本实体；Mine 按矿场译并保留编号 01；未能确认指矿场还是地雷，待核。
+Poi Text Moor Crashed Ship 01	探索点文本 Moor 坠毁飞船 01	Poi Text 为探索点文本实体；Crashed Ship 坠毁飞船；Moor 未能确认，按内部标识保留原字；编号 01 保留，待核。
+Poi Text Moor Crashed Ship 01 02	探索点文本 Moor 坠毁飞船 01 02	Poi Text 为探索点文本实体；Crashed Ship 坠毁飞船；Moor 保留原字；编号 01 02 保留以区分变体，待核。
+Poi Text Moor Crashed Ship 01 03	探索点文本 Moor 坠毁飞船 01 03	Poi Text 为探索点文本实体；Crashed Ship 坠毁飞船；Moor 保留原字；编号 01 03 保留以区分变体，待核。
+Poi Text Search Light Ground	探索点文本 地面探照灯	Poi Text 为探索点文本实体；Search Light 探照灯，Ground 地面，按地面探照灯译。
+Poi Text Smugglers 01	探索点文本 走私者 01	Poi Text 为探索点文本实体；Smugglers 走私者，编号 01 保留。
+Poi Text Smugglers 02	探索点文本 走私者 02	Poi Text 为探索点文本实体；Smugglers 走私者，编号 02 保留以区分变体。
+Poi Text Tablet Advertandpropaganda 01	探索点文本 平板广告与宣传 01	Poi Text 为探索点文本实体；Tablet 依同版本「Computer Tablet」→「平板电脑」用平板，Advertandpropaganda 广告与宣传，编号保留，待核。
+Poi Text Tablet Family 01	探索点文本 平板家庭 01	Poi Text 为探索点文本实体；Tablet 按平板（参照「Computer Tablet」→「平板电脑」），Family 家庭，编号保留。
+Poi Text Tablet Mail 01	探索点文本 平板邮件 01	Poi Text 为探索点文本实体；Tablet 按平板，Mail 邮件，编号保留。
+Poi Text Tablet Overseer 01	探索点文本 平板监视者 01	Poi Text 为探索点文本实体；Tablet 按平板；Overseer 依同版本「监视者」（0x713ebc8a），编号保留。
+Poi Text Tablet Permit 01	探索点文本 平板许可证 01	Poi Text 为探索点文本实体；Tablet 按平板，Permit 许可证，编号保留。
+Poi Text Tablet SEAF Retreat 01	探索点文本 平板超级地球武装部队撤退 01	Poi Text 为探索点文本实体；Tablet 按平板；SEAF 沿用「超级地球武装部队」（0xa9cc6b83），Retreat 撤退，编号保留。
+Power Station Horde	发电站虫潮	无同版本名称候选；Horde 同批建筑暂用「虫潮」（Defend Horde Terminal），同版本 BUG HORDE 作「虫族群袭」（0x5d1faae6）；此处为发电站虫群生成实体，按发电站虫潮译，待二审。
+Raise Building 02 Shield	抬升建筑 02 护盾	无同版本名称候选；Raise 依同版本「使用终端抬升……」（0x6b8e9c43）作抬升，Building 建筑，编号 02 保留；为光能者抬升建筑护盾实体，待核。
+SEAF City Civ	超级地球武装部队城市平民	SEAF 沿用同版本「超级地球武装部队」（0xa9cc6b83）；City 城市，Civ 为 Civilian 缩写，同版本「平民」（0x9ba27878）；为城市平民角色模型。
+SEAF Civ	超级地球武装部队平民	SEAF 超级地球武装部队；Civ 平民（0x9ba27878）；为武装部队平民角色模型，与城市平民以 City 区分。
+SH-20 Ballistic Shield Backpack - Ballistic Shield Backpack	SH-20 防弹护盾背包	整名沿用装备译表「SH-20 防弹护盾背包」（0xc2a8ab13；护盾变体 0x19ab0715）；两段同指，合并为一条。
+SH-20 Ballistic Shield Backpack - Ballistic Shield Backpack Small	SH-20 防弹护盾背包 - 小型	前半沿用「SH-20 防弹护盾背包」（0xc2a8ab13）；Small 为小型护盾变体，按小型保留以区分同族大盾。
+SH-32 Shield Generator Pack - Energy Shield Backpack	SH-32 防护罩生成包 - 能量护盾背包	前半沿用装备译表「SH-32 防护罩生成包」（0x424214db）；后半 Energy Shield Backpack 为部署后能量护盾背包内部名，按能量护盾背包译以区分。
+SH-51 Directional Shield - Directional Energy Shield Backpack	SH-51 定向护盾 - 定向能量护盾背包	前半沿用装备译表「SH-51 定向护盾」（0xb5e2098b）；后半 Directional Energy Shield Backpack 为定向能量护盾背包内部名，按定向能量护盾背包译。
+Sample - Base Sample Static	样本 - 静态基础样本	前半沿用同版本「样本」（0x863ad191，另 0x044d672a）；后半 Base Sample Static 为静态基础样本实体名，按静态基础样本译。
+Science Officer Female	科学官（女）	无同版本名称候选；Science 同版本有「首席科学家」（0xacb92621），Officer 按科学官译；Female 为女性模型，按（女）保留；暂译待核。
+Scienceadvisor F	科学顾问（女）	无同版本名称候选；Science Advisor 按科学顾问译，F 为女性模型，按（女）保留；暂译待核。
+Servicetech F 01	维修技术员（女）01	无同版本名称候选；Service Technician 同版本作「维修技术员」（0x4b5ec6c7）；F 为女性模型、编号 01 保留。
+Shuttle	运输船	整名沿用同版本「运输船」（0xc1dacae6，另 0x5405e043）。
+Shuttle Dropship	运输船 - 投放型	Shuttle 沿用「运输船」（0xc1dacae6）；Dropship 为投放形态内部变体名，按投放型区分，待核。
+Shuttle Gunship Turret HMG	运输船 - 炮舰重机枪炮塔	Shuttle 运输船；Gunship 依同版本「炮舰」；Turret 炮塔；HMG 依同版本「重机枪」（E/MG-101 重机枪部署支架）作重机枪；按炮舰重机枪炮塔译，待核。
+Shuttle Transport	运输船 - 运输型	Shuttle 沿用「运输船」（0xc1dacae6）；Transport 为运输形态内部变体名，按运输型区分。
+Shuttle Transport Personnel	运输船 - 人员运输型	Shuttle 运输船；Transport Personnel 人员运输，按人员运输型译以区分普通运输型。
+Sos Beacon	S.O.S.求救信标	整名沿用同版本「S.O.S.求救信标」（0x5811b33d，另 0xa1e41a2b）。
+Super Syringe	超级注射器	无同版本名称候选；医疗类，共用字段 Health Pack 作「生命包」、Health Pack Rack 作「生命包架」，本条为注射器非包体，按超级注射器暂译，待核；如有更直接的同对象游戏标题再报审替换。
+TD-110 Maelstrom - Tank Storm	TD-110 风暴漩涡 - 风暴坦克	前半沿用装备译表「TD-110 风暴漩涡」（0x8018e53e）；后半 Tank Storm 为坦克车体内部实体名，按风暴坦克译以区分同载具武器挂载对象。
+TD-220 Bastion Mk XVI - Tank	TD-220 堡垒Mk XVI - 坦克	前半沿用装备译表「TD-220 堡垒Mk XVI」（0x28e4c44c，型号按游戏串写作 Mk XVI）；后半 Tank 为车体实体名，按坦克保留以区分。
+TM-1 Lure Mine - Luring Mine	TM-1 诱饵地雷	前半沿用装备译表「TM-1 诱饵地雷」（0xe3cc235f）；后半 Luring Mine 与前段同指，合并为一条。
+Target Turret	靶标炮塔	无同版本名称候选；Target 靶标，Turret 炮塔；为训练用靶标炮塔实体，暂译待核。
+Thumper	桩锤	整名沿用同版本游戏简中「桩锤」（0x0466ebae，另 0x88dc9cab）。
+Turret	炮塔	无同版本名称候选；沿用同版本用语「炮塔」（0x6f6440d1）；该对象为未命名通用炮塔实体。
+Tutorial Bot Store	教程机械兵商店	无同版本名称候选；Bot 在教程语境指「绝地机械兵」（0xb4f1b892「与绝地机械兵对话」），Store 商店；为教学商店角色模型，暂译待核。
+Unidentified Breach	未识别虫族隧道洞口	无同版本名称候选；Breach 在虫族语境同版本作「隧道洞口」（0x4c9e91e2 等）；该对象为虫族破口生成实体，按未识别虫族隧道洞口译，待核。
+Unidentified Damageable Entity	未识别可损伤实体	无同版本名称候选；Damageable 可损伤，Entity 实体；为编辑器对未命名可损伤对象的兜底名。
+Unidentified Enemy	未识别敌人	无同版本名称候选；Enemy 敌人；为编辑器对未命名敌人的兜底名。
+Unidentified Entity	未识别实体	无同版本名称候选；Entity 实体；为编辑器对未命名实体的兜底名。
+Unidentified Hive Director	未识别虫窝主管	无同版本名称候选；Hive 同版本作「虫窝」（0x37000a01），Director 指虫群生成调度，按虫窝主管译，暂译待核。
+Vox Engine	噪轰引擎	整名沿用同版本游戏简中「噪轰引擎」（0x5195e8ff）；同批另有「噪轰引擎 - 攻城引擎」，此条为通用引擎实体。
+Weapon Rack	武器架	无同版本名称候选；Rack 同批建筑有「超级地球常规工具架」→工具架，武器架按同义译；本组为教学/城市场景摆放装备的武器架系列，统一以「武器架（架上对象）」区分。
+Weapon Rack Air Burst Rocket Launcher	武器架（空爆火箭弹发射器）	无同版本名称候选；Air Burst Rocket Launcher 同版本作「空爆火箭弹发射器」（0x88f2ebf7），按游戏名译。
+Weapon Rack Ammo Backpack	武器架（弹药背包）	无同版本名称候选；Ammo Backpack 按弹药背包译；同族有「机炮背包」（0x5f36f36d）「补给背包」，本条为通用弹药背包，待核。
+Weapon Rack Arc Thrower	武器架（电弧发射器）	无同版本名称候选；Arc Thrower 同版本作「电弧发射器」（0xe07457ee），按游戏名译。
+Weapon Rack Automatic Cannon	武器架（机炮）	无同版本名称候选；同版本「Autocannon」→「机炮」（0x2b564d8e），源写 Automatic Cannon，语境同指，按机炮译。
+Weapon Rack Ballistic Shield	武器架（防弹护盾）	无同版本名称候选；Ballistic Shield 同版本有「防弹护盾背包」（0x19ab0715），本条为护盾本体，按防弹护盾译。
+Weapon Rack Ballistic Shield Small	武器架（小型防弹护盾）	无同版本名称候选；同上作防弹护盾；Small 为小型护盾变体，按小型防弹护盾译以区分。
+Weapon Rack Belt Fed Grenade Launcher	武器架（弹链式榴弹发射器）	无同版本名称候选；Belt-Fed Grenade Launcher 同版本作「弹链式榴弹发射器」（0x9b55bdc3），按游戏名译。
+Weapon Rack C4 Charge Backpack	武器架（C4背包）	无同版本名称候选；C4 Charge Backpack 同版本有「B/MD C4背包」（0xa542131e），按 C4背包译。
+Weapon Rack Carry Data	武器架（携带数据）	无同版本名称候选；Carry Data 指可携带的数据件，按携带数据译；具体用途待核。
+Weapon Rack Chem Gun	武器架（化学枪）	无同版本名称候选；同版本有「装有化学武器的背包」（0xb6122be8），Chem Gun 按化学枪译，待核。
+Weapon Rack Cover	武器架（掩体）	无同版本名称候选；属武器架系列中的掩体道具，按掩体译。
+Weapon Rack Cover Small Cube	武器架（小型立方掩体）	无同版本名称候选；Cover Small Cube 为小型立方掩体，按小型立方掩体译。
+Weapon Rack Darkfluid Backpack	武器架（暗液体背包）	无同版本名称候选；Dark Fluid 同版本作「暗液体」（0x8d4f1d16），按暗液体背包译。
+Weapon Rack Directional Energy Shield	武器架（定向护盾）	无同版本名称候选；SH-51 同版本作「定向护盾」（0xb5e2098b），按定向护盾译。
+Weapon Rack Displacement Backpack	武器架（传送背包）	无同版本名称候选；同版本「Warp Pack」→「传送背包」（0xa52cd6cf），Displacement 与传送同指位移能力，暂按传送背包复用，待核。
+Weapon Rack Drone Assault Rifle	武器架（无人机突击步枪）	无同版本名称候选；同版本描述「配备“解放者”突击步枪的自主无人机」（0xfa5ffa6e），按无人机突击步枪译。
+Weapon Rack Drone Flamethrower	武器架（无人机火焰喷射器）	无同版本名称候选；同版本描述「配备火焰喷射器的自主无人机」（0x11afef76），按无人机火焰喷射器译。
+Weapon Rack Drone Gas Projector	武器架（无人机毒气喷射器）	无同版本名称候选；同版本描述「向敌人发射腐蚀气体的无人机」（0x4e1f1952），按无人机毒气喷射器译。
+Weapon Rack Drone Laser Rifle	武器架（无人机激光步枪）	无同版本名称候选；同版本描述「配备激光步枪的自主无人机」（0x462b340b），按无人机激光步枪译。
+Weapon Rack Drone MG	武器架（无人机机枪）	无同版本名称候选；Drone MG 按无人机机枪译，待核。
+Weapon Rack Drone Stun	武器架（无人机眩晕弹）	无同版本名称候选；Stun 同版本弹药作「眩晕弹」（0xe2f1a32e 等），按无人机眩晕弹译，待核。
+Weapon Rack Energy Shield	武器架（能量护盾）	无同版本名称候选；同族有「SH-32 防护罩生成包」「定向护盾」，本条为通用能量护盾，按能量护盾译，待核。

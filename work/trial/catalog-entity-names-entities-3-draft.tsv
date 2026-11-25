@@ -1,0 +1,38 @@
+source	translation	note
+Weapon Rack Energy Weapon Shark	武器架（能量武器 Shark）	无同版本名称候选；Weapon Rack 系列统一作「武器架（架上对象）」，沿用已定「武器架」；Energy 同版本作「能量」（如「能量护盾」0xb5e2098b），Shark 为内部代号且无游戏简中，按必要内部标识保留；资源键 energy_weapon_shark 疑指 40-K 热熔枪（0x84d20116），待核。
+Weapon Rack Expendable Machinegun	武器架（消耗性机枪）	无同版本名称候选；Expendable 同版本 EAT 系列作「消耗性」（0x7062983f），Machinegun 同版本作「机枪」（0x58ecfe35）；资源键 expendable_machinegun 疑指 MGX-42 子弹风暴（0xffc7a103），待核。
+Weapon Rack Expendable Massive Rocket Launcher	武器架（消耗性巨型火箭弹发射器）	无同版本名称候选；Expendable 消耗性（0x7062983f），Massive 暂按巨型，Rocket Launcher 依同版本「空爆火箭弹发射器」（0x88a9fa0f）作「火箭弹发射器」；资源键 expendable_massive_rocket_launcher 疑指 EAT-411 荡平者（0xc22cf3a8），待核。
+Weapon Rack Expendable Napalm Launcher	武器架（消耗性凝固汽油弹发射器）	无同版本名称候选；Expendable Napalm 同版本作「消耗性凝固汽油弹」（0xba32899f），Launcher 作发射器；资源键 expendable_napalm_launcher 对应 EAT-700 消耗性凝固汽油弹，待核。
+Weapon Rack Faf Missile Launcher	武器架（FAF 导弹发射器）	无同版本名称候选；FAF 为型号前缀，装备译表 FAF-14 Spear 作「FAF-14 飞矛」（0x82c3b5e5）；Missile Launcher 按导弹发射器，具体型号与装备待核。
+Weapon Rack Faf Missile Launcher Helghast	武器架（HELGHAST 型 FAF 导弹发射器）	无同版本名称候选；Helghast 为变体标识且无游戏简中，保留原字以区分基础型；喷射舱同载荷「Faf Missile Launcher Helghast Backpack」实为 StA-X3 W.A.S.P. 发射器背包（0x0FC1B452），实际装备与译名待核、报审。
+Weapon Rack Flamethrower	武器架（火焰喷射器）	Flamethrower 沿用装备译表与同版本「FLAM-40 火焰喷射器」（0x73bfaa70）；载荷键 flamethrower 指向该武器。
+Weapon Rack Grenade Launcher	武器架（榴弹发射器）	Grenade Launcher 沿用装备译表与同版本「GL-21 榴弹发射器」（0x1acc8d1a）；载荷键 grenade_launcher 一致。
+Weapon Rack Grenade Launcher Tactical	武器架（战术榴弹发射器）	无同版本名称候选；Grenade Launcher 沿用 0x1acc8d1a，Tactical 同版本作「战术」（如「战术摄像机」0x7b75f2ca）；载荷键 grenade_launcher_tactical 疑指 GL-52 缓和使者（0x6613195d），待核。
+Weapon Rack Harpoon Gun	武器架（鱼叉枪）	无同版本名称候选；载荷键 harpoon_gun 对应「S-11 Speargun」，装备译表与游戏简中作「S-11 矛枪」（0x09f77bc4），编辑预览另作「S-11 鱼叉枪」；按鱼叉枪暂译，待核。
+Weapon Rack Heavy Flamethrower	武器架（重型火焰喷射器）	无同版本名称候选；Heavy 同版本作「重型」，Flamethrower 作「火焰喷射器」（0x73bfaa70）；同版本描述「这款重型喷火器…」（0xedbd1c09）疑指 B/FLAM-80 焚燃者（0x21922567），待核。
+Weapon Rack Heavy MG	武器架（重机枪）	Heavy MG 即 Heavy Machine Gun，同版本作「重机枪」（0x64a0a14d；MG-206 0x7a3258e4）；载荷键 heavy_mg 对应 MG-206。
+Weapon Rack Hellbomb Backpack	武器架（地狱火炸弹背包）	无同版本名称候选；Hellbomb 同版本作「地狱火炸弹」（0xef0d2866），同版本描述另有「背包式地狱火炸弹」（0x83baa715）；载荷键 hellbomb_backpack 对应 B-100 便携式地狱火炸弹（0x8979f1fc）。
+Weapon Rack Hoverpack Backpack	武器架（悬浮背包）	Hoverpack Backpack 即同版本「悬浮背包」（HOVER PACK 0xde32e407；LIFT-860 0x0d12dc99）；载荷键 hover_backpack 一致。
+Weapon Rack Jammed Pinata	武器架（满载惊喜的皮纳塔）	沿用同版本游戏简中「满载惊喜的皮纳塔」（Jammed Piñata，0x9deff72c；大写 0xf25f6309）。
+Weapon Rack Jammed Pinata Empty	武器架（空皮纳塔）	基名沿用同版本「满载惊喜的皮纳塔」（0x9deff72c）；Empty 指已取空的皮纳塔，按空皮纳塔译以区分；待二审。
+Weapon Rack Jammed Pinata Tutorial	武器架（教程皮纳塔）	基名沿用同版本「满载惊喜的皮纳塔」（0x9deff72c）；Tutorial 同版本作「教程」，按教程变体译；待二审。
+Weapon Rack Jumppack Backpack	武器架（喷射背包）	Jumppack Backpack 即同版本「喷射背包」（JUMP PACK 0x836167d6；LIFT-850 0xab3115ae）；载荷键 jumppack_backpack 一致。
+Weapon Rack Laser Cannon	武器架（激光大炮）	Laser Cannon 沿用装备译表与同版本「LAS-98 激光大炮」（0x7c9181ba）；载荷键 laser_cannon 对应 LAS-98。
+Weapon Rack Laser Guided Missile Launcher	武器架（激光制导导弹发射器）	无同版本名称候选；Laser-Guided Missile 同版本作「激光制导导弹」（0x49b9185e），Launcher 发射器；载荷键 laser_guided_missile_launcher 疑指 MLS-4X 突击兵（0x77bbb208），待核。
+Weapon Rack Laser Pulse Cannon	武器架（激光脉冲炮）	无同版本名称候选；Laser Pulse Cannon 沿用支援字段「激光脉冲炮」（LAS-99 类星体加农炮等 12 件所属特性）；具体型号待核。
+Weapon Rack Lat Oneshot	武器架（轻质反坦克一次性武器）	无同版本名称候选；LAT 同版本作「轻质反坦克」（LIGHT ANTI-TANK，0x24818136），Oneshot 指一次性；载荷键 lat_oneshot 对应 EAT-17 消耗性反坦克武器（0x7062983f），待核。
+Weapon Rack Lightmachinegun	武器架（轻机枪）	无同版本名称候选；Lightmachinegun 拆为 Light Machinegun，同版本「轻机枪」见 0x4262122b；载荷键 lmg_stalwart 疑指 M-105 盟友（0x0d74c3e3），待核。
+Weapon Rack Machinegun	武器架（机枪）	Machinegun 沿用同版本「机枪」（0x58ecfe35）与装备译表「MG-43 机枪」（0xda57e552）；载荷键 machinegun 对应 MG-43。
+Weapon Rack Medic Backpack	武器架（医疗背包）	无同版本名称候选；MEDIC BACKPACK 同版本作「医疗背包」（0xae7f4f75），按更直接的同对象游戏标题采用；与共用字段「生命包」（Health Pack，0xd48e8ebd「给出生命包」）非同一对象，报审。
+Weapon Rack Melee Chainsaw Greatsword	武器架（近战链锯巨剑）	无同版本名称候选；Melee 同版本作「近战」（0x289c44ed），Chainsaw 按链锯、Greatsword 按巨剑；载荷键 melee_chainsaw_greatsword 疑指 CQC-9 除叶工具（0xdbec517c），待核。
+Weapon Rack Melee Flag	武器架（近战旗帜）	无同版本名称候选；Melee 同版本作「近战」（0x289c44ed），Flag 同版本作「旗帜」（0xef697d1f）；载荷键 melee_flag 对应 CQC-1 唯一真旗（0x692971eb），待核。
+Weapon Rack Melee Sledge Hammer	武器架（近战大锤）	无同版本名称候选；Melee 近战（0x289c44ed），Sledge Hammer 同版本描述作「大锤」（0x790adb36）；载荷键 melee_sledge_hammer 疑指 CQC-20 破门锤（0xeefeaf65），待核。
+Weapon Rack Minigun	武器架（转管机枪）	无同版本名称候选；Minigun 描述「使用弹链供弹的机枪」（0xc52f8124）与 MAXIGUN「重装机枪」（0x160d1e77）对应，疑指 M-1000 重装机枪（0x7729bb15）；转管机枪为字面暂译，待核。
+Weapon Rack Plasma Blaster	武器架（等离子爆能枪）	无同版本名称候选；Plasma 同版本作「等离子」（0x0877ea60 等），Blaster 无游戏对应词，暂译爆能枪；载荷键 plasma_blaster 疑指 PLAS-45 纪元（0x7db0ddcf），待核。
+Weapon Rack Railgun	武器架（磁轨炮）	Railgun 沿用装备译表与同版本「RS-422 磁轨炮」（0xe48759f8）；载荷键 railgun 对应 RS-422。
+Weapon Rack Recoilless Rifle	武器架（无后坐力炮）	Recoilless Rifle 沿用装备译表与同版本「GR-8 无后坐力炮」（0x69333b2b）；载荷键 recoilless_rifle 对应 GR-8。
+Weapon Rack Remote Explosives	武器架（遥控炸药）	无同版本名称候选；Remote Explosives 按遥控炸药暂译；同族 C4 炸药（0xa542131e）与手持无线起爆器描述（0x2aa7685e）可能相关，未确认，待核。
+Weapon Rack Shoulder Mounted Camera	武器架（肩挂摄像机）	无同版本名称候选；Shoulder Mounted Camera 沿用支援/载具字段「肩挂摄像机」；同版本 SHOULDER-MOUNTED 作「肩架式」（0xe1afedce）；载荷键 shoulder_mounted_camera 一致，待二审。
+Weapon Rack Sniper Rifle	武器架（狙击步枪）	Sniper Rifle 同版本作「狙击步枪」（0x93e5870f）；载荷键 sniper_rifle 对应 APW-1 反器材步枪（0xc58760d5），实际装备待核。
+Weapon Rack Spire Sterilizer	武器架（虫塔杀菌器）	沿用同版本游戏简中「虫塔杀菌器」（Spire Sterilizer，0xec51729b；大写 0x87f980ae）；与 TX-41 灭菌器（0x48e9b87b）非同对象。
+Weapon Rack Support Backpack	武器架（支援背包）	无同版本名称候选；SUPPORT BACKPACK（0x78ea50b9）无简中，同版本武器说明「包含支援背包」可证（0x327f86f4、0xbe45462b），按支援背包译；待二审。

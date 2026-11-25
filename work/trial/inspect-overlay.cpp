@@ -135,14 +135,16 @@ static bool EquipmentInput(HWND window, unsigned frame)
     return true;
 }
 
-static bool FactionInput(HWND window, unsigned frame)
+static bool EntityInput(HWND window, unsigned frame, unsigned pageCount)
 {
     const wchar_t* const search[] = {
         L"\u963f\u5c14\u6cd5\u6307\u6325\u5b98", // Alpha Commander
         L"\u6218\u4e89\u7eb5\u6b65\u8005", // War Strider
         L"\u65b0\u6708\u76d1\u89c6\u8005", // Crescent Overseer
+        L"\u5f02\u754c\u5c16\u5854\u6838\u5fc3", // Exospire Core
+        L"\u751f\u547d\u5305\u67b6", // Health Pack Rack
     };
-    if (frame < 20 || frame >= 20 + 20 * (sizeof search / sizeof *search)) return true;
+    if (frame < 20 || frame >= 20 + 20 * pageCount) return true;
     const unsigned step = frame - 20;
     switch (step % 20) {
     case 0: Key(window, VK_F6); break;
@@ -210,12 +212,13 @@ static bool SaveFrame(const char* path, ID3D11Device* device, ID3D11DeviceContex
 int main(int argc, char** argv)
 {
     const bool equipment = argc == 5 && strcmp(argv[4], "--equipment") == 0;
-    const bool factionNames = argc == 5 && strcmp(argv[4], "--faction-names") == 0;
+    const bool entityNames = argc == 5 && strcmp(argv[4], "--entity-names") == 0;
+    const bool factionNames = entityNames || (argc == 5 && strcmp(argv[4], "--faction-names") == 0);
     const bool sweep = equipment || factionNames || (argc == 5 && strcmp(argv[4], "--sweep") == 0);
     if ((argc != 4 && !sweep) || strlen(argv[2]) >= sizeof g_folder ||
         (sweep && strlen(argv[3]) >= sizeof g_logsFolder)) {
         fputs("Usage: inspect-overlay.exe <editor.dll> <test catalogue folder> <initial.bmp>\n"
-              "       inspect-overlay.exe <editor.dll> <isolated catalogue folder> <output directory> --sweep|--equipment|--faction-names\n", stderr);
+              "       inspect-overlay.exe <editor.dll> <isolated catalogue folder> <output directory> --sweep|--equipment|--faction-names|--entity-names\n", stderr);
         return 2;
     }
     setvbuf(stdout, nullptr, _IONBF, 0);
@@ -306,7 +309,7 @@ int main(int argc, char** argv)
         FAILED(device->CreateRenderTargetView(target, nullptr, &view))) return 1;
     const float clear[4] = {0.032f, 0.037f, 0.05f, 1.0f};
     const char* const tabs[] = {"01-browse", "02-search", "03-changes", "04-mods", "05-presets", "06-logs", "07-settings"};
-    const char* const factions[] = {"01-terminid", "02-automaton", "03-illuminate"};
+    const char* const entities[] = {"01-terminid", "02-automaton", "03-illuminate", "04-structure", "05-other-entity"};
     const char* const samples[] = {"01-search", "02-primary", "03-secondary", "04-mods", "05-presets", "06-changes",
                                    "07-offensive", "08-defensive", "09-support", "10-projectile-explosion",
                                    "11-armory", "12-armor-penetration-picker", "13-melee", "14-underbarrel",
@@ -317,9 +320,9 @@ int main(int argc, char** argv)
                                    "30-warp-pack", "31-spear-fields", "32-patriot-fields", "33-maelstrom-fields",
                                    "34-gater-fields", "35-resupply-fields", "36-booster-fields", "37-helldiver-fields",
                                    "38-armor-perk-detail", "39-throwable-fields"};
-    const char* const* pages = equipment ? samples : factionNames ? factions : tabs;
+    const char* const* pages = equipment ? samples : factionNames ? entities : tabs;
     const unsigned pageCount = equipment ? sizeof samples / sizeof *samples :
-        factionNames ? sizeof factions / sizeof *factions : sizeof tabs / sizeof *tabs;
+        entityNames ? sizeof entities / sizeof *entities : factionNames ? 3 : sizeof tabs / sizeof *tabs;
     std::vector<uint64_t> pageHashes(pageCount);
     unsigned captured = 0;
     unsigned frame = 0;
@@ -332,7 +335,7 @@ int main(int argc, char** argv)
         if (!IsWindow(window)) break;
         if (!sweep && IsIconic(window)) { Sleep(80); continue; }
         if (frame == 8) Key(window, VK_F8);
-        if ((equipment && !EquipmentInput(window, frame)) || (factionNames && !FactionInput(window, frame))) {
+        if ((equipment && !EquipmentInput(window, frame)) || (factionNames && !EntityInput(window, frame, pageCount))) {
             fputs("Could not send the scripted search or Ctrl+Down to the inspection window.\n", stderr);
             return 1;
         }

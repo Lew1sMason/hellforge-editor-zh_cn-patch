@@ -116,7 +116,9 @@ Excel 批注保存在对应的 [浏览首批译表](work/trial/browse-draft.csv)
 
 负责人在每次交接时覆写本节。保留当前在途和待收成果即可，已完成事项以 Git 和验证记录为准。
 
-- **位置与状态**：板块 2 三阵营名称与共用字段已合入预览。建筑四批翻译已收齐，其他实体名称在途。委托方要求同一工单报错时先在原会话续做。
+- **停工指令（2026-11-26）**：委托方要求在本次收件断点停止项目及 DSH 工作，并记录 Git。只保存已完成或已落盘的内容，暂停现有工单，不再派发、翻译、审校或构建。恢复须等委托方指令。
+- **停工核对**：已确认 Editor 工作区没有运行中的 DSH 会话，三份相关会话记录保留。检查程序、构建器及编译进程均已结束。DSH 临时文件移至已忽略的 `work/build/editor-0.4.2/paused-worker-scratch`。
+- **位置与状态**：板块 2 三阵营名称与共用字段已合入预览。建筑名称已二审并通过离线构建，其他实体名称三批共 257 组译稿已收齐，正停在一审留档之前。
 - **最近通过验证的成果**：[共用字段预览](work/trial/catalog-entity-fields.json)，入口在 `inspection-sweep/run-entity-fields`，DLL SHA-256 `622871F0AC860F9787FF442182E0A5A4FF8DFD69766C689449E572BBFA344877`。三档离线、三阵营 3 帧以及装备 39 帧回归通过。两份源安装 DLL 与基线哈希一致。此前三阵营名称 `7e824b5` 及板块 1 `ff9fc1f` 的独立入口也可使用。
 - **板块 2 共用字段已收**：[源表](work/trial/catalog-entity-fields-source.csv)与[待审译稿](work/trial/catalog-entity-fields-draft.csv)共 1,861 条、55,380 处。已逐条核对目录定位、ID、合并覆盖及 CSV 格式，译稿 SHA-256 为 `B5326795BC1142CE675D18037FF67C4779B8F33618FAA0CEE319170DB747E1E9`。781 条复用，146 组新字段由 `op-6`（`session-f64b1c07-76d9-4113-8c94-1c1c89b344f0`）交齐，314 组部位与攻击子组由 `op-7`（`session-0f991f7d-5d80-407c-87f1-38778d9336de`）交齐。原工单、结果和编号展开关系保留在 `work/build/editor-0.4.2`。
 - **板块 2 建筑名称收件**：第 1 批 [110/110 组](work/trial/catalog-entity-names-structures-1-draft.tsv) 和第 2 批 [110/110 组](work/trial/catalog-entity-names-structures-2-draft.tsv) 已审，后两批一审在途。各批源队列可用 `work/trial/collect-entity-names.py` 重建。
@@ -126,8 +128,8 @@ Excel 批注保存在对应的 [浏览首批译表](work/trial/browse-draft.csv)
 - **建筑前两批一审已收**：`session-37637c0a-805f-4e5a-bc10-c73f653c6ad2` 在 `op-3`、`op-5` 报错后按 `op-7` 在原会话分段完成。[一审报告](work/trial/catalog-entity-names-structures-1-2-first-review.md)覆盖 220 组，指出 6 项明确问题，包括异界尖塔的同版本正式简中。待二审统一修订。
 - **建筑第 3、4 批翻译已收**：第 3 批 `session-8833a68b-ccb2-4f51-b091-951a982fa880`（`op-4`）[110 组](work/trial/catalog-entity-names-structures-3-draft.tsv)，SHA-256 `C8439C0896A22F4802CE5CB34AD3A768357CD094489B5BFF1B329A81DA39D579`。第 4 批 `session-bd62caf6-a5ae-4583-ae4d-9d5afbb09188`（`op-6`）[94 组](work/trial/catalog-entity-names-structures-4-draft.tsv)，SHA-256 `55927669FD0112D4CFFEEFFAEE498AB4C5BA54D88B7C1EEF566EA2CBD6ABFC50`。两稿逐组对应源队列。
 - **建筑名称已二审**：后两批 `session-5d984414-8f82-49b3-a9e3-466d31dc1b14`（`op-11`）[一审报告](work/trial/catalog-entity-names-structures-3-4-first-review.md)覆盖 204 组。全批 424 组展开成 428 个对象，二审修订 27 组。审定译表 SHA-256 `4EEF2DC5B1C285002F28B78344007A52104BDEB255002ABA20B329CF67F0D636`。隔离构建 DLL `AF4E4263334D63DCD2558C9A8A251B1F8A727F1440972C25CC380DF23F405B9F` 已过三档离线检查。待与其他实体名称共同验证中文搜索与引用。
-- **其他实体名称前两批**：第 1 批 `session-e4da2b3f-abcf-4c7a-8231-6d8341a7dc3a`（`op-8`）已收 [110 组](work/trial/catalog-entity-names-entities-1-draft.tsv)，逐项对应源队列。译稿 SHA-256 `747D675A03B26A63DA44DAED518F46FF2FD84D276C8863CE2E40E7B592D7C102`。第 2 批在 `session-3235a20e-b5c3-4cb7-adff-e3528e1c934a`（`op-10`，起始序号 `3`），输入 `work/build/editor-0.4.2/catalog-entity-names-entities-2-queue.tsv`（110 组），输出同目录 `-translated.tsv`。
-- **其他实体名称第 1 批一审**：`entity_other_1_first_review` 在 `session-f5c7feec-5139-476c-9f95-18ff2386baee`（`op-13`，起始序号 `3`），输入第 1 批译稿与同名源队列，输出 `work/trial/catalog-entity-names-entities-1-first-review.md`。
-- **其他实体名称第 3 批工单**：`entity_other_3_translate` 已派至 `session-78e18cad-359b-4de3-bcbd-91fbf12e05a9`，操作 `op-12`，起始序号 `3`，输入 `work/build/editor-0.4.2/catalog-entity-names-entities-3-queue.tsv`（37 组），输出同目录 `-translated.tsv`。
+- **其他实体名称三批收件**：第 1 批 [110 组](work/trial/catalog-entity-names-entities-1-draft.tsv)，译稿 SHA-256 `747D675A03B26A63DA44DAED518F46FF2FD84D276C8863CE2E40E7B592D7C102`。第 2 批 `session-3235a20e-b5c3-4cb7-adff-e3528e1c934a`（`op-10`）[110 组](work/trial/catalog-entity-names-entities-2-draft.tsv)，SHA-256 `F62AD3B833D08FF5AF47C9EA2AAA89AE0CD9364CE78E36AC97A03AA2DDEC1E32`。第 3 批 `session-78e18cad-359b-4de3-bcbd-91fbf12e05a9`（`op-12`，暂停 `op-14`）[37 组](work/trial/catalog-entity-names-entities-3-draft.tsv)，SHA-256 `26535D714B4E3C2830DB10767F2E86141C65C93EAE53B51F882F032D3AD1440C`。三份译稿均已核对源序、唯一性及三列非空。
+- **其他实体名称第 1 批一审暂停点**：`session-f5c7feec-5139-476c-9f95-18ff2386baee`（`op-13`，暂停 `op-15`）已逐组读到第 110 组 `M-102 Gunner Frv - Frv`。问题清单仍在原会话，`work/trial/catalog-entity-names-entities-1-first-review.md` 尚未创建。第 2、3 批一审尚未派发。
+- **回归脚本断点**：新增 `Inspect-Equipment.ps1 -EntityNames`，在现有三阵营样本后追加异界尖塔核心与生命包架。检查程序已构建，原 `-FactionNames` 三帧回归通过；新模式等待其他实体名称合入后验证。当前交付入口仍为共用字段独立预览。
 - **板块 3 准备**：`python work/trial/collect-helldiver-fields.py spawning` 可重建生成板块盘点。663 个对象中有 430 条可见字段和标题记录，合计 11,130 处。191 个名单名称有 159 个与板块 2 实体原始显示名逐字一致，组合长标题也包含实体引用。待板块 2 名称定稿后复用，再整理新译队列。尚未派单。
-- **唯一下一步**：接收建筑后两批一审、其他实体翻译并继续独立审校。定稿后合入同份预览，抽验两类中文名称及引用。
+- **恢复后的唯一下一步**：在第 1 批一审原会话收回并落盘问题清单，再安排第 2、3 批独立一审。名称全部定稿后合入同份预览，用 `-EntityNames` 抽验建筑和其他实体的中文搜索与展开，并核对引用。

@@ -1,7 +1,8 @@
 param(
     [string]$Dll,
     [ValidatePattern('^run-[a-z0-9-]+$')][string]$RunName = 'run-equipment',
-    [switch]$FactionNames
+    [switch]$FactionNames,
+    [switch]$EntityNames
 )
 
 $ErrorActionPreference = 'Stop'
@@ -47,17 +48,21 @@ $secondary = $nameDraft | Where-Object id -CEQ 'weapons/P-2 Peacemaker'
 $previousQuery = $env:HF_INSPECTION_SECONDARY_QUERY
 try {
     $env:HF_INSPECTION_SECONDARY_QUERY = $secondary.translation.Split(' ', 2)[1]
-    $mode = if ($FactionNames) { '--faction-names' } else { '--equipment' }
+    $mode = if ($EntityNames) { '--entity-names' } elseif ($FactionNames) { '--faction-names' } else { '--equipment' }
     & (Join-Path $run 'inspect-overlay.exe') (Join-Path $run 'hellforge_editor.dll') $catalog $screenshots $mode
 } finally {
     $env:HF_INSPECTION_SECONDARY_QUERY = $previousQuery
 }
 
 $open = (Get-Content -Raw -LiteralPath (Join-Path $catalog 'editor-settings.json') | ConvertFrom-Json).open
-$samples = if ($FactionNames) {
+$samples = if ($FactionNames -or $EntityNames) {
     ,@('terminids', 'enemies/warrior_big_tier2')
     ,@('automatons', 'enemies/assault_walker')
     ,@('illuminate', 'enemies/beamer_champion')
+    if ($EntityNames) {
+        ,@('structures', 'enemies/il_obj_asset_weather_device_core')
+        ,@('entities', 'enemies/health_pack_rack')
+    }
 } else {
     @(@('primary', 'weapons/AR-59 Suppressor'), @('secondary', 'weapons/P-2 Peacemaker'),
         @('secondary', 'weapons/P-34 Breacher'), @('offensive', 'stratagems/Orbital Railcannon Strike'),
