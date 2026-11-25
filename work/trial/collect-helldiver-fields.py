@@ -15,6 +15,7 @@ catalog = build / 'inspection-sweep/run-views/catalog'
 category_sets = {
     'helldiver': ('boosters', 'helldiver', 'perks', 'throwables'),
     'entity': ('terminids', 'automatons', 'illuminate', 'structures', 'entities'),
+    'spawning': ('difficulty', 'rosters', 'compositions', 'demolition'),
 }
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('batch', choices=category_sets, nargs='?', default='helldiver')
@@ -28,9 +29,9 @@ def read_csv(path):
         return list(csv.DictReader(file))
 
 
-def write_csv(path, rows):
+def write_csv(path, rows, columns):
     with path.open('w', encoding='utf-8-sig', newline='') as file:
-        writer = csv.DictWriter(file, list(rows[0]))
+        writer = csv.DictWriter(file, columns)
         writer.writeheader()
         writer.writerows(rows)
 
@@ -89,14 +90,17 @@ for category in categories:
 
 inventory = [dict(row, categories=';'.join(row['categories']))
              for _, row in sorted(records.items(), key=lambda item: (item[0][0], item[0][1].casefold(), item[0][2]))]
-write_csv((trial if selection == 'helldiver' else build) / f'{batch}-source.csv', inventory)
+columns = list(inventory[0])
+write_csv((trial if selection == 'helldiver' else build) / f'{batch}-source.csv', inventory, columns)
 
 exact = defaultdict(dict)
 shared_field = defaultdict(dict)
 earlier_batches = ['equipment', 'projectile', 'weapon-details', 'weapon-remaining',
                    'stratagem-fields', 'support-fields', 'vehicle-fields']
-if selection == 'entity':
+if selection != 'helldiver':
     earlier_batches.append('helldiver-fields')
+if selection == 'spawning':
+    earlier_batches.append('entity-fields')
 for name in earlier_batches:
     path = trial / f'catalog-{name}-draft.csv'
     for row in read_csv(path):
@@ -131,7 +135,7 @@ names = {row['source']: (row['translation'], row['note'])
 for row in inventory:
     kind, source, context = (row[key] for key in ('kind', 'source', 'lookup_context'))
     candidates = exact[kind, source, context]
-    if not candidates and selection == 'entity' and kind in ('field_label', 'row_note'):
+    if not candidates and selection != 'helldiver' and kind in ('field_label', 'row_note'):
         candidates = shared_field[kind, source, context.rsplit(':', 1)[-1]]
     if len(candidates) == 1:
         translation, note = next(iter(candidates.items()))
@@ -170,7 +174,7 @@ work_order = dict(gameBuild=index['gameBuild'], groups=[
     gameText=hints)
 (build / f'{batch}-work-order.json').write_text(
     json.dumps(work_order, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-write_csv(build / f'{batch}-reused.csv', reused)
+write_csv(build / f'{batch}-reused.csv', reused, columns + ['translation', 'note'])
 print(f'{len(inventory)} records, {sum(row["occurrences"] for row in inventory)} occurrences; '
       f'{len(reused)} reused, {len(pending)} pending in {len(groups)} groups')
 

@@ -1,0 +1,429 @@
+﻿id,category,source,locator,translation,note
+enemies/generic_intel_bunker,structures,Access Codes - Generic Intel Bunker,editor-catalog-structures.json#/objects/0/name,访问代码 - 通用情报碉堡,前半沿用同版本游戏简中「访问代码」（0x61e1f324）；后半 Generic Intel Bunker 为内部对象名，按通用情报碉堡译，Bunker 与同版本「指挥碉堡」一致用「碉堡」。
+enemies/gen_prospecting_drill,structures,Acquire Soil Scan Data - Prospecting Drill,editor-catalog-structures.json#/objects/1/name,获取土壤扫描数据 - 勘探钻机,前半沿用同版本「获取土壤扫描数据」（0xfa7cfb97）；后半「Prospecting Drill」沿用「勘探钻机」（0x072fd0c5，另一 ID 0x9cd57c67）。
+enemies/gen_oilpump,structures,Activate Oil Pumps - Oilpump,editor-catalog-structures.json#/objects/2/name,启动油泵,前半沿用同版本「启动油泵」（0x8765c752）；后半 Oilpump 与前段同指油泵，无额外区分信息，合并为一条。
+enemies/bug_tcs_01,structures,Activate Tcs+ Station - Bug TCS 01,editor-catalog-structures.json#/objects/3/name,启动TCS+站 - 虫族 TCS 01,前半沿用同版本「启动TCS+站」（0x70f8c1e4，另一 ID 0xec8196d9）；TCS 为设备系统缩写，保留；后半为内部站点编号，Bug 按同版本游戏简中「虫族」译，编号保留。
+enemies/activation_codes_cache_button,structures,Activation Codes Cache Button,editor-catalog-structures.json#/objects/4/name,激活码储藏箱按钮,无同版本名称候选；Activation Codes 按激活码，Cache 指存放激活码的储藏处，按储藏箱译；Button 为交互按钮。
+enemies/cyborg_alarmlight,structures,Alarmlight,editor-catalog-structures.json#/objects/5/name,警报灯,无同版本名称候选；Alarmlight 为连写内部资源名，按警报灯直译。
+enemies/ammunition_stockpile,structures,Ammunition Stockpile,editor-catalog-structures.json#/objects/6/name,弹药储备,无同版本名称候选；Ammunition 同版本作「弹药」，Stockpile 按储备译。
+enemies/cy_aa_emplacement,structures,Anti-air Emplacement - AA Emplacement,editor-catalog-structures.json#/objects/7/name,防空炮台,前后两段均沿用同版本「防空炮台」（base 0x931fddff；variant 0xb0400295，另一 ID 0xf0fb0136）；两段同义，合并为一条。
+enemies/gen_armory_button,structures,Armory Button,editor-catalog-structures.json#/objects/8/name,军械库按钮,无同版本名称候选；Armory 同版本作「军械库」，Button 为交互按钮。
+enemies/armory_generator,structures,Armory Generator - Armory Generator,editor-catalog-structures.json#/objects/9/name,军械库发电机,无同版本名称候选；两段相同，合并译「军械库发电机」；Armory 沿用同版本「军械库」。
+enemies/assembly_site_clamp,structures,Assembly Site Clamp,editor-catalog-structures.json#/objects/10/name,组装场夹具,无同版本名称候选；同版本任务文本把 Assembly 作「组装」（0xb4199822「摧毁生化人的组装单元」），Site 按场地译；Clamp 为固定夹具部件。
+enemies/assembly_site_control_room_light_01,structures,Assembly Site Control Room Light 01,editor-catalog-structures.json#/objects/11/name,组装场控制室照明灯 01,无同版本名称候选；Assembly 依同版本「组装」，Control Room 控制室，Light 照明灯，编号保留。
+enemies/assembly_site_control_room_light_02,structures,Assembly Site Control Room Light 02,editor-catalog-structures.json#/objects/12/name,组装场控制室照明灯 02,无同版本名称候选；Assembly 依同版本「组装」，Control Room 控制室，Light 照明灯，编号保留。
+enemies/assembly_site_crank,structures,Assembly Site Crank,editor-catalog-structures.json#/objects/13/name,组装场曲柄,无同版本名称候选；Assembly 依同版本「组装」，Crank 曲柄。
+enemies/cy_assembly_site_speakers,structures,Assembly Site Speakers,editor-catalog-structures.json#/objects/14/name,组装场扬声器,无同版本名称候选；Assembly 依同版本「组装」，Speakers 扬声器。
+enemies/assembly_site_steam_trigger_area,structures,Assembly Site Steam Trigger Area,editor-catalog-structures.json#/objects/15/name,组装场蒸汽触发区,无同版本名称候选；Assembly 依同版本「组装」，Steam 蒸汽，Trigger Area 触发区。
+enemies/cy_assembly_site_terminal,structures,Assembly Site Terminal - Assembly Site Terminal,editor-catalog-structures.json#/objects/16/name,组装场终端,无同版本名称候选；两段相同合并；Assembly 依同版本「组装」，Terminal 同版本作「终端」。
+enemies/cy_assembly_site_terminal_small,structures,Assembly Site Terminal Small,editor-catalog-structures.json#/objects/17/name,组装场小型终端,无同版本名称候选；Assembly 依同版本「组装」，Terminal 终端，Small 为尺寸变体，译小型。
+enemies/auto_night_light,structures,Auto Night Light,editor-catalog-structures.json#/objects/18/name,自动夜灯,无同版本名称候选；Auto 自动，Night Light 夜灯，按内部灯具名直译。
+enemies/landed_dropship,structures,Automaton Dropship - Landed Dropship,editor-catalog-structures.json#/objects/19/name,机器人运输舰 - 已降落运输舰,前半沿用同版本「机器人运输舰」（0x0019716c，另一 ID 0x5886bbca）；后半 Landed Dropship 指已降落状态，按已降落运输舰区分。
+enemies/base_light_01_head,structures,Base Light 01 Head,editor-catalog-structures.json#/objects/20/name,基地照明灯 01 灯头,灯具部件名，保留原编号。
+enemies/il_black_box,structures,Black Box,editor-catalog-structures.json#/objects/21/name,黑匣子,沿用同版本游戏简中「黑匣子」（0x7d3c7c39）。
+enemies/black_box_01,structures,Black Box - Black Box 01,editor-catalog-structures.json#/objects/22/name,黑匣子 - 黑匣子 01,前半和后半均沿用「黑匣子」（0x7d3c7c39，另 0xc77681d0、0xf1384ee2）；后半编号 01 保留以区分对象。
+enemies/blocking_chunk,structures,Blocking Chunk,editor-catalog-structures.json#/objects/23/name,阻挡块,无同版本名称候选；为不可见的碰撞阻挡体，按内部对象名直译。
+enemies/blue_corp_tool_rack_01,structures,Blue Corp Tool Rack 01,editor-catalog-structures.json#/objects/24/name,Blue Corp 工具架 01,无同版本名称候选；同版本有「SUPER EARTH ISSUED TOOL RACK」→「超级地球常规工具架」（0x9ff318e3），Tool Rack 按工具架；Blue Corp 为未能确认的厂商或内部代号，保留原字，编号保留。
+enemies/bridge_hologram_map_01,structures,Bridge Hologram Map 01,editor-catalog-structures.json#/objects/25/name,舰桥全息地图 01,无同版本名称候选；Bridge 同版本作「舰桥」，Hologram 同版本有「全息图像」，Map 地图，编号保留。
+enemies/bridge_ship_video_system,structures,Bridge Ship Video System,editor-catalog-structures.json#/objects/26/name,舰桥视频系统,无同版本名称候选；Bridge 同版本作「舰桥」，Ship 指所在舰船，Video System 视频系统，按内部对象名译。
+enemies/briefcase,structures,Briefcase,editor-catalog-structures.json#/objects/27/name,公文包,沿用同版本游戏简中「公文包」（0x77807e61）。
+enemies/bug_central_core_hole,structures,Bug Central Core Hole,editor-catalog-structures.json#/objects/28/name,虫巢中央核心洞,与中央核心、核心洞封堵体同组。
+enemies/bug_destroy_stratagem_blocker,structures,Bug Destroy Stratagem Blocker,editor-catalog-structures.json#/objects/29/name,虫族战略配备屏蔽装置（摧毁）,0x23ADf9cb 的任务句使用「战略配备屏蔽装置」。译出 Destroy 以区分变体。
+enemies/bug_spawner_base,structures,Bug Hole - Bug Spawner Base,editor-catalog-structures.json#/objects/30/name,虫穴 - 基础型,前半「Bug Hole」沿用同版本「虫穴」（0x5c675569，另一 ID 0xc35c9c56）；后半 Bug Spawner Base 为内部生成器类型，按基础型简译，以便与同族生成器区分。
+enemies/bug_spawner_bile_titan,structures,Bug Hole - Bug Spawner Bile Titan,editor-catalog-structures.json#/objects/31/name,虫穴 - 吐酸泰坦型,前半「Bug Hole」沿用同版本「虫穴」（0x5c675569，另一 ID 0xc35c9c56）；后半内部生成器类型按同版本实体名「吐酸泰坦」简译。
+enemies/bug_spawner_boomer,structures,Bug Hole - Bug Spawner Boomer,editor-catalog-structures.json#/objects/32/name,虫穴 - Boomer 型,前半「Bug Hole」沿用同版本「虫穴」（0x5c675569，另一 ID 0xc35c9c56）；Boomer 为胆汁喷涌虫（0x2ac60eba）的内部族名，同版本无对应中文实体名，按内部代号保留原字并加「型」标明生成器类型，以区分同族对象。
+enemies/bug_spawner_hiveguard,structures,Bug Hole - Bug Spawner Hiveguard,editor-catalog-structures.json#/objects/33/name,虫穴 - 虫窝护卫型,前半「Bug Hole」沿用同版本「虫穴」（0x5c675569，另一 ID 0xc35c9c56）；后半 Hiveguard 按同版本实体名「虫窝护卫」简译。
+enemies/bug_spawner_hunter,structures,Bug Hole - Bug Spawner Hunter,editor-catalog-structures.json#/objects/34/name,虫穴 - 追猎虫型,前半「Bug Hole」沿用同版本「虫穴」（0x5c675569，另一 ID 0xc35c9c56）；后半 Hunter 按同版本实体名「追猎虫」简译。
+enemies/bug_spawner_prowler,structures,Bug Hole - Bug Spawner Prowler,editor-catalog-structures.json#/objects/35/name,虫穴 - 潜掠虫型,前半「Bug Hole」沿用同版本「虫穴」（0x5c675569，另一 ID 0xc35c9c56）；后半 Prowler 按同版本实体名「潜掠虫」（0x7de7e937）简译。
+enemies/bug_spawner_scavenger,structures,Bug Hole - Bug Spawner Scavenger,editor-catalog-structures.json#/objects/36/name,虫穴 - 食腐虫型,前半「Bug Hole」沿用同版本「虫穴」（0x5c675569，另一 ID 0xc35c9c56）；后半 Scavenger 按同版本实体名「食腐虫」简译。
+enemies/bug_spawner_scavenger_captive,structures,Bug Hole - Bug Spawner Scavenger Captive,editor-catalog-structures.json#/objects/37/name,虫穴 - 捕获食腐虫型,前半「Bug Hole」沿用同版本「虫穴」（0x5c675569，另一 ID 0xc35c9c56）；后半 Scavenger Captive 为捕获变体，Captive 按捕获简译，保留以区分同级生成器。
+enemies/bug_spawner_spitter,structures,Bug Hole - Bug Spawner Spitter,editor-catalog-structures.json#/objects/38/name,虫穴 - 吐沫虫型,前半「Bug Hole」沿用同版本「虫穴」（0x5c675569，另一 ID 0xc35c9c56）；后半 Spitter 按同版本实体名「胆汁吐沫虫」的词干简译「吐沫虫」。
+enemies/bug_spawner_warrior,structures,Bug Hole - Bug Spawner Warrior,editor-catalog-structures.json#/objects/39/name,虫穴 - 武斗虫型,前半「Bug Hole」沿用同版本「虫穴」（0x5c675569，另一 ID 0xc35c9c56）；后半 Warrior 按同版本实体名「武斗虫」简译。
+enemies/bug_spawner_warrior_captive,structures,Bug Hole - Bug Spawner Warrior Captive,editor-catalog-structures.json#/objects/40/name,虫穴 - 捕获武斗虫型,前半「Bug Hole」沿用同版本「虫穴」（0x5c675569，另一 ID 0xc35c9c56）；后半 Captive 指捕获变体，按捕获简译，保留以区分同级生成器。
+enemies/bug_spawner_warrior_ceiling,structures,Bug Hole - Bug Spawner Warrior Ceiling,editor-catalog-structures.json#/objects/41/name,虫穴 - 洞顶武斗虫型,前半「Bug Hole」沿用同版本「虫穴」（0x5c675569，另一 ID 0xc35c9c56）；后半 Ceiling 指生成位置在洞顶，按洞顶简译，具体含义待二审确认。
+enemies/bug_spawner_warrior_tutorial,structures,Bug Hole - Bug Spawner Warrior Tutorial,editor-catalog-structures.json#/objects/42/name,虫穴 - 教程武斗虫型,前半「Bug Hole」沿用同版本「虫穴」（0x5c675569，另一 ID 0xc35c9c56）；后半 Tutorial 指教程关变体，按教程简译。
+enemies/bug_tcs_spawner,structures,Bug Hole - Bug TCS Spawner,editor-catalog-structures.json#/objects/43/name,虫穴 - TCS 型,前半「Bug Hole」沿用同版本「虫穴」（0x5c675569，另一 ID 0xc35c9c56）；后半 Bug TCS Spawner 为内部生成器类型，TCS 为设备系统缩写，保留；按 TCS 型简译。
+enemies/mechanical_bughole,structures,Bug Hole - Mechanical Bughole,editor-catalog-structures.json#/objects/44/name,虫穴 - 机械型,前半「Bug Hole」沿用同版本「虫穴」（0x5c675569，另一 ID 0xc35c9c56）；后半 Mechanical Bughole 为内部机械虫穴变体（该对象归超级地球），按机械型简译。
+enemies/mechanical_bughole_scavenger,structures,Bug Hole - Mechanical Bughole Scavenger,editor-catalog-structures.json#/objects/45/name,虫穴 - 机械食腐虫型,前半「Bug Hole」沿用同版本「虫穴」（0x5c675569，另一 ID 0xc35c9c56）；后半为机械虫穴变体的食腐虫生成器，按机械加食腐虫简译。
+enemies/bug_stratagem_blocker,structures,Bug Stratagem Blocker,editor-catalog-structures.json#/objects/46/name,虫族战略配备屏蔽装置,无同版本名称候选；Stratagem Blocker 依同版本「关闭战略配备屏蔽装置」作「战略配备屏蔽装置」（0x23adf9cb），Bug 按同版本「虫族」译。
+enemies/bug_tcs_01_terminal,structures,Bug TCS 01 Terminal - Bug TCS 01 Terminal,editor-catalog-structures.json#/objects/47/name,虫族 TCS 01 终端,无同版本名称候选；两段相同，合并为一条；TCS 缩写和编号 01 保留，Terminal 同版本作「终端」，Bug 按「虫族」译。
+enemies/bug_tcs_01_terminal_screen,structures,Bug TCS 01 Terminal Screen,editor-catalog-structures.json#/objects/48/name,虫族 TCS 01 终端屏幕,无同版本名称候选；TCS 缩写和编号保留，Terminal 终端，Screen 屏幕，Bug 作「虫族」。
+enemies/bug_tcs_01_terminal_screen_a,structures,Bug TCS 01 Terminal Screen A,editor-catalog-structures.json#/objects/49/name,虫族 TCS 01 终端屏幕 A,无同版本名称候选；A 为屏幕分区标识，保留原字以区分 A、B、C。
+enemies/bug_tcs_01_terminal_screen_b,structures,Bug TCS 01 Terminal Screen B,editor-catalog-structures.json#/objects/50/name,虫族 TCS 01 终端屏幕 B,无同版本名称候选；B 为屏幕分区标识，保留原字以区分 A、B、C。
+enemies/bug_tcs_01_terminal_screen_c,structures,Bug TCS 01 Terminal Screen C,editor-catalog-structures.json#/objects/51/name,虫族 TCS 01 终端屏幕 C,无同版本名称候选；C 为屏幕分区标识，保留原字以区分 A、B、C。
+enemies/bug_tcs_02_terminal,structures,Bug TCS 02 Terminal - Bug TCS 02 Terminal,editor-catalog-structures.json#/objects/52/name,虫族 TCS 02 终端,无同版本名称候选；两段相同，合并为一条；TCS 缩写和编号 02 保留，Terminal 终端，Bug 作「虫族」。
+enemies/bug_tcs_02_terminal_screen,structures,Bug TCS 02 Terminal Screen,editor-catalog-structures.json#/objects/53/name,虫族 TCS 02 终端屏幕,无同版本名称候选；TCS 缩写和编号保留，Terminal 终端，Screen 屏幕，Bug 作「虫族」。
+enemies/colony_spawner_base,structures,Bulk Fabricator - Colony Spawner Base,editor-catalog-structures.json#/objects/54/name,巨型构筑者 - 拓殖地生成器（基础型）,基础名 0x26683cae；变体沿用生成器，并译出 Base。
+enemies/bunker_activation_codes,structures,Bunker Activation Codes,editor-catalog-structures.json#/objects/55/name,碉堡激活码,无同版本名称候选；Bunker 按同版本「碉堡」（指挥碉堡、碉堡炮台）译，Activation Codes 按激活码。
+enemies/bunker_cache,structures,Bunker Cache,editor-catalog-structures.json#/objects/56/name,碉堡储藏箱,无同版本名称候选；Bunker 按「碉堡」，Cache 指碉堡内储藏处，按储藏箱译。
+enemies/bureau_terminal,structures,Bureau Terminal,editor-catalog-structures.json#/objects/57/name,办公终端,无同版本名称候选；Terminal 同版本作「终端」，Bureau 指未能确认的城市办公设施，暂按办公译，待二审。
+enemies/gen_button,structures,Button,editor-catalog-structures.json#/objects/58/name,按钮,无同版本名称候选；交互按钮，按按钮直译。
+enemies/cache_button,structures,Cache Button,editor-catalog-structures.json#/objects/59/name,储藏箱按钮,无同版本名称候选；Cache 指储藏箱，Button 交互按钮；与同批「激活码储藏箱按钮」以激活码限定区分。
+enemies/cache_button_left,structures,Cache Button Left,editor-catalog-structures.json#/objects/60/name,储藏箱按钮（左）,无同版本名称候选；Left 指示方位变体，按左侧简化，与同批「储藏箱按钮」区分。
+enemies/cache_interactable_box,structures,Cache Interactable Box,editor-catalog-structures.json#/objects/61/name,可互动储藏箱,无同版本名称候选；Interactable 依同版本「INTERACT」作「互动」，Cache 储藏箱；按可互动的储藏箱译。
+enemies/il_cannon_crank_vertical,structures,Cannon Crank Vertical,editor-catalog-structures.json#/objects/62/name,加农炮垂直曲柄,无同版本名称候选；Cannon 同版本有「加农炮台」，Crank 曲柄，Vertical 垂直；为光能者城市加农炮的摇柄部件。
+enemies/cape_dispenser,structures,Cape Dispenser,editor-catalog-structures.json#/objects/63/name,披肩发放机,无同版本名称候选；Cape 同版本作「披肩」，Dispenser 按发放机译；该城市设施名无既有译法，待二审。
+enemies/capital_defense_building,structures,Capital Defense Building,editor-catalog-structures.json#/objects/64/name,首都防御建筑,无同版本名称候选；Capital 按首都，Defense 参照同版本「城市保卫状态」用「防御」，Building 建筑；属首都城市防御设施。
+enemies/capital_defense_pillar,structures,Capital Defense Pillar,editor-catalog-structures.json#/objects/65/name,首都防御支柱,无同版本名称候选；同「首都防御建筑」，Pillar 支柱。
+enemies/capital_defense_tower,structures,Capital Defense Tower,editor-catalog-structures.json#/objects/66/name,首都防御塔,无同版本名称候选；同「首都防御建筑」，Tower 塔。
+enemies/cargo_container,structures,Cargo Container,editor-catalog-structures.json#/objects/67/name,货物集装箱,沿用同版本游戏简中「货物集装箱」（0xfe86c989）。
+enemies/cctv_camera,structures,Cctv Camera,editor-catalog-structures.json#/objects/68/name,监控摄像头,无同版本名称候选；CCTV 为监控摄像的通用缩写，Camera 按摄像头译；按监控摄像头意译，如须保留缩写可改「CCTV 摄像头」，待二审。
+enemies/central_core_hole_plug,structures,Central Core Hole Plug,editor-catalog-structures.json#/objects/69/name,中央核心洞封堵体,保留部件名的名词性。
+enemies/central_core_hole_plug_nav,structures,Central Core Hole Plug Nav,editor-catalog-structures.json#/objects/70/name,中央核心洞封堵体（导航网格）,Nav 区分导航网格变体。
+enemies/bug_darkfluid_backpack,structures,Chemical Backpack - Bug Darkfluid Backpack,editor-catalog-structures.json#/objects/71/name,装有化学武器的背包 - 虫族暗液体背包,前半沿用同版本「装有化学武器的背包」（0xb6122be8）；后半为虫族变体，Darkfluid 同版本作「暗液体」（如「暗液体容器」0x8d4f1d16），Bug 作「虫族」。
+enemies/chemicals_backpack,structures,Chemical Backpack - Chemicals Backpack,editor-catalog-structures.json#/objects/72/name,装有化学武器的背包 - 化学品背包,前半沿用「装有化学武器的背包」（0xb6122be8）；后半 Chemicals Backpack 指化学品变体，按化学品背包译，以与虫族暗液体背包区分。
+enemies/il_city_cannon,structures,City Cannon,editor-catalog-structures.json#/objects/73/name,行星防御加农炮,无本对象名称候选；同版本任务文本把城市中由终端抬升的同类加农炮称「行星防御加农炮」（0xcb38cfd9「使用终端抬升行星防御加农炮」），据此沿用该名。
+enemies/city_cannon_lock,structures,City Cannon Lock,editor-catalog-structures.json#/objects/74/name,行星防御加农炮锁定装置,无本对象名称候选；Cannon 名沿用同批「行星防御加农炮」，Lock 按锁定装置译。
+enemies/il_city_cannon_terminal,structures,City Cannon Terminal - City Cannon Terminal,editor-catalog-structures.json#/objects/75/name,行星防御加农炮终端,无本对象名称候选；两段相同，合并为一条；Cannon 名沿用「行星防御加农炮」，Terminal 终端。
+enemies/city_car,structures,City Car,editor-catalog-structures.json#/objects/76/name,城市汽车,无同版本名称候选；为城市民用车辆道具，按城市汽车直译。
+enemies/civilian_spawner,structures,Civilian Spawner,editor-catalog-structures.json#/objects/77/name,平民生成器,无同版本名称候选；Civilian 同版本作「平民」（0x9ba27878），Spawner 按生成器译，属内部生成点。
+enemies/il_scrambler_battery,structures,Cognitive Disruptor Battery - Scrambler Battery,editor-catalog-structures.json#/objects/78/name,感知干扰器电池 - 扰频器电池,前半 Cognitive Disruptor 同版本作「感知干扰器」（0x6869dcee）；后半 Scrambler 同版本作「扰频器」（0x6d9d72f8）；两段为同类装备的不同叫法，保留以区分。
+enemies/cy_factory_world_access_point_icon,structures,Collect Black Box - Factory World Access Point Icon,editor-catalog-structures.json#/objects/79/name,收集黑匣子 - 工厂星球接入点图标,前半沿用「收集黑匣子」（0xd2b2cd04）；后半 Factory World Access Point Icon 为工厂星球接入点图标，属内部对象名，按语义简译。
+enemies/il_collect_black_box_terminal,structures,Collect Black Box Terminal - Collect Black Box Terminal,editor-catalog-structures.json#/objects/80/name,黑匣子收集终端,无同版本名称候选；两段相同，合并为一条；Collect Black Box 同版本有「收集黑匣子」，Terminal 终端。
+enemies/collect_data_drop_off,structures,Collect Data Drop Off,editor-catalog-structures.json#/objects/81/name,数据收集交付点,无同版本名称候选；Collect Data 按数据收集，Drop Off 依同版本「Delivery Point」→「交付点」（0xe9370050）译交付点。
+enemies/objective_collect_data_terminal,structures,Collect Data Terminal - Collect Data Terminal,editor-catalog-structures.json#/objects/82/name,数据收集终端,无同版本名称候选；两段相同，合并为一条；Terminal 同版本作「终端」。
+enemies/gen_collect_data,structures,Collect Encrypted Hard Drive - Collect Data,editor-catalog-structures.json#/objects/83/name,收集加密硬盘 - 收集数据,前半沿用同版本「收集加密硬盘」（0xc1edb443）；后半 Collect Data 为内部任务或对象标签，按收集数据保留以区分。
+enemies/objective_colony_relay_alarm_light,structures,Colony Relay Alarm Light,editor-catalog-structures.json#/objects/84/name,拓殖地中继警报灯,无本对象名称候选；Colony 同版本作「拓殖地」，Relay 中继，Alarm Light 警报灯；同版本任务文本把 Colony Relay 目标基础名作「中继塔」（0x5c55ca21）。
+enemies/objective_colony_relay_terminal,structures,Colony Relay Terminal - Colony Relay Terminal,editor-catalog-structures.json#/objects/85/name,拓殖地中继终端,无本对象名称候选；两段相同，合并为一条；Colony 拓殖地，Relay 中继，Terminal 终端；与「拓殖地中继塔终端」以是否有 Tower 区分。
+enemies/objective_colony_relay_tower_light,structures,Colony Relay Tower Light,editor-catalog-structures.json#/objects/86/name,拓殖地中继塔灯,无本对象名称候选；Tower 塔，Light 灯；按中继塔灯译，以与同批「拓殖地中继警报灯」区分。
+enemies/objective_colony_relay_tower_terminal,structures,Colony Relay Tower Terminal,editor-catalog-structures.json#/objects/87/name,拓殖地中继塔终端,无本对象名称候选；Tower 塔，Terminal 终端；与「拓殖地中继终端」以中继塔区分。
+enemies/colony_sign_01,structures,Colony Sign 01,editor-catalog-structures.json#/objects/88/name,拓殖地标牌 01,无同版本名称候选；Colony 拓殖地，Sign 依同版本「WELCOME SIGN」→「欢迎标牌」（0xb6c981e8）作标牌，编号保留。
+enemies/command_bunker,structures,Command Bunker,editor-catalog-structures.json#/objects/89/name,指挥碉堡,沿用同版本游戏简中「指挥碉堡」（0x0ea99e32）。
+enemies/command_bunker_side,structures,Command Bunker Side,editor-catalog-structures.json#/objects/90/name,指挥碉堡侧面,无同版本名称候选；Bunker 沿用同版本「指挥碉堡」（0x0ea99e32），Side 为侧面部件。
+enemies/cyborg_command_bunker_spawner,structures,Command Bunker Spawner,editor-catalog-structures.json#/objects/91/name,指挥碉堡生成器,无同版本名称候选；Bunker 沿用「指挥碉堡」，Spawner 按生成器译，为内部生成点对象。
+enemies/command_bunker_top,structures,Command Bunker Top,editor-catalog-structures.json#/objects/92/name,指挥碉堡顶部,无同版本名称候选；Bunker 沿用「指挥碉堡」，Top 为顶部部件。
+enemies/artifact_sample_01,structures,Common Sample - Artifact Sample 01,editor-catalog-structures.json#/objects/93/name,普通样本 - 古物样本 01,前半沿用同版本「普通样本」（0x2925099b，另一 ID 0xc8db2673）；后半 Artifact 同版本作「古物」，Sample 样本，编号保留。
+enemies/automaton_enemy_sample_01,structures,Common Sample - Automaton Enemy Sample 01,editor-catalog-structures.json#/objects/94/name,普通样本 - 机器人敌人样本 01,前半沿用同版本「普通样本」（0x2925099b，另一 ID 0xc8db2673）；后半 Automaton 按「机器人」，Enemy 敌人，Sample 样本，编号保留。
+enemies/automaton_sample_01,structures,Common Sample - Automaton Sample 01,editor-catalog-structures.json#/objects/95/name,普通样本 - 机器人样本 01,前半沿用同版本「普通样本」（0x2925099b，另一 ID 0xc8db2673）；后半 Automaton Sample 按机器人样本译，编号保留。
+enemies/bio_sample_01,structures,Common Sample - Bio Sample 01,editor-catalog-structures.json#/objects/96/name,普通样本 - 生物样本 01,前半沿用同版本「普通样本」（0x2925099b，另一 ID 0xc8db2673）；后半 Bio Sample 同版本有「生物样本」，编号保留。
+enemies/bug_enemy_sample_01,structures,Common Sample - Bug Enemy Sample 01,editor-catalog-structures.json#/objects/97/name,普通样本 - 虫族敌人样本 01,前半沿用同版本「普通样本」（0x2925099b，另一 ID 0xc8db2673）；后半 Bug 按同版本「虫族」，Enemy 敌人，Sample 样本，编号保留。
+enemies/bug_sample_01,structures,Common Sample - Bug Sample 01,editor-catalog-structures.json#/objects/98/name,普通样本 - 虫族样本 01,前半沿用同版本「普通样本」（0x2925099b，另一 ID 0xc8db2673）；后半 Bug Sample 按虫族样本译，编号保留。
+enemies/illuminate_enemy_sample_01,structures,Common Sample - Enemy Sample 01,editor-catalog-structures.json#/objects/99/name,普通样本 - 敌人样本 01,前半沿用同版本「普通样本」（0x2925099b，另一 ID 0xc8db2673）；该对象为光能者敌方样本（示例 ID illuminate_enemy_sample_01），后半 Enemy Sample 按敌人样本译，未加阵营以免与机器人、虫族样本混淆。
+enemies/tech_sample_01,structures,Common Sample - Tech Sample 01,editor-catalog-structures.json#/objects/100/name,普通样本 - 科技样本 01,前半沿用同版本「普通样本」（0x2925099b，另一 ID 0xc8db2673）；后半 Tech Sample 同版本有「科技样本」，编号保留。
+enemies/communications_relay,structures,Communications Relay,editor-catalog-structures.json#/objects/101/name,通信中继站,无本对象名称候选；同版本任务文本「将黑匣子转移至通信中继站」把 Communications Relay 作「通信中继站」（0xbb090f3f），据此沿用。
+enemies/computer_tablet,structures,Computer Tablet,editor-catalog-structures.json#/objects/102/name,平板电脑,无同版本名称候选；Computer Tablet 按平板电脑译，属城市道具名，待二审。
+enemies/il_flesh_labs,structures,Condemn Illicit Experiments - Flesh Labs,editor-catalog-structures.json#/objects/103/name,谴责非法实验 - 血肉实验室,前半沿用同版本「谴责非法实验」（0x35548234）；后半 Flesh Labs 为内部对象名，按血肉实验室简译。
+enemies/automaton_super_sample_01,structures,Confidential Data - Automaton Super Sample 01,editor-catalog-structures.json#/objects/104/name,机密数据 - 机器人超级样本 01,前半沿用「机密数据」（0x23e53403，另 0x6977a6e1、0xa6eba814、0xe4d5c424）；后半 Super Sample 同版本作「超级样本」（0xdc199a0e），Automaton 按「机器人」，编号保留。
+enemies/cy_control_tower,structures,Control Tower,editor-catalog-structures.json#/objects/105/name,控制塔,无本对象名称候选；同版本任务文本「使用终端破坏控制塔」把 Control Tower 作「控制塔」（0x3e7faa0f），据此沿用。
+enemies/control_tower_delivery_drop_off,structures,Control Tower Delivery Drop Off,editor-catalog-structures.json#/objects/106/name,控制塔交付点,无同版本名称候选；Control Tower 同版本作「控制塔」，Delivery Drop Off 参照「Delivery Point」→「交付点」（0xe9370050）译交付点。
+enemies/objective_control_tower_terminal,structures,Control Tower Terminal - Control Tower Terminal,editor-catalog-structures.json#/objects/107/name,控制塔终端,无同版本名称候选；两段相同，合并为一条；Control Tower 控制塔，Terminal 终端。
+enemies/cy_convoy_end_marker,structures,Convoy End Marker,editor-catalog-structures.json#/objects/108/name,车队终点标记,无同版本名称候选；Convoy 同版本作「车队」（0x2e539111「车队目的地」），End Marker 按终点标记译。
+enemies/cy_obj_asset_cooling_pipe,structures,Cooling Pipe,editor-catalog-structures.json#/objects/109/name,冷却管道,无同版本名称候选；Cooling Pipe 按冷却管道直译，属机器人物体部件。
+enemies/cy_obj_asset_cooling_pipe_assembly_site,structures,Cooling Pipe Assembly Site,editor-catalog-structures.json#/objects/110/name,冷却管道组装场,无同版本名称候选；Cooling Pipe 按冷却管道，Assembly 依同版本「组装」译，Site 场地；属机器人冷却设施部件。
+enemies/cy_obj_asset_cooling_pipe_large,structures,Cooling Pipe Large,editor-catalog-structures.json#/objects/111/name,大型冷却管道,无同版本名称候选；Cooling Pipe 按冷却管道，Large 为尺寸变体按大型前置；属机器人冷却设施部件。
+enemies/cy_obj_asset_cooling_pipe_medium,structures,Cooling Pipe Medium,editor-catalog-structures.json#/objects/112/name,中型冷却管道,无同版本名称候选；Cooling Pipe 按冷却管道，Medium 为尺寸变体按中型前置；属机器人冷却设施部件。
+enemies/cyborg_cooling_structure,structures,Cooling Tower - Cooling Structure,editor-catalog-structures.json#/objects/113/name,冷却塔 - 冷却结构,无同版本名称候选；前半 Cooling Tower 按冷却塔译，后半 Cooling Structure 为内部对象名按冷却结构译；两段分别指塔体与结构件，保留以区分。
+enemies/cy_obj_asset_cooling_valve,structures,Cooling Valve,editor-catalog-structures.json#/objects/114/name,冷却阀,无同版本名称候选；Cooling 冷却，Valve 阀；属机器人冷却设施部件。
+enemies/cy_core_production_button,structures,Core Production Button,editor-catalog-structures.json#/objects/115/name,核心生产按钮,无同版本名称候选；Core Production 核心生产，Button 为交互按钮。
+enemies/il_crashed_harvester,structures,Crashed Harvester,editor-catalog-structures.json#/objects/116/name,坠毁猎杀器,Harvester 沿用同版本「猎杀器」（0x24bb3f2d）；Crashed 按坠毁译，属光能者残骸对象。
+enemies/cryo_chamber,structures,Cryo Chamber,editor-catalog-structures.json#/objects/117/name,低温室,无同版本名称候选；Cryo 按低温译，Chamber 室；与同批「低温舱」以室/舱区分。
+enemies/cryo_pod,structures,Cryo Pod,editor-catalog-structures.json#/objects/118/name,低温舱,无同版本名称候选；Cryo 低温，Pod 舱；与同批「低温室」以舱/室区分。
+enemies/cryo_rocket,structures,Cryo Rocket,editor-catalog-structures.json#/objects/119/name,低温火箭,无同版本名称候选；Cryo 低温，Rocket 火箭；属超级地球内部对象名。
+enemies/bug_tcs_02,structures,Deactivate Termicide Tower - Bug TCS 02,editor-catalog-structures.json#/objects/120/name,关闭灭虫终结塔 - 虫族 TCS 02,前半沿用同版本「关闭灭虫终结塔」（0xe9bb27d3）；后半 Bug TCS 02 为内部对象标识，TCS 为设备系统缩写保留，Bug 按同版本「虫族」译，编号 02 保留。
+enemies/debug_store_screen,structures,Debug Store Screen,editor-catalog-structures.json#/objects/121/name,调试商店屏幕,无同版本名称候选；Debug 调试，Store 商店，Screen 屏幕；为编辑器调试用界面对象。
+enemies/defend_horde_silo,structures,Defend Horde Silo,editor-catalog-structures.json#/objects/122/name,保卫群袭发射井,按同版本 0x15b0bd84「保卫」及 0x5d1faae6「群袭」。
+enemies/defend_horde_terminal,structures,Defend Horde Terminal - Defend Horde Terminal,editor-catalog-structures.json#/objects/123/name,保卫群袭终端,相同的两段合并。按同版本 0x15b0bd84「保卫」及 0x5d1faae6「群袭」。
+enemies/gen_delivery_drop_off,structures,Delivery Drop Off,editor-catalog-structures.json#/objects/124/name,交付点,无同版本名称候选；Drop Off 依同版本「Delivery Point」→「交付点」（0xe9370050）译交付点。
+enemies/delivery_drop_off_upload,structures,Delivery Drop Off Upload,editor-catalog-structures.json#/objects/125/name,交付点上传,无同版本名称候选；Drop Off 依「交付点」（0xe9370050），Upload 上传；指交付点的上传交互。
+enemies/il_delivery_dropoff_blackbox,structures,Delivery Dropoff Blackbox,editor-catalog-structures.json#/objects/126/name,黑匣子交付点,前半 Blackbox 沿用同版本「黑匣子」（0x7d3c7c39）；后半 Dropoff 依「交付点」（0xe9370050）；属光能者任务对象。
+enemies/gen_delivery_location,structures,Delivery Location,editor-catalog-structures.json#/objects/127/name,交付地点,无同版本名称候选；Delivery 交付，Location 地点。
+enemies/deploy_flag_area_marker,structures,Deploy Flag Area Marker,editor-catalog-structures.json#/objects/128/name,部署旗帜区域标记,无同版本名称候选；Deploy 部署，Flag 旗帜，Area Marker 区域标记。
+enemies/deploy_flag_area_marker_bot_base,structures,Deploy Flag Area Marker Bot Base,editor-catalog-structures.json#/objects/129/name,部署旗帜区域标记（机器人基地）,无同版本名称候选；Bot Base 为内部变体标识，Bot 按「机器人」、Base 基地译，括号保留以区分其余变体。
+enemies/deploy_flag_area_marker_bug_hive,structures,Deploy Flag Area Marker Bug Hive,editor-catalog-structures.json#/objects/130/name,部署旗帜区域标记（虫族巢穴）,无同版本名称候选；Bug Hive 为内部变体标识，Bug 按同版本「虫族」、Hive 按巢穴译，括号保留以区分。
+enemies/deploy_flag_area_marker_tut_intro,structures,Deploy Flag Area Marker Tut Intro,editor-catalog-structures.json#/objects/131/name,部署旗帜区域标记（教程开场）,无同版本名称候选；Tut Intro 为 Tutorial Intro 内部缩写，按教程开场译，括号保留以区分。
+enemies/gen_seismic_probe,structures,Deploy Seismic Probe - Seismic Probe,editor-catalog-structures.json#/objects/132/name,部署地震探测仪 - 地震探测仪,前半沿用「部署地震探测仪」（0x2f45aeaa）；后半 Seismic Probe 沿用同版本「地震探测仪」（0x135cf4fc、0x8c4f940b）；两段分别对应任务提示与对象名，保留以便区分。
+enemies/cy_destroy_control_tower,structures,Destroy Air Base Control Tower - Destroy Control Tower,editor-catalog-structures.json#/objects/133/name,摧毁航空基地控制塔 - 摧毁控制塔,前半沿用「摧毁航空基地控制塔」（0x6245006f）；后半 Destroy Control Tower 为变体显示名，Control Tower 沿用同版本「控制塔」（0x3e7faa0f）。
+enemies/cy_destroy_command_bunker,structures,Destroy Automaton Command Bunker - Destroy Command Bunker,editor-catalog-structures.json#/objects/134/name,摧毁机器人指挥碉堡 - 摧毁指挥碉堡,前半沿用「摧毁机器人指挥碉堡」（0x85dd3f76）；后半沿用「摧毁指挥碉堡」（0xf3351bde）；两段分别为基地与变体显示名，保留区分。
+enemies/cy_shutdown_grinder,structures,Destroy Bio-processors - Shutdown Grinder,editor-catalog-structures.json#/objects/135/name,摧毁生物处理器 - 关闭研磨机,前半沿用「摧毁生物处理器」（0x3f57eae3）；后半 Shutdown Grinder 为内部变体名，Grinder 按同批「研磨机」译，Shutdown 关闭。
+enemies/objective_destroy_communication_terminal,structures,Destroy Communication Terminal - Destroy Communication Terminal,editor-catalog-structures.json#/objects/136/name,摧毁通信终端,两段相同合并；无同版本名称候选；Communication 通信，Terminal 同版本作「终端」。
+enemies/content/objectives/obj_cyborgs/cyborg_orbital_cannon/cy_orbital_cannon,structures,Destroy Counter-orbital Cannon - Orbital Cannon,editor-catalog-structures.json#/objects/137/name,摧毁反轨道加农炮 - 轨道加农炮,前半沿用「摧毁反轨道加农炮」（0x01ede324）；后半 Orbital Cannon 为同类对象变体显示名，按轨道加农炮译以区分。
+enemies/content/objectives/obj_cyborgs/entities/cy_orbital_cannon/cy_orbital_cannon,structures,Destroy Counter-orbital Cannon - Orbital Cannon,editor-catalog-structures.json#/objects/138/name,摧毁反轨道加农炮 - 轨道加农炮,前半沿用「摧毁反轨道加农炮」（0x01ede324）；后半 Orbital Cannon 为同类对象变体显示名，按轨道加农炮译以区分。
+enemies/cy_destroy_airbase,structures,Destroy Dropships - Destroy Airbase,editor-catalog-structures.json#/objects/139/name,摧毁运输舰 - 摧毁航空基地,前半沿用「摧毁运输舰」（0xdd3db6a8）；后半 Destroy Airbase 为内部任务变体名，Airbase 按航空基地译（参照同批「航空基地控制塔」），保留区分。
+enemies/bug_purge_hatchery,structures,Destroy Eggs - Bug Purge Hatchery,editor-catalog-structures.json#/objects/140/name,摧毁虫卵 - 虫族清除孵化场,前半沿用「摧毁虫卵」（0x67bbd785）；后半 Bug Purge Hatchery 为内部目标变体名，Bug 按同版本「虫族」，Purge 清除，Hatchery 孵化场。
+enemies/cy_destroy_factories,structures,Destroy Factories,editor-catalog-structures.json#/objects/141/name,摧毁工厂,无同版本名称候选；Destroy 摧毁，Factories 工厂（复数）；属机器人设施目标。
+enemies/cy_objective_destroy_factory_terminal,structures,Destroy Factory Terminal - Destroy Factory Terminal,editor-catalog-structures.json#/objects/142/name,摧毁工厂终端,两段相同合并；无同版本名称候选；Factory 工厂，Terminal 终端。
+enemies/cy_destroy_fuel,structures,Destroy Fuel Reserves - Destroy Fuel,editor-catalog-structures.json#/objects/143/name,销毁燃料储备 - 销毁燃料,前半沿用「销毁燃料储备」（0x02b0f1b4）；后半 Destroy Fuel 为变体显示名，动词随前段用「销毁」，Fuel 燃料。
+enemies/gen_destroy_research_station,structures,Destroy Rogue Research Station - Destroy Research Station,editor-catalog-structures.json#/objects/144/name,摧毁叛变科研站 - 摧毁科研站,前半沿用「摧毁叛变科研站」（0xf2a20ae2）；后半 Destroy Research Station 为变体显示名，按摧毁科研站译以区分。
+enemies/cy_destroy_ammo,structures,Destroy Stockpiled Ammunition - Destroy Ammo,editor-catalog-structures.json#/objects/145/name,摧毁库存弹药 - 摧毁弹药,前半沿用「摧毁库存弹药」（0xcb4ecd2b）；后半 Destroy Ammo 为变体显示名，Ammo 弹药，按摧毁弹药以区分。
+enemies/cy_destroy_communication,structures,Destroy Transmission Network - Destroy Communication,editor-catalog-structures.json#/objects/146/name,摧毁传输网络 - 摧毁通信,前半沿用「摧毁传输网络」（0xfb9027ca）；后半 Destroy Communication 为内部变体名，按摧毁通信译以区分；与同批「摧毁通信终端」非同一对象。
+enemies/se_destroyer_supportcannon_missile_launcher,structures,Destroyer Supportcannon Missile Launcher,editor-catalog-structures.json#/objects/147/name,驱逐舰支援加农炮导弹发射器,无同版本名称候选；Destroyer 按同版本「超级驱逐舰」的驱逐舰译；Supportcannon 为连写内部部件名，按支援加农炮拆译；Missile Launcher 导弹发射器；待裁定。
+enemies/cy_detector_tower,structures,Detector Tower,editor-catalog-structures.json#/objects/148/name,探测塔,沿用同版本游戏简中「探测塔」（0xa3a58ef0）。
+enemies/cy_destroy_detector_tower,structures,Detector Tower - Destroy Detector Tower,editor-catalog-structures.json#/objects/149/name,探测塔 - 摧毁探测塔,前半沿用「探测塔」（0xa3a58ef0）；后半 Destroy Detector Tower 为摧毁任务显示名，按摧毁探测塔译以区分。
+enemies/door_01,structures,Door 01,editor-catalog-structures.json#/objects/150/name,门 01,无同版本名称候选；Door 门，01 为编号保留；属超级地球内部建筑部件；与同批「大门 01」以门/大门区分。
+enemies/door_light,structures,Door Light,editor-catalog-structures.json#/objects/151/name,门灯,无同版本名称候选；Door 门，Light 灯；与同批「大门灯 01」以门/大门区分。
+enemies/drone_camera,structures,Drone Camera,editor-catalog-structures.json#/objects/152/name,无人机摄像头,无同版本名称候选；Drone 无人机，Camera 摄像头。
+enemies/tut_intro_mission,structures,Earn Your Helldiver Cape - Tut Intro Mission,editor-catalog-structures.json#/objects/153/name,努力赢得绝地潜兵披肩 - 教程开场任务,前半沿用「努力赢得绝地潜兵披肩」（0x40542c99）；后半 Tut Intro Mission 为内部任务标识，Tut Intro 按教程开场、Mission 任务译。
+enemies/bug_assassinate_striders,structures,Eliminate Bile Titan - Bug Assassinate Striders,editor-catalog-structures.json#/objects/154/name,消灭吐酸泰坦 - 虫族刺杀 Striders,前半沿用「消灭吐酸泰坦」（0x1106b59e）；后半 Bug Assassinate Striders 为内部任务对象名，Bug 按同版本「虫族」，Assassinate 按刺杀译以与前半区分；Striders 未能确认对应实体，保留原字；待裁定。
+enemies/bug_assassinate_commander,structures,Eliminate Brood Commander - Bug Assassinate Commander,editor-catalog-structures.json#/objects/155/name,消灭虫族指挥官 - 虫族刺杀指挥官,前半沿用「消灭虫族指挥官」（0x39611ee3）；后半为内部任务对象名，Bug 按同版本「虫族」，Assassinate 按刺杀译以区分。
+enemies/bug_assassinate_chargers,structures,Eliminate Charger - Bug Assassinate Chargers,editor-catalog-structures.json#/objects/156/name,消灭强袭虫 - 虫族刺杀强袭虫,前半沿用「消灭强袭虫」（0xb64588df）；后半为内部任务对象名，Chargers 按同版本「强袭虫」，Assassinate 刺杀。
+enemies/cy_assassinate_devastator,structures,Eliminate Devastator - Assassinate Devastator,editor-catalog-structures.json#/objects/157/name,消灭蹂躏者 - 刺杀蹂躏者,前半沿用「消灭蹂躏者」（0x2493d364）；后半 Assassinate Devastator 为内部任务名，按刺杀蹂躏者译以区分。
+enemies/cy_assassinate_fabricator,structures,Eliminate Factory Strider - Assassinate Fabricator,editor-catalog-structures.json#/objects/158/name,消灭移动工厂 - 刺杀 Fabricator,前半沿用「消灭移动工厂」（0x43f25767）；后半 Assassinate Fabricator 为内部任务名，Fabricator 在此指移动工厂目标，与建筑「构筑者」（0x3d58e32f）同名不同物，保留原字以免混淆；待裁定。
+enemies/cy_assassinate_lt,structures,Eliminate Hulk - Assassinate Lt,editor-catalog-structures.json#/objects/159/name,消灭巨型者 - 刺杀 Lt,前半沿用「消灭巨型者」（0x7223d202）；后半 Assassinate Lt 为内部任务名，Lt 为未能确认的内部缩写，保留原字；待裁定。
+enemies/embryo_01,structures,Embryo 01,editor-catalog-structures.json#/objects/160/name,胚胎 01,无同版本名称候选；Embryo 胚胎，01 编号保留；属终结族巢穴内部对象。
+enemies/embryo_01_cluster_x6,structures,Embryo 01 Cluster X6,editor-catalog-structures.json#/objects/161/name,胚胎 01 集群 X6,无同版本名称候选；Embryo 胚胎，Cluster 集群，X6 为对象代号保留。
+enemies/embryo_01_cluster_x6_destroyed,structures,Embryo 01 Cluster X6 Destroyed,editor-catalog-structures.json#/objects/162/name,胚胎 01 集群 X6（已摧毁）,无同版本名称候选；Destroyed 为已摧毁状态变体，括号保留以区分未摧毁对象。
+enemies/emplacement_hmg,structures,Emplacement HMG,editor-catalog-structures.json#/objects/163/name,HMG 炮台,无本对象名称候选；HMG 为 Heavy Machine Gun 缩写按项目约定保留；Emplacement 依同版本「防空炮台」用「炮台」。
+enemies/emplacement_mg,structures,Emplacement MG,editor-catalog-structures.json#/objects/164/name,MG 炮台,无本对象名称候选；MG 为 Machine Gun 缩写保留；Emplacement 依同版本「防空炮台」用「炮台」。
+enemies/encounter_ship_landed_door_shield,structures,Encounter Ship Landed Door Shield,editor-catalog-structures.json#/objects/165/name,遭遇飞船降落舱门护盾,无同版本名称候选；Encounter 遭遇，Ship 飞船，Landed 降落状态，Door Shield 舱门护盾；为光能者遭遇飞船内部对象名；待裁定。
+enemies/cy_energy_core_station,structures,Energy Core Station,editor-catalog-structures.json#/objects/166/name,能量核心站,无同版本名称候选；Energy Core 能量核心，Station 站；属机器人设施。
+enemies/cy_kill,structures,Eradicate Automaton Forces - Kill,editor-catalog-structures.json#/objects/167/name,彻底消灭机器人部队 - 击杀,前半沿用「彻底消灭机器人部队」（0x17482b4e）；后半 Kill 为内部对象标签，按击杀译以区分。
+enemies/bug_tcs_02_destroy_eggs,structures,Eradicate Mutated Nests - Bug TCS 02 Destroy Eggs,editor-catalog-structures.json#/objects/168/name,彻底摧毁变异巢穴 - 虫族 TCS 02 摧毁虫卵,前半沿用「彻底摧毁变异巢穴」（0x03e983cd）；后半 Bug TCS 02 Destroy Eggs 为内部对象标识，Bug 按同版本「虫族」，TCS 为设备系统缩写及编号保留，Destroy Eggs 摧毁虫卵。
+enemies/escape_pod,structures,Escape Pod,editor-catalog-structures.json#/objects/169/name,逃生舱,无同版本名称候选；Escape 逃生，Pod 舱；按逃生舱直译。
+enemies/gen_military_uplink,structures,Establish Communication Uplink - Military Uplink,editor-catalog-structures.json#/objects/170/name,建立通信上行链路 - 军用上行链路,前半沿用「建立通信上行链路」（0xfe6e4d1c）；后半 Military Uplink 为变体对象名，按军用上行链路译以区分。
+enemies/gen_evacuate_button,structures,Evacuate Button,editor-catalog-structures.json#/objects/171/name,疏散按钮,无同版本名称候选；Evacuate 依同版本「疏散优先级公民」用「疏散」，Button 交互按钮。
+enemies/objective_evacuate_civilians_main_terminal,structures,Evacuate Civilians Main Terminal - Evacuate Civilians Main Terminal,editor-catalog-structures.json#/objects/172/name,疏散平民主终端,两段相同合并；无同版本名称候选；Evacuate 疏散，Civilian 同版本「平民」（0x9ba27878），Main Terminal 主终端。
+enemies/gen_evacuate_civilians,structures,Evacuate Priority Citizens - Evacuate Civilians,editor-catalog-structures.json#/objects/173/name,疏散优先级公民 - 疏散平民,前半沿用「疏散优先级公民」（0xb55c223f）；后半 Evacuate Civilians 为变体显示名，Civilian 同版本「平民」（0x9ba27878），按疏散平民译以区分。
+enemies/il_weather_device_battery,structures,Exospire Battery - Weather Device Battery,editor-catalog-structures.json#/objects/174/name,异界尖塔电池 - 天气装置电池,同版本 0x3038c257 及 0x181b80ff 均使用「异界尖塔」。
+enemies/il_obj_asset_weather_device_core,structures,Exospire Core - Weather Device Core,editor-catalog-structures.json#/objects/175/name,异界尖塔核心 - 天气装置核心,同版本 0x181b80ff「破坏异界尖塔核心」。
+enemies/il_obj_asset_weather_device_generic_shield,structures,Exospire Shield - Weather Device Generic Shield,editor-catalog-structures.json#/objects/176/name,异界尖塔防护罩 - 天气装置通用防护罩,0x3038c257「异界尖塔」。建筑防护设施沿用防护罩，与实体能量护盾区分。
+enemies/il_weather_device_tower,structures,Exospire Tower - Weather Device Tower,editor-catalog-structures.json#/objects/177/name,异界尖塔 - 天气装置塔,同版本 0x3038c257「摧毁异界尖塔」。
+enemies/exploration_reward_generic,structures,Exploration Reward Generic,editor-catalog-structures.json#/objects/178/name,探索奖励（通用）,无同版本名称候选；Exploration Reward 探索奖励，Generic 为通用型变体，括号保留以区分具体奖励变体。
+enemies/canister,structures,Explosive Barrel - Canister,editor-catalog-structures.json#/objects/179/name,爆炸桶 - 罐体,前半沿用「爆炸桶」（0x6c601eb7）；后半 Canister 为桶类变体，按罐体译以区分。
+enemies/habs_barrel_fuel,structures,Explosive Barrel - Habs Barrel Fuel,editor-catalog-structures.json#/objects/180/name,爆炸桶 - 居住区燃料桶,前半沿用「爆炸桶」（0x6c601eb7）；后半 Habs Barrel Fuel 为内部变体名，Habs 为超级地球居住区内部简称按居住区译，Barrel 桶，Fuel 燃料；待裁定。
+enemies/bug_kill,structures,Exterminate Terminids - Bug Kill,editor-catalog-structures.json#/objects/181/name,消灭终结族 - 虫族击杀,前半沿用「消灭终结族」（0x8e9a2218）；后半 Bug Kill 为内部对象名，Bug 按同版本「虫族」，Kill 按击杀译以区分；Terminids 依项目术语作「终结族」。
+enemies/extract_civilians_rescue_point,structures,Extract Civilians Rescue Point,editor-catalog-structures.json#/objects/182/name,撤离平民救援点,无同版本名称候选；Extract 按撤离译，Civilian 同版本「平民」（0x9ba27878），Rescue Point 救援点。
+enemies/objective_extract_oil_hive_world_terminal,structures,Extract Oil Hive World Terminal - Extract Oil Hive World Terminal,editor-catalog-structures.json#/objects/183/name,虫窝世界原油提取终端,同版本 0xc5d4d1b1「虫窝世界」。相同的两段合并。
+enemies/objective_extract_oil_hive_world_valve,structures,Extract Oil Hive World Valve,editor-catalog-structures.json#/objects/184/name,虫窝世界原油提取阀,同版本 0xc5d4d1b1「虫窝世界」，与其他油泵部件沿用「阀」。
+enemies/cy_extract_organic_soup_terminal,structures,Extract Organic Soup Terminal - Extract Organic Soup Terminal,editor-catalog-structures.json#/objects/185/name,提取有机浓汤终端,两段相同合并；无同版本名称候选；Extract 提取，Organic Soup 有机浓汤，Terminal 终端；待裁定。
+enemies/spawner_factory_conscript_airborne,structures,Fabricator - Spawner Factory Conscript Airborne,editor-catalog-structures.json#/objects/186/name,构筑者 - 空降装甲兵型,构筑者 0x3d58e32f。Conscript 属装甲兵家族，沿用三阵营名称表用法；内部生成器变体按对应兵型区分。
+enemies/spawner_factory_conscript_assault,structures,Fabricator - Spawner Factory Conscript Assault,editor-catalog-structures.json#/objects/187/name,构筑者 - 突击装甲兵型,构筑者 0x3d58e32f。Conscript 属装甲兵家族，沿用三阵营名称表用法；内部生成器变体按对应兵型区分。
+enemies/spawner_factory_conscript_base,structures,Fabricator - Spawner Factory Conscript Base,editor-catalog-structures.json#/objects/188/name,构筑者 - 基础装甲兵型,构筑者 0x3d58e32f。Conscript 属装甲兵家族，沿用三阵营名称表用法；内部生成器变体按对应兵型区分。
+enemies/spawner_factory_conscript_phalanx,structures,Fabricator - Spawner Factory Conscript Phalanx,editor-catalog-structures.json#/objects/189/name,构筑者 - 方阵装甲兵型,构筑者 0x3d58e32f。Conscript 属装甲兵家族，沿用三阵营名称表用法；内部生成器变体按对应兵型区分。
+enemies/spawner_factory_conscript_standard,structures,Fabricator - Spawner Factory Conscript Standard,editor-catalog-structures.json#/objects/190/name,构筑者 - 标准装甲兵型,构筑者 0x3d58e32f。Conscript 属装甲兵家族，沿用三阵营名称表用法；内部生成器变体按对应兵型区分。
+enemies/cy_factory_world_gate_icon,structures,Factory World Gate Icon,editor-catalog-structures.json#/objects/191/name,工厂星球大门图标,无同版本名称候选；Factory World 依同批「工厂星球接入点图标」用工厂星球，Gate 大门，Icon 图标。
+enemies/cy_filling_station,structures,Filling Station,editor-catalog-structures.json#/objects/192/name,加油站,无同版本名称候选；Filling Station 按加油站译；属机器人设施；待裁定。
+enemies/cy_filling_station_barrel,structures,Filling Station Barrel,editor-catalog-structures.json#/objects/193/name,加油站油桶,无同版本名称候选；Filling Station 加油站，Barrel 桶；指加油站油桶；待裁定。
+enemies/objective_filling_station_terminal,structures,Filling Station Terminal - Filling Station Terminal,editor-catalog-structures.json#/objects/194/name,加油站终端,两段相同合并；无同版本名称候选；Filling Station 加油站，Terminal 终端；待裁定。
+enemies/carry_flag,structures,Flag - Carry Flag,editor-catalog-structures.json#/objects/195/name,旗帜 - 携带旗帜,前半沿用「旗帜」（0xa29d1fbf）；后半 Carry Flag 为携带状态变体，按携带旗帜译以区分。
+enemies/flag_hanging_01,structures,Flag Hanging 01,editor-catalog-structures.json#/objects/196/name,悬挂旗帜 01,无同版本名称候选；Flag 旗帜，Hanging 悬挂，01 编号保留。
+enemies/flag_hanging_02,structures,Flag Hanging 02,editor-catalog-structures.json#/objects/197/name,悬挂旗帜 02,无同版本名称候选；同「悬挂旗帜 01」，编号 02 保留。
+enemies/flag_wall_01,structures,Flag Wall 01,editor-catalog-structures.json#/objects/198/name,墙面旗帜 01,无同版本名称候选；Flag 旗帜，Wall 墙面（安装方式），01 编号保留。
+enemies/fleet_ship_01,structures,Fleet Ship 01,editor-catalog-structures.json#/objects/199/name,舰队舰船 01,无同版本名称候选；Fleet 舰队，Ship 舰船，01 编号保留；属机器人舰队内部对象。
+enemies/gen_footage_volume,structures,Footage Volume,editor-catalog-structures.json#/objects/200/name,拍摄区域,无同版本名称候选；Footage 拍摄影像，Volume 为编辑器触发体积，按拍摄区域译；待裁定。
+enemies/carry_battery_core,structures,Fusion Battery - Carry Battery Core,editor-catalog-structures.json#/objects/201/name,聚变电池 - 携带电池核心,前半沿用「聚变电池」（0x10b89e2c）；后半 Carry Battery Core 为携带状态变体，按携带电池核心译以区分。
+enemies/galactic_campaign_interact_point,structures,Galactic Campaign Interact Point,editor-catalog-structures.json#/objects/202/name,银河战役互动点,无同版本名称候选；Galactic 按同版本「银河战争」用「银河」，Campaign 战役，Interact Point 互动点；待裁定。
+enemies/gate_01,structures,Gate 01,editor-catalog-structures.json#/objects/203/name,大门 01,无同版本名称候选；Gate 大门，01 编号保留；属超级地球内部建筑部件；与同批「门 01」以门/大门区分。
+enemies/gate_02,structures,Gate 02,editor-catalog-structures.json#/objects/204/name,大门 02,无同版本名称候选；同「大门 01」，编号 02 保留。
+enemies/gate_light_01,structures,Gate Light 01,editor-catalog-structures.json#/objects/205/name,大门灯 01,无同版本名称候选；Gate 大门，Light 灯，01 编号保留；与同批「门灯」以门/大门区分。
+enemies/Gazer,structures,Gazer - Turret 01,editor-catalog-structures.json#/objects/206/name,凝视者 - 炮塔 01,前半沿用「凝视者」（0x0a112583）；后半 Turret 01 为炮塔变体，编号保留。
+enemies/turret_tactical_obj,structures,Gazer Spire - Turret Tactical Obj,editor-catalog-structures.json#/objects/207/name,凝视者尖塔 - 炮塔战术目标,前半沿用「凝视者尖塔」（0x819127d6）；后半 Turret Tactical Obj 为内部对象名，Turret 炮塔，Tactical Obj 为 Tactical Objective 缩写，按战术目标展开。
+enemies/generator,structures,Generator,editor-catalog-structures.json#/objects/208/name,发电机,沿用同版本游戏简中「发电机」（0x020aa333）。
+enemies/grinder,structures,Grinder,editor-catalog-structures.json#/objects/209/name,研磨机,无同版本名称候选；Grinder 按同批「关闭研磨机」用研磨机译；属机器人设施。
+enemies/objective_grinder_terminal,structures,Grinder Terminal - Grinder Terminal,editor-catalog-structures.json#/objects/210/name,研磨机终端,两段相同合并；无同版本名称候选；Grinder 研磨机，Terminal 终端。
+enemies/cyborg_gunship_spawner,structures,Gunship Fabricator - Gunship Spawner,editor-catalog-structures.json#/objects/211/name,炮舰构筑者 - 炮舰生成器,前半 Gunship Fabricator 按炮舰（0x3d628c07「炮舰设施」）+「构筑者」（0x3d58e32f）译；后半 Gunship Spawner 按炮舰生成器译以区分；与同批「刺杀 Fabricator」（指移动工厂）同名不同物。
+enemies/cy_destroy_gunship,structures,Gunship Facility - Destroy Gunship,editor-catalog-structures.json#/objects/212/name,炮舰设施 - 摧毁炮舰,前半沿用「炮舰设施」（0x3d628c07）；后半 Destroy Gunship 为摧毁任务显示名，按摧毁炮舰译以区分。
+enemies/habs_forklift_01,structures,Habs Forklift 01,editor-catalog-structures.json#/objects/213/name,居住区叉车 01,无同版本名称候选；Habs 为超级地球居住区内部简称按居住区译，Forklift 叉车，01 编号保留；待裁定。
+enemies/habs_lamp_wall_01,structures,Habs Lamp Wall 01,editor-catalog-structures.json#/objects/214/name,居住区灯具墙 01,无同版本名称候选；Habs 居住区，Lamp Wall 指墙面灯具，按灯具墙译，01 编号保留；待裁定。
+enemies/cy_obj_asset_hack_turrets_dropoff,structures,Hack Turrets Dropoff,editor-catalog-structures.json#/objects/215/name,骇入炮塔交付点,无同版本名称候选；Hack 骇入，Turrets 炮塔，Dropoff 依同版本「交付点」（0xe9370050）译交付点；待裁定。
+enemies/cy_obj_asset_hack_turrets_terminal,structures,Hack Turrets Terminal - Hack Turrets Terminal,editor-catalog-structures.json#/objects/216/name,骇入炮塔终端,两段相同合并；无同版本名称候选；Hack 骇入，Turrets 炮塔，Terminal 终端。
+enemies/hangar_basic_customisation,structures,Hangar Basic Customisation,editor-catalog-structures.json#/objects/217/name,机库基础定制,无同版本名称候选；Hangar 机库，Basic 基础，Customisation 定制；疑为编辑器机库分类名；待裁定。
+enemies/hangar_diagonal_elevator_01,structures,Hangar Diagonal Elevator 01,editor-catalog-structures.json#/objects/218/name,机库斜向升降机 01,无同版本名称候选；Hangar 机库，Diagonal Elevator 斜向升降机，01 编号保留。
+enemies/harvester,structures,Harvester,editor-catalog-structures.json#/objects/219/name,猎杀器,沿用同版本游戏简中「猎杀器」（0x24bb3f2d）。
+enemies/hazard_vent_01,structures,Hazard Vent 01,editor-catalog-structures.json#/objects/220/name,危险排气口 01,无同版本名称候选；Hazard 危险，Vent 排气口，01 编号保留；属机器人设施部件。
+enemies/headstone_01,structures,Headstone 01,editor-catalog-structures.json#/objects/221/name,墓碑 01,无同版本名称候选；Headstone 为超级地球公墓或纪念设施道具，按墓碑直译，编号 01 保留；待二审。
+enemies/hellpod_delivery_system,structures,Hellpod Delivery System,editor-catalog-structures.json#/objects/222/name,绝地喷射舱投送系统,无同版本名称候选；Hellpod 沿用同版本游戏简中「绝地喷射舱」（0x7c998da2，另 0x939853ed、0xe89a91ef）；Delivery System 投送系统。
+enemies/hellpod_delivery_system_hellpod,structures,Hellpod Delivery System Hellpod,editor-catalog-structures.json#/objects/223/name,绝地喷射舱投送系统 绝地喷射舱,无同版本名称候选；原文无「 - 」分隔，为设施名与所投送对象名直接相连，译文按原序以空格保留两段；Hellpod 沿用「绝地喷射舱」（0x7c998da2）。
+enemies/hellpod_flag,structures,Hellpod Flag,editor-catalog-structures.json#/objects/224/name,绝地喷射舱旗帜,无同版本名称候选；Hellpod 沿用「绝地喷射舱」（0x7c998da2）；Flag 同版本作「旗帜」（0xa29d1fbf）。
+enemies/hellpod_launcher,structures,Hellpod Launcher,editor-catalog-structures.json#/objects/225/name,绝地喷射舱发射器,无同版本名称候选；Hellpod 沿用「绝地喷射舱」（0x7c998da2）；Launcher 发射器（参照同版本「地对空导弹发射器」0x5d383686）。
+enemies/hellpod_warning_light,structures,Hellpod Warning Light,editor-catalog-structures.json#/objects/226/name,绝地喷射舱警示灯,无同版本名称候选；Hellpod 沿用「绝地喷射舱」（0x7c998da2）；Warning Light 按警示灯译，与同批「警报灯」区分。
+enemies/obj_asset_hijack_tech_hub_nexus_machine,structures,Hijack Tech Hub Nexus Machine,editor-catalog-structures.json#/objects/227/name,劫持科技枢纽中枢机,无同版本名称候选；Hijack 劫持，Tech Hub 科技枢纽（Hub 同版本有「工厂枢纽」0xa45ec197），Nexus 按中枢（任务文本 0x698bcc21「指挥中枢」），Machine 机器；整名用途未能确认，暂译待裁定。
+enemies/central_core_drill_01,structures,Hive Breaker Drill - Central Core Drill 01,editor-catalog-structures.json#/objects/228/name,“虫窝破裂者”钻机 - 中央核心钻机 01,前半沿用同版本「“虫窝破裂者”钻机」（0x250dac28，另一 ID 0x771b7bfa）；后半 Central Core Drill 为内部对象名，Central Core 依同批「虫族中央核心洞」用中央核心，Drill 钻机，编号 01 保留。
+enemies/objective_hive_world_oil_pump_valve,structures,Hive World Oil Pump Valve,editor-catalog-structures.json#/objects/229/name,虫窝世界油泵阀,无同版本名称候选；Hive World 沿用同版本「虫窝世界」（0xc5d4d1b1；第二批暂译「虫巢世界」未定，本批统一为游戏文本）；Oil Pump 沿用「油泵」（0x8765c752）；Valve 沿用第二批设施用语「阀」。
+enemies/gen_horde_collect,structures,Horde Collect,editor-catalog-structures.json#/objects/230/name,群袭收集,无同版本名称候选；Horde 同版本作「群袭」（0x5d1faae6「虫族群袭」、0xb082311e「机器人群袭」；第二批暂译「虫潮」未定，本批统一为游戏文本）；Collect 收集；具体用途未能确认，待裁定。
+enemies/icbm_lock,structures,ICBM Lock,editor-catalog-structures.json#/objects/231/name,洲际弹道导弹锁定装置,无同版本名称候选；ICBM 沿用同版本「洲际弹道导弹」（0x26640928「发射洲际弹道导弹」）；Lock 按锁定装置译。
+enemies/icbm_silo,structures,ICBM Silo,editor-catalog-structures.json#/objects/232/name,洲际弹道导弹发射井,ICBM 沿用「洲际弹道导弹」（0x26640928）；Silo 依同版本任务文本「洲际弹道导弹发射井」（0xa0826176、0x6d00ea63）用发射井。
+enemies/icbm_silo_tutorial,structures,ICBM Silo Tutorial,editor-catalog-structures.json#/objects/233/name,洲际弹道导弹发射井教程,ICBM 沿用「洲际弹道导弹」；Silo 发射井（0x6d00ea63）；Tutorial 教程，指教程关变体。
+enemies/icbm_silo_wide,structures,ICBM Silo Wide,editor-catalog-structures.json#/objects/234/name,洲际弹道导弹发射井（宽体）,ICBM 沿用「洲际弹道导弹」；Silo 发射井；Wide 为尺寸变体按宽体译，括号保留以区分。
+enemies/icbm_terminal,structures,ICBM Terminal - ICBM Terminal,editor-catalog-structures.json#/objects/235/name,洲际弹道导弹终端,两段相同合并；无同版本名称候选；ICBM 沿用「洲际弹道导弹」（0x26640928），Terminal 同版本作「终端」。
+enemies/il_artifact_01,structures,Illuminate Artifact - Artifact 01,editor-catalog-structures.json#/objects/236/name,光能者古物 - 古物 01,前半沿用同版本「光能者古物」（0x77c6dcc8）；后半 Artifact 同版本作「古物」（0xaa4c322d「古物到手了」），编号 01 保留。
+enemies/il_obj_asset_incubation_tank,structures,Incubation Tank,editor-catalog-structures.json#/objects/237/name,孵化罐,无同版本名称候选；Incubation 孵化，Tank 罐；属光能者孵化设施，待二审。
+enemies/bug_spawner_city_mega_shrieker,structures,Infested Tower - Bug Spawner City Mega Shrieker,editor-catalog-structures.json#/objects/238/name,侵染塔巢 - 城市巨型尖啸虫型,前半沿用同版本「侵染塔巢」（0x3b9eeb0d）；后半为内部生成器类型，Bug 按「虫族」、Spawner 生成器、City 城市、Mega 巨型、Shrieker 沿用实体名「尖啸虫」（0x2f44a0e9），按城市巨型尖啸虫型简译。
+enemies/infiltration_hellpod,structures,Infiltration Hellpod,editor-catalog-structures.json#/objects/239/name,潜入绝地喷射舱,无同版本名称候选；Infiltration 依同版本任务文本「潜入该区域」（0x886cfd18）用潜入；Hellpod 沿用「绝地喷射舱」（0x7c998da2）。
+enemies/automaton_intel_sample_01,structures,Intel - Automaton Intel Sample 01,editor-catalog-structures.json#/objects/240/name,情报 - 机器人情报样本 01,前半沿用同版本「情报」（0x1b8af4e8）；后半为内部样本名，Automaton 按「机器人」，Sample 同版本作「样本」（0x863ad191），编号保留。
+enemies/bug_intel_sample_01,structures,Intel - Bug Intel Sample 01,editor-catalog-structures.json#/objects/241/name,情报 - 虫族情报样本 01,前半沿用「情报」（0x1b8af4e8）；后半 Bug 按「虫族」，Sample 样本（0x863ad191），编号保留。
+enemies/se_intel_sample_01,structures,Intel - Intel Sample 01,editor-catalog-structures.json#/objects/242/name,情报 - 情报样本 01,前半沿用「情报」（0x1b8af4e8）；后半为内部样本名，按原词重复译作情报样本，编号 01 保留以区分。
+enemies/cy_obj_asset_infiltration_package,structures,Intel Package - Infiltration Package,editor-catalog-structures.json#/objects/243/name,情报包裹 - 潜入包裹,前半沿用同版本「情报包裹」（0x198288a2）；后半 Infiltration 依同版本任务文本「潜入该区域」（0x886cfd18）用潜入，Package 包裹。
+enemies/il_investigate_crashed_harvester,structures,Investigate Crashed Harvester,editor-catalog-structures.json#/objects/244/name,调查坠毁猎杀器,无同版本名称候选；Harvester 沿用同版本「猎杀器」（0x24bb3f2d）；Crashed 坠毁，Investigate 调查。
+enemies/investigate_point_upload_data_common,structures,Investigate Point Upload Data Common,editor-catalog-structures.json#/objects/245/name,调查点上传数据（通用）,无同版本名称候选；Investigate 调查，Point 点，Upload Data 依同版本「上传数据」（0x7c68602a），Common 通用，括号保留以区分变体；待二审。
+enemies/gen_investigate_research_station,structures,Investigate Rogue Research Station - Investigate Research Station,editor-catalog-structures.json#/objects/246/name,调查叛变科研站 - 调查科研站,前半沿用同版本「调查叛变科研站」（0x6039f7bd）；后半 Investigate Research Station 为内部变体名，按调查科研站译以区分。
+enemies/kit_outerwall_gate,structures,Kit Outerwall Gate,editor-catalog-structures.json#/objects/247/name,外墙大门组件,无同版本名称候选；Outerwall 外墙，Gate 同版本任务文本作「基地大门」（0x11fd8c55）；Kit 为资源组前缀，暂按组件译，待裁定。
+enemies/landing_zone,structures,Landing Zone,editor-catalog-structures.json#/objects/248/name,降落区,无同版本名称候选；同版本任务文本「Clear landing zone」作「请肃清降落点」「清空降落区」（0xb4242d76、0xbd66c19e），统一按降落区。
+enemies/landing_zone_no_lights,structures,Landing Zone No Lights,editor-catalog-structures.json#/objects/249/name,降落区（无灯光）,依同批「降落区」（0xbd66c19e）；No Lights 为无灯光变体，括号保留以区分。
+enemies/bug_larva_container_backpack,structures,Larva Container - Bug Larva Container Backpack,editor-catalog-structures.json#/objects/250/name,幼虫储存器 - 虫族幼虫储存器背包,前半沿用同版本「幼虫储存器」（0x58eee3cd）；后半为虫族背包变体，Bug 按「虫族」，Backpack 背包。
+enemies/generic_intel,structures,Launch Codes - Generic Intel,editor-catalog-structures.json#/objects/251/name,发射代码 - 通用情报,前半沿用同版本「发射代码」（0x2dc3894f）；后半 Generic Intel 为内部对象名，按通用情报译，Intel 同版本作「情报」（0x1b8af4e8）。
+enemies/gen_icbm,structures,Launch ICBM - ICBM,editor-catalog-structures.json#/objects/252/name,发射洲际弹道导弹 - 洲际弹道导弹,前半沿用同版本「发射洲际弹道导弹」（0x26640928）；后半 ICBM 同版本作「洲际弹道导弹」，保留以区分。
+enemies/liberty_day_poster_01,structures,Liberty Day Poster 01,editor-catalog-structures.json#/objects/253/name,解放日海报 01,无同版本名称候选；Liberty Day 同版本作「解放日」（0xe4083c4d「解放日庆典」）；Poster 海报，编号保留。
+enemies/gen_radar_station,structures,Lidar Station - Radar Station,editor-catalog-structures.json#/objects/254/name,激光雷达站 - 雷达站,前半沿用同版本「激光雷达站」（0xb30f6d32）；后半 Radar Station 为内部对象名，Radar 同版本作「雷达」（0x6b444106），Station 站。
+enemies/media_drone,structures,Media Drone,editor-catalog-structures.json#/objects/255/name,媒体无人机,无同版本名称候选；Media 媒体，Drone 无人机；属超级地球媒体设备，待二审。
+enemies/military_uplink_drop_off,structures,Military Uplink Drop Off,editor-catalog-structures.json#/objects/256/name,军用上行链路交付点,无同版本名称候选；Uplink 同版本作「上行链路」（0xfe6e4d1c）；Military 军用（参照第二批「军用上行链路」）；Drop Off 依同版本「Delivery Point」→「交付点」（0xe9370050）。
+enemies/objective_military_uplink_terminal,structures,Military Uplink Terminal - Military Uplink Terminal,editor-catalog-structures.json#/objects/257/name,军用上行链路终端,两段相同合并；无同版本名称候选；Uplink 上行链路（0xfe6e4d1c），Military 军用，Terminal 终端。
+enemies/cy_coordinates,structures,Mining Site Coordinates - Coordinates,editor-catalog-structures.json#/objects/258/name,采矿点坐标 - 坐标,前半沿用同版本「采矿点坐标」（0x120774a3）；后半 Coordinates 为内部对象名，按坐标译以区分。
+enemies/il_module_shield_small,structures,Module Shield Small,editor-catalog-structures.json#/objects/259/name,小型模块护盾,无同版本名称候选；Module 依同版本「舰船模块」（0x87c287b3）用模块，Shield 护盾，Small 尺寸变体按小型前置。
+enemies/il_monolith,structures,Monolith,editor-catalog-structures.json#/objects/260/name,巨石,沿用同版本游戏简中「巨石」（0xba6f3b36「摧毁巨石」，另 0xa9c9e3b5「光能者巨石」）。
+enemies/cy_mortar_emplacement,structures,Mortar Emplacement,editor-catalog-structures.json#/objects/261/name,迫击炮台,沿用同版本游戏简中「迫击炮台」（0x6cb645d6；另 0x9de58f87「机器人的迫击炮台」）。
+enemies/il_mothership_shield,structures,Mothership Shield,editor-catalog-structures.json#/objects/262/name,统御舰护盾,无同版本名称候选；Mothership 与同批 Overship 同指光能者统御舰，沿用「统御舰」（0x845b0090）；Shield 护盾。
+enemies/il_mothership_tentacles,structures,Mothership Tentacles,editor-catalog-structures.json#/objects/263/name,统御舰触手,同前；Mothership 沿用「统御舰」（0x845b0090）；Tentacles 触手（0x9f066a0c）。
+enemies/il_mothership_tentacles_vista,structures,Mothership Tentacles Vista,editor-catalog-structures.json#/objects/264/name,统御舰触手景观,同前；Tentacles 触手，Vista 按景观译；具体指远景版或观景点未能确认，待裁定。
+enemies/bug_egg_super_sample_01,structures,Mutated Egg - Bug Egg Super Sample 01,editor-catalog-structures.json#/objects/265/name,变异虫卵 - 虫族虫卵超级样本 01,前半沿用同版本「变异虫卵」（0x212302aa）；后半 Bug 按「虫族」，Egg 虫卵，Super Sample 同版本作「超级样本」（0xdc199a0e），编号保留。
+enemies/cy_neutralize_cannon,structures,Neutralize Orbital Cannon - Neutralize Cannon,editor-catalog-structures.json#/objects/266/name,阻止敌方使用轨道加农炮 - 瘫痪加农炮,前半沿用同版本「阻止敌方使用轨道加农炮」（0xf87712aa）；后半为内部变体名，Neutralize 按瘫痪，Cannon 同版本作「加农炮」。
+enemies/non_objective_oil_pump_animated,structures,Non Objective Oil Pump Animated,editor-catalog-structures.json#/objects/267/name,非目标油泵（动态）,无同版本名称候选；Oil Pump 沿用同版本「油泵」（0x8765c752）；Non Objective 指非任务目标的装饰对象，Animated 指带动画版本，括号保留以区分。
+enemies/defend_horde_rocket,structures,Nuclear Missile - Defend Horde Rocket,editor-catalog-structures.json#/objects/268/name,核导弹 - 保卫群袭火箭,核导弹 0xff2a6b8e。保卫和群袭分别据 0x15b0bd84、0x5d1faae6。
+enemies/icbm_rocket,structures,Nuclear Missile - ICBM Rocket,editor-catalog-structures.json#/objects/269/name,核导弹 - 洲际弹道导弹火箭,前半沿用「核导弹」（0xff2a6b8e）；后半 ICBM 同版本作「洲际弹道导弹」（0x26640928），Rocket 火箭。
+enemies/bug_central_core,structures,Nuke Nursery Chamber - Bug Central Core,editor-catalog-structures.json#/objects/270/name,用核武器炸毁繁育腔室 - 虫巢中央核心,前半照录 0x77034791；后半与虫巢中央核心洞用名一致。
+enemies/oil_pump,structures,Oil Extractor - Oil Pump,editor-catalog-structures.json#/objects/271/name,采油机 - 油泵,前半沿用同版本「采油机」（0xcf4a0bc9）；后半 Oil Pump 同版本作「油泵」（0x8765c752），保留以区分。
+enemies/oil_pump_active,structures,Oil Extractor - Oil Pump Active,editor-catalog-structures.json#/objects/272/name,采油机 - 油泵（运行中）,前半沿用「采油机」（0xcf4a0bc9）；后半为油泵运行状态变体，Active 按运行中，括号保留以区分。
+enemies/oil_field_plane,structures,Oil Field Plane,editor-catalog-structures.json#/objects/273/name,油田平面,无同版本名称候选；Oil Field 油田，Plane 暂按平整面片译；是否指飞机未能确认，待裁定。
+enemies/oil_pickup_hose_connection,structures,Oil Pickup Hose Connection,editor-catalog-structures.json#/objects/274/name,集油软管接头,无同版本名称候选；Hose 同版本作「软管」（0x55a7e42a「卸除软管」）；Oil Pickup 按集油，Connection 接头。
+enemies/oil_pickup_tank,structures,Oil Pickup Tank,editor-catalog-structures.json#/objects/275/name,集油罐,无同版本名称候选；Oil Pickup 集油，Tank 罐（参照第二批「罐体」）。
+enemies/objective_oil_pickup_terminal,structures,Oil Pickup Terminal - Oil Pickup Terminal,editor-catalog-structures.json#/objects/276/name,集油终端,两段相同合并；无同版本名称候选；Oil Pickup 集油，Terminal 同版本作「终端」。
+enemies/objective_oil_pump_terminal,structures,Oil Pump Terminal - Oil Pump Terminal,editor-catalog-structures.json#/objects/277/name,油泵终端,两段相同合并；无同版本名称候选；Oil Pump 沿用同版本「油泵」（0x8765c752），Terminal 终端。
+enemies/objective_oil_pump_valve,structures,Oil Pump Valve,editor-catalog-structures.json#/objects/278/name,油泵阀,无同版本名称候选；Oil Pump 沿用「油泵」（0x8765c752）；Valve 沿用第二批设施用语「阀」。
+enemies/oil_tank,structures,Oil Tank,editor-catalog-structures.json#/objects/279/name,油罐,无同版本名称候选；Oil 油，Tank 罐。
+enemies/cy_orbital_cannon_ammo_dispenser,structures,Orbital Cannon Ammo Dispenser,editor-catalog-structures.json#/objects/280/name,轨道加农炮弹药分配器,无同版本名称候选；Orbital Cannon 同版本作「轨道加农炮」（0xf87712aa），Ammo 同版本作「弹药」（0x59671e6e），Dispenser 分配器。
+enemies/objective_orbital_cannon_terminal,structures,Orbital Cannon Terminal - Orbital Cannon Terminal,editor-catalog-structures.json#/objects/281/name,轨道加农炮终端,两段相同合并；无同版本名称候选；Orbital Cannon 轨道加农炮（0xf87712aa），Terminal 终端。
+enemies/organic_soup_hose_connection,structures,Organic Soup Hose Connection,editor-catalog-structures.json#/objects/282/name,有机浓汤软管接头,无同版本名称候选；Organic Soup 沿用第二批设施用语「有机浓汤」（暂译待裁定）；Hose 软管（0x55a7e42a），Connection 接头。
+enemies/mothership,structures,Overship - Mothership,editor-catalog-structures.json#/objects/283/name,统御舰,前半沿用同版本「统御舰」（0x845b0090）；后半 Mothership 与前半同指该舰，游戏简中统一作统御舰，两段合并为一条。
+enemies/pa_speaker,structures,PA Speaker,editor-catalog-structures.json#/objects/284/name,广播扬声器,无同版本名称候选；PA 为 Public Address 公共广播缩写，Speaker 同版本有「电视喇叭」（0x95f7dfe7），同批设施用「扬声器」，按广播扬声器译；待二审。
+enemies/se_pa_speaker_01,structures,PA Speaker 01,editor-catalog-structures.json#/objects/285/name,广播扬声器 01,同「广播扬声器」；PA 公共广播缩写，Speaker 扬声器，编号 01 保留以区分。
+enemies/pa_speaker_npc,structures,PA Speaker Npc,editor-catalog-structures.json#/objects/286/name,广播扬声器（NPC）,同「广播扬声器」；Npc 指非玩家角色版变体，括号保留原缩写以区分。
+enemies/platinum_bar,structures,Platinum Bar,editor-catalog-structures.json#/objects/287/name,铂金条,沿用同版本游戏简中「铂金条」（0x948a0219；另 0xb6769dd7「将铂金条装入货物集装箱」）。
+enemies/power_generated_gate,structures,Power Generated Gate,editor-catalog-structures.json#/objects/288/name,电力大门,无同版本名称候选；Power 同版本作「电力」（0x056dc018），Gate 大门；按电力驱动的大门译；待二审。
+enemies/power_generator,structures,Power Generator,editor-catalog-structures.json#/objects/289/name,发电机,沿用同版本游戏简中「发电机」（0x020aa333；另 0x769865af「重新启动发电机」）。
+enemies/power_generator_button,structures,Power Generator Button,editor-catalog-structures.json#/objects/290/name,发电机按钮,Power Generator 沿用「发电机」（0x020aa333），Button 交互按钮。
+enemies/power_station,structures,Power Station,editor-catalog-structures.json#/objects/291/name,发电站,无同版本名称候选；Power 电力，Station 站；按发电站译；待二审。
+enemies/power_station_prime,structures,Power Station Prime,editor-catalog-structures.json#/objects/292/name,主发电站,同「发电站」；Prime 为内部主要变体标识，按主译；待裁定。
+enemies/il_prevent_invasion_foothold_landing_zone,structures,Prevent Invasion Foothold Landing Zone,editor-catalog-structures.json#/objects/293/name,阻止入侵据点降落区,同版本 0x88a14ab8 将 foothold 译为据点。
+enemies/objective_radar_station_terminal,structures,Radar Station Terminal,editor-catalog-structures.json#/objects/294/name,雷达站终端,无同版本名称候选；Radar 同版本作「雷达」（0x6b444106），Station 站，Terminal 终端。
+enemies/gen_radar_terminal,structures,Radar Station Terminal - Radar Terminal,editor-catalog-structures.json#/objects/295/name,雷达站终端 - 雷达终端,前半同「雷达站终端」；后半 Radar Terminal 为内部变体名，按雷达终端译以区分。
+enemies/il_raise_flag,structures,Raise Flag,editor-catalog-structures.json#/objects/296/name,升起旗帜,无本对象名称候选；同版本有「Flag raising」→「升起旗帜」（0xce538542），据此沿用；属光能者任务对象。
+enemies/gen_raise_flag,structures,Raise Flag Of Super Earth - Raise Flag,editor-catalog-structures.json#/objects/297/name,升起超级地球旗帜 - 升起旗帜,前半沿用同版本「升起超级地球旗帜」（0x40a88fd5）；后半 Raise Flag 为内部变体名，按升起旗帜译以区分。
+enemies/blacksaffron_sample_01,structures,Rare Sample - Blacksaffron Sample 01,editor-catalog-structures.json#/objects/298/name,稀有样本 - 番黑花样本 01,前半沿用同版本「稀有样本」（0x06ab2c5d）；后半 Black Saffron 同版本作「番黑花」（0xd3e433fe），Sample 样本，编号保留。
+enemies/crystalized_e710_sample_01,structures,Rare Sample - Crystalized E710 Sample 01,editor-catalog-structures.json#/objects/299/name,稀有样本 - 710元素晶体样本 01,前半沿用「稀有样本」（0x06ab2c5d）；后半 Crystallized E-710 同版本作「710元素晶体」（0x83cda22c），Sample 样本，编号保留。
+enemies/legendarium_sample_01,structures,Rare Sample - Legendarium Sample 01,editor-catalog-structures.json#/objects/300/name,稀有样本 - 传说矿物样本 01,前半沿用「稀有样本」（0x06ab2c5d）；后半 Legendarium 同版本拾取文本作「传说矿物」（0x57d4a621），Sample 样本，编号保留。
+enemies/gen_restore_power,structures,Reactivate Power Generator - Restore Power,editor-catalog-structures.json#/objects/301/name,重新启动发电机 - 恢复供电,前半沿用同版本「重新启动发电机」（0x769865af）；后半 Restore Power 为内部变体名，按恢复供电译以区分。
+enemies/refinery,structures,Refinery,editor-catalog-structures.json#/objects/302/name,精炼厂,沿用同版本游戏简中「精炼厂」（0x02fc9be1「占领精炼厂」，另 0x641bd1d9「精炼厂中央控制」）。
+enemies/refinery_alarmlight,structures,Refinery Alarmlight,editor-catalog-structures.json#/objects/303/name,精炼厂警报灯,Refinery 沿用「精炼厂」（0x02fc9be1）；Alarmlight 依第一批连写名「警报灯」译。
+enemies/cy_refinery_speakers,structures,Refinery Speakers,editor-catalog-structures.json#/objects/304/name,精炼厂扬声器,Refinery 沿用「精炼厂」（0x02fc9be1）；Speakers 依第一批「扬声器」译。
+enemies/refinery_terminal,structures,Refinery Terminal - Refinery Terminal,editor-catalog-structures.json#/objects/305/name,精炼厂终端,两段相同合并；Refinery 精炼厂（0x02fc9be1），Terminal 终端。
+enemies/objective_refueling_terminal,structures,Refueling Terminal - Refueling Terminal,editor-catalog-structures.json#/objects/306/name,加油终端,两段相同合并；无同版本名称候选；Refueling 加油，Terminal 终端；待二审。
+enemies/relay_alignment_switch,structures,Relay Alignment Switch,editor-catalog-structures.json#/objects/307/name,中继校准开关,无同版本名称候选；Relay 中继（0x5c55ca21「中继塔」），Alignment 依激光雷达任务文本「校准」（0xa0c04f3e），Switch 开关。
+enemies/objective_colony_relay,structures,Relay Tower - Colony Relay,editor-catalog-structures.json#/objects/308/name,中继塔 - 拓殖地中继,前半沿用同版本「中继塔」（0x5c55ca21）；后半 Colony Relay 为内部对象名，Colony 同版本作「拓殖地」，Relay 中继。
+enemies/gen_extract_civilians,structures,Rescue Science Teams - Extract Civilians,editor-catalog-structures.json#/objects/309/name,救援科学团队 - 撤离平民,前半沿用同版本「救援科学团队」（0x0682bcb8）；后半 Extract Civilians 为内部变体名，Civilian 同版本作「平民」（0x9ba27878），Extract 撤离。
+enemies/research_station_destroy,structures,Research Station Destroy,editor-catalog-structures.json#/objects/310/name,科研站（摧毁）,以括号标示场景变体，另有单独的摧毁任务对象。
+enemies/research_station_upload,structures,Research Station Upload,editor-catalog-structures.json#/objects/311/name,科研站（上传）,以括号标示场景变体，和摧毁变体区分。
+enemies/respawn_point_hellpod,structures,Respawn Point Hellpod,editor-catalog-structures.json#/objects/312/name,复活点绝地喷射舱,无同版本名称候选；Respawn 依同版本「RESPAWN IN」→「复活倒计时」（0x5300f915）用复活，Point 点；Hellpod 沿用「绝地喷射舱」（0x7c998da2）。
+enemies/restore_power_terminal,structures,Restore Power Terminal - Restore Power Terminal,editor-catalog-structures.json#/objects/313/name,恢复供电终端,两段相同合并；无同版本名称候选；Restore Power 恢复供电，Terminal 终端。
+enemies/retracting_pole,structures,Retracting Pole,editor-catalog-structures.json#/objects/314/name,伸缩杆,无同版本名称候选；Retracting 可伸缩，Pole 杆；属超级地球内部构件，待二审。
+enemies/il_retrieve_artifact,structures,Retrieve Artifact,editor-catalog-structures.json#/objects/315/name,取回古物,无同版本名称候选；Artifact 同版本作「古物」（0x77c6dcc8）；Retrieve 依同版本任务名用「取回」（0x2cdb3cc5）。
+enemies/gen_retrieve_codes,structures,Retrieve Launch Codes - Retrieve Codes,editor-catalog-structures.json#/objects/316/name,取回发射代码 - 取回代码,前半沿用同版本「取回发射代码」（0x2cdb3cc5）；后半 Retrieve Codes 为内部变体名，按取回代码译以区分。
+enemies/bug_retrieve_larva,structures,Retrieve Mutant Larva - Bug Retrieve Larva,editor-catalog-structures.json#/objects/317/name,取回变异幼虫 - 虫族取回幼虫,前半沿用同版本「取回变异幼虫」（0xa1b1b1f7）；后半 Bug Retrieve Larva 为内部变体名，Bug 按「虫族」，按虫族取回幼虫译以区分。
+enemies/cy_chemicals,structures,Retrieve The Chemicals - Chemicals,editor-catalog-structures.json#/objects/318/name,回收化学原料 - 化学原料,前半沿用同版本「回收化学原料」（0x3df3f836）；后半 Chemicals 为内部变体名，按化学原料译以区分。
+enemies/robotics_module_hellpods,structures,Robotics Module Hellpods,editor-catalog-structures.json#/objects/319/name,机器人模块绝地喷射舱,无同版本名称候选；Robotics 机器人技术，Module 依同版本「舰船模块」（0x87c287b3）用模块；Hellpods 沿用「绝地喷射舱」（0x7c998da2）；具体设施待确认，待裁定。
+enemies/rocket_walkway,structures,Rocket Walkway,editor-catalog-structures.json#/objects/320/name,火箭走道,无同版本名称候选；Rocket 火箭，Walkway 走道；属超级地球内部建筑，待二审。
+enemies/idle_sam_site,structures,SAM Launcher - Idle SAM Site,editor-catalog-structures.json#/objects/321/name,地对空导弹发射器 - 待机地对空导弹基地,前半沿用同版本「地对空导弹发射器」（0x5d383686）；后半为内部变体名，SAM Site 依同版本「SEAF SAM-SITE」→「超级地球武装部队地对空导弹基地」（0xc6bd28b4）用地对空导弹基地，Idle 待机。
+enemies/sam_site,structures,SAM Launcher - SAM Site,editor-catalog-structures.json#/objects/322/name,地对空导弹发射器 - 地对空导弹基地,前半沿用「地对空导弹发射器」（0x5d383686）；后半 SAM Site 依同版本「SEAF SAM-SITE」（0xc6bd28b4）用地对空导弹基地，保留以区分。
+enemies/sam_site_foundation,structures,SAM Site Foundation,editor-catalog-structures.json#/objects/323/name,地对空导弹基地基座,SAM Site 依同版本「SEAF SAM-SITE」（0xc6bd28b4）用地对空导弹基地；Foundation 基座。
+enemies/sam_site_launcher_terminal,structures,SAM Site Launcher Terminal - SAM Site Launcher Terminal,editor-catalog-structures.json#/objects/324/name,地对空导弹基地发射器终端,两段相同合并；SAM Site 地对空导弹基地（0xc6bd28b4），Launcher 发射器（0x5d383686），Terminal 终端。
+enemies/crystal_sample_01,structures,Sample - Crystal Sample 01,editor-catalog-structures.json#/objects/325/name,样本 - 水晶样本 01,前半沿用同版本「样本」（0x863ad191，另一 ID 0x044d672a）；后半 Crystal Sample 为内部样本类型，按水晶样本译，编号 01 保留；待二审。
+enemies/mineral_sample_01,structures,Sample - Mineral Sample 01,editor-catalog-structures.json#/objects/326/name,样本 - 矿物样本 01,前半沿用同版本「样本」（0x863ad191，另一 ID 0x044d672a）；后半 Mineral Sample 为内部样本类型，按矿物样本译，编号 01 保留；待二审。
+enemies/plant_sample_01,structures,Sample - Plant Sample 01,editor-catalog-structures.json#/objects/327/name,样本 - 植物样本 01,前半沿用同版本「样本」（0x863ad191，另一 ID 0x044d672a）；后半 Plant Sample 为内部样本类型，按植物样本译，编号 01 保留；待二审。
+enemies/research_artifact_sample_01,structures,Sample - Research Artifact Sample 01,editor-catalog-structures.json#/objects/328/name,样本 - 研究古物样本 01,前半沿用同版本「样本」（0x863ad191，另一 ID 0x044d672a）；后半 Research Artifact Sample 为内部样本类型，Artifact 同版本作「古物」（0x77c6dcc8），按研究古物样本译，编号 01 保留。
+enemies/research_bio_sample_01,structures,Sample - Research Bio Sample 01,editor-catalog-structures.json#/objects/329/name,样本 - 研究生物样本 01,前半沿用同版本「样本」（0x863ad191，另一 ID 0x044d672a）；后半 Bio 依第一批「Bio Sample」→「生物样本」译生物，按研究生物样本译，编号 01 保留。
+enemies/research_sample_01,structures,Sample - Research Sample 01,editor-catalog-structures.json#/objects/330/name,样本 - 研究样本 01,前半沿用同版本「样本」（0x863ad191，另一 ID 0x044d672a）；后半 Research Sample 为内部样本类型，按研究样本直译，编号 01 保留；与同批机器人、虫族情报样本区分。
+enemies/research_tech_sample_01,structures,Sample - Research Tech Sample 01,editor-catalog-structures.json#/objects/331/name,样本 - 研究科技样本 01,前半沿用同版本「样本」（0x863ad191，另一 ID 0x044d672a）；后半 Tech 依第一批「Tech Sample」→「科技样本」译科技，按研究科技样本译，编号 01 保留。
+enemies/il_sarcophagus,structures,Sarcophagus,editor-catalog-structures.json#/objects/332/name,石棺,无同版本名称候选；Sarcophagus 按石棺直译，属光能者遗迹建筑对象；具体用途未能进一步确认，暂译待裁定。
+enemies/gen_seaf_gun,structures,SEAF Artillery - SEAF Gun,editor-catalog-structures.json#/objects/333/name,超级地球武装部队大炮,SEAF 沿用同版本「超级地球武装部队」（0xa9cc6b83）；Artillery 与 Gun 的游戏简中均为「超级地球武装部队大炮」（0x1c2b614f、0x9a792a3d），两段同名合并为一条。
+enemies/seaf_gun,structures,SEAF Artillery - SEAF Gun,editor-catalog-structures.json#/objects/334/name,超级地球武装部队大炮,SEAF 沿用同版本「超级地球武装部队」（0xa9cc6b83）；Artillery 与 Gun 的游戏简中均为「超级地球武装部队大炮」（0x1c2b614f、0x9a792a3d），两段同名合并为一条。
+enemies/seaf_gun_terminal,structures,SEAF Artillery Terminal - SEAF Gun Terminal,editor-catalog-structures.json#/objects/335/name,超级地球武装部队大炮终端,前半 SEAF Artillery 沿用「超级地球武装部队大炮」（0x1c2b614f）；后半 SEAF Gun 同版本亦作「超级地球武装部队大炮」（0x9a792a3d）；两段均加 Terminal 终端，合并为一条。
+enemies/seaf_drop_off,structures,SEAF Drop Off,editor-catalog-structures.json#/objects/336/name,超级地球武装部队交付点,SEAF 沿用「超级地球武装部队」（0xa9cc6b83）；Drop Off 依同版本「Delivery Point」→「交付点」（0xe9370050）。
+enemies/seaf_gun_ammo,structures,SEAF Gun Ammo,editor-catalog-structures.json#/objects/337/name,超级地球武装部队大炮弹药,SEAF Gun 沿用「超级地球武装部队大炮」（0x9a792a3d）；Ammo 同版本作「弹药」（0x59671e6e）。
+enemies/radar_wagon,structures,SEAF Mobile Radar - Radar Wagon,editor-catalog-structures.json#/objects/338/name,超级地球武装部队移动雷达 - 雷达车,前半 SEAF 超级地球武装部队，Mobile Radar 同版本作「移动雷达」（0xcf37bc75）；后半 Radar Wagon 同版本作「雷达车」（0x36490d9e，另一 ID 0x327b62cc）。
+enemies/radar_wagon_button,structures,SEAF Mobile Radar Button - Radar Wagon Button,editor-catalog-structures.json#/objects/339/name,超级地球武装部队移动雷达按钮 - 雷达车按钮,前半同「超级地球武装部队移动雷达」（0xcf37bc75）；后半 Radar Wagon 雷达车（0x36490d9e）；Button 交互按钮。
+enemies/cy_samsite,structures,SEAF Sam-site - Samsite,editor-catalog-structures.json#/objects/340/name,超级地球武装部队地对空导弹基地,前半沿用同版本游戏简中「超级地球武装部队地对空导弹基地」（0xc6bd28b4）；后半 Samsite 为 SAM site 的内部连写，与前段同指，合并为一条；第 3 批 SAM Site 亦作「地对空导弹基地」。
+enemies/seaf_shell,structures,SEAF Shell,editor-catalog-structures.json#/objects/341/name,超级地球武装部队炮弹,无本对象名称候选；SEAF 沿用同版本「超级地球武装部队」（0xad6b7418）；Shell 按炮弹译，参照同版本「SEAF Artillery Ammo Rack」→「超级地球武装部队炮弹挂架」（0x4abb470d）；属武装部队炮兵阵地弹药对象。
+enemies/gen_colony_relay,structures,Seize The Civilian Satellite Towers - Colony Relay,editor-catalog-structures.json#/objects/342/name,夺取民用卫星塔 - 拓殖地中继,前半沿用同版本「夺取民用卫星塔」（0x5ed8d8ba）；后半 Colony Relay 为内部对象名，Colony 同版本作「拓殖地」，Relay 中继（同版本「中继塔」0x5c55ca21）。
+enemies/ship_destroyer,structures,Ship Destroyer,editor-catalog-structures.json#/objects/343/name,超级驱逐舰,无本对象名称候选；该对象为舰船模型，同版本玩家座舰作「超级驱逐舰」（如 0x389217cf），单词条 DESTROYER 作「驱逐舰」（0x3037817b）；暂按超级驱逐舰译，待二审确认是否仅指舰体。
+enemies/ship_hub_arcade_terminal,structures,Ship Hub Arcade Terminal,editor-catalog-structures.json#/objects/344/name,舰船枢纽街机终端,无同版本名称候选；Hub 依同版本「FACTORY HUB」→「工厂枢纽」（0xa45ec197）用枢纽；Arcade 无同版本字符串，舰上街机游戏同版本作《战略配备英雄》（0xc8453525），按街机终端译；待二审。
+enemies/ship_hub_character_customization,structures,Ship Hub Character Customization,editor-catalog-structures.json#/objects/345/name,舰船枢纽角色自定义,无同版本名称候选；Hub 依「FACTORY HUB」→「工厂枢纽」（0xa45ec197）用枢纽；Character 同版本作「角色」（0x199c5b53），Customization 依「WEAPON CUSTOMIZATION」→「武器自定义」（0xb1bba1af）用自定义。
+enemies/ship_hub_stratagem_armory,structures,Ship Hub Stratagem Armory,editor-catalog-structures.json#/objects/346/name,舰船枢纽战略配备军械库,无同版本名称候选；Hub 用枢纽（0xa45ec197）；Stratagem 同版本作「战略配备」，Armory 同版本作「军械库」（0x6eb67420）。
+enemies/bug_shrieker_nest,structures,Shrieker Nest - Bug Shrieker Nest,editor-catalog-structures.json#/objects/347/name,尖啸虫巢穴,前半沿用同版本「尖啸虫巢穴」（0xd06cb9ce，另一 ID 0xf2d245a2）；后半 Bug Shrieker Nest 与前段同指，合并为一条。
+enemies/bug_spawner_shrieker,structures,Shrieker Nest - Bug Spawner Shrieker,editor-catalog-structures.json#/objects/348/name,尖啸虫巢穴 - 尖啸虫型,前半沿用同版本「尖啸虫巢穴」（0xd06cb9ce，另一 ID 0xf2d245a2）；后半 Bug Spawner Shrieker 为内部生成器类型，Bug 按「虫族」，Shrieker 沿用实体名「尖啸虫」（0x2f44a0e9），依第一批 Bug Hole 体例按尖啸虫型简译。
+enemies/shuttle_escape_entrance,structures,Shuttle Escape Entrance,editor-catalog-structures.json#/objects/349/name,运输船逃生入口,无同版本名称候选；Shuttle 同版本作「运输船」（0xc1dacae6），Escape 逃生，Entrance 入口；与同批「运输船逃生舱门」以入口/舱门区分。
+enemies/shuttle_escape_hatch,structures,Shuttle Escape Hatch,editor-catalog-structures.json#/objects/350/name,运输船逃生舱门,无同版本名称候选；Shuttle 同版本作「运输船」（0xc1dacae6），Escape 逃生，Hatch 同版本作「舱门」（0x1c2da925）。
+enemies/sign_welcome_cape,structures,Sign Welcome Cape,editor-catalog-structures.json#/objects/351/name,欢迎披肩标牌,无同版本名称候选；Sign 依同版本「WELCOME SIGN」→「欢迎标牌」（0xb6c981e8），Cape 同版本作「披肩」（0x2afe5e0a）；该对象为带披肩图案的欢迎标牌，语序暂定，待裁定。
+enemies/smuggler_cache,structures,Smuggler Cache,editor-catalog-structures.json#/objects/352/name,走私者储藏箱,无同版本名称候选；Smuggler 走私者，Cache 依第一批「储藏箱」用语（碉堡储藏箱、激活码储藏箱按钮）；属超级地球场景储藏点。
+enemies/il_spawner_guy_staff,structures,Spawner Guy Staff,editor-catalog-structures.json#/objects/353/name,Guy Staff 生成器,无同版本名称候选；Guy Staff 为光能者开发期内部代号，三阵营名称表保留原字（Overseer - Guy Staff）；Spawner 按生成器译，属内部生成点对象。
+enemies/spore_lung,structures,Spore Lung,editor-catalog-structures.json#/objects/354/name,孢肺,沿用同版本游戏简中「孢肺」（0x3aff990a）；属终结族巢穴部件。
+enemies/bug_fog_generator,structures,Spore Spewer - Bug Fog Generator,editor-catalog-structures.json#/objects/355/name,孢子喷涌虫 - 虫族雾气生成器,前半沿用同版本「孢子喷涌虫」（0xbb27cd7d）；后半 Bug Fog Generator 为内部对象名，Bug 按「虫族」，Fog Generator 同版本作「雾气生成器」（0xc0242de4）。
+enemies/bug_fog_generator_large,structures,Spore Spewer - Bug Fog Generator Large,editor-catalog-structures.json#/objects/356/name,孢子喷涌虫 - 虫族大型雾气生成器,前半沿用同版本「孢子喷涌虫」（0xbb27cd7d）；Fog Generator 依「雾气生成器」（0xc0242de4），Large 为尺寸变体按大型，参照第二批「Cooling Pipe Large」→「大型冷却管道」体例；待二审。
+enemies/bug_fog_generator_tcs,structures,Spore Spewer - Bug Fog Generator TCS,editor-catalog-structures.json#/objects/357/name,孢子喷涌虫 - 虫族 TCS 雾气生成器,前半沿用同版本「孢子喷涌虫」（0xbb27cd7d）；Fog Generator 雾气生成器（0xc0242de4）；TCS 为终结族遏制体系（Terminid Control System，0x9985d6d2）缩写，依第一批体例保留。
+enemies/bug_foggenerator,structures,Spore Spewer - Bug Foggenerator,editor-catalog-structures.json#/objects/358/name,孢子喷涌虫 - 虫族雾气生成器,前半沿用同版本「孢子喷涌虫」（0xbb27cd7d）；后半 Bug Foggenerator 与同批「Bug Fog Generator」仅空格差异，按同一内部名译；译文与前者相同，对象区分由对象 ID 承担。
+enemies/spring_rocker,structures,Spring Rocker,editor-catalog-structures.json#/objects/359/name,弹簧摇马,无同版本名称候选；Spring 弹簧，Rocker 摇马（儿童游乐弹簧摇椅），属超级地球城市游乐设施道具；用途未能完全确认，暂译待裁定。
+enemies/sprint_room_terminal,structures,Sprint Room Terminal,editor-catalog-structures.json#/objects/360/name,冲刺室终端,无同版本名称候选；Sprint 同版本任务文本作「冲刺」（0x74704570），Room 室，Terminal 同版本作「终端」（0xfc6b34ed）；属舰内或教程场景设施，待二审。
+enemies/carry_data,structures,SSSD Hard Drive - Carry Data,editor-catalog-structures.json#/objects/361/name,超级固态硬盘 - 携带数据,前半沿用同版本「超级固态硬盘」（0x2a9d4dc1）；后半 Carry Data 为携带状态变体，参照第二批「Flag - Carry Flag」→「旗帜 - 携带旗帜」译携带数据。
+enemies/cy_carry_data,structures,SSSD Hard Drive - Carry Data,editor-catalog-structures.json#/objects/362/name,超级固态硬盘 - 携带数据,前半沿用同版本「超级固态硬盘」（0x2a9d4dc1）；后半 Carry Data 为携带状态变体，参照第二批「Flag - Carry Flag」→「旗帜 - 携带旗帜」译携带数据。
+enemies/cyborg_carry_data,structures,SSSD Hard Drive - Carry Data,editor-catalog-structures.json#/objects/363/name,超级固态硬盘 - 携带数据,前半沿用同版本「超级固态硬盘」（0x2a9d4dc1）；后半 Carry Data 为携带状态变体，参照第二批「Flag - Carry Flag」→「旗帜 - 携带旗帜」译携带数据。
+enemies/carry_data_stratagem,structures,SSSD Hard Drive - Carry Data Stratagem,editor-catalog-structures.json#/objects/364/name,超级固态硬盘 - 携带数据（战略配备）,超级固态硬盘 0x2a9d4dc1。以括号区分同名任务物。
+enemies/bug_destroy_stalker_lair,structures,Stalker Lair - Bug Destroy Stalker Lair,editor-catalog-structures.json#/objects/365/name,追踪虫巢穴 - 虫族摧毁追踪虫巢穴,前半沿用同版本「追踪虫巢穴」（0xdae8d100）；后半 Bug Destroy Stalker Lair 为摧毁任务变体名，Bug 按「虫族」，Destroy 摧毁，Stalker Lair 沿用追踪虫巢穴；两段保留以区分对象。
+enemies/bug_spawner_stalker,structures,Stalker Lair Bug Hole - Bug Spawner Stalker,editor-catalog-structures.json#/objects/366/name,追踪虫巢穴 - 虫穴（追踪虫型）,追踪虫巢穴 0xdae8d100，虫穴 0x5c675569。括号保留生成器变体。
+enemies/gen_refueling_station,structures,Start Fuel Pumps - Refueling Station,editor-catalog-structures.json#/objects/367/name,启动燃料泵 - 加油补给站,前半沿用同版本「启动燃料泵」（0x2dcefda6）；后半 Refueling 依第三批「Refueling Terminal」→「加油终端」用加油，Station 按补给站译，与第二批「Filling Station」→「加油站」区分；待二审。
+enemies/cy_statue,structures,Statue,editor-catalog-structures.json#/objects/368/name,雕像,沿用同版本游戏简中「雕像」（0x72a8941b）；属机器人占领区纪念物。
+enemies/cy_destroy_stratagem_blocker,structures,Stratagem Jammer - Destroy Stratagem Blocker,editor-catalog-structures.json#/objects/369/name,战略配备干扰装置 - 摧毁战略配备屏蔽装置,前半沿用同版本「战略配备干扰装置」（0xcfcfdeb7）；后半 Destroy Stratagem Blocker 为摧毁任务变体名，Stratagem Blocker 依同版本「Disable Stratagem Blocker」→「关闭战略配备屏蔽装置」（0x23adf9cb）作屏蔽装置；两段保留以区分。
+enemies/cy_stratagem_blocker,structures,Stratagem Jammer - Stratagem Blocker,editor-catalog-structures.json#/objects/370/name,战略配备干扰装置 - 战略配备屏蔽装置,前半沿用同版本「战略配备干扰装置」（0xcfcfdeb7）；后半 Stratagem Blocker 依同版本「关闭战略配备屏蔽装置」（0x23adf9cb）作战略配备屏蔽装置；Jammer 与 Blocker 同指干扰设备的不同内部叫法，保留以区分。
+enemies/objective_stratagem_blocker_terminal,structures,Stratagem Jammer Terminal - Stratagem Blocker Terminal,editor-catalog-structures.json#/objects/371/name,战略配备干扰装置终端 - 战略配备屏蔽装置终端,前半沿用同版本「战略配备干扰装置」（0xcfcfdeb7）加 Terminal 终端（0xfc6b34ed）；后半 Stratagem Blocker 依「战略配备屏蔽装置」（0x23adf9cb）；两段为同类装置终端的两种叫法，保留以区分。
+enemies/super_earth_cache,structures,Super Earth Cache,editor-catalog-structures.json#/objects/372/name,超级地球储藏箱,无同版本名称候选；Super Earth 超级地球，Cache 依第一批「储藏箱」用语；属超级地球场景储藏点。
+enemies/super_earth_cache_lid,structures,Super Earth Cache Lid,editor-catalog-structures.json#/objects/373/name,超级地球储藏箱盖,同「超级地球储藏箱」；Lid 盖，指储藏箱盖部件，与箱体区分。
+enemies/super_uranium_sample_01,structures,Super Sample - Super Uranium Sample 01,editor-catalog-structures.json#/objects/374/name,超级样本 - 超铀样本 01,前半沿用同版本「超级样本」（0xdc199a0e）；Super Uranium 同版本作「超铀」（0xfc024f79），Sample 样本，编号 01 保留。
+enemies/shoulder_mounted_camera,structures,Tactical Video Camera - Shoulder Mounted Camera,editor-catalog-structures.json#/objects/375/name,战术摄像机 - 肩挂式摄像机,前半沿用同版本「战术摄像机」（0x7b75f2ca）；后半 Shoulder Mounted Camera 为内部变体名，Shoulder 同版本作「肩」（0x343bd77b），Mounted 按挂载译，按肩挂式摄像机译以区分；待二审。
+enemies/tcs_02_button,structures,TCS 02 Button,editor-catalog-structures.json#/objects/376/name,TCS 02 按钮,无同版本名称候选；TCS 为终结族遏制体系（Terminid Control System，0x9985d6d2）缩写，依第一批体例保留，编号 02 保留；Button 交互按钮。
+enemies/tcs_button,structures,TCS Button,editor-catalog-structures.json#/objects/377/name,TCS 按钮,无同版本名称候选；TCS 缩写保留（0x9985d6d2）；Button 交互按钮。
+enemies/tcs_main_tower,structures,TCS Main Tower,editor-catalog-structures.json#/objects/378/name,TCS 主塔,无同版本名称候选；TCS 缩写保留（0x9985d6d2）；Main Tower 按主塔译。
+enemies/tcs_main_tower_02,structures,TCS Main Tower 02,editor-catalog-structures.json#/objects/379/name,TCS 主塔 02,同「TCS 主塔」；编号 02 保留以区分对象。
+enemies/tcs_support_damageable,structures,TCS Support Damageable,editor-catalog-structures.json#/objects/380/name,TCS 支撑结构（可损坏）,无同版本名称候选；同版本任务文本「Tower supports demolished」→「塔巢支撑结构已摧毁」（0xae1ab944）用支撑结构；Damageable 指带受损判定的变体，按可损坏译，括号保留以区分；待二审。
+enemies/tcs_support_damageable_02,structures,TCS Support Damageable 02,editor-catalog-structures.json#/objects/381/name,TCS 支撑结构 02（可损坏）,编号在前，变体在后，与同批支撑柱一致。
+enemies/tcs_support_pillar,structures,TCS Support Pillar,editor-catalog-structures.json#/objects/382/name,TCS 支撑柱,无同版本名称候选；Support 支撑，Pillar 同版本作「支柱」（0x701500e6「深渊支柱」），与 Support 连用按支撑柱译；待二审。
+enemies/tcs_support_pillar_01_static,structures,TCS Support Pillar 01 Static,editor-catalog-structures.json#/objects/383/name,TCS 支撑柱 01（静态）,同「TCS 支撑柱」；编号 01 保留；Static 指非动态版本，依第三批「Non Objective Oil Pump Animated」→「非目标油泵（动态）」体例按静态，括号保留以区分。
+enemies/teleporter,structures,Teleporter,editor-catalog-structures.json#/objects/384/name,传送器,无同版本名称候选；同版本任务文本把光能者传送作「传送」（0x4295f997），Teleporter 按传送器译；待二审。
+enemies/gen_truth_transmitter,structures,Terminate Illegal Broadcast - Truth Transmitter,editor-catalog-structures.json#/objects/385/name,关停非法广播 - 真相广播塔,前半沿用同版本「关停非法广播」（0x66ae4e0f）；后半 Truth Transmitter 为非法广播发射装置，同版本任务文本把同类设施作「广播塔」（0x7cee586f），Transmitter 单词条作「发射器」（0xccd062d1），此处按广播塔译；待二审。
+enemies/gen_oil_pickup,structures,Transfer Oil To Shuttle - Oil Pickup,editor-catalog-structures.json#/objects/386/name,将油输送至运输船 - 集油,前半沿用同版本「将油输送至运输船」（0xaa2081db）；后半 Oil Pickup 依第三批「集油」用语；两段保留以区分任务与对象。
+enemies/trigger_box,structures,Trigger Box,editor-catalog-structures.json#/objects/387/name,触发盒,无同版本名称候选；Trigger 同版本单词条仅指枪械「扳机」（0x31e84d40），此处为编辑器触发体积，参照第一批「蒸汽触发区」用触发，Box 盒；待二审。
+enemies/truth_transmitter_tower_screen_03,structures,Truth Transmitter Tower Screen 03,editor-catalog-structures.json#/objects/388/name,真相广播塔屏幕 03,Truth Transmitter 名依同批「真相广播塔」；Tower 与前段同指塔体，合并不重复译；Screen 屏幕，编号 03 保留。
+enemies/truth_transmitter_tower_speakers,structures,Truth Transmitter Tower Speakers,editor-catalog-structures.json#/objects/389/name,真相广播塔扬声器,同「真相广播塔」；Speakers 依第一批及第三批设施用语「扬声器」。
+enemies/truth_transmitter_tower_terminal,structures,Truth Transmitter Tower Terminal,editor-catalog-structures.json#/objects/390/name,真相广播塔终端,同「真相广播塔」；Terminal 同版本作「终端」（0xfc6b34ed）。
+enemies/il_turret,structures,Turret,editor-catalog-structures.json#/objects/391/name,炮塔,沿用同版本用语「炮塔」（0x6f6440d1 毒气炮塔说明、0x310b1e4e）；属光能者炮塔对象。
+enemies/tut_intro_mission_end_sequence,structures,Tut Intro Mission End Sequence,editor-catalog-structures.json#/objects/392/name,教程开场任务结束序列,无同版本名称候选；Tut Intro 依第二批体例作「教程开场」，Mission 任务，End Sequence 结束序列；属教程关内部对象。
+enemies/tut_intro_mission_segment_bug_pit,structures,Tut Intro Mission Segment Bug Pit,editor-catalog-structures.json#/objects/393/name,教程开场任务片段（虫坑）,同「教程开场任务片段」；Segment 为教程关分段按片段译；Bug 按「虫族」，Pit 坑；括号保留以区分各分段。
+enemies/tut_intro_mission_segment_fake_objective,structures,Tut Intro Mission Segment Fake Objective,editor-catalog-structures.json#/objects/394/name,教程开场任务片段（假目标）,同「教程开场任务片段」；Fake 假，Objective 目标。
+enemies/tut_intro_mission_segment_loadout_room,structures,Tut Intro Mission Segment Loadout Room,editor-catalog-structures.json#/objects/395/name,教程开场任务片段（武装配置室）,同「教程开场任务片段」；Loadout 同版本作「武装配置」（0x23168f40），Room 室。
+enemies/tut_intro_mission_segment_obstacle_course,structures,Tut Intro Mission Segment Obstacle Course,editor-catalog-structures.json#/objects/396/name,教程开场任务片段（障碍训练场）,同「教程开场任务片段」；Obstacle 同版本作「障碍」（0x7a1df956），Course 按训练场译。
+enemies/tut_intro_mission_segment_resupply_area,structures,Tut Intro Mission Segment Resupply Area,editor-catalog-structures.json#/objects/397/name,教程开场任务片段（补给区）,同「教程开场任务片段」；Resupply 同版本作「重新补给」（0x2638775b），Area 区，按补给区译。
+enemies/tut_intro_mission_segment_sprint_corridor,structures,Tut Intro Mission Segment Sprint Corridor,editor-catalog-structures.json#/objects/398/name,教程开场任务片段（冲刺走廊）,同「教程开场任务片段」；Sprint 同版本作「冲刺」（0x74704570），Corridor 走廊。
+enemies/tut_intro_mission_segment_stim,structures,Tut Intro Mission Segment Stim,editor-catalog-structures.json#/objects/399/name,教程开场任务片段（治疗剂）,同「教程开场任务片段」；Stim 同版本作「治疗剂」（0x4f079bd9）。
+enemies/tut_intro_mission_segment_template,structures,Tut Intro Mission Segment Template,editor-catalog-structures.json#/objects/400/name,教程开场任务片段（模板）,同「教程开场任务片段」；Template 模板，指教程分段模板对象。
+enemies/tut_intro_mission_segment_zoo_1,structures,Tut Intro Mission Segment Zoo 1,editor-catalog-structures.json#/objects/401/name,教程开场任务片段（动物园 1）,同「教程开场任务片段」；Zoo 为教程关内展示敌人的区域内部名，按字面译动物园，编号 1 保留；暂译待裁定。
+enemies/tut_intro_mission_segment_zoo_2,structures,Tut Intro Mission Segment Zoo 2,editor-catalog-structures.json#/objects/402/name,教程开场任务片段（动物园 2）,同「教程开场任务片段」；Zoo 按字面译动物园，编号 2 保留；暂译待裁定。
+enemies/tut_intro_mission_segment_zoo_3,structures,Tut Intro Mission Segment Zoo 3,editor-catalog-structures.json#/objects/403/name,教程开场任务片段（动物园 3）,同「教程开场任务片段」；Zoo 按字面译动物园，编号 3 保留；暂译待裁定。
+enemies/objective_tut_intro_mission_terminal,structures,Tut Intro Mission Terminal - Tut Intro Mission Terminal,editor-catalog-structures.json#/objects/404/name,教程开场任务终端,两段相同合并；无同版本名称候选；Tut Intro 教程开场，Mission 任务，Terminal 同版本作「终端」（0xfc6b34ed）。
+enemies/tut_intro_mission_vo,structures,Tut Intro Mission Vo,editor-catalog-structures.json#/objects/405/name,教程开场任务语音,无同版本名称候选；Vo 为 Voice Over 缩写，按语音译；待裁定。
+enemies/tutorial_trigger_area,structures,Tutorial Trigger Area,editor-catalog-structures.json#/objects/406/name,教程触发区,无同版本名称候选；Tutorial 同版本作「教程」，Trigger Area 依第一批「组装场蒸汽触发区」用触发区。
+enemies/objective_unclog_pipe_hive_world_valve,structures,Unclog Pipe Hive World Valve,editor-catalog-structures.json#/objects/407/name,虫窝世界管道疏通阀,Unclog Pipe 指该对象的用途（疏通管道），同版本任务文本作「清除堵塞管道…让管道恢复运作」（0x463af1dd）；Hive World 沿用同版本「虫窝世界」（0xc5d4d1b1）；Valve 同版本作「阀门」（0x2d4c2686），按阀译；语序待二审。
+enemies/il_upload_data,structures,Upload Data,editor-catalog-structures.json#/objects/408/name,上传数据,沿用同版本「上传数据」（0x548d7baa，另 0x7c68602a）；属光能者任务对象。
+enemies/upload_data_interact_common,structures,Upload Data Interact Common,editor-catalog-structures.json#/objects/409/name,上传数据互动（通用）,无同版本名称候选；Upload Data 同版本作「上传数据」（0x548d7baa），Interact 同版本作「互动」（0x3c774186），Common 通用，括号保留以区分变体。
+enemies/objective_upload_data_main_terminal,structures,Upload Data Main Terminal - Upload Data Main Terminal,editor-catalog-structures.json#/objects/410/name,上传数据主终端,两段相同合并；无同版本名称候选；Upload Data 上传数据（0x548d7baa），Main Terminal 主终端。
+enemies/gen_upload_data,structures,Upload Data Via Local Relay - Upload Data,editor-catalog-structures.json#/objects/411/name,通过当地转接设备上传数据 - 上传数据,前半沿用同版本「通过当地转接设备上传数据」（0xcca92d40）；后半沿用「上传数据」（0x548d7baa）；两段保留以区分任务与对象。
+enemies/gen_find_escape_pod,structures,Upload Escape Pod Data - Find Escape Pod,editor-catalog-structures.json#/objects/412/name,上传逃生舱的数据 - 找到逃生舱,前半沿用同版本「上传逃生舱的数据」（0x8b5c92ee）；后半 Find Escape Pod 为内部变体名，Find 依同版本「找到广播塔」（0x7cee586f）用找到，Escape Pod 逃生舱；两段保留以区分。
+enemies/utilities_speakers_01,structures,Utilities Speakers 01,editor-catalog-structures.json#/objects/413/name,公用设施扬声器 01,无同版本名称候选；Utilities 指城市公用设施区，按公用设施译；Speakers 依第一批及第三批「扬声器」；编号 01 保留。
+enemies/vending_machine_democracy_01,structures,Vending Machine Democracy 01,editor-catalog-structures.json#/objects/414/name,民主自动售货机 01,无同版本名称候选；Vending Machine 自动售货机，Democracy 同版本作「民主」，为城市道具主题变体，编号 01 保留；待二审。
+enemies/vending_machine_freedom_01,structures,Vending Machine Freedom 01,editor-catalog-structures.json#/objects/415/name,自由自动售货机 01,同「民主自动售货机」；Freedom 同版本作「自由」，与「民主自动售货机 01」以主题区分。
+enemies/il_obj_asset_corrupted_growth,structures,Void Blossom - Corrupted Growth,editor-catalog-structures.json#/objects/416/name,寂域之花 - 腐化增生,前半沿用同版本「寂域之花」（0x947e30be）；后半 Corrupted Growth 为内部对象名，Corrupted 依三阵营名称表作「腐化」（无票者 - 腐化型），Growth 按增生译；待二审。
+enemies/cy_orbital_cannon_ammo_carry,structures,Warhead - Orbital Cannon Ammo Carry,editor-catalog-structures.json#/objects/417/name,弹头 - 轨道加农炮弹药搬运,前半沿用同版本「弹头」（0x309741b9）；后半为内部变体名，Orbital Cannon 同版本作「轨道加农炮」（0xf87712aa），Ammo 同版本作「弹药」（0x59671e6e），Carry 按搬运译；待二审。
+enemies/warhead_01,structures,Warhead 01,editor-catalog-structures.json#/objects/418/name,弹头 01,沿用同版本「弹头」（0x309741b9）；编号 01 保留以区分。
+enemies/warning_lamp_01,structures,Warning Lamp 01,editor-catalog-structures.json#/objects/419/name,警示灯 01,无同版本名称候选；Warning Light 依第三批「Hellpod Warning Light」→「绝地喷射舱警示灯」用警示灯，与第一批「警报灯」区分；编号 01 保留。
+enemies/il_spawner_portal,structures,Warp Gateway - Spawner Portal,editor-catalog-structures.json#/objects/420/name,传送门 - 生成器型,前半沿用同版本「传送门」（0x04961292）；后半 Spawner Portal 为光能者生成传送门变体，Spawner 依第一、三批生成器体例简译生成器型；待二审。
+enemies/illuminate_invasionship,structures,Warp Ship - Invasionship,editor-catalog-structures.json#/objects/421/name,穿梭舰 - 入侵舰,前半沿用同版本「穿梭舰」（0x09ef7440）；后半 Invasionship 为入侵舰队舰船变体，按入侵舰译；三阵营名称表把 Warp Ship - Dropship 作「穿梭舰 - 运输舰」，体例一致。
+enemies/il_spawner_ship,structures,Warp Ship - Spawner Ship,editor-catalog-structures.json#/objects/422/name,穿梭舰 - 生成器型,前半沿用同版本「穿梭舰」（0x09ef7440）；后半 Spawner Ship 为生成器变体，Spawner 依第一、三批体例简译生成器型；待二审。
+enemies/il_obj_asset_water_plane,structures,Water Plane,editor-catalog-structures.json#/objects/423/name,水面平面,无同版本名称候选；Water 水，Plane 依第三批「Oil Field Plane」→「油田平面」用平面，指水面网格对象；待二审。
+enemies/il_obj_asset_water_temple_well,structures,Water Temple Well,editor-catalog-structures.json#/objects/424/name,水神殿水井,无同版本名称候选；Water Temple 按水神殿译，属光能者遗迹建筑，Well 水井；待裁定。
+enemies/il_obj_asset_water_temple_well_lid,structures,Water Temple Well Lid,editor-catalog-structures.json#/objects/425/name,水神殿水井盖,同「水神殿水井」；Lid 盖，与水井区分。
+enemies/il_obj_asset_waterfall,structures,Waterfall,editor-catalog-structures.json#/objects/426/name,瀑布,无同版本名称候选；Waterfall 瀑布，属光能者遗迹场景对象。
+enemies/weapon_dispenser,structures,Weapon Dispenser,editor-catalog-structures.json#/objects/427/name,武器分配器,无同版本名称候选；Weapon 武器，Dispenser 依第三批「Orbital Cannon Ammo Dispenser」→「轨道加农炮弹药分配器」用分配器，与第一批「披肩发放机」用语不同，待二审统一。

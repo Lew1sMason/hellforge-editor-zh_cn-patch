@@ -1,0 +1,429 @@
+﻿id,category,source,locator
+enemies/generic_intel_bunker,structures,Access Codes - Generic Intel Bunker,editor-catalog-structures.json#/objects/0/name
+enemies/gen_prospecting_drill,structures,Acquire Soil Scan Data - Prospecting Drill,editor-catalog-structures.json#/objects/1/name
+enemies/gen_oilpump,structures,Activate Oil Pumps - Oilpump,editor-catalog-structures.json#/objects/2/name
+enemies/bug_tcs_01,structures,Activate Tcs+ Station - Bug TCS 01,editor-catalog-structures.json#/objects/3/name
+enemies/activation_codes_cache_button,structures,Activation Codes Cache Button,editor-catalog-structures.json#/objects/4/name
+enemies/cyborg_alarmlight,structures,Alarmlight,editor-catalog-structures.json#/objects/5/name
+enemies/ammunition_stockpile,structures,Ammunition Stockpile,editor-catalog-structures.json#/objects/6/name
+enemies/cy_aa_emplacement,structures,Anti-air Emplacement - AA Emplacement,editor-catalog-structures.json#/objects/7/name
+enemies/gen_armory_button,structures,Armory Button,editor-catalog-structures.json#/objects/8/name
+enemies/armory_generator,structures,Armory Generator - Armory Generator,editor-catalog-structures.json#/objects/9/name
+enemies/assembly_site_clamp,structures,Assembly Site Clamp,editor-catalog-structures.json#/objects/10/name
+enemies/assembly_site_control_room_light_01,structures,Assembly Site Control Room Light 01,editor-catalog-structures.json#/objects/11/name
+enemies/assembly_site_control_room_light_02,structures,Assembly Site Control Room Light 02,editor-catalog-structures.json#/objects/12/name
+enemies/assembly_site_crank,structures,Assembly Site Crank,editor-catalog-structures.json#/objects/13/name
+enemies/cy_assembly_site_speakers,structures,Assembly Site Speakers,editor-catalog-structures.json#/objects/14/name
+enemies/assembly_site_steam_trigger_area,structures,Assembly Site Steam Trigger Area,editor-catalog-structures.json#/objects/15/name
+enemies/cy_assembly_site_terminal,structures,Assembly Site Terminal - Assembly Site Terminal,editor-catalog-structures.json#/objects/16/name
+enemies/cy_assembly_site_terminal_small,structures,Assembly Site Terminal Small,editor-catalog-structures.json#/objects/17/name
+enemies/auto_night_light,structures,Auto Night Light,editor-catalog-structures.json#/objects/18/name
+enemies/landed_dropship,structures,Automaton Dropship - Landed Dropship,editor-catalog-structures.json#/objects/19/name
+enemies/base_light_01_head,structures,Base Light 01 Head,editor-catalog-structures.json#/objects/20/name
+enemies/il_black_box,structures,Black Box,editor-catalog-structures.json#/objects/21/name
+enemies/black_box_01,structures,Black Box - Black Box 01,editor-catalog-structures.json#/objects/22/name
+enemies/blocking_chunk,structures,Blocking Chunk,editor-catalog-structures.json#/objects/23/name
+enemies/blue_corp_tool_rack_01,structures,Blue Corp Tool Rack 01,editor-catalog-structures.json#/objects/24/name
+enemies/bridge_hologram_map_01,structures,Bridge Hologram Map 01,editor-catalog-structures.json#/objects/25/name
+enemies/bridge_ship_video_system,structures,Bridge Ship Video System,editor-catalog-structures.json#/objects/26/name
+enemies/briefcase,structures,Briefcase,editor-catalog-structures.json#/objects/27/name
+enemies/bug_central_core_hole,structures,Bug Central Core Hole,editor-catalog-structures.json#/objects/28/name
+enemies/bug_destroy_stratagem_blocker,structures,Bug Destroy Stratagem Blocker,editor-catalog-structures.json#/objects/29/name
+enemies/bug_spawner_base,structures,Bug Hole - Bug Spawner Base,editor-catalog-structures.json#/objects/30/name
+enemies/bug_spawner_bile_titan,structures,Bug Hole - Bug Spawner Bile Titan,editor-catalog-structures.json#/objects/31/name
+enemies/bug_spawner_boomer,structures,Bug Hole - Bug Spawner Boomer,editor-catalog-structures.json#/objects/32/name
+enemies/bug_spawner_hiveguard,structures,Bug Hole - Bug Spawner Hiveguard,editor-catalog-structures.json#/objects/33/name
+enemies/bug_spawner_hunter,structures,Bug Hole - Bug Spawner Hunter,editor-catalog-structures.json#/objects/34/name
+enemies/bug_spawner_prowler,structures,Bug Hole - Bug Spawner Prowler,editor-catalog-structures.json#/objects/35/name
+enemies/bug_spawner_scavenger,structures,Bug Hole - Bug Spawner Scavenger,editor-catalog-structures.json#/objects/36/name
+enemies/bug_spawner_scavenger_captive,structures,Bug Hole - Bug Spawner Scavenger Captive,editor-catalog-structures.json#/objects/37/name
+enemies/bug_spawner_spitter,structures,Bug Hole - Bug Spawner Spitter,editor-catalog-structures.json#/objects/38/name
+enemies/bug_spawner_warrior,structures,Bug Hole - Bug Spawner Warrior,editor-catalog-structures.json#/objects/39/name
+enemies/bug_spawner_warrior_captive,structures,Bug Hole - Bug Spawner Warrior Captive,editor-catalog-structures.json#/objects/40/name
+enemies/bug_spawner_warrior_ceiling,structures,Bug Hole - Bug Spawner Warrior Ceiling,editor-catalog-structures.json#/objects/41/name
+enemies/bug_spawner_warrior_tutorial,structures,Bug Hole - Bug Spawner Warrior Tutorial,editor-catalog-structures.json#/objects/42/name
+enemies/bug_tcs_spawner,structures,Bug Hole - Bug TCS Spawner,editor-catalog-structures.json#/objects/43/name
+enemies/mechanical_bughole,structures,Bug Hole - Mechanical Bughole,editor-catalog-structures.json#/objects/44/name
+enemies/mechanical_bughole_scavenger,structures,Bug Hole - Mechanical Bughole Scavenger,editor-catalog-structures.json#/objects/45/name
+enemies/bug_stratagem_blocker,structures,Bug Stratagem Blocker,editor-catalog-structures.json#/objects/46/name
+enemies/bug_tcs_01_terminal,structures,Bug TCS 01 Terminal - Bug TCS 01 Terminal,editor-catalog-structures.json#/objects/47/name
+enemies/bug_tcs_01_terminal_screen,structures,Bug TCS 01 Terminal Screen,editor-catalog-structures.json#/objects/48/name
+enemies/bug_tcs_01_terminal_screen_a,structures,Bug TCS 01 Terminal Screen A,editor-catalog-structures.json#/objects/49/name
+enemies/bug_tcs_01_terminal_screen_b,structures,Bug TCS 01 Terminal Screen B,editor-catalog-structures.json#/objects/50/name
+enemies/bug_tcs_01_terminal_screen_c,structures,Bug TCS 01 Terminal Screen C,editor-catalog-structures.json#/objects/51/name
+enemies/bug_tcs_02_terminal,structures,Bug TCS 02 Terminal - Bug TCS 02 Terminal,editor-catalog-structures.json#/objects/52/name
+enemies/bug_tcs_02_terminal_screen,structures,Bug TCS 02 Terminal Screen,editor-catalog-structures.json#/objects/53/name
+enemies/colony_spawner_base,structures,Bulk Fabricator - Colony Spawner Base,editor-catalog-structures.json#/objects/54/name
+enemies/bunker_activation_codes,structures,Bunker Activation Codes,editor-catalog-structures.json#/objects/55/name
+enemies/bunker_cache,structures,Bunker Cache,editor-catalog-structures.json#/objects/56/name
+enemies/bureau_terminal,structures,Bureau Terminal,editor-catalog-structures.json#/objects/57/name
+enemies/gen_button,structures,Button,editor-catalog-structures.json#/objects/58/name
+enemies/cache_button,structures,Cache Button,editor-catalog-structures.json#/objects/59/name
+enemies/cache_button_left,structures,Cache Button Left,editor-catalog-structures.json#/objects/60/name
+enemies/cache_interactable_box,structures,Cache Interactable Box,editor-catalog-structures.json#/objects/61/name
+enemies/il_cannon_crank_vertical,structures,Cannon Crank Vertical,editor-catalog-structures.json#/objects/62/name
+enemies/cape_dispenser,structures,Cape Dispenser,editor-catalog-structures.json#/objects/63/name
+enemies/capital_defense_building,structures,Capital Defense Building,editor-catalog-structures.json#/objects/64/name
+enemies/capital_defense_pillar,structures,Capital Defense Pillar,editor-catalog-structures.json#/objects/65/name
+enemies/capital_defense_tower,structures,Capital Defense Tower,editor-catalog-structures.json#/objects/66/name
+enemies/cargo_container,structures,Cargo Container,editor-catalog-structures.json#/objects/67/name
+enemies/cctv_camera,structures,Cctv Camera,editor-catalog-structures.json#/objects/68/name
+enemies/central_core_hole_plug,structures,Central Core Hole Plug,editor-catalog-structures.json#/objects/69/name
+enemies/central_core_hole_plug_nav,structures,Central Core Hole Plug Nav,editor-catalog-structures.json#/objects/70/name
+enemies/bug_darkfluid_backpack,structures,Chemical Backpack - Bug Darkfluid Backpack,editor-catalog-structures.json#/objects/71/name
+enemies/chemicals_backpack,structures,Chemical Backpack - Chemicals Backpack,editor-catalog-structures.json#/objects/72/name
+enemies/il_city_cannon,structures,City Cannon,editor-catalog-structures.json#/objects/73/name
+enemies/city_cannon_lock,structures,City Cannon Lock,editor-catalog-structures.json#/objects/74/name
+enemies/il_city_cannon_terminal,structures,City Cannon Terminal - City Cannon Terminal,editor-catalog-structures.json#/objects/75/name
+enemies/city_car,structures,City Car,editor-catalog-structures.json#/objects/76/name
+enemies/civilian_spawner,structures,Civilian Spawner,editor-catalog-structures.json#/objects/77/name
+enemies/il_scrambler_battery,structures,Cognitive Disruptor Battery - Scrambler Battery,editor-catalog-structures.json#/objects/78/name
+enemies/cy_factory_world_access_point_icon,structures,Collect Black Box - Factory World Access Point Icon,editor-catalog-structures.json#/objects/79/name
+enemies/il_collect_black_box_terminal,structures,Collect Black Box Terminal - Collect Black Box Terminal,editor-catalog-structures.json#/objects/80/name
+enemies/collect_data_drop_off,structures,Collect Data Drop Off,editor-catalog-structures.json#/objects/81/name
+enemies/objective_collect_data_terminal,structures,Collect Data Terminal - Collect Data Terminal,editor-catalog-structures.json#/objects/82/name
+enemies/gen_collect_data,structures,Collect Encrypted Hard Drive - Collect Data,editor-catalog-structures.json#/objects/83/name
+enemies/objective_colony_relay_alarm_light,structures,Colony Relay Alarm Light,editor-catalog-structures.json#/objects/84/name
+enemies/objective_colony_relay_terminal,structures,Colony Relay Terminal - Colony Relay Terminal,editor-catalog-structures.json#/objects/85/name
+enemies/objective_colony_relay_tower_light,structures,Colony Relay Tower Light,editor-catalog-structures.json#/objects/86/name
+enemies/objective_colony_relay_tower_terminal,structures,Colony Relay Tower Terminal,editor-catalog-structures.json#/objects/87/name
+enemies/colony_sign_01,structures,Colony Sign 01,editor-catalog-structures.json#/objects/88/name
+enemies/command_bunker,structures,Command Bunker,editor-catalog-structures.json#/objects/89/name
+enemies/command_bunker_side,structures,Command Bunker Side,editor-catalog-structures.json#/objects/90/name
+enemies/cyborg_command_bunker_spawner,structures,Command Bunker Spawner,editor-catalog-structures.json#/objects/91/name
+enemies/command_bunker_top,structures,Command Bunker Top,editor-catalog-structures.json#/objects/92/name
+enemies/artifact_sample_01,structures,Common Sample - Artifact Sample 01,editor-catalog-structures.json#/objects/93/name
+enemies/automaton_enemy_sample_01,structures,Common Sample - Automaton Enemy Sample 01,editor-catalog-structures.json#/objects/94/name
+enemies/automaton_sample_01,structures,Common Sample - Automaton Sample 01,editor-catalog-structures.json#/objects/95/name
+enemies/bio_sample_01,structures,Common Sample - Bio Sample 01,editor-catalog-structures.json#/objects/96/name
+enemies/bug_enemy_sample_01,structures,Common Sample - Bug Enemy Sample 01,editor-catalog-structures.json#/objects/97/name
+enemies/bug_sample_01,structures,Common Sample - Bug Sample 01,editor-catalog-structures.json#/objects/98/name
+enemies/illuminate_enemy_sample_01,structures,Common Sample - Enemy Sample 01,editor-catalog-structures.json#/objects/99/name
+enemies/tech_sample_01,structures,Common Sample - Tech Sample 01,editor-catalog-structures.json#/objects/100/name
+enemies/communications_relay,structures,Communications Relay,editor-catalog-structures.json#/objects/101/name
+enemies/computer_tablet,structures,Computer Tablet,editor-catalog-structures.json#/objects/102/name
+enemies/il_flesh_labs,structures,Condemn Illicit Experiments - Flesh Labs,editor-catalog-structures.json#/objects/103/name
+enemies/automaton_super_sample_01,structures,Confidential Data - Automaton Super Sample 01,editor-catalog-structures.json#/objects/104/name
+enemies/cy_control_tower,structures,Control Tower,editor-catalog-structures.json#/objects/105/name
+enemies/control_tower_delivery_drop_off,structures,Control Tower Delivery Drop Off,editor-catalog-structures.json#/objects/106/name
+enemies/objective_control_tower_terminal,structures,Control Tower Terminal - Control Tower Terminal,editor-catalog-structures.json#/objects/107/name
+enemies/cy_convoy_end_marker,structures,Convoy End Marker,editor-catalog-structures.json#/objects/108/name
+enemies/cy_obj_asset_cooling_pipe,structures,Cooling Pipe,editor-catalog-structures.json#/objects/109/name
+enemies/cy_obj_asset_cooling_pipe_assembly_site,structures,Cooling Pipe Assembly Site,editor-catalog-structures.json#/objects/110/name
+enemies/cy_obj_asset_cooling_pipe_large,structures,Cooling Pipe Large,editor-catalog-structures.json#/objects/111/name
+enemies/cy_obj_asset_cooling_pipe_medium,structures,Cooling Pipe Medium,editor-catalog-structures.json#/objects/112/name
+enemies/cyborg_cooling_structure,structures,Cooling Tower - Cooling Structure,editor-catalog-structures.json#/objects/113/name
+enemies/cy_obj_asset_cooling_valve,structures,Cooling Valve,editor-catalog-structures.json#/objects/114/name
+enemies/cy_core_production_button,structures,Core Production Button,editor-catalog-structures.json#/objects/115/name
+enemies/il_crashed_harvester,structures,Crashed Harvester,editor-catalog-structures.json#/objects/116/name
+enemies/cryo_chamber,structures,Cryo Chamber,editor-catalog-structures.json#/objects/117/name
+enemies/cryo_pod,structures,Cryo Pod,editor-catalog-structures.json#/objects/118/name
+enemies/cryo_rocket,structures,Cryo Rocket,editor-catalog-structures.json#/objects/119/name
+enemies/bug_tcs_02,structures,Deactivate Termicide Tower - Bug TCS 02,editor-catalog-structures.json#/objects/120/name
+enemies/debug_store_screen,structures,Debug Store Screen,editor-catalog-structures.json#/objects/121/name
+enemies/defend_horde_silo,structures,Defend Horde Silo,editor-catalog-structures.json#/objects/122/name
+enemies/defend_horde_terminal,structures,Defend Horde Terminal - Defend Horde Terminal,editor-catalog-structures.json#/objects/123/name
+enemies/gen_delivery_drop_off,structures,Delivery Drop Off,editor-catalog-structures.json#/objects/124/name
+enemies/delivery_drop_off_upload,structures,Delivery Drop Off Upload,editor-catalog-structures.json#/objects/125/name
+enemies/il_delivery_dropoff_blackbox,structures,Delivery Dropoff Blackbox,editor-catalog-structures.json#/objects/126/name
+enemies/gen_delivery_location,structures,Delivery Location,editor-catalog-structures.json#/objects/127/name
+enemies/deploy_flag_area_marker,structures,Deploy Flag Area Marker,editor-catalog-structures.json#/objects/128/name
+enemies/deploy_flag_area_marker_bot_base,structures,Deploy Flag Area Marker Bot Base,editor-catalog-structures.json#/objects/129/name
+enemies/deploy_flag_area_marker_bug_hive,structures,Deploy Flag Area Marker Bug Hive,editor-catalog-structures.json#/objects/130/name
+enemies/deploy_flag_area_marker_tut_intro,structures,Deploy Flag Area Marker Tut Intro,editor-catalog-structures.json#/objects/131/name
+enemies/gen_seismic_probe,structures,Deploy Seismic Probe - Seismic Probe,editor-catalog-structures.json#/objects/132/name
+enemies/cy_destroy_control_tower,structures,Destroy Air Base Control Tower - Destroy Control Tower,editor-catalog-structures.json#/objects/133/name
+enemies/cy_destroy_command_bunker,structures,Destroy Automaton Command Bunker - Destroy Command Bunker,editor-catalog-structures.json#/objects/134/name
+enemies/cy_shutdown_grinder,structures,Destroy Bio-processors - Shutdown Grinder,editor-catalog-structures.json#/objects/135/name
+enemies/objective_destroy_communication_terminal,structures,Destroy Communication Terminal - Destroy Communication Terminal,editor-catalog-structures.json#/objects/136/name
+enemies/content/objectives/obj_cyborgs/cyborg_orbital_cannon/cy_orbital_cannon,structures,Destroy Counter-orbital Cannon - Orbital Cannon,editor-catalog-structures.json#/objects/137/name
+enemies/content/objectives/obj_cyborgs/entities/cy_orbital_cannon/cy_orbital_cannon,structures,Destroy Counter-orbital Cannon - Orbital Cannon,editor-catalog-structures.json#/objects/138/name
+enemies/cy_destroy_airbase,structures,Destroy Dropships - Destroy Airbase,editor-catalog-structures.json#/objects/139/name
+enemies/bug_purge_hatchery,structures,Destroy Eggs - Bug Purge Hatchery,editor-catalog-structures.json#/objects/140/name
+enemies/cy_destroy_factories,structures,Destroy Factories,editor-catalog-structures.json#/objects/141/name
+enemies/cy_objective_destroy_factory_terminal,structures,Destroy Factory Terminal - Destroy Factory Terminal,editor-catalog-structures.json#/objects/142/name
+enemies/cy_destroy_fuel,structures,Destroy Fuel Reserves - Destroy Fuel,editor-catalog-structures.json#/objects/143/name
+enemies/gen_destroy_research_station,structures,Destroy Rogue Research Station - Destroy Research Station,editor-catalog-structures.json#/objects/144/name
+enemies/cy_destroy_ammo,structures,Destroy Stockpiled Ammunition - Destroy Ammo,editor-catalog-structures.json#/objects/145/name
+enemies/cy_destroy_communication,structures,Destroy Transmission Network - Destroy Communication,editor-catalog-structures.json#/objects/146/name
+enemies/se_destroyer_supportcannon_missile_launcher,structures,Destroyer Supportcannon Missile Launcher,editor-catalog-structures.json#/objects/147/name
+enemies/cy_detector_tower,structures,Detector Tower,editor-catalog-structures.json#/objects/148/name
+enemies/cy_destroy_detector_tower,structures,Detector Tower - Destroy Detector Tower,editor-catalog-structures.json#/objects/149/name
+enemies/door_01,structures,Door 01,editor-catalog-structures.json#/objects/150/name
+enemies/door_light,structures,Door Light,editor-catalog-structures.json#/objects/151/name
+enemies/drone_camera,structures,Drone Camera,editor-catalog-structures.json#/objects/152/name
+enemies/tut_intro_mission,structures,Earn Your Helldiver Cape - Tut Intro Mission,editor-catalog-structures.json#/objects/153/name
+enemies/bug_assassinate_striders,structures,Eliminate Bile Titan - Bug Assassinate Striders,editor-catalog-structures.json#/objects/154/name
+enemies/bug_assassinate_commander,structures,Eliminate Brood Commander - Bug Assassinate Commander,editor-catalog-structures.json#/objects/155/name
+enemies/bug_assassinate_chargers,structures,Eliminate Charger - Bug Assassinate Chargers,editor-catalog-structures.json#/objects/156/name
+enemies/cy_assassinate_devastator,structures,Eliminate Devastator - Assassinate Devastator,editor-catalog-structures.json#/objects/157/name
+enemies/cy_assassinate_fabricator,structures,Eliminate Factory Strider - Assassinate Fabricator,editor-catalog-structures.json#/objects/158/name
+enemies/cy_assassinate_lt,structures,Eliminate Hulk - Assassinate Lt,editor-catalog-structures.json#/objects/159/name
+enemies/embryo_01,structures,Embryo 01,editor-catalog-structures.json#/objects/160/name
+enemies/embryo_01_cluster_x6,structures,Embryo 01 Cluster X6,editor-catalog-structures.json#/objects/161/name
+enemies/embryo_01_cluster_x6_destroyed,structures,Embryo 01 Cluster X6 Destroyed,editor-catalog-structures.json#/objects/162/name
+enemies/emplacement_hmg,structures,Emplacement HMG,editor-catalog-structures.json#/objects/163/name
+enemies/emplacement_mg,structures,Emplacement MG,editor-catalog-structures.json#/objects/164/name
+enemies/encounter_ship_landed_door_shield,structures,Encounter Ship Landed Door Shield,editor-catalog-structures.json#/objects/165/name
+enemies/cy_energy_core_station,structures,Energy Core Station,editor-catalog-structures.json#/objects/166/name
+enemies/cy_kill,structures,Eradicate Automaton Forces - Kill,editor-catalog-structures.json#/objects/167/name
+enemies/bug_tcs_02_destroy_eggs,structures,Eradicate Mutated Nests - Bug TCS 02 Destroy Eggs,editor-catalog-structures.json#/objects/168/name
+enemies/escape_pod,structures,Escape Pod,editor-catalog-structures.json#/objects/169/name
+enemies/gen_military_uplink,structures,Establish Communication Uplink - Military Uplink,editor-catalog-structures.json#/objects/170/name
+enemies/gen_evacuate_button,structures,Evacuate Button,editor-catalog-structures.json#/objects/171/name
+enemies/objective_evacuate_civilians_main_terminal,structures,Evacuate Civilians Main Terminal - Evacuate Civilians Main Terminal,editor-catalog-structures.json#/objects/172/name
+enemies/gen_evacuate_civilians,structures,Evacuate Priority Citizens - Evacuate Civilians,editor-catalog-structures.json#/objects/173/name
+enemies/il_weather_device_battery,structures,Exospire Battery - Weather Device Battery,editor-catalog-structures.json#/objects/174/name
+enemies/il_obj_asset_weather_device_core,structures,Exospire Core - Weather Device Core,editor-catalog-structures.json#/objects/175/name
+enemies/il_obj_asset_weather_device_generic_shield,structures,Exospire Shield - Weather Device Generic Shield,editor-catalog-structures.json#/objects/176/name
+enemies/il_weather_device_tower,structures,Exospire Tower - Weather Device Tower,editor-catalog-structures.json#/objects/177/name
+enemies/exploration_reward_generic,structures,Exploration Reward Generic,editor-catalog-structures.json#/objects/178/name
+enemies/canister,structures,Explosive Barrel - Canister,editor-catalog-structures.json#/objects/179/name
+enemies/habs_barrel_fuel,structures,Explosive Barrel - Habs Barrel Fuel,editor-catalog-structures.json#/objects/180/name
+enemies/bug_kill,structures,Exterminate Terminids - Bug Kill,editor-catalog-structures.json#/objects/181/name
+enemies/extract_civilians_rescue_point,structures,Extract Civilians Rescue Point,editor-catalog-structures.json#/objects/182/name
+enemies/objective_extract_oil_hive_world_terminal,structures,Extract Oil Hive World Terminal - Extract Oil Hive World Terminal,editor-catalog-structures.json#/objects/183/name
+enemies/objective_extract_oil_hive_world_valve,structures,Extract Oil Hive World Valve,editor-catalog-structures.json#/objects/184/name
+enemies/cy_extract_organic_soup_terminal,structures,Extract Organic Soup Terminal - Extract Organic Soup Terminal,editor-catalog-structures.json#/objects/185/name
+enemies/spawner_factory_conscript_airborne,structures,Fabricator - Spawner Factory Conscript Airborne,editor-catalog-structures.json#/objects/186/name
+enemies/spawner_factory_conscript_assault,structures,Fabricator - Spawner Factory Conscript Assault,editor-catalog-structures.json#/objects/187/name
+enemies/spawner_factory_conscript_base,structures,Fabricator - Spawner Factory Conscript Base,editor-catalog-structures.json#/objects/188/name
+enemies/spawner_factory_conscript_phalanx,structures,Fabricator - Spawner Factory Conscript Phalanx,editor-catalog-structures.json#/objects/189/name
+enemies/spawner_factory_conscript_standard,structures,Fabricator - Spawner Factory Conscript Standard,editor-catalog-structures.json#/objects/190/name
+enemies/cy_factory_world_gate_icon,structures,Factory World Gate Icon,editor-catalog-structures.json#/objects/191/name
+enemies/cy_filling_station,structures,Filling Station,editor-catalog-structures.json#/objects/192/name
+enemies/cy_filling_station_barrel,structures,Filling Station Barrel,editor-catalog-structures.json#/objects/193/name
+enemies/objective_filling_station_terminal,structures,Filling Station Terminal - Filling Station Terminal,editor-catalog-structures.json#/objects/194/name
+enemies/carry_flag,structures,Flag - Carry Flag,editor-catalog-structures.json#/objects/195/name
+enemies/flag_hanging_01,structures,Flag Hanging 01,editor-catalog-structures.json#/objects/196/name
+enemies/flag_hanging_02,structures,Flag Hanging 02,editor-catalog-structures.json#/objects/197/name
+enemies/flag_wall_01,structures,Flag Wall 01,editor-catalog-structures.json#/objects/198/name
+enemies/fleet_ship_01,structures,Fleet Ship 01,editor-catalog-structures.json#/objects/199/name
+enemies/gen_footage_volume,structures,Footage Volume,editor-catalog-structures.json#/objects/200/name
+enemies/carry_battery_core,structures,Fusion Battery - Carry Battery Core,editor-catalog-structures.json#/objects/201/name
+enemies/galactic_campaign_interact_point,structures,Galactic Campaign Interact Point,editor-catalog-structures.json#/objects/202/name
+enemies/gate_01,structures,Gate 01,editor-catalog-structures.json#/objects/203/name
+enemies/gate_02,structures,Gate 02,editor-catalog-structures.json#/objects/204/name
+enemies/gate_light_01,structures,Gate Light 01,editor-catalog-structures.json#/objects/205/name
+enemies/Gazer,structures,Gazer - Turret 01,editor-catalog-structures.json#/objects/206/name
+enemies/turret_tactical_obj,structures,Gazer Spire - Turret Tactical Obj,editor-catalog-structures.json#/objects/207/name
+enemies/generator,structures,Generator,editor-catalog-structures.json#/objects/208/name
+enemies/grinder,structures,Grinder,editor-catalog-structures.json#/objects/209/name
+enemies/objective_grinder_terminal,structures,Grinder Terminal - Grinder Terminal,editor-catalog-structures.json#/objects/210/name
+enemies/cyborg_gunship_spawner,structures,Gunship Fabricator - Gunship Spawner,editor-catalog-structures.json#/objects/211/name
+enemies/cy_destroy_gunship,structures,Gunship Facility - Destroy Gunship,editor-catalog-structures.json#/objects/212/name
+enemies/habs_forklift_01,structures,Habs Forklift 01,editor-catalog-structures.json#/objects/213/name
+enemies/habs_lamp_wall_01,structures,Habs Lamp Wall 01,editor-catalog-structures.json#/objects/214/name
+enemies/cy_obj_asset_hack_turrets_dropoff,structures,Hack Turrets Dropoff,editor-catalog-structures.json#/objects/215/name
+enemies/cy_obj_asset_hack_turrets_terminal,structures,Hack Turrets Terminal - Hack Turrets Terminal,editor-catalog-structures.json#/objects/216/name
+enemies/hangar_basic_customisation,structures,Hangar Basic Customisation,editor-catalog-structures.json#/objects/217/name
+enemies/hangar_diagonal_elevator_01,structures,Hangar Diagonal Elevator 01,editor-catalog-structures.json#/objects/218/name
+enemies/harvester,structures,Harvester,editor-catalog-structures.json#/objects/219/name
+enemies/hazard_vent_01,structures,Hazard Vent 01,editor-catalog-structures.json#/objects/220/name
+enemies/headstone_01,structures,Headstone 01,editor-catalog-structures.json#/objects/221/name
+enemies/hellpod_delivery_system,structures,Hellpod Delivery System,editor-catalog-structures.json#/objects/222/name
+enemies/hellpod_delivery_system_hellpod,structures,Hellpod Delivery System Hellpod,editor-catalog-structures.json#/objects/223/name
+enemies/hellpod_flag,structures,Hellpod Flag,editor-catalog-structures.json#/objects/224/name
+enemies/hellpod_launcher,structures,Hellpod Launcher,editor-catalog-structures.json#/objects/225/name
+enemies/hellpod_warning_light,structures,Hellpod Warning Light,editor-catalog-structures.json#/objects/226/name
+enemies/obj_asset_hijack_tech_hub_nexus_machine,structures,Hijack Tech Hub Nexus Machine,editor-catalog-structures.json#/objects/227/name
+enemies/central_core_drill_01,structures,Hive Breaker Drill - Central Core Drill 01,editor-catalog-structures.json#/objects/228/name
+enemies/objective_hive_world_oil_pump_valve,structures,Hive World Oil Pump Valve,editor-catalog-structures.json#/objects/229/name
+enemies/gen_horde_collect,structures,Horde Collect,editor-catalog-structures.json#/objects/230/name
+enemies/icbm_lock,structures,ICBM Lock,editor-catalog-structures.json#/objects/231/name
+enemies/icbm_silo,structures,ICBM Silo,editor-catalog-structures.json#/objects/232/name
+enemies/icbm_silo_tutorial,structures,ICBM Silo Tutorial,editor-catalog-structures.json#/objects/233/name
+enemies/icbm_silo_wide,structures,ICBM Silo Wide,editor-catalog-structures.json#/objects/234/name
+enemies/icbm_terminal,structures,ICBM Terminal - ICBM Terminal,editor-catalog-structures.json#/objects/235/name
+enemies/il_artifact_01,structures,Illuminate Artifact - Artifact 01,editor-catalog-structures.json#/objects/236/name
+enemies/il_obj_asset_incubation_tank,structures,Incubation Tank,editor-catalog-structures.json#/objects/237/name
+enemies/bug_spawner_city_mega_shrieker,structures,Infested Tower - Bug Spawner City Mega Shrieker,editor-catalog-structures.json#/objects/238/name
+enemies/infiltration_hellpod,structures,Infiltration Hellpod,editor-catalog-structures.json#/objects/239/name
+enemies/automaton_intel_sample_01,structures,Intel - Automaton Intel Sample 01,editor-catalog-structures.json#/objects/240/name
+enemies/bug_intel_sample_01,structures,Intel - Bug Intel Sample 01,editor-catalog-structures.json#/objects/241/name
+enemies/se_intel_sample_01,structures,Intel - Intel Sample 01,editor-catalog-structures.json#/objects/242/name
+enemies/cy_obj_asset_infiltration_package,structures,Intel Package - Infiltration Package,editor-catalog-structures.json#/objects/243/name
+enemies/il_investigate_crashed_harvester,structures,Investigate Crashed Harvester,editor-catalog-structures.json#/objects/244/name
+enemies/investigate_point_upload_data_common,structures,Investigate Point Upload Data Common,editor-catalog-structures.json#/objects/245/name
+enemies/gen_investigate_research_station,structures,Investigate Rogue Research Station - Investigate Research Station,editor-catalog-structures.json#/objects/246/name
+enemies/kit_outerwall_gate,structures,Kit Outerwall Gate,editor-catalog-structures.json#/objects/247/name
+enemies/landing_zone,structures,Landing Zone,editor-catalog-structures.json#/objects/248/name
+enemies/landing_zone_no_lights,structures,Landing Zone No Lights,editor-catalog-structures.json#/objects/249/name
+enemies/bug_larva_container_backpack,structures,Larva Container - Bug Larva Container Backpack,editor-catalog-structures.json#/objects/250/name
+enemies/generic_intel,structures,Launch Codes - Generic Intel,editor-catalog-structures.json#/objects/251/name
+enemies/gen_icbm,structures,Launch ICBM - ICBM,editor-catalog-structures.json#/objects/252/name
+enemies/liberty_day_poster_01,structures,Liberty Day Poster 01,editor-catalog-structures.json#/objects/253/name
+enemies/gen_radar_station,structures,Lidar Station - Radar Station,editor-catalog-structures.json#/objects/254/name
+enemies/media_drone,structures,Media Drone,editor-catalog-structures.json#/objects/255/name
+enemies/military_uplink_drop_off,structures,Military Uplink Drop Off,editor-catalog-structures.json#/objects/256/name
+enemies/objective_military_uplink_terminal,structures,Military Uplink Terminal - Military Uplink Terminal,editor-catalog-structures.json#/objects/257/name
+enemies/cy_coordinates,structures,Mining Site Coordinates - Coordinates,editor-catalog-structures.json#/objects/258/name
+enemies/il_module_shield_small,structures,Module Shield Small,editor-catalog-structures.json#/objects/259/name
+enemies/il_monolith,structures,Monolith,editor-catalog-structures.json#/objects/260/name
+enemies/cy_mortar_emplacement,structures,Mortar Emplacement,editor-catalog-structures.json#/objects/261/name
+enemies/il_mothership_shield,structures,Mothership Shield,editor-catalog-structures.json#/objects/262/name
+enemies/il_mothership_tentacles,structures,Mothership Tentacles,editor-catalog-structures.json#/objects/263/name
+enemies/il_mothership_tentacles_vista,structures,Mothership Tentacles Vista,editor-catalog-structures.json#/objects/264/name
+enemies/bug_egg_super_sample_01,structures,Mutated Egg - Bug Egg Super Sample 01,editor-catalog-structures.json#/objects/265/name
+enemies/cy_neutralize_cannon,structures,Neutralize Orbital Cannon - Neutralize Cannon,editor-catalog-structures.json#/objects/266/name
+enemies/non_objective_oil_pump_animated,structures,Non Objective Oil Pump Animated,editor-catalog-structures.json#/objects/267/name
+enemies/defend_horde_rocket,structures,Nuclear Missile - Defend Horde Rocket,editor-catalog-structures.json#/objects/268/name
+enemies/icbm_rocket,structures,Nuclear Missile - ICBM Rocket,editor-catalog-structures.json#/objects/269/name
+enemies/bug_central_core,structures,Nuke Nursery Chamber - Bug Central Core,editor-catalog-structures.json#/objects/270/name
+enemies/oil_pump,structures,Oil Extractor - Oil Pump,editor-catalog-structures.json#/objects/271/name
+enemies/oil_pump_active,structures,Oil Extractor - Oil Pump Active,editor-catalog-structures.json#/objects/272/name
+enemies/oil_field_plane,structures,Oil Field Plane,editor-catalog-structures.json#/objects/273/name
+enemies/oil_pickup_hose_connection,structures,Oil Pickup Hose Connection,editor-catalog-structures.json#/objects/274/name
+enemies/oil_pickup_tank,structures,Oil Pickup Tank,editor-catalog-structures.json#/objects/275/name
+enemies/objective_oil_pickup_terminal,structures,Oil Pickup Terminal - Oil Pickup Terminal,editor-catalog-structures.json#/objects/276/name
+enemies/objective_oil_pump_terminal,structures,Oil Pump Terminal - Oil Pump Terminal,editor-catalog-structures.json#/objects/277/name
+enemies/objective_oil_pump_valve,structures,Oil Pump Valve,editor-catalog-structures.json#/objects/278/name
+enemies/oil_tank,structures,Oil Tank,editor-catalog-structures.json#/objects/279/name
+enemies/cy_orbital_cannon_ammo_dispenser,structures,Orbital Cannon Ammo Dispenser,editor-catalog-structures.json#/objects/280/name
+enemies/objective_orbital_cannon_terminal,structures,Orbital Cannon Terminal - Orbital Cannon Terminal,editor-catalog-structures.json#/objects/281/name
+enemies/organic_soup_hose_connection,structures,Organic Soup Hose Connection,editor-catalog-structures.json#/objects/282/name
+enemies/mothership,structures,Overship - Mothership,editor-catalog-structures.json#/objects/283/name
+enemies/pa_speaker,structures,PA Speaker,editor-catalog-structures.json#/objects/284/name
+enemies/se_pa_speaker_01,structures,PA Speaker 01,editor-catalog-structures.json#/objects/285/name
+enemies/pa_speaker_npc,structures,PA Speaker Npc,editor-catalog-structures.json#/objects/286/name
+enemies/platinum_bar,structures,Platinum Bar,editor-catalog-structures.json#/objects/287/name
+enemies/power_generated_gate,structures,Power Generated Gate,editor-catalog-structures.json#/objects/288/name
+enemies/power_generator,structures,Power Generator,editor-catalog-structures.json#/objects/289/name
+enemies/power_generator_button,structures,Power Generator Button,editor-catalog-structures.json#/objects/290/name
+enemies/power_station,structures,Power Station,editor-catalog-structures.json#/objects/291/name
+enemies/power_station_prime,structures,Power Station Prime,editor-catalog-structures.json#/objects/292/name
+enemies/il_prevent_invasion_foothold_landing_zone,structures,Prevent Invasion Foothold Landing Zone,editor-catalog-structures.json#/objects/293/name
+enemies/objective_radar_station_terminal,structures,Radar Station Terminal,editor-catalog-structures.json#/objects/294/name
+enemies/gen_radar_terminal,structures,Radar Station Terminal - Radar Terminal,editor-catalog-structures.json#/objects/295/name
+enemies/il_raise_flag,structures,Raise Flag,editor-catalog-structures.json#/objects/296/name
+enemies/gen_raise_flag,structures,Raise Flag Of Super Earth - Raise Flag,editor-catalog-structures.json#/objects/297/name
+enemies/blacksaffron_sample_01,structures,Rare Sample - Blacksaffron Sample 01,editor-catalog-structures.json#/objects/298/name
+enemies/crystalized_e710_sample_01,structures,Rare Sample - Crystalized E710 Sample 01,editor-catalog-structures.json#/objects/299/name
+enemies/legendarium_sample_01,structures,Rare Sample - Legendarium Sample 01,editor-catalog-structures.json#/objects/300/name
+enemies/gen_restore_power,structures,Reactivate Power Generator - Restore Power,editor-catalog-structures.json#/objects/301/name
+enemies/refinery,structures,Refinery,editor-catalog-structures.json#/objects/302/name
+enemies/refinery_alarmlight,structures,Refinery Alarmlight,editor-catalog-structures.json#/objects/303/name
+enemies/cy_refinery_speakers,structures,Refinery Speakers,editor-catalog-structures.json#/objects/304/name
+enemies/refinery_terminal,structures,Refinery Terminal - Refinery Terminal,editor-catalog-structures.json#/objects/305/name
+enemies/objective_refueling_terminal,structures,Refueling Terminal - Refueling Terminal,editor-catalog-structures.json#/objects/306/name
+enemies/relay_alignment_switch,structures,Relay Alignment Switch,editor-catalog-structures.json#/objects/307/name
+enemies/objective_colony_relay,structures,Relay Tower - Colony Relay,editor-catalog-structures.json#/objects/308/name
+enemies/gen_extract_civilians,structures,Rescue Science Teams - Extract Civilians,editor-catalog-structures.json#/objects/309/name
+enemies/research_station_destroy,structures,Research Station Destroy,editor-catalog-structures.json#/objects/310/name
+enemies/research_station_upload,structures,Research Station Upload,editor-catalog-structures.json#/objects/311/name
+enemies/respawn_point_hellpod,structures,Respawn Point Hellpod,editor-catalog-structures.json#/objects/312/name
+enemies/restore_power_terminal,structures,Restore Power Terminal - Restore Power Terminal,editor-catalog-structures.json#/objects/313/name
+enemies/retracting_pole,structures,Retracting Pole,editor-catalog-structures.json#/objects/314/name
+enemies/il_retrieve_artifact,structures,Retrieve Artifact,editor-catalog-structures.json#/objects/315/name
+enemies/gen_retrieve_codes,structures,Retrieve Launch Codes - Retrieve Codes,editor-catalog-structures.json#/objects/316/name
+enemies/bug_retrieve_larva,structures,Retrieve Mutant Larva - Bug Retrieve Larva,editor-catalog-structures.json#/objects/317/name
+enemies/cy_chemicals,structures,Retrieve The Chemicals - Chemicals,editor-catalog-structures.json#/objects/318/name
+enemies/robotics_module_hellpods,structures,Robotics Module Hellpods,editor-catalog-structures.json#/objects/319/name
+enemies/rocket_walkway,structures,Rocket Walkway,editor-catalog-structures.json#/objects/320/name
+enemies/idle_sam_site,structures,SAM Launcher - Idle SAM Site,editor-catalog-structures.json#/objects/321/name
+enemies/sam_site,structures,SAM Launcher - SAM Site,editor-catalog-structures.json#/objects/322/name
+enemies/sam_site_foundation,structures,SAM Site Foundation,editor-catalog-structures.json#/objects/323/name
+enemies/sam_site_launcher_terminal,structures,SAM Site Launcher Terminal - SAM Site Launcher Terminal,editor-catalog-structures.json#/objects/324/name
+enemies/crystal_sample_01,structures,Sample - Crystal Sample 01,editor-catalog-structures.json#/objects/325/name
+enemies/mineral_sample_01,structures,Sample - Mineral Sample 01,editor-catalog-structures.json#/objects/326/name
+enemies/plant_sample_01,structures,Sample - Plant Sample 01,editor-catalog-structures.json#/objects/327/name
+enemies/research_artifact_sample_01,structures,Sample - Research Artifact Sample 01,editor-catalog-structures.json#/objects/328/name
+enemies/research_bio_sample_01,structures,Sample - Research Bio Sample 01,editor-catalog-structures.json#/objects/329/name
+enemies/research_sample_01,structures,Sample - Research Sample 01,editor-catalog-structures.json#/objects/330/name
+enemies/research_tech_sample_01,structures,Sample - Research Tech Sample 01,editor-catalog-structures.json#/objects/331/name
+enemies/il_sarcophagus,structures,Sarcophagus,editor-catalog-structures.json#/objects/332/name
+enemies/gen_seaf_gun,structures,SEAF Artillery - SEAF Gun,editor-catalog-structures.json#/objects/333/name
+enemies/seaf_gun,structures,SEAF Artillery - SEAF Gun,editor-catalog-structures.json#/objects/334/name
+enemies/seaf_gun_terminal,structures,SEAF Artillery Terminal - SEAF Gun Terminal,editor-catalog-structures.json#/objects/335/name
+enemies/seaf_drop_off,structures,SEAF Drop Off,editor-catalog-structures.json#/objects/336/name
+enemies/seaf_gun_ammo,structures,SEAF Gun Ammo,editor-catalog-structures.json#/objects/337/name
+enemies/radar_wagon,structures,SEAF Mobile Radar - Radar Wagon,editor-catalog-structures.json#/objects/338/name
+enemies/radar_wagon_button,structures,SEAF Mobile Radar Button - Radar Wagon Button,editor-catalog-structures.json#/objects/339/name
+enemies/cy_samsite,structures,SEAF Sam-site - Samsite,editor-catalog-structures.json#/objects/340/name
+enemies/seaf_shell,structures,SEAF Shell,editor-catalog-structures.json#/objects/341/name
+enemies/gen_colony_relay,structures,Seize The Civilian Satellite Towers - Colony Relay,editor-catalog-structures.json#/objects/342/name
+enemies/ship_destroyer,structures,Ship Destroyer,editor-catalog-structures.json#/objects/343/name
+enemies/ship_hub_arcade_terminal,structures,Ship Hub Arcade Terminal,editor-catalog-structures.json#/objects/344/name
+enemies/ship_hub_character_customization,structures,Ship Hub Character Customization,editor-catalog-structures.json#/objects/345/name
+enemies/ship_hub_stratagem_armory,structures,Ship Hub Stratagem Armory,editor-catalog-structures.json#/objects/346/name
+enemies/bug_shrieker_nest,structures,Shrieker Nest - Bug Shrieker Nest,editor-catalog-structures.json#/objects/347/name
+enemies/bug_spawner_shrieker,structures,Shrieker Nest - Bug Spawner Shrieker,editor-catalog-structures.json#/objects/348/name
+enemies/shuttle_escape_entrance,structures,Shuttle Escape Entrance,editor-catalog-structures.json#/objects/349/name
+enemies/shuttle_escape_hatch,structures,Shuttle Escape Hatch,editor-catalog-structures.json#/objects/350/name
+enemies/sign_welcome_cape,structures,Sign Welcome Cape,editor-catalog-structures.json#/objects/351/name
+enemies/smuggler_cache,structures,Smuggler Cache,editor-catalog-structures.json#/objects/352/name
+enemies/il_spawner_guy_staff,structures,Spawner Guy Staff,editor-catalog-structures.json#/objects/353/name
+enemies/spore_lung,structures,Spore Lung,editor-catalog-structures.json#/objects/354/name
+enemies/bug_fog_generator,structures,Spore Spewer - Bug Fog Generator,editor-catalog-structures.json#/objects/355/name
+enemies/bug_fog_generator_large,structures,Spore Spewer - Bug Fog Generator Large,editor-catalog-structures.json#/objects/356/name
+enemies/bug_fog_generator_tcs,structures,Spore Spewer - Bug Fog Generator TCS,editor-catalog-structures.json#/objects/357/name
+enemies/bug_foggenerator,structures,Spore Spewer - Bug Foggenerator,editor-catalog-structures.json#/objects/358/name
+enemies/spring_rocker,structures,Spring Rocker,editor-catalog-structures.json#/objects/359/name
+enemies/sprint_room_terminal,structures,Sprint Room Terminal,editor-catalog-structures.json#/objects/360/name
+enemies/carry_data,structures,SSSD Hard Drive - Carry Data,editor-catalog-structures.json#/objects/361/name
+enemies/cy_carry_data,structures,SSSD Hard Drive - Carry Data,editor-catalog-structures.json#/objects/362/name
+enemies/cyborg_carry_data,structures,SSSD Hard Drive - Carry Data,editor-catalog-structures.json#/objects/363/name
+enemies/carry_data_stratagem,structures,SSSD Hard Drive - Carry Data Stratagem,editor-catalog-structures.json#/objects/364/name
+enemies/bug_destroy_stalker_lair,structures,Stalker Lair - Bug Destroy Stalker Lair,editor-catalog-structures.json#/objects/365/name
+enemies/bug_spawner_stalker,structures,Stalker Lair Bug Hole - Bug Spawner Stalker,editor-catalog-structures.json#/objects/366/name
+enemies/gen_refueling_station,structures,Start Fuel Pumps - Refueling Station,editor-catalog-structures.json#/objects/367/name
+enemies/cy_statue,structures,Statue,editor-catalog-structures.json#/objects/368/name
+enemies/cy_destroy_stratagem_blocker,structures,Stratagem Jammer - Destroy Stratagem Blocker,editor-catalog-structures.json#/objects/369/name
+enemies/cy_stratagem_blocker,structures,Stratagem Jammer - Stratagem Blocker,editor-catalog-structures.json#/objects/370/name
+enemies/objective_stratagem_blocker_terminal,structures,Stratagem Jammer Terminal - Stratagem Blocker Terminal,editor-catalog-structures.json#/objects/371/name
+enemies/super_earth_cache,structures,Super Earth Cache,editor-catalog-structures.json#/objects/372/name
+enemies/super_earth_cache_lid,structures,Super Earth Cache Lid,editor-catalog-structures.json#/objects/373/name
+enemies/super_uranium_sample_01,structures,Super Sample - Super Uranium Sample 01,editor-catalog-structures.json#/objects/374/name
+enemies/shoulder_mounted_camera,structures,Tactical Video Camera - Shoulder Mounted Camera,editor-catalog-structures.json#/objects/375/name
+enemies/tcs_02_button,structures,TCS 02 Button,editor-catalog-structures.json#/objects/376/name
+enemies/tcs_button,structures,TCS Button,editor-catalog-structures.json#/objects/377/name
+enemies/tcs_main_tower,structures,TCS Main Tower,editor-catalog-structures.json#/objects/378/name
+enemies/tcs_main_tower_02,structures,TCS Main Tower 02,editor-catalog-structures.json#/objects/379/name
+enemies/tcs_support_damageable,structures,TCS Support Damageable,editor-catalog-structures.json#/objects/380/name
+enemies/tcs_support_damageable_02,structures,TCS Support Damageable 02,editor-catalog-structures.json#/objects/381/name
+enemies/tcs_support_pillar,structures,TCS Support Pillar,editor-catalog-structures.json#/objects/382/name
+enemies/tcs_support_pillar_01_static,structures,TCS Support Pillar 01 Static,editor-catalog-structures.json#/objects/383/name
+enemies/teleporter,structures,Teleporter,editor-catalog-structures.json#/objects/384/name
+enemies/gen_truth_transmitter,structures,Terminate Illegal Broadcast - Truth Transmitter,editor-catalog-structures.json#/objects/385/name
+enemies/gen_oil_pickup,structures,Transfer Oil To Shuttle - Oil Pickup,editor-catalog-structures.json#/objects/386/name
+enemies/trigger_box,structures,Trigger Box,editor-catalog-structures.json#/objects/387/name
+enemies/truth_transmitter_tower_screen_03,structures,Truth Transmitter Tower Screen 03,editor-catalog-structures.json#/objects/388/name
+enemies/truth_transmitter_tower_speakers,structures,Truth Transmitter Tower Speakers,editor-catalog-structures.json#/objects/389/name
+enemies/truth_transmitter_tower_terminal,structures,Truth Transmitter Tower Terminal,editor-catalog-structures.json#/objects/390/name
+enemies/il_turret,structures,Turret,editor-catalog-structures.json#/objects/391/name
+enemies/tut_intro_mission_end_sequence,structures,Tut Intro Mission End Sequence,editor-catalog-structures.json#/objects/392/name
+enemies/tut_intro_mission_segment_bug_pit,structures,Tut Intro Mission Segment Bug Pit,editor-catalog-structures.json#/objects/393/name
+enemies/tut_intro_mission_segment_fake_objective,structures,Tut Intro Mission Segment Fake Objective,editor-catalog-structures.json#/objects/394/name
+enemies/tut_intro_mission_segment_loadout_room,structures,Tut Intro Mission Segment Loadout Room,editor-catalog-structures.json#/objects/395/name
+enemies/tut_intro_mission_segment_obstacle_course,structures,Tut Intro Mission Segment Obstacle Course,editor-catalog-structures.json#/objects/396/name
+enemies/tut_intro_mission_segment_resupply_area,structures,Tut Intro Mission Segment Resupply Area,editor-catalog-structures.json#/objects/397/name
+enemies/tut_intro_mission_segment_sprint_corridor,structures,Tut Intro Mission Segment Sprint Corridor,editor-catalog-structures.json#/objects/398/name
+enemies/tut_intro_mission_segment_stim,structures,Tut Intro Mission Segment Stim,editor-catalog-structures.json#/objects/399/name
+enemies/tut_intro_mission_segment_template,structures,Tut Intro Mission Segment Template,editor-catalog-structures.json#/objects/400/name
+enemies/tut_intro_mission_segment_zoo_1,structures,Tut Intro Mission Segment Zoo 1,editor-catalog-structures.json#/objects/401/name
+enemies/tut_intro_mission_segment_zoo_2,structures,Tut Intro Mission Segment Zoo 2,editor-catalog-structures.json#/objects/402/name
+enemies/tut_intro_mission_segment_zoo_3,structures,Tut Intro Mission Segment Zoo 3,editor-catalog-structures.json#/objects/403/name
+enemies/objective_tut_intro_mission_terminal,structures,Tut Intro Mission Terminal - Tut Intro Mission Terminal,editor-catalog-structures.json#/objects/404/name
+enemies/tut_intro_mission_vo,structures,Tut Intro Mission Vo,editor-catalog-structures.json#/objects/405/name
+enemies/tutorial_trigger_area,structures,Tutorial Trigger Area,editor-catalog-structures.json#/objects/406/name
+enemies/objective_unclog_pipe_hive_world_valve,structures,Unclog Pipe Hive World Valve,editor-catalog-structures.json#/objects/407/name
+enemies/il_upload_data,structures,Upload Data,editor-catalog-structures.json#/objects/408/name
+enemies/upload_data_interact_common,structures,Upload Data Interact Common,editor-catalog-structures.json#/objects/409/name
+enemies/objective_upload_data_main_terminal,structures,Upload Data Main Terminal - Upload Data Main Terminal,editor-catalog-structures.json#/objects/410/name
+enemies/gen_upload_data,structures,Upload Data Via Local Relay - Upload Data,editor-catalog-structures.json#/objects/411/name
+enemies/gen_find_escape_pod,structures,Upload Escape Pod Data - Find Escape Pod,editor-catalog-structures.json#/objects/412/name
+enemies/utilities_speakers_01,structures,Utilities Speakers 01,editor-catalog-structures.json#/objects/413/name
+enemies/vending_machine_democracy_01,structures,Vending Machine Democracy 01,editor-catalog-structures.json#/objects/414/name
+enemies/vending_machine_freedom_01,structures,Vending Machine Freedom 01,editor-catalog-structures.json#/objects/415/name
+enemies/il_obj_asset_corrupted_growth,structures,Void Blossom - Corrupted Growth,editor-catalog-structures.json#/objects/416/name
+enemies/cy_orbital_cannon_ammo_carry,structures,Warhead - Orbital Cannon Ammo Carry,editor-catalog-structures.json#/objects/417/name
+enemies/warhead_01,structures,Warhead 01,editor-catalog-structures.json#/objects/418/name
+enemies/warning_lamp_01,structures,Warning Lamp 01,editor-catalog-structures.json#/objects/419/name
+enemies/il_spawner_portal,structures,Warp Gateway - Spawner Portal,editor-catalog-structures.json#/objects/420/name
+enemies/illuminate_invasionship,structures,Warp Ship - Invasionship,editor-catalog-structures.json#/objects/421/name
+enemies/il_spawner_ship,structures,Warp Ship - Spawner Ship,editor-catalog-structures.json#/objects/422/name
+enemies/il_obj_asset_water_plane,structures,Water Plane,editor-catalog-structures.json#/objects/423/name
+enemies/il_obj_asset_water_temple_well,structures,Water Temple Well,editor-catalog-structures.json#/objects/424/name
+enemies/il_obj_asset_water_temple_well_lid,structures,Water Temple Well Lid,editor-catalog-structures.json#/objects/425/name
+enemies/il_obj_asset_waterfall,structures,Waterfall,editor-catalog-structures.json#/objects/426/name
+enemies/weapon_dispenser,structures,Weapon Dispenser,editor-catalog-structures.json#/objects/427/name
