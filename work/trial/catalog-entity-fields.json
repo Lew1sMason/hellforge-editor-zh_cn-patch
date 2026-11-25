@@ -1,0 +1,35 @@
+{
+  "editorVersion": "0.4.2",
+  "gameBuild": "25480438",
+  "categories": ["terminids", "automatons", "illuminate", "structures", "entities"],
+  "records": 1861,
+  "occurrences": 55380,
+  "sourceCsvSha256": "27A07D34D3DB079AD11AE1DC3B7DA36381DEEAC99E2A30D9BDE92E32039DA867",
+  "reviewedDraftSha256": "36334C653949E4FE241CA2CED6FD119F684E498C54A92D9CFA4E14E1E9A92B44",
+  "previewDllSha256": "622871F0AC860F9787FF442182E0A5A4FF8DFD69766C689449E572BBFA344877",
+  "review": {
+    "firstReview": "work/trial/catalog-entity-fields-first-review.md",
+    "secondReview": "修订 105 条译文或备注。统一撞击触发、舱内载荷、备用生成名单、人数档与座舱部位；修正冲击波出处。保留部位编号和资源标识。",
+    "open": "生命包架用名随其他实体名称定稿核对。字段含义与尺寸行为列入 F8 总验收。浏览试译的穿透角度旧文案待整体回查。"
+  },
+  "verification": {
+    "csv": "UTF-8 BOM、CRLF。逐行核对目录定位和源译表 ID，1861 条唯一，55,380 处，零空译。",
+    "offlineScales": [90, 100, 150],
+    "renderer": "独立模拟宿主 D3D11，1600×900",
+    "fieldFrames": 3,
+    "equipmentRegressionFrames": 39,
+    "ctrlDown": {
+      "enemies/warrior_big_tier2": 10,
+      "enemies/assault_walker": 32,
+      "enemies/beamer_champion": 30
+    },
+    "visibleUnits": {"health/second": "生命值/秒", "/shot": "/发"},
+    "bundledAndInstalledDllSha256": "73989B7828219A86E8C562247C78DCD56AA1C3077D284C825A9F221429221FB3"
+  },
+  "screenshots": [
+    "work/qa/editor-0.4.2-entity-fields-terminid.png",
+    "work/qa/editor-0.4.2-entity-fields-automaton.png",
+    "work/qa/editor-0.4.2-entity-fields-illuminate.png"
+  ],
+  "localPreview": "work/build/editor-0.4.2/inspection-sweep/run-entity-fields/open-inspection.bat"
+}

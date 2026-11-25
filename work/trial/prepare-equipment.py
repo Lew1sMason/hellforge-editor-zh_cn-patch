@@ -118,6 +118,16 @@ supported_categories.update({row['id']: helldiver_categories for row in helldive
 draft += helldiver_draft
 if len({row['id'] for row in draft}) != len(draft):
     raise ValueError('The merged equipment draft has duplicate ids')
+scoped_draft = [(row, supported_categories[row['id']]) for row in draft]
+entity_categories = ('terminids', 'automatons', 'illuminate', 'structures', 'entities')
+entity_source = rows('catalog-entity-fields-source.csv')
+entity_draft = rows('catalog-entity-fields-draft.csv')
+if ([list(row) for row in entity_draft] != [COLUMNS] * len(entity_source)
+        or [{key: row[key] for key in SOURCE_COLUMNS} for row in entity_draft] != entity_source
+        or len({row['id'] for row in entity_draft}) != len(entity_draft)):
+    raise ValueError('The entity draft does not match its source inventory')
+scoped_draft.extend((row, entity_categories) for row in entity_draft)
+draft += entity_draft
 for row in draft:
     if not row['translation'].strip() or row['translation'] != row['translation'].strip():
         raise ValueError(f'{row["id"]}: the translation is empty or has edge spaces')
@@ -135,8 +145,8 @@ label_kinds = {
 }
 label_entries = {kind: [] for kind in label_kinds}  # (source, key, unit, category, translation, id)
 headings = []    # (source, key, category, translation, id)
-for row in draft:
-    categories = [category for category in row['categories'].split(';') if category in supported_categories[row['id']]]
+for row, supported in scoped_draft:
+    categories = [category for category in row['categories'].split(';') if category in supported]
     if not categories:
         raise ValueError(f'{row["id"]}: no supported catalogue category')
     if row['kind'] in ('object_subtitle', 'object_detail'):
@@ -294,6 +304,12 @@ updated = replace(updated, 'o && !o->note.empty() ? o->label + ": " + o->note : 
                   'CatalogChoiceNote(*row, *o) : CatalogRowNote(*row);', 'app_browse.cpp: choice status')
 updated = replace(updated, 'g_cv.Text(row->note, x + 10,', 'g_cv.Text(CatalogRowNote(*row), x + 10,',
                   'app_browse.cpp: field status')
+unit_labels = [('health/second', '生命值/秒'), ('/shot', '/发')]
+unit_text = ''.join(f'    {{{plain(source)}, {cpp(translation)}}},\n' for source, translation in unit_labels)
+updated = replace(updated, filter_table, 'static const BrowseLabel FIELD_UNITS[] = {\n' + unit_text + '};\n\n' + filter_table,
+                  'app_browse.cpp: field units')
+updated = replace(updated, 'g_cv.Text(row->unit, x + FX_UNIT, cy,',
+                  'g_cv.Text(BrowseText(row->unit, FIELD_UNITS), x + FX_UNIT, cy,', 'app_browse.cpp: field unit')
 edits.append(('native/editor/app_browse.cpp', browse, updated))
 
 page = (target / 'app_page.cpp').read_text(encoding='utf-8')
@@ -433,7 +449,9 @@ for row in draft:
         lines.append(f'{{"{row["id"]}", {cpp(row["translation"])}, {size}, {str(body).lower()}, {limit}}},')
 for ident, _, localized, size, body, limit in picker_text + staging_text:
     lines.append(f'{{"catalog_{ident}", {cpp(localized)}, {size}, {str(body).lower()}, {limit}}},')
+for source, translation in unit_labels:
+    lines.append(f'{{"catalog_unit_{source}", {cpp(translation)}, 12, true, 56}},')
 check.write_text('\n'.join(lines) + '\n', encoding='ascii', newline='\n')
 
 print(f'equipment: {len(draft)} rows, {sum(map(len, label_entries.values()))} label entries, {len(headings)} title entries, '
-      f'{sum(len(layouts[row["kind"]]) for row in draft) + len(picker_text) + len(staging_text)} glyph and width cases')
+      f'{sum(len(layouts[row["kind"]]) for row in draft) + len(picker_text) + len(staging_text) + len(unit_labels)} glyph and width cases')

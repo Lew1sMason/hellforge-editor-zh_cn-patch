@@ -401,14 +401,51 @@
     {
       "id": "catalog_support_91a815d8efaf813f",
       "source": "Constitution / Constitution rate",
-      "context": "支援武器 / MS-11 单人发射井 / 实体属性和受损部位",
+      "context": "支援武器 MS-11 单人发射井、三阵营敌人与其他实体的实体属性和受损部位",
       "provisional": "结构值／结构值变化率",
       "reason": "受损部位和实体参数均以生命值为单位，变化率单位为每秒生命值。字段具体作用待总验收核对。",
       "references": [
         "editor-catalog-support.json#/objects/26/page/2/subs/0/rows/3/label",
         "editor-catalog-support.json#/objects/26/page/1/subs/0/rows/2/label",
-        "editor-catalog-support.json#/objects/26/page/1/subs/0/rows/3/label"
+        "editor-catalog-support.json#/objects/26/page/1/subs/0/rows/3/label",
+        "work/trial/catalog-entity-fields-first-review.md"
       ],
+      "status": "pending_final_acceptance"
+    },
+    {
+      "id": "catalog_helldiver_39154d594ff62e93",
+      "source": "Explosive damage percentage",
+      "context": "实体属性 / 伤害区域",
+      "provisional": "爆炸伤害比例",
+      "reason": "目录使用无百分号单位的数值。总验收核对游戏内的数值尺度。",
+      "references": ["work/trial/catalog-entity-fields-first-review.md"],
+      "status": "pending_final_acceptance"
+    },
+    {
+      "id": "catalog_helldiver_99940845c33527f0",
+      "source": "Serialized release delay",
+      "context": "实体属性 / 生成器",
+      "provisional": "串行释放延迟",
+      "reason": "暂按依次释放的延迟理解。待实机核对字段如何影响释放间隔。",
+      "references": ["work/trial/catalog-entity-fields-first-review.md"],
+      "status": "pending_final_acceptance"
+    },
+    {
+      "id": "catalog_helldiver_1f3a4df32273d996",
+      "source": "Director Multipliers",
+      "context": "其他实体 / 任务模式参数",
+      "provisional": "AI 导演倍率",
+      "reason": "暂指调度敌人生成的游戏系统。",
+      "references": ["work/trial/catalog-entity-fields-first-review.md"],
+      "status": "pending_final_acceptance"
+    },
+    {
+      "id": "catalog_helldiver_6744e028e71a6ce9",
+      "source": "Downs on death",
+      "context": "实体属性 / 伤害区域",
+      "provisional": "死亡倒地次数",
+      "reason": "SDK 将字段行为标记为未验证。待游戏内核对它与倒地和再生的关系。",
+      "references": ["work/trial/catalog-entity-fields-first-review.md"],
       "status": "pending_final_acceptance"
     },
     {
