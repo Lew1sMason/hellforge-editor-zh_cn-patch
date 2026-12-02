@@ -17,7 +17,7 @@ diff --git a/native/editor/app_internal.h b/native/editor/app_internal.h
 diff --git a/native/editor/app_browse.cpp b/native/editor/app_browse.cpp
 --- a/native/editor/app_browse.cpp
 +++ b/native/editor/app_browse.cpp
-@@ -134,3 +134,212 @@
+@@ -134,3 +134,224 @@
 
 +static const BrowseLabel FIELD_UNITS[] = {
 +    {"health/second", u8"\u751f\u547d\u503c/\u79d2"},
@@ -229,8 +229,20 @@ diff --git a/native/editor/app_browse.cpp b/native/editor/app_browse.cpp
 +    {u8"Terminids \u00b7 Row 7", u8"\u7ec8\u7ed3\u65cf \u00b7 \u7b2c 7 \u884c"},
 +    {u8"Terminids \u00b7 Row 8", u8"\u7ec8\u7ed3\u65cf \u00b7 \u7b2c 8 \u884c"},
 +    {u8"Terminids \u00b7 Row 9", u8"\u7ec8\u7ed3\u65cf \u00b7 \u7b2c 9 \u884c"},
++    {u8"Applied by damage", u8"\u7531\u4f24\u5bb3\u65bd\u52a0"},
++    {u8"Backpack", u8"\u80cc\u5305"},
++    {u8"Enemy", u8"\u654c\u4eba"},
++    {u8"Entity", u8"\u5b9e\u4f53"},
++    {u8"Other", u8"\u5176\u4ed6"},
++    {u8"Stratagem", u8"\u6218\u7565\u914d\u5907"},
++    {u8"Support weapon", u8"\u652f\u63f4\u6b66\u5668"},
++    {u8"Throwable", u8"\u6295\u63b7\u6b66\u5668"},
++    {u8"Unused", u8"\u672a\u4f7f\u7528"},
++    {u8"Used", u8"\u5df2\u4f7f\u7528"},
++    {u8"Vehicle", u8"\u8f7d\u5177"},
++    {u8"Weapon", u8"\u6b66\u5668"},
      {u8"All", u8"\u5168\u90e8"},
-@@ -161,42 +370,8783 @@
+@@ -161,42 +382,8986 @@
 
 -struct BrowseField { BrowseLabel label; const char* key; };
 -static const BrowseField PROJECTILE_FIELDS[] = {
@@ -4865,6 +4877,203 @@ diff --git a/native/editor/app_browse.cpp b/native/editor/app_browse.cpp
 +    {"Secondary objectives", "difficulty.major_objectives", "", "difficulty", u8"\u6b21\u8981\u76ee\u6807"},
 +    {"Spawner cooldown", "difficulty.shared_spawner_cooldown", "s", "difficulty", u8"\u751f\u6210\u5668\u51b7\u5374"},
 +    {"Weight", "composition.weight", "", "compositions", u8"\u6743\u91cd"},
++    {"AP (direct)", "ap_direct", "AP", "damage", u8"\u62a4\u7532\u7a7f\u900f\uff08\u76f4\u51fb\uff09"},
++    {"AP (extreme angle)", "ap_extreme", "AP", "damage", u8"\u62a4\u7532\u7a7f\u900f\uff08\u6781\u9650\u89d2\u5ea6\uff09"},
++    {"AP (large angle)", "ap_large", "AP", "damage", u8"\u62a4\u7532\u7a7f\u900f\uff08\u5927\u89d2\u5ea6\uff09"},
++    {"AP (slight angle)", "ap_slight", "AP", "damage", u8"\u62a4\u7532\u7a7f\u900f\uff08\u5c0f\u89d2\u5ea6\uff09"},
++    {"AP direct", "ap_direct", "", "damage", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u76f4\u51fb"},
++    {"AP extreme", "ap_extreme", "", "damage", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u6781\u9650\u89d2\u5ea6"},
++    {"AP large", "ap_large", "", "damage", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u5927\u89d2\u5ea6"},
++    {"AP slight", "ap_slight", "", "damage", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u5c0f\u89d2\u5ea6"},
++    {"ap_direct", "damage.ap_direct", "", "statuses", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u76f4\u51fb"},
++    {"ap_extreme", "damage.ap_extreme", "", "statuses", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u6781\u9650\u89d2\u5ea6"},
++    {"ap_large", "damage.ap_large", "", "statuses", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u5927\u89d2\u5ea6"},
++    {"ap_slight", "damage.ap_slight", "", "statuses", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u5c0f\u89d2\u5ea6"},
++    {"Armor penetration (direct)", "ap_direct", "AP", "damage", u8"\u62a4\u7532\u7a7f\u900f\uff08\u76f4\u51fb\uff09"},
++    {"Armor penetration (extreme angle)", "ap_extreme", "AP", "damage", u8"\u62a4\u7532\u7a7f\u900f\uff08\u6781\u9650\u89d2\u5ea6\uff09"},
++    {"Armor penetration (large angle)", "ap_large", "AP", "damage", u8"\u62a4\u7532\u7a7f\u900f\uff08\u5927\u89d2\u5ea6\uff09"},
++    {"Armor penetration (slight angle)", "ap_slight", "AP", "damage", u8"\u62a4\u7532\u7a7f\u900f\uff08\u5c0f\u89d2\u5ea6\uff09"},
++    {"Armor penetration: direct", "ap_direct", "AP", "damage", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u76f4\u51fb"},
++    {"Armor penetration: direct", "explosion.damage.ap_direct", "AP", "explosions", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u76f4\u51fb"},
++    {"Armor penetration: extreme angle", "ap_extreme", "AP", "damage", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u6781\u9650\u89d2\u5ea6"},
++    {"Armor penetration: extreme angle", "explosion.damage.ap_extreme", "AP", "explosions", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u6781\u9650\u89d2\u5ea6"},
++    {"Armor penetration: large angle", "ap_large", "AP", "damage", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u5927\u89d2\u5ea6"},
++    {"Armor penetration: large angle", "explosion.damage.ap_large", "AP", "explosions", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u5927\u89d2\u5ea6"},
++    {"Armor penetration: slight angle", "ap_slight", "AP", "damage", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u5c0f\u89d2\u5ea6"},
++    {"Armor penetration: slight angle", "explosion.damage.ap_slight", "AP", "explosions", u8"\u62a4\u7532\u7a7f\u900f\uff1a\u5c0f\u89d2\u5ea6"},
++    {"Damage type", "damage", "", "projectiles", u8"\u4f24\u5bb3\u7c7b\u578b"},
++    {"demolition", "damage.demolition", "", "statuses", u8"\u62c6\u6bc1\u5f3a\u5ea6"},
++    {"Demolition", "demolition", "", "damage", u8"\u62c6\u6bc1\u5f3a\u5ea6"},
++    {"Demolition", "explosion.damage.demolition", "", "explosions", u8"\u62c6\u6bc1\u5f3a\u5ea6"},
++    {"Demolition force", "demolition", "", "damage", u8"\u62c6\u6bc1\u5f3a\u5ea6"},
++    {"Drag", "drag", "", "projectiles", u8"\u963b\u529b"},
++    {"Durable damage", "durable_damage", "", "damage", u8"\u8010\u4e45\u4f24\u5bb3"},
++    {"Durable damage", "explosion.damage.durable_damage", "", "explosions", u8"\u8010\u4e45\u4f24\u5bb3"},
++    {"durable_damage", "damage.durable_damage", "", "statuses", u8"\u8010\u4e45\u4f24\u5bb3"},
++    {"Duration", "status.duration", "s", "statuses", u8"\u6301\u7eed\u65f6\u95f4"},
++    {"Expiry payload", "terminal.expiry.explosion", "", "projectiles", u8"\u5230\u671f\u8f7d\u8377"},
++    {"Explosion AP (direct)", "ap_direct", "AP", "damage", u8"\u7206\u70b8\u62a4\u7532\u7a7f\u900f\uff08\u76f4\u51fb\uff09"},
++    {"Explosion AP (extreme angle)", "ap_extreme", "AP", "damage", u8"\u7206\u70b8\u62a4\u7532\u7a7f\u900f\uff08\u6781\u9650\u89d2\u5ea6\uff09"},
++    {"Explosion AP (large angle)", "ap_large", "AP", "damage", u8"\u7206\u70b8\u62a4\u7532\u7a7f\u900f\uff08\u5927\u89d2\u5ea6\uff09"},
++    {"Explosion AP (slight angle)", "ap_slight", "AP", "damage", u8"\u7206\u70b8\u62a4\u7532\u7a7f\u900f\uff08\u5c0f\u89d2\u5ea6\uff09"},
++    {"Explosion AP: direct", "ap_direct", "AP", "damage", u8"\u7206\u70b8\u62a4\u7532\u7a7f\u900f\uff1a\u76f4\u51fb"},
++    {"Explosion AP: extreme angle", "ap_extreme", "AP", "damage", u8"\u7206\u70b8\u62a4\u7532\u7a7f\u900f\uff1a\u6781\u9650\u89d2\u5ea6"},
++    {"Explosion AP: large angle", "ap_large", "AP", "damage", u8"\u7206\u70b8\u62a4\u7532\u7a7f\u900f\uff1a\u5927\u89d2\u5ea6"},
++    {"Explosion AP: slight angle", "ap_slight", "AP", "damage", u8"\u7206\u70b8\u62a4\u7532\u7a7f\u900f\uff1a\u5c0f\u89d2\u5ea6"},
++    {"Explosion armor penetration (direct)", "ap_direct", "AP", "damage", u8"\u7206\u70b8\u62a4\u7532\u7a7f\u900f\uff08\u76f4\u51fb\uff09"},
++    {"Explosion armor penetration (extreme angle)", "ap_extreme", "AP", "damage", u8"\u7206\u70b8\u62a4\u7532\u7a7f\u900f\uff08\u6781\u9650\u89d2\u5ea6\uff09"},
++    {"Explosion armor penetration (large angle)", "ap_large", "AP", "damage", u8"\u7206\u70b8\u62a4\u7532\u7a7f\u900f\uff08\u5927\u89d2\u5ea6\uff09"},
++    {"Explosion armor penetration (slight angle)", "ap_slight", "AP", "damage", u8"\u7206\u70b8\u62a4\u7532\u7a7f\u900f\uff08\u5c0f\u89d2\u5ea6\uff09"},
++    {"Explosion demolition", "demolition", "", "damage", u8"\u7206\u70b8\u62c6\u6bc1\u5f3a\u5ea6"},
++    {"Explosion demolition force", "demolition", "", "damage", u8"\u7206\u70b8\u62c6\u6bc1\u5f3a\u5ea6"},
++    {"Explosion durable damage", "durable_damage", "", "damage", u8"\u7206\u70b8\u8010\u4e45\u4f24\u5bb3"},
++    {"Explosion push force", "push_force", "", "damage", u8"\u7206\u70b8\u63a8\u529b"},
++    {"Explosion stagger", "stagger", "", "damage", u8"\u7206\u70b8\u786c\u76f4"},
++    {"Explosion stagger force", "stagger", "", "damage", u8"\u7206\u70b8\u786c\u76f4\u529b"},
++    {"Explosion standard damage", "standard_damage", "", "damage", u8"\u7206\u70b8\u6807\u51c6\u4f24\u5bb3"},
++    {"Gravity", "gravity", "", "projectiles", u8"\u91cd\u529b"},
++    {"Heat level 1 Armor penetration: direct", "ap_direct", "AP", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 1 \u62a4\u7532\u7a7f\u900f\uff1a\u76f4\u51fb"},
++    {"Heat level 1 Armor penetration: extreme angle", "ap_extreme", "AP", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 1 \u62a4\u7532\u7a7f\u900f\uff1a\u6781\u9650\u89d2\u5ea6"},
++    {"Heat level 1 Armor penetration: large angle", "ap_large", "AP", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 1 \u62a4\u7532\u7a7f\u900f\uff1a\u5927\u89d2\u5ea6"},
++    {"Heat level 1 Armor penetration: slight angle", "ap_slight", "AP", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 1 \u62a4\u7532\u7a7f\u900f\uff1a\u5c0f\u89d2\u5ea6"},
++    {"Heat level 1 Demolition", "demolition", "", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 1 \u62c6\u6bc1\u5f3a\u5ea6"},
++    {"Heat level 1 Durable damage", "durable_damage", "", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 1 \u8010\u4e45\u4f24\u5bb3"},
++    {"Heat level 1 Pellet count", "pellet_count", "/shot", "projectiles", u8"\u70ed\u91cf\u7b49\u7ea7 1 \u5f39\u4e38\u6570"},
++    {"Heat level 1 Penetration slowdown", "penetration_slowdown", "\xC3\x97", "projectiles", u8"\u70ed\u91cf\u7b49\u7ea7 1 \u7a7f\u900f\u51cf\u901f"},
++    {"Heat level 1 Projectile drag", "drag", "\xC3\x97", "projectiles", u8"\u70ed\u91cf\u7b49\u7ea7 1 \u6295\u5c04\u7269\u963b\u529b"},
++    {"Heat level 1 Projectile gravity", "gravity", "\xC3\x97", "projectiles", u8"\u70ed\u91cf\u7b49\u7ea7 1 \u6295\u5c04\u7269\u91cd\u529b"},
++    {"Heat level 1 Projectile lifetime", "lifetime", "s", "projectiles", u8"\u70ed\u91cf\u7b49\u7ea7 1 \u6295\u5c04\u7269\u5b58\u7eed\u65f6\u95f4"},
++    {"Heat level 1 Projectile mass", "mass", "g", "projectiles", u8"\u70ed\u91cf\u7b49\u7ea7 1 \u6295\u5c04\u7269\u8d28\u91cf"},
++    {"Heat level 1 Projectile velocity", "velocity", "m/s", "projectiles", u8"\u70ed\u91cf\u7b49\u7ea7 1 \u6295\u5c04\u7269\u901f\u5ea6"},
++    {"Heat level 1 Push force", "push_force", "", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 1 \u63a8\u529b"},
++    {"Heat level 1 self damage: Armor penetration: direct", "ap_direct", "AP", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 1 \u81ea\u4f24\u62a4\u7532\u7a7f\u900f\uff1a\u76f4\u51fb"},
++    {"Heat level 1 self damage: Armor penetration: direct", "damage.ap_direct", "AP", "statuses", u8"\u70ed\u91cf\u7b49\u7ea7 1 \u81ea\u4f24\u62a4\u7532\u7a7f\u900f\uff1a\u76f4\u51fb"},
++    {"Heat level 1 self damage: Armor penetration: extreme angle", "ap_extreme", "AP", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 1 \u81ea\u4f24\u62a4\u7532\u7a7f\u900f\uff1a\u6781\u9650\u89d2\u5ea6"},
++    {"Heat level 1 self damage: Armor penetration: extreme angle", "damage.ap_extreme", "AP", "statuses", u8"\u70ed\u91cf\u7b49\u7ea7 1 \u81ea\u4f24\u62a4\u7532\u7a7f\u900f\uff1a\u6781\u9650\u89d2\u5ea6"},
++    {"Heat level 1 self damage: Armor penetration: large angle", "ap_large", "AP", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 1 \u81ea\u4f24\u62a4\u7532\u7a7f\u900f\uff1a\u5927\u89d2\u5ea6"},
++    {"Heat level 1 self damage: Armor penetration: large angle", "damage.ap_large", "AP", "statuses", u8"\u70ed\u91cf\u7b49\u7ea7 1 \u81ea\u4f24\u62a4\u7532\u7a7f\u900f\uff1a\u5927\u89d2\u5ea6"},
++    {"Heat level 1 self damage: Armor penetration: slight angle", "ap_slight", "AP", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 1 \u81ea\u4f24\u62a4\u7532\u7a7f\u900f\uff1a\u5c0f\u89d2\u5ea6"},
++    {"Heat level 1 self damage: Armor penetration: slight angle", "damage.ap_slight", "AP", "statuses", u8"\u70ed\u91cf\u7b49\u7ea7 1 \u81ea\u4f24\u62a4\u7532\u7a7f\u900f\uff1a\u5c0f\u89d2\u5ea6"},
++    {"Heat level 1 self damage: Demolition", "damage.demolition", "", "statuses", u8"\u70ed\u91cf\u7b49\u7ea7 1 \u81ea\u4f24\u62c6\u6bc1\u5f3a\u5ea6"},
++    {"Heat level 1 self damage: Demolition", "demolition", "", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 1 \u81ea\u4f24\u62c6\u6bc1\u5f3a\u5ea6"},
++    {"Heat level 1 self damage: Durable damage", "damage.durable_damage", "", "statuses", u8"\u70ed\u91cf\u7b49\u7ea7 1 \u81ea\u4f24\u8010\u4e45\u4f24\u5bb3"},
++    {"Heat level 1 self damage: Durable damage", "durable_damage", "", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 1 \u81ea\u4f24\u8010\u4e45\u4f24\u5bb3"},
++    {"Heat level 1 self damage: Push force", "damage.push_force", "", "statuses", u8"\u70ed\u91cf\u7b49\u7ea7 1 \u81ea\u4f24\u63a8\u529b"},
++    {"Heat level 1 self damage: Push force", "push_force", "", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 1 \u81ea\u4f24\u63a8\u529b"},
++    {"Heat level 1 self damage: Stagger", "damage.stagger", "", "statuses", u8"\u70ed\u91cf\u7b49\u7ea7 1 \u81ea\u4f24\u786c\u76f4"},
++    {"Heat level 1 self damage: Stagger", "stagger", "", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 1 \u81ea\u4f24\u786c\u76f4"},
++    {"Heat level 1 self damage: Standard damage", "damage.standard_damage", "", "statuses", u8"\u70ed\u91cf\u7b49\u7ea7 1 \u81ea\u4f24\u6807\u51c6\u4f24\u5bb3"},
++    {"Heat level 1 self damage: Standard damage", "standard_damage", "", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 1 \u81ea\u4f24\u6807\u51c6\u4f24\u5bb3"},
++    {"Heat level 1 Stagger", "stagger", "", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 1 \u786c\u76f4"},
++    {"Heat level 1 Standard damage", "standard_damage", "", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 1 \u6807\u51c6\u4f24\u5bb3"},
++    {"Heat level 2 Armor penetration: direct", "ap_direct", "AP", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 2 \u62a4\u7532\u7a7f\u900f\uff1a\u76f4\u51fb"},
++    {"Heat level 2 Armor penetration: extreme angle", "ap_extreme", "AP", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 2 \u62a4\u7532\u7a7f\u900f\uff1a\u6781\u9650\u89d2\u5ea6"},
++    {"Heat level 2 Armor penetration: large angle", "ap_large", "AP", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 2 \u62a4\u7532\u7a7f\u900f\uff1a\u5927\u89d2\u5ea6"},
++    {"Heat level 2 Armor penetration: slight angle", "ap_slight", "AP", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 2 \u62a4\u7532\u7a7f\u900f\uff1a\u5c0f\u89d2\u5ea6"},
++    {"Heat level 2 Demolition", "demolition", "", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 2 \u62c6\u6bc1\u5f3a\u5ea6"},
++    {"Heat level 2 Durable damage", "durable_damage", "", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 2 \u8010\u4e45\u4f24\u5bb3"},
++    {"Heat level 2 Pellet count", "pellet_count", "/shot", "projectiles", u8"\u70ed\u91cf\u7b49\u7ea7 2 \u5f39\u4e38\u6570"},
++    {"Heat level 2 Penetration slowdown", "penetration_slowdown", "\xC3\x97", "projectiles", u8"\u70ed\u91cf\u7b49\u7ea7 2 \u7a7f\u900f\u51cf\u901f"},
++    {"Heat level 2 Projectile drag", "drag", "\xC3\x97", "projectiles", u8"\u70ed\u91cf\u7b49\u7ea7 2 \u6295\u5c04\u7269\u963b\u529b"},
++    {"Heat level 2 Projectile gravity", "gravity", "\xC3\x97", "projectiles", u8"\u70ed\u91cf\u7b49\u7ea7 2 \u6295\u5c04\u7269\u91cd\u529b"},
++    {"Heat level 2 Projectile lifetime", "lifetime", "s", "projectiles", u8"\u70ed\u91cf\u7b49\u7ea7 2 \u6295\u5c04\u7269\u5b58\u7eed\u65f6\u95f4"},
++    {"Heat level 2 Projectile mass", "mass", "g", "projectiles", u8"\u70ed\u91cf\u7b49\u7ea7 2 \u6295\u5c04\u7269\u8d28\u91cf"},
++    {"Heat level 2 Projectile velocity", "velocity", "m/s", "projectiles", u8"\u70ed\u91cf\u7b49\u7ea7 2 \u6295\u5c04\u7269\u901f\u5ea6"},
++    {"Heat level 2 Push force", "push_force", "", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 2 \u63a8\u529b"},
++    {"Heat level 2 self damage: Armor penetration: direct", "ap_direct", "AP", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 2 \u81ea\u4f24\u62a4\u7532\u7a7f\u900f\uff1a\u76f4\u51fb"},
++    {"Heat level 2 self damage: Armor penetration: direct", "damage.ap_direct", "AP", "statuses", u8"\u70ed\u91cf\u7b49\u7ea7 2 \u81ea\u4f24\u62a4\u7532\u7a7f\u900f\uff1a\u76f4\u51fb"},
++    {"Heat level 2 self damage: Armor penetration: extreme angle", "ap_extreme", "AP", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 2 \u81ea\u4f24\u62a4\u7532\u7a7f\u900f\uff1a\u6781\u9650\u89d2\u5ea6"},
++    {"Heat level 2 self damage: Armor penetration: extreme angle", "damage.ap_extreme", "AP", "statuses", u8"\u70ed\u91cf\u7b49\u7ea7 2 \u81ea\u4f24\u62a4\u7532\u7a7f\u900f\uff1a\u6781\u9650\u89d2\u5ea6"},
++    {"Heat level 2 self damage: Armor penetration: large angle", "ap_large", "AP", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 2 \u81ea\u4f24\u62a4\u7532\u7a7f\u900f\uff1a\u5927\u89d2\u5ea6"},
++    {"Heat level 2 self damage: Armor penetration: large angle", "damage.ap_large", "AP", "statuses", u8"\u70ed\u91cf\u7b49\u7ea7 2 \u81ea\u4f24\u62a4\u7532\u7a7f\u900f\uff1a\u5927\u89d2\u5ea6"},
++    {"Heat level 2 self damage: Armor penetration: slight angle", "ap_slight", "AP", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 2 \u81ea\u4f24\u62a4\u7532\u7a7f\u900f\uff1a\u5c0f\u89d2\u5ea6"},
++    {"Heat level 2 self damage: Armor penetration: slight angle", "damage.ap_slight", "AP", "statuses", u8"\u70ed\u91cf\u7b49\u7ea7 2 \u81ea\u4f24\u62a4\u7532\u7a7f\u900f\uff1a\u5c0f\u89d2\u5ea6"},
++    {"Heat level 2 self damage: Demolition", "damage.demolition", "", "statuses", u8"\u70ed\u91cf\u7b49\u7ea7 2 \u81ea\u4f24\u62c6\u6bc1\u5f3a\u5ea6"},
++    {"Heat level 2 self damage: Demolition", "demolition", "", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 2 \u81ea\u4f24\u62c6\u6bc1\u5f3a\u5ea6"},
++    {"Heat level 2 self damage: Durable damage", "damage.durable_damage", "", "statuses", u8"\u70ed\u91cf\u7b49\u7ea7 2 \u81ea\u4f24\u8010\u4e45\u4f24\u5bb3"},
++    {"Heat level 2 self damage: Durable damage", "durable_damage", "", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 2 \u81ea\u4f24\u8010\u4e45\u4f24\u5bb3"},
++    {"Heat level 2 self damage: Push force", "damage.push_force", "", "statuses", u8"\u70ed\u91cf\u7b49\u7ea7 2 \u81ea\u4f24\u63a8\u529b"},
++    {"Heat level 2 self damage: Push force", "push_force", "", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 2 \u81ea\u4f24\u63a8\u529b"},
++    {"Heat level 2 self damage: Stagger", "damage.stagger", "", "statuses", u8"\u70ed\u91cf\u7b49\u7ea7 2 \u81ea\u4f24\u786c\u76f4"},
++    {"Heat level 2 self damage: Stagger", "stagger", "", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 2 \u81ea\u4f24\u786c\u76f4"},
++    {"Heat level 2 self damage: Standard damage", "damage.standard_damage", "", "statuses", u8"\u70ed\u91cf\u7b49\u7ea7 2 \u81ea\u4f24\u6807\u51c6\u4f24\u5bb3"},
++    {"Heat level 2 self damage: Standard damage", "standard_damage", "", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 2 \u81ea\u4f24\u6807\u51c6\u4f24\u5bb3"},
++    {"Heat level 2 Stagger", "stagger", "", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 2 \u786c\u76f4"},
++    {"Heat level 2 Standard damage", "standard_damage", "", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 2 \u6807\u51c6\u4f24\u5bb3"},
++    {"Heat level 3 Armor penetration: direct", "ap_direct", "AP", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 3 \u62a4\u7532\u7a7f\u900f\uff1a\u76f4\u51fb"},
++    {"Heat level 3 Armor penetration: extreme angle", "ap_extreme", "AP", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 3 \u62a4\u7532\u7a7f\u900f\uff1a\u6781\u9650\u89d2\u5ea6"},
++    {"Heat level 3 Armor penetration: large angle", "ap_large", "AP", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 3 \u62a4\u7532\u7a7f\u900f\uff1a\u5927\u89d2\u5ea6"},
++    {"Heat level 3 Armor penetration: slight angle", "ap_slight", "AP", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 3 \u62a4\u7532\u7a7f\u900f\uff1a\u5c0f\u89d2\u5ea6"},
++    {"Heat level 3 Demolition", "demolition", "", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 3 \u62c6\u6bc1\u5f3a\u5ea6"},
++    {"Heat level 3 Durable damage", "durable_damage", "", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 3 \u8010\u4e45\u4f24\u5bb3"},
++    {"Heat level 3 Pellet count", "pellet_count", "/shot", "projectiles", u8"\u70ed\u91cf\u7b49\u7ea7 3 \u5f39\u4e38\u6570"},
++    {"Heat level 3 Penetration slowdown", "penetration_slowdown", "\xC3\x97", "projectiles", u8"\u70ed\u91cf\u7b49\u7ea7 3 \u7a7f\u900f\u51cf\u901f"},
++    {"Heat level 3 Projectile drag", "drag", "\xC3\x97", "projectiles", u8"\u70ed\u91cf\u7b49\u7ea7 3 \u6295\u5c04\u7269\u963b\u529b"},
++    {"Heat level 3 Projectile gravity", "gravity", "\xC3\x97", "projectiles", u8"\u70ed\u91cf\u7b49\u7ea7 3 \u6295\u5c04\u7269\u91cd\u529b"},
++    {"Heat level 3 Projectile lifetime", "lifetime", "s", "projectiles", u8"\u70ed\u91cf\u7b49\u7ea7 3 \u6295\u5c04\u7269\u5b58\u7eed\u65f6\u95f4"},
++    {"Heat level 3 Projectile mass", "mass", "g", "projectiles", u8"\u70ed\u91cf\u7b49\u7ea7 3 \u6295\u5c04\u7269\u8d28\u91cf"},
++    {"Heat level 3 Projectile velocity", "velocity", "m/s", "projectiles", u8"\u70ed\u91cf\u7b49\u7ea7 3 \u6295\u5c04\u7269\u901f\u5ea6"},
++    {"Heat level 3 Push force", "push_force", "", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 3 \u63a8\u529b"},
++    {"Heat level 3 self damage: Armor penetration: direct", "ap_direct", "AP", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 3 \u81ea\u4f24\u62a4\u7532\u7a7f\u900f\uff1a\u76f4\u51fb"},
++    {"Heat level 3 self damage: Armor penetration: direct", "damage.ap_direct", "AP", "statuses", u8"\u70ed\u91cf\u7b49\u7ea7 3 \u81ea\u4f24\u62a4\u7532\u7a7f\u900f\uff1a\u76f4\u51fb"},
++    {"Heat level 3 self damage: Armor penetration: extreme angle", "ap_extreme", "AP", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 3 \u81ea\u4f24\u62a4\u7532\u7a7f\u900f\uff1a\u6781\u9650\u89d2\u5ea6"},
++    {"Heat level 3 self damage: Armor penetration: extreme angle", "damage.ap_extreme", "AP", "statuses", u8"\u70ed\u91cf\u7b49\u7ea7 3 \u81ea\u4f24\u62a4\u7532\u7a7f\u900f\uff1a\u6781\u9650\u89d2\u5ea6"},
++    {"Heat level 3 self damage: Armor penetration: large angle", "ap_large", "AP", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 3 \u81ea\u4f24\u62a4\u7532\u7a7f\u900f\uff1a\u5927\u89d2\u5ea6"},
++    {"Heat level 3 self damage: Armor penetration: large angle", "damage.ap_large", "AP", "statuses", u8"\u70ed\u91cf\u7b49\u7ea7 3 \u81ea\u4f24\u62a4\u7532\u7a7f\u900f\uff1a\u5927\u89d2\u5ea6"},
++    {"Heat level 3 self damage: Armor penetration: slight angle", "ap_slight", "AP", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 3 \u81ea\u4f24\u62a4\u7532\u7a7f\u900f\uff1a\u5c0f\u89d2\u5ea6"},
++    {"Heat level 3 self damage: Armor penetration: slight angle", "damage.ap_slight", "AP", "statuses", u8"\u70ed\u91cf\u7b49\u7ea7 3 \u81ea\u4f24\u62a4\u7532\u7a7f\u900f\uff1a\u5c0f\u89d2\u5ea6"},
++    {"Heat level 3 self damage: Demolition", "damage.demolition", "", "statuses", u8"\u70ed\u91cf\u7b49\u7ea7 3 \u81ea\u4f24\u62c6\u6bc1\u5f3a\u5ea6"},
++    {"Heat level 3 self damage: Demolition", "demolition", "", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 3 \u81ea\u4f24\u62c6\u6bc1\u5f3a\u5ea6"},
++    {"Heat level 3 self damage: Durable damage", "damage.durable_damage", "", "statuses", u8"\u70ed\u91cf\u7b49\u7ea7 3 \u81ea\u4f24\u8010\u4e45\u4f24\u5bb3"},
++    {"Heat level 3 self damage: Durable damage", "durable_damage", "", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 3 \u81ea\u4f24\u8010\u4e45\u4f24\u5bb3"},
++    {"Heat level 3 self damage: Push force", "damage.push_force", "", "statuses", u8"\u70ed\u91cf\u7b49\u7ea7 3 \u81ea\u4f24\u63a8\u529b"},
++    {"Heat level 3 self damage: Push force", "push_force", "", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 3 \u81ea\u4f24\u63a8\u529b"},
++    {"Heat level 3 self damage: Stagger", "damage.stagger", "", "statuses", u8"\u70ed\u91cf\u7b49\u7ea7 3 \u81ea\u4f24\u786c\u76f4"},
++    {"Heat level 3 self damage: Stagger", "stagger", "", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 3 \u81ea\u4f24\u786c\u76f4"},
++    {"Heat level 3 self damage: Standard damage", "damage.standard_damage", "", "statuses", u8"\u70ed\u91cf\u7b49\u7ea7 3 \u81ea\u4f24\u6807\u51c6\u4f24\u5bb3"},
++    {"Heat level 3 self damage: Standard damage", "standard_damage", "", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 3 \u81ea\u4f24\u6807\u51c6\u4f24\u5bb3"},
++    {"Heat level 3 Stagger", "stagger", "", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 3 \u786c\u76f4"},
++    {"Heat level 3 Standard damage", "standard_damage", "", "damage", u8"\u70ed\u91cf\u7b49\u7ea7 3 \u6807\u51c6\u4f24\u5bb3"},
++    {"Impact payload", "terminal.impact.explosion", "", "projectiles", u8"\u649e\u51fb\u8f7d\u8377"},
++    {"Inner radius", "explosion.inner_radius", "m", "explosions", u8"\u5185\u534a\u5f84"},
++    {"Mass", "mass", "", "projectiles", u8"\u8d28\u91cf"},
++    {"Outer radius", "explosion.outer_radius", "m", "explosions", u8"\u5916\u534a\u5f84"},
++    {"Pellet count", "pellet_count", "", "projectiles", u8"\u5f39\u4e38\u6570\u91cf"},
++    {"Pellet count", "pellet_count", "/shot", "projectiles", u8"\u5f39\u4e38\u6570"},
++    {"Pellets per shot", "pellet_count", "", "projectiles", u8"\u6bcf\u53d1\u5f39\u4e38\u6570"},
++    {"Penetration slowdown", "penetration_slowdown", "", "projectiles", u8"\u7a7f\u900f\u51cf\u901f"},
++    {"Penetration slowdown", "penetration_slowdown", "\xC3\x97", "projectiles", u8"\u7a7f\u900f\u51cf\u901f"},
++    {"Projectile drag", "drag", "", "projectiles", u8"\u6295\u5c04\u7269\u963b\u529b"},
++    {"Projectile drag", "drag", "\xC3\x97", "projectiles", u8"\u6295\u5c04\u7269\u963b\u529b"},
++    {"Projectile gravity", "gravity", "", "projectiles", u8"\u6295\u5c04\u7269\u91cd\u529b"},
++    {"Projectile gravity", "gravity", "\xC3\x97", "projectiles", u8"\u6295\u5c04\u7269\u91cd\u529b"},
++    {"Projectile lifetime", "lifetime", "s", "projectiles", u8"\u6295\u5c04\u7269\u5b58\u7eed\u65f6\u95f4"},
++    {"Projectile mass", "mass", "g", "projectiles", u8"\u6295\u5c04\u7269\u8d28\u91cf"},
++    {"Projectile mass", "mass", "kg", "projectiles", u8"\u6295\u5c04\u7269\u8d28\u91cf"},
++    {"Projectile velocity", "velocity", "m/s", "projectiles", u8"\u6295\u5c04\u7269\u901f\u5ea6"},
++    {"Push force", "explosion.damage.push_force", "", "explosions", u8"\u63a8\u529b"},
++    {"Push force", "push_force", "", "damage", u8"\u63a8\u529b"},
++    {"push_force", "damage.push_force", "", "statuses", u8"\u63a8\u529b"},
++    {"Shockwave radius", "explosion.shockwave_radius", "m", "explosions", u8"\u51b2\u51fb\u6ce2\u534a\u5f84"},
++    {"Shrapnel count", "explosion.shrapnel_count", "", "explosions", u8"\u7834\u7247\u6570"},
++    {"stagger", "damage.stagger", "", "statuses", u8"\u786c\u76f4"},
++    {"Stagger", "explosion.damage.stagger", "", "explosions", u8"\u786c\u76f4"},
++    {"Stagger", "stagger", "", "damage", u8"\u786c\u76f4"},
++    {"Stagger force", "stagger", "", "damage", u8"\u786c\u76f4\u529b"},
++    {"Standard damage", "explosion.damage.standard_damage", "", "explosions", u8"\u6807\u51c6\u4f24\u5bb3"},
++    {"Standard damage", "standard_damage", "", "damage", u8"\u6807\u51c6\u4f24\u5bb3"},
++    {"standard_damage", "damage.standard_damage", "", "statuses", u8"\u6807\u51c6\u4f24\u5bb3"},
++    {"Status 1", "status_1_type", "", "damage", u8"\u72b6\u6001 1"},
++    {"Status 1 strength", "status_1_strength", "\xC3\x97", "damage", u8"\u72b6\u6001 1 \u5f3a\u5ea6"},
++    {"Status 2", "status_2_type", "", "damage", u8"\u72b6\u6001 2"},
++    {"Status 2 strength", "status_2_strength", "\xC3\x97", "damage", u8"\u72b6\u6001 2 \u5f3a\u5ea6"},
++    {"Status 3", "status_3_type", "", "damage", u8"\u72b6\u6001 3"},
++    {"Status 3 strength", "status_3_strength", "\xC3\x97", "damage", u8"\u72b6\u6001 3 \u5f3a\u5ea6"},
++    {"Status 4", "status_4_type", "", "damage", u8"\u72b6\u6001 4"},
++    {"Status 4 strength", "status_4_strength", "\xC3\x97", "damage", u8"\u72b6\u6001 4 \u5f3a\u5ea6"},
++    {"Status applied per hit", "strength", "\xC3\x97", "damage", u8"\u6bcf\u6b21\u547d\u4e2d\u7684\u72b6\u6001\u5f3a\u5ea6"},
++    {"Status strength", "strength", "\xC3\x97", "damage", u8"\u72b6\u6001\u6548\u679c\u5f3a\u5ea6"},
++    {"Velocity", "velocity", "", "projectiles", u8"\u901f\u7387"},
 +};
 +static const CatalogLabel CATALOG_PREFIXES[] = {
 +    {"Explosion \xC2\xB7 Expiry", "terminal.primary.expiry.explosion", "", "primary", u8"\u7206\u70b8 \u00b7 \u5230\u671f"},
@@ -5018,6 +5227,7 @@ diff --git a/native/editor/app_browse.cpp b/native/editor/app_browse.cpp
 +    {"Group 1 \xC2\xB7 Warrior - Warrior Tier 1 Captive", "composition.group_0_emission_time", "s", "compositions", u8"\u7b2c 1 \u7ec4 \u00b7 \u6b66\u6597\u866b - 1\u7ea7\uff08\u6355\u83b7\uff09"},
 +    {"Group 1 \xC2\xB7 Warrior - Warrior Tier 1, Warrior - Warrior Tier 2, Hive Guard - Warrior Plus, Hive Guard - Warrior Plus", "composition.group_0_emission_time", "s", "compositions", u8"\u7b2c 1 \u7ec4 \u00b7 \u6b66\u6597\u866b - 1\u7ea7\u3001\u6b66\u6597\u866b - 2\u7ea7\u3001\u866b\u7a9d\u62a4\u536b - \u5f3a\u5316\u6b66\u6597\u866b\u578b\u3001\u866b\u7a9d\u62a4\u536b - \u5f3a\u5316\u6b66\u6597\u866b\u578b"},
 +    {"Group 1 \xC2\xB7 Wretch - Bodyhorror Bladed", "composition.group_0_emission_time", "s", "compositions", u8"\u7b2c 1 \u7ec4 \u00b7 \u60b2\u601c\u4f53 - Bodyhorror Bladed"},
++    {"Status effect", "status.duration", "s", "statuses", u8"\u72b6\u6001\u6548\u679c"},
 +};
 +static const CatalogLabel CATALOG_NOTES[] = {
 +    {"Its own fire modes only, reordered (HD2R Editor: the weapon's other fire-control data is not understood)", "weapon.default_fire_mode", "", "primary", u8"\u4ec5\u5217\u51fa\u81ea\u8eab\u5c04\u51fb\u6a21\u5f0f\u5e76\u91cd\u6392\uff08HD2R Editor \u65e0\u6cd5\u7406\u89e3\u8be5\u6b66\u5668\u7684\u5176\u4ed6\u5c04\u51fb\u63a7\u5236\u6570\u636e\uff09\u3002"},
@@ -8971,6 +9181,11 @@ diff --git a/native/editor/app_browse.cpp b/native/editor/app_browse.cpp
 +    {"Patrols", "c|spawn:Patrols", "difficulty", u8"\u5de1\u903b"},
 +    {"Selection", "c|spawn:Selection", "compositions", u8"\u9009\u62e9"},
 +    {"Spawn weights", "c|spawn:Spawn weights", "rosters", u8"\u751f\u6210\u6743\u91cd"},
++    {"Damage", "c|damage", "statuses", u8"\u4f24\u5bb3"},
++    {"Damage", "c|damage", "explosions", u8"\u4f24\u5bb3"},
++    {"Damage", "c|damage", "damage", u8"\u4f24\u5bb3"},
++    {"Explosion", "c|identity:explosion", "explosions", u8"\u7206\u70b8"},
++    {"Projectile", "c|projectile", "projectiles", u8"\u6295\u5c04\u7269"},
 +};
 +
 +template<size_t Count>
@@ -9050,27 +9265,27 @@ diff --git a/native/editor/app_browse.cpp b/native/editor/app_browse.cpp
 +std::string BrowseSubtitleText(const std::string& text) { return BrowseText(text, FILTER_LABELS); }
 +
 
-@@ -422,3 +9372,3 @@
+@@ -422,3 +9587,3 @@
      {
 -        std::string upper = BrowseText(item.title, FIELD_GROUPS);
 +        std::string upper = CatalogHeadingText(item);
          if (upper == item.title) for (char& c : upper) c = (char)toupper((unsigned char)c);
-@@ -429,3 +9379,3 @@
+@@ -429,3 +9594,3 @@
      }
 -    g_cv.Text(BrowseText(item.title, FIELD_GROUPS), x + indent + 20, cy, T(SZ_LABEL, selected ? TEXT : DIM, ui::BODY, ui::LEFT, lw - indent - 150 - reserve));
 +    g_cv.Text(CatalogHeadingText(item), x + indent + 20, cy, T(SZ_LABEL, selected ? TEXT : DIM, ui::BODY, ui::LEFT, lw - indent - 150 - reserve));
      g_cv.Text(std::to_string(item.count) + u8" \u4e2a\u5b57\u6bb5", right, cy, T(SZ_TINY, FAINT, ui::BODY, ui::RIGHT));
-@@ -508,3 +9458,3 @@
+@@ -508,3 +9673,3 @@
      float labelMax = FX_DEFAULT_RIGHT - std::max(dw, 24.0f) - 12 - lx;
 -    g_cv.Text(BrowseRowText(item, labelMax), x + lx, cy, T(SZ_LABEL, selected ? TEXT : DIM, ui::BODY, ui::LEFT, labelMax));
 +    g_cv.Text(RowLabel(item, labelMax), x + lx, cy, T(SZ_LABEL, selected ? TEXT : DIM, ui::BODY, ui::LEFT, labelMax));
      g_cv.Text(def, x + FX_DEFAULT_RIGHT, cy, T(SZ_SMALL, FAINT, ui::BODY, ui::RIGHT, 84));
-@@ -512,3 +9462,3 @@
+@@ -512,3 +9677,3 @@
      DrawValueBox(row, v, at, error, locked || blocked);
 -    if (!row->unit.empty()) g_cv.Text(row->unit, x + FX_UNIT, cy, T(SZ_TINY, FAINT, ui::BODY, ui::LEFT, 56));
 +    if (!row->unit.empty()) g_cv.Text(BrowseText(row->unit, FIELD_UNITS), x + FX_UNIT, cy, T(SZ_TINY, FAINT, ui::BODY, ui::LEFT, 56));
      DrawRowBadge(row, v, x + lw + FX_BADGE_RIGHT, cy, error, locked, blocked);
-@@ -559,4 +9509,19 @@
+@@ -559,4 +9724,19 @@
      o.rightClick = [&](int i) { if (!items[i].header && items[i].row) Revert(items[i].row); };
 +    std::string groupHover;
 +    float groupRowY = 0;
@@ -9090,7 +9305,7 @@ diff --git a/native/editor/app_browse.cpp b/native/editor/app_browse.cpp
 +            }
 +        }
          if (item.header) DrawHeaderItem(item, {x, y, lw, rowH}, i == g_field, focused, hovered);
-@@ -565,2 +9530,14 @@
+@@ -565,2 +9745,14 @@
      List(o);
 +    if (!groupHover.empty() && g_cv.Measure(groupHover, SZ_LABEL) > 195)
 +    {
@@ -9105,17 +9320,17 @@ diff --git a/native/editor/app_browse.cpp b/native/editor/app_browse.cpp
 +            g_cv.Text(lines[i], x0 + 26, top + 15 + 18 * i, T(SZ_SMALL, TEXT, ui::BODY, ui::LEFT, 0, 11));
 +    }
  }
-@@ -577,3 +9554,3 @@
+@@ -577,3 +9769,3 @@
      if (row->shared || !row->also.empty()) x += Chip("SHARED", x, cy, PENDING, PENDING_SOFT, false) + 6;
 -    std::string text = !row->note.empty() ? row->note : o != nullptr ? o->group + ": " + o->note :
 +    std::string text = !row->note.empty() ? CatalogRowNote(*row) : o != nullptr ? o->group + ": " + o->note :
          "Enter picks " + std::string(row->pick == "status" ? "a status effect" : row->pick == "explosion" ? "an explosion" : "a projectile");
-@@ -587,3 +9564,3 @@
+@@ -587,3 +9779,3 @@
      const Row::Option* o = row->OptionOf(v.value);
 -    std::string text = o && !o->note.empty() ? o->label + ": " + o->note : row->note;
 +    std::string text = o && !o->note.empty() ? std::string(CatalogChoiceName(*row, *o)) + ": " + CatalogChoiceNote(*row, *o) : CatalogRowNote(*row);
      if (IsMount(row)) text += row->choice == "rowcopy" ? "   [applies now]" : IsPod(row) ? "   [applies to pods called in after it]" :
-@@ -640,3 +9617,3 @@
+@@ -640,3 +9832,3 @@
      else if (!row->note.empty())
 -        g_cv.Text(row->note, x + 10, cy, T(SZ_SMALL, FAINT, ui::BODY, ui::LEFT, std::max(40.0f, maxw - x - 10)));
 +        g_cv.Text(CatalogRowNote(*row), x + 10, cy, T(SZ_SMALL, FAINT, ui::BODY, ui::LEFT, std::max(40.0f, maxw - x - 10)));

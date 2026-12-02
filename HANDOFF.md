@@ -4,6 +4,8 @@
 
 ## 当前接续点
 
+- 四个板块的初步汉化已合并，3,400 个目录对象名称已回填。效果与高级包括 1,311 个名称与 213 条字段，已通过独立 D3D11 回归。拖放测试包待用户游戏内 F8 总验收。 [构建与核对](work/trial/catalog-effects.json)
+
 - 板块 3 已定稿并合入预览。任务难度、生成名单、生成组合与拆毁模板通过四类页面的独立回归。 [构建与核对](work/trial/catalog-spawning.json)
 
 - 板块 2 已完成。428 个建筑名称与 584 个其他实体名称已合入预览，三档离线、五类中文搜索及 Ctrl+↓ 展开、39 帧装备回归均通过。下一步是板块 3 的任务难度、生成名单、生成组合与拆毁模板。 [构建与核对](work/trial/catalog-entity-names-remaining.json)
@@ -35,7 +37,7 @@
 
 ## 打开独立预览
 
-在 Windows 文件资源管理器中打开本仓库的 `work/build/editor-0.4.2/inspection-sweep/run-spawning`，双击 `open-inspection.bat`。停止 Codex 任务或关闭聊天后，也可用同一脚本打开最近一次成功构建。若窗口已打开但面板未显示，按 F8。在「搜索」页输入 `阿尔法指挥官`、`战争纵步者` 或 `新月监视者`，也可搜索「异界尖塔核心」或「生命包架」。选中结果后按 Enter 跳到浏览页，再按 → 把焦点移到右侧字段区，按 Ctrl+↓ 全展开。按 PgDn 向下检查，按 Alt+F4 关闭窗口。 [独立预览脚本](work/build/editor-0.4.2/inspection-sweep/run-spawning/open-inspection.bat)
+在 Windows 文件资源管理器中打开本仓库的 `work/build/editor-0.4.2/inspection-sweep/run-effects`，双击 `open-inspection.bat`。停止 Codex 任务或关闭聊天后，也可用同一脚本打开最近一次成功构建。若窗口已打开但面板未显示，按 F8。在「搜索」页输入 `阿尔法指挥官`、`战争纵步者` 或 `新月监视者`，也可搜索「异界尖塔核心」或「生命包架」。选中结果后按 Enter 跳到浏览页，再按 → 把焦点移到右侧字段区，按 Ctrl+↓ 全展开。按 PgDn 向下检查，按 Alt+F4 关闭窗口。 [独立预览脚本](work/build/editor-0.4.2/inspection-sweep/run-effects/open-inspection.bat)
 
 ## 目标与基线
 
@@ -118,6 +120,8 @@ Excel 批注保存在对应的 [浏览首批译表](work/trial/browse-draft.csv)
 
 ## 当前执行断点
 
-- **2026-12-02 恢复**：委托方指示继续。由 `9b3bc57` 续做板块 3 二审。板块 3 已定稿，覆盖 663 个名称及 430 条字段与标题。三档离线和 4 帧生成、5 帧实体、39 帧装备回归均通过。26 份目录 JSON 与测试基线逐字节相同，源 DLL 哈希与原件一致。[构建与核对](work/trial/catalog-spawning.json)
-- **当前验证通过的入口**：`work/build/editor-0.4.2/inspection-sweep/run-spawning/open-inspection.bat`，DLL SHA-256 `EB94E3CB6841700F1C17063179AC3929AA6EA752F6C8E6425DA85009C31FD696`。
-- **板块 4 工单候派**：1,311 个名称中 1,173 个已复用或保留数字编号，`catalog-effects-names-queue.tsv` 余 36 组状态名、71 组爆炸名。213 条字段中，按相同原文、内部字段键和单位复用 179 条；`catalog-effects-fields-queue.tsv` 余 34 组。各队列在 `work/build/editor-0.4.2`，结果先回传 TSV，收到后核验落盘。
+- **2026-12-02 交付 F8 总验收**：四块初步汉化已合入一份独立预览。板块 3 二审修订 7 组，覆盖 663 个名称和 430 条字段与标题。[生成板块记录](work/trial/catalog-spawning.json)
+- **板块 4 完成**：1,311 个名称和 213 条字段已回填，字段覆盖 20,201 处。核对 35 个状态和 139 个爆炸在目录及选择器同名，26 份测试目录 JSON 与基线逐字节相同。两份源安装 DLL 哈希与基线相同。[效果板块与总回归记录](work/trial/catalog-effects.json)
+- **总验证**：90%、100%、150% 三档离线检查和 52 帧独立 D3D11 回归通过。正式 F8 验收由委托方在游戏内完成。
+- **交付入口**：[独立预览](work/build/editor-0.4.2/inspection-sweep/run-effects/open-inspection.bat)和[拖放验收包](work/build/editor-0.4.2/HellForge-Editor-0.4.2-zh-CN-F8-185A9CE6.zip)。验收包已用隔离目录验证安装、重复安装、恢复和重复恢复。
+- **下一步**：等待用户集中反馈 F8 验收，按对象和操作步骤回填修订。生成行为和部分状态、爆炸的内部变体见[术语待决表](work/trial/terminology-pending.json)。

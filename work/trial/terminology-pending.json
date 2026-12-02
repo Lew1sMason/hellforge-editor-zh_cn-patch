@@ -561,6 +561,18 @@
         "work/trial/catalog-spawning-first-review.md"
       ],
       "status": "pending_final_acceptance"
+    },
+    {
+      "id": "effects_internal_variants",
+      "source": "Hotshot Laser Rifle / inventory detonation",
+      "context": "状态效果与爆炸的目录名称",
+      "provisional": "Hotshot 激光步枪／携带物起爆",
+      "reason": "保留 Hotshot 资源标签和变体编号。总验收时核对装备归属、起爆对象和触发时机。",
+      "references": [
+        "work/trial/catalog-effects-status-fields-first-review.md",
+        "work/trial/catalog-effects-explosion-first-review.md"
+      ],
+      "status": "pending_final_acceptance"
     }
   ],
   "equipmentNames": {

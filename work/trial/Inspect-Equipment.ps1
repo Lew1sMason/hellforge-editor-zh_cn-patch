@@ -3,7 +3,8 @@ param(
     [ValidatePattern('^run-[a-z0-9-]+$')][string]$RunName = 'run-equipment',
     [switch]$FactionNames,
     [switch]$EntityNames,
-    [switch]$Spawning
+    [switch]$Spawning,
+    [switch]$Effects
 )
 
 $ErrorActionPreference = 'Stop'
@@ -49,14 +50,19 @@ $secondary = $nameDraft | Where-Object id -CEQ 'weapons/P-2 Peacemaker'
 $previousQuery = $env:HF_INSPECTION_SECONDARY_QUERY
 try {
     $env:HF_INSPECTION_SECONDARY_QUERY = $secondary.translation.Split(' ', 2)[1]
-    $mode = if ($Spawning) { '--spawning' } elseif ($EntityNames) { '--entity-names' } elseif ($FactionNames) { '--faction-names' } else { '--equipment' }
+    $mode = if ($Effects) { '--effects' } elseif ($Spawning) { '--spawning' } elseif ($EntityNames) { '--entity-names' } elseif ($FactionNames) { '--faction-names' } else { '--equipment' }
     & (Join-Path $run 'inspect-overlay.exe') (Join-Path $run 'hellforge_editor.dll') $catalog $screenshots $mode
 } finally {
     $env:HF_INSPECTION_SECONDARY_QUERY = $previousQuery
 }
 
 $open = (Get-Content -Raw -LiteralPath (Join-Path $catalog 'editor-settings.json') | ConvertFrom-Json).open
-$samples = if ($Spawning) {
+$samples = if ($Effects) {
+    ,@('statuses', 'statuses/Acid Splash')
+    ,@('explosions', 'explosions/B-100 Portable Hellbomb (behavior)')
+    ,@('projectiles', 'projectiles/106')
+    ,@('damage', 'damage/107')
+} elseif ($Spawning) {
     ,@('difficulty', 'difficulty/3')
     ,@('rosters', 'rosters/automatons/row_43')
     ,@('compositions', 'compositions/automatons/family_1/row_0')

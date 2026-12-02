@@ -1,0 +1,1312 @@
+﻿id,category,source,locator,translation,note
+statuses/Backpack Chemicals,statuses,Backpack Chemicals,editor-catalog-statuses.json#/objects/0/name,背包化学品,直译；化学品状态，保留「背包」前缀
+statuses/Barbwire,statuses,Barbwire,editor-catalog-statuses.json#/objects/1/name,铁丝网,直译；铁丝网障碍状态
+statuses/Blizzard,statuses,Blizzard,editor-catalog-statuses.json#/objects/2/name,暴风雪,天气状态，直译
+statuses/BushLarge,statuses,BushLarge,editor-catalog-statuses.json#/objects/3/name,大型灌木,植被状态，Large 表尺寸
+statuses/BushSmall,statuses,BushSmall,editor-catalog-statuses.json#/objects/4/name,小型灌木,植被状态，Small 表尺寸
+statuses/Cactus,statuses,Cactus,editor-catalog-statuses.json#/objects/5/name,仙人掌,植被状态，直译
+statuses/Constitution,statuses,Constitution,editor-catalog-statuses.json#/objects/6/name,宪法,沿用已定译名；两候选同义同对象：0xc5975f5b、0xcb604c5a
+statuses/Constitution Booster Armor Resistance,statuses,Constitution Booster Armor Resistance,editor-catalog-statuses.json#/objects/7/name,宪法强化护甲抗性,Constitution 沿用 0xcb604c5a，Armor 与共用字段统一用「护甲」。
+statuses/Dark Fluid (dark fluid 2),statuses,Dark Fluid (dark fluid 2),editor-catalog-statuses.json#/objects/8/name,暗液体（2）,沿用「暗液体」，保留变体编号 2
+statuses/Dark Fluid (dark fluid),statuses,Dark Fluid (dark fluid),editor-catalog-statuses.json#/objects/9/name,暗液体,沿用「暗液体」，基础变体无编号
+statuses/Death March,statuses,Death March,editor-catalog-statuses.json#/objects/10/name,死亡行军,直译；状态名
+statuses/Extreme Cold,statuses,Extreme Cold,editor-catalog-statuses.json#/objects/11/name,极寒,沿用已定译名；两候选同义同对象：0xd27d371f、0xe506574c
+statuses/Flashlighted,statuses,Flashlighted,editor-catalog-statuses.json#/objects/12/name,手电筒照射,被动照射状态，取「被手电筒照到」义
+statuses/Hidden,statuses,Hidden,editor-catalog-statuses.json#/objects/13/name,隐藏,沿用已定译名；候选同对象：0xaae829ed
+statuses/Hotshot Laser Rifle (hotshot laser rifle 2),statuses,Hotshot Laser Rifle (hotshot laser rifle 2),editor-catalog-statuses.json#/objects/14/name,Hotshot 激光步枪（2）,保留状态资源标签 Hotshot 和变体编号。
+statuses/Hotshot Laser Rifle (hotshot laser rifle 3),statuses,Hotshot Laser Rifle (hotshot laser rifle 3),editor-catalog-statuses.json#/objects/15/name,Hotshot 激光步枪（3）,保留状态资源标签 Hotshot 和变体编号。
+statuses/Hotshot Laser Rifle (hotshot laser rifle),statuses,Hotshot Laser Rifle (hotshot laser rifle),editor-catalog-statuses.json#/objects/16/name,Hotshot 激光步枪,保留状态资源标签 Hotshot，待核对同装备。
+statuses/Illuminate Scrambler,statuses,Illuminate Scrambler,editor-catalog-statuses.json#/objects/17/name,光能者干扰,Illuminate 沿用「光能者」，Scrambler 作干扰
+statuses/Intense Heat,statuses,Intense Heat,editor-catalog-statuses.json#/objects/18/name,极暑,沿用已定译名；两候选同义同对象：0x4a6e6895、0xcb224a16
+statuses/Mud,statuses,Mud,editor-catalog-statuses.json#/objects/19/name,泥泞,地形减速状态
+statuses/PoisonVulnerability,statuses,PoisonVulnerability,editor-catalog-statuses.json#/objects/20/name,毒素易伤,易伤类减益，拆为毒素＋易伤
+statuses/Post Mortem Explosion,statuses,Post Mortem Explosion,editor-catalog-statuses.json#/objects/21/name,死后爆炸,直译；死亡触发爆炸状态
+statuses/Pure Damage,statuses,Pure Damage,editor-catalog-statuses.json#/objects/22/name,纯粹伤害,状态名；采用字面译法，具体减免规则待实测。
+statuses/Sand,statuses,Sand,editor-catalog-statuses.json#/objects/23/name,沙地,地形状态，与 Sandstorm 区分
+statuses/Sandstorm,statuses,Sandstorm,editor-catalog-statuses.json#/objects/24/name,沙尘暴,天气状态，直译
+statuses/Smoke Covered,statuses,Smoke Covered,editor-catalog-statuses.json#/objects/25/name,烟雾笼罩,烟雾遮蔽状态
+statuses/Snow,statuses,Snow,editor-catalog-statuses.json#/objects/26/name,雪地,地形状态，与 Blizzard 区分
+statuses/Stim Combat Drugs,statuses,Stim Combat Drugs,editor-catalog-statuses.json#/objects/27/name,治疗剂战斗药物,Stim 沿用「治疗剂」，Combat Drugs 作战斗药物
+statuses/Stim Cooldown,statuses,Stim Cooldown,editor-catalog-statuses.json#/objects/28/name,治疗剂冷却,Stim 冷却状态
+statuses/Stim Fx,statuses,Stim Fx,editor-catalog-statuses.json#/objects/29/name,治疗剂特效,Fx 作特效
+statuses/Stim Heal,statuses,Stim Heal,editor-catalog-statuses.json#/objects/30/name,治疗剂治疗,治疗生效状态
+statuses/Stim Pistol Heal,statuses,Stim Pistol Heal,editor-catalog-statuses.json#/objects/31/name,治疗剂手枪治疗,手枪触发的治疗状态
+statuses/Stim Stamina,statuses,Stim Stamina,editor-catalog-statuses.json#/objects/32/name,治疗剂耐力,耐力恢复状态
+statuses/Submerged,statuses,Submerged,editor-catalog-statuses.json#/objects/33/name,浸没,水面以下状态
+statuses/Thornbush,statuses,Thornbush,editor-catalog-statuses.json#/objects/34/name,荆棘丛,植被状态，直译
+statuses/Weather Insulated,statuses,Weather Insulated,editor-catalog-statuses.json#/objects/35/name,天气隔绝,天气防护状态，Insulated 取隔绝义
+statuses/Acid Splash,statuses,Acid Splash,editor-catalog-statuses.json#/objects/36/name,酸液飞溅,沿用对应效果选择器定稿译名。
+statuses/Acid Storm,statuses,Acid Storm,editor-catalog-statuses.json#/objects/37/name,酸雨风暴,沿用对应效果选择器定稿译名。
+statuses/Acid Stream,statuses,Acid Stream,editor-catalog-statuses.json#/objects/38/name,酸液流,沿用对应效果选择器定稿译名。
+statuses/Bleed,statuses,Bleed,editor-catalog-statuses.json#/objects/39/name,流血,沿用对应效果选择器定稿译名。
+statuses/Blind,statuses,Blind,editor-catalog-statuses.json#/objects/40/name,致盲,沿用对应效果选择器定稿译名。
+statuses/BurningHeavy,statuses,BurningHeavy,editor-catalog-statuses.json#/objects/41/name,重度灼烧,沿用对应效果选择器定稿译名。
+statuses/BurningLight,statuses,BurningLight,editor-catalog-statuses.json#/objects/42/name,轻度灼烧,沿用对应效果选择器定稿译名。
+statuses/Choked,statuses,Choked,editor-catalog-statuses.json#/objects/43/name,窒息,沿用对应效果选择器定稿译名。
+statuses/Confusion,statuses,Confusion,editor-catalog-statuses.json#/objects/44/name,混乱,沿用对应效果选择器定稿译名。
+statuses/Cyborg Fire,statuses,Cyborg Fire,editor-catalog-statuses.json#/objects/45/name,生化人火焰,沿用对应效果选择器定稿译名。
+statuses/Deaf,statuses,Deaf,editor-catalog-statuses.json#/objects/46/name,致聋,沿用对应效果选择器定稿译名。
+statuses/Electric,statuses,Electric,editor-catalog-statuses.json#/objects/47/name,电击,沿用对应效果选择器定稿译名。
+statuses/Fire,statuses,Fire,editor-catalog-statuses.json#/objects/48/name,灼烧,沿用对应效果选择器定稿译名。
+statuses/Fire Panic,statuses,Fire Panic,editor-catalog-statuses.json#/objects/49/name,火焰恐慌,沿用对应效果选择器定稿译名。
+statuses/FlamerSlowed,statuses,FlamerSlowed,editor-catalog-statuses.json#/objects/50/name,火焰减速,沿用对应效果选择器定稿译名。
+statuses/Gas (gas 2),statuses,Gas (gas 2),editor-catalog-statuses.json#/objects/51/name,毒气（gas 2）,沿用对应效果选择器定稿译名。
+statuses/Gas (gas),statuses,Gas (gas),editor-catalog-statuses.json#/objects/52/name,毒气（gas）,沿用对应效果选择器定稿译名。
+statuses/Gas Confusion (gas confusion 2),statuses,Gas Confusion (gas confusion 2),editor-catalog-statuses.json#/objects/53/name,毒气混乱（gas confusion 2）,沿用对应效果选择器定稿译名。
+statuses/Gas Confusion (gas confusion),statuses,Gas Confusion (gas confusion),editor-catalog-statuses.json#/objects/54/name,毒气混乱（gas confusion）,沿用对应效果选择器定稿译名。
+statuses/Gloom,statuses,Gloom,editor-catalog-statuses.json#/objects/55/name,阴霾,沿用对应效果选择器定稿译名。
+statuses/Inverted Aim Assist,statuses,Inverted Aim Assist,editor-catalog-statuses.json#/objects/56/name,瞄准辅助反转,沿用对应效果选择器定稿译名。
+statuses/Lava,statuses,Lava,editor-catalog-statuses.json#/objects/57/name,岩浆,沿用对应效果选择器定稿译名。
+statuses/Poison,statuses,Poison,editor-catalog-statuses.json#/objects/58/name,剧毒,沿用对应效果选择器定稿译名。
+statuses/RadiationHeavy,statuses,RadiationHeavy,editor-catalog-statuses.json#/objects/59/name,重度辐射,沿用对应效果选择器定稿译名。
+statuses/RadiationLight,statuses,RadiationLight,editor-catalog-statuses.json#/objects/60/name,轻度辐射,沿用对应效果选择器定稿译名。
+statuses/Rooted,statuses,Rooted,editor-catalog-statuses.json#/objects/61/name,定身,沿用对应效果选择器定稿译名。
+statuses/Slowed,statuses,Slowed,editor-catalog-statuses.json#/objects/62/name,减速,沿用对应效果选择器定稿译名。
+statuses/Stun Illuminate,statuses,Stun Illuminate,editor-catalog-statuses.json#/objects/63/name,光能者眩晕,沿用对应效果选择器定稿译名。
+statuses/Stun Large,statuses,Stun Large,editor-catalog-statuses.json#/objects/64/name,重度眩晕,沿用对应效果选择器定稿译名。
+statuses/Stun Massive,statuses,Stun Massive,editor-catalog-statuses.json#/objects/65/name,极强眩晕,沿用对应效果选择器定稿译名。
+statuses/Stun Medium,statuses,Stun Medium,editor-catalog-statuses.json#/objects/66/name,中度眩晕,沿用对应效果选择器定稿译名。
+statuses/Stun Small,statuses,Stun Small,editor-catalog-statuses.json#/objects/67/name,轻度眩晕,沿用对应效果选择器定稿译名。
+statuses/Thermite,statuses,Thermite,editor-catalog-statuses.json#/objects/68/name,铝热弹,沿用对应效果选择器定稿译名。
+statuses/TornadoStun,statuses,TornadoStun,editor-catalog-statuses.json#/objects/69/name,龙卷眩晕,沿用对应效果选择器定稿译名。
+statuses/Tremor,statuses,Tremor,editor-catalog-statuses.json#/objects/70/name,震颤,沿用对应效果选择器定稿译名。
+explosions/B-100 Portable Hellbomb (behavior),explosions,B-100 Portable Hellbomb (behavior),editor-catalog-explosions.json#/objects/0/name,B-100 便携式地狱火炸弹（行为）,沿用对应效果选择器定稿译名。
+explosions/LIFT-182 Warp Pack (displacement),explosions,LIFT-182 Warp Pack (displacement),editor-catalog-explosions.json#/objects/1/name,LIFT-182 传送背包（位移）,沿用对应效果选择器定稿译名。
+explosions/assault_walker (impact),explosions,assault_walker (impact),editor-catalog-explosions.json#/objects/2/name,战争纵步者（撞击）,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/assault_walker (impact) #2,explosions,assault_walker (impact) #2,editor-catalog-explosions.json#/objects/3/name,战争纵步者（撞击） #2,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/assault_walker (inventory detonation),explosions,assault_walker (inventory detonation),editor-catalog-explosions.json#/objects/4/name,战争纵步者（携带物起爆）,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。 Inventory detonation 暂作「携带物起爆」，具体触发待总验收核对。
+explosions/big_walker_turret_cannon (impact),explosions,big_walker_turret_cannon (impact),editor-catalog-explosions.json#/objects/5/name,大型纵步者炮塔加农炮（撞击）,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/Bile Titan (ability),explosions,Bile Titan (ability),editor-catalog-explosions.json#/objects/6/name,吐酸泰坦（技能）,板块 2 有同对象提示「吐酸泰坦」，优先采用；ability=技能。
+explosions/Bile Titan (ragdoll crash),explosions,Bile Titan (ragdoll crash),editor-catalog-explosions.json#/objects/7/name,吐酸泰坦（布娃娃撞击）,同对象提示「吐酸泰坦」；ragdoll crash 译“布娃娃撞击”，指布娃娃物理碰撞，不并入普通 impact。
+explosions/Bile Titan (spray impact),explosions,Bile Titan (spray impact),editor-catalog-explosions.json#/objects/8/name,吐酸泰坦（喷吐撞击）,同对象提示「吐酸泰坦」；spray impact 译“喷吐撞击”，指喷吐物命中爆炸。
+explosions/boomer (ability),explosions,boomer (ability),editor-catalog-explosions.json#/objects/9/name,胆汁喷涌虫（技能）,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/boomer (impact),explosions,boomer (impact),editor-catalog-explosions.json#/objects/10/name,胆汁喷涌虫（撞击）,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/bug_larva_container_backpack (behavior),explosions,bug_larva_container_backpack (behavior),editor-catalog-explosions.json#/objects/11/name,虫族幼虫储存器背包（行为）,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/canister (detonation),explosions,canister (detonation),editor-catalog-explosions.json#/objects/12/name,爆炸桶（起爆）,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/conscript_backpack_lmg (detonation),explosions,conscript_backpack_lmg (detonation),editor-catalog-explosions.json#/objects/13/name,装甲兵背包轻机枪（起爆）,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/conscript_jumppack (detonation),explosions,conscript_jumppack (detonation),editor-catalog-explosions.json#/objects/14/name,装甲兵喷射背包（起爆）,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/conscript_shotgun (detonation),explosions,conscript_shotgun (detonation),editor-catalog-explosions.json#/objects/15/name,装甲兵霰弹枪（起爆）,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/Crusher (ability),explosions,Crusher (ability),editor-catalog-explosions.json#/objects/16/name,粉碎者（技能）,板块 2 有同对象提示「粉碎者」，优先采用；ability=技能。
+explosions/cyborg_elite (impact),explosions,cyborg_elite (impact),editor-catalog-explosions.json#/objects/17/name,惑乱者（撞击）,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/cyborg_elite_female (inventory detonation),explosions,cyborg_elite_female (inventory detonation),editor-catalog-explosions.json#/objects/18/name,惑乱者·雌性（携带物起爆）,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。 Inventory detonation 暂作「携带物起爆」，具体触发待总验收核对。
+explosions/cyborg_elite_rusher (inventory detonation),explosions,cyborg_elite_rusher (inventory detonation),editor-catalog-explosions.json#/objects/19/name,激进先锋（携带物起爆）,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。 Inventory detonation 暂作「携带物起爆」，具体触发待总验收核对。
+explosions/Dropship (behavior),explosions,Dropship (behavior),editor-catalog-explosions.json#/objects/20/name,运输舰（行为）,Dropship 按游戏内常用译名“运输舰”；behavior=行为；无同对象提示。
+explosions/Dropship (vehicle crash),explosions,Dropship (vehicle crash),editor-catalog-explosions.json#/objects/21/name,运输舰（载具撞击）,vehicle crash 译“载具撞击”，crash 统一作撞击；Dropship=运输舰。
+explosions/Dropship (vehicle crash) #2,explosions,Dropship (vehicle crash) #2,editor-catalog-explosions.json#/objects/22/name,运输舰（载具撞击） #2,vehicle crash 译“载具撞击”，crash 统一作撞击；Dropship=运输舰。
+explosions/Gatekeeper (impact),explosions,Gatekeeper (impact),editor-catalog-explosions.json#/objects/23/name,御门者（撞击）,板块 2 有同对象提示「御门者」；impact=撞击。
+explosions/Gatekeeper (impact) #2,explosions,Gatekeeper (impact) #2,editor-catalog-explosions.json#/objects/24/name,御门者（撞击） #2,板块 2 有同对象提示「御门者」；impact=撞击。
+explosions/Gazer (behavior),explosions,Gazer (behavior),editor-catalog-explosions.json#/objects/25/name,凝视者（行为）,Gazer 按词义暂译“凝视者”，无同对象提示；behavior=行为。
+explosions/Gunship (behavior),explosions,Gunship (behavior),editor-catalog-explosions.json#/objects/26/name,炮舰（行为）,同对象提示「炮舰」；behavior=行为。
+explosions/Gunship (behavior) #2,explosions,Gunship (behavior) #2,editor-catalog-explosions.json#/objects/27/name,炮艇（行为） #2,沿用对应效果选择器定稿译名。
+explosions/Gunship (vehicle crash),explosions,Gunship (vehicle crash),editor-catalog-explosions.json#/objects/28/name,炮舰（载具撞击）,同对象提示「炮舰」；vehicle crash=载具撞击。
+explosions/Gunship (vehicle crash) #2,explosions,Gunship (vehicle crash) #2,editor-catalog-explosions.json#/objects/29/name,炮舰（载具撞击） #2,同对象提示「炮舰」；vehicle crash=载具撞击。
+explosions/hive_lord (ability),explosions,hive_lord (ability),editor-catalog-explosions.json#/objects/30/name,霸王虫（技能）,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/hive_lord (ability) #10,explosions,hive_lord (ability) #10,editor-catalog-explosions.json#/objects/31/name,霸王虫（技能） #10,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/hive_lord (ability) #2,explosions,hive_lord (ability) #2,editor-catalog-explosions.json#/objects/32/name,霸王虫（技能） #2,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/hive_lord (ability) #3,explosions,hive_lord (ability) #3,editor-catalog-explosions.json#/objects/33/name,霸王虫（技能） #3,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/hive_lord (ability) #4,explosions,hive_lord (ability) #4,editor-catalog-explosions.json#/objects/34/name,霸王虫（技能） #4,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/hive_lord (ability) #5,explosions,hive_lord (ability) #5,editor-catalog-explosions.json#/objects/35/name,霸王虫（技能） #5,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/hive_lord (ability) #6,explosions,hive_lord (ability) #6,editor-catalog-explosions.json#/objects/36/name,霸王虫（技能） #6,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/hive_lord (ability) #7,explosions,hive_lord (ability) #7,editor-catalog-explosions.json#/objects/37/name,霸王虫（技能） #7,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/hive_lord (ability) #8,explosions,hive_lord (ability) #8,editor-catalog-explosions.json#/objects/38/name,霸王虫（技能） #8,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/hive_lord (ability) #9,explosions,hive_lord (ability) #9,editor-catalog-explosions.json#/objects/39/name,霸王虫（技能） #9,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+"explosions/hive_lord (ability, shrapnel impact)",explosions,"hive_lord (ability, shrapnel impact)",editor-catalog-explosions.json#/objects/40/name,霸王虫（技能，破片撞击）,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/hive_lord (impact),explosions,hive_lord (impact),editor-catalog-explosions.json#/objects/41/name,霸王虫（撞击）,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/illuminate_attack_ship (impact),explosions,illuminate_attack_ship (impact),editor-catalog-explosions.json#/objects/42/name,刺魟（撞击）,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/illuminate_attack_ship (vehicle crash),explosions,illuminate_attack_ship (vehicle crash),editor-catalog-explosions.json#/objects/43/name,刺魟（载具撞击）,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/illuminate_attack_ship (vehicle crash) #2,explosions,illuminate_attack_ship (vehicle crash) #2,editor-catalog-explosions.json#/objects/44/name,刺魟（载具撞击） #2,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/illuminate_warmachine_bombball (detonation),explosions,illuminate_warmachine_bombball (detonation),editor-catalog-explosions.json#/objects/45/name,战争机器炸弹球（起爆）,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/illuminate_war_machine (ragdoll crash),explosions,illuminate_war_machine (ragdoll crash),editor-catalog-explosions.json#/objects/46/name,利维坦（布娃娃撞击）,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/illuminate_war_machine (ragdoll crash) #2,explosions,illuminate_war_machine (ragdoll crash) #2,editor-catalog-explosions.json#/objects/47/name,利维坦（布娃娃撞击） #2,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/impaler_tentacle (ability),explosions,impaler_tentacle (ability),editor-catalog-explosions.json#/objects/48/name,穿刺虫触手（技能）,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/impaler_tentacle (ability) #2,explosions,impaler_tentacle (ability) #2,editor-catalog-explosions.json#/objects/49/name,穿刺虫触手（技能） #2,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/jet_champion (behavior),explosions,jet_champion (behavior),editor-catalog-explosions.json#/objects/50/name,喷气冠军（行为）,沿用对应效果选择器定稿译名。
+explosions/lieutenant_artillery (behavior),explosions,lieutenant_artillery (behavior),editor-catalog-explosions.json#/objects/51/name,炮兵中尉（行为）,沿用对应效果选择器定稿译名。
+explosions/lieutenant_ivory_legion (impact),explosions,lieutenant_ivory_legion (impact),editor-catalog-explosions.json#/objects/52/name,象牙军团中尉（撞击）,沿用对应效果选择器定稿译名。
+explosions/lieutenant_jetpack (detonation),explosions,lieutenant_jetpack (detonation),editor-catalog-explosions.json#/objects/53/name,中尉喷射背包（起爆）,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/obj_asset_hijack_tech_hub_nexus_machine (ability),explosions,obj_asset_hijack_tech_hub_nexus_machine (ability),editor-catalog-explosions.json#/objects/54/name,劫持科技枢纽中枢机（技能）,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/power_generator (behavior),explosions,power_generator (behavior),editor-catalog-explosions.json#/objects/55/name,发电机（行为）,power_generator 按词义译“发电机”；behavior=行为。
+explosions/Rupture Charger (ability),explosions,Rupture Charger (ability),editor-catalog-explosions.json#/objects/56/name,爆裂强袭虫（技能）,同对象提示「爆裂强袭虫」；ability=技能。
+explosions/Rupture Charger (ability) #2,explosions,Rupture Charger (ability) #2,editor-catalog-explosions.json#/objects/57/name,破裂冲锋虫（技能） #2,沿用对应效果选择器定稿译名。
+explosions/Rupture Charger (ability) #3,explosions,Rupture Charger (ability) #3,editor-catalog-explosions.json#/objects/58/name,爆裂强袭虫（技能） #3,同对象提示「爆裂强袭虫」；ability=技能。
+explosions/Rupture Charger (ability) #4,explosions,Rupture Charger (ability) #4,editor-catalog-explosions.json#/objects/59/name,爆裂强袭虫（技能） #4,同对象提示「爆裂强袭虫」；ability=技能。
+explosions/Rupture Charger (ability) #5,explosions,Rupture Charger (ability) #5,editor-catalog-explosions.json#/objects/60/name,爆裂强袭虫（技能） #5,同对象提示「爆裂强袭虫」；ability=技能。
+explosions/Rupture Charger (ability) #6,explosions,Rupture Charger (ability) #6,editor-catalog-explosions.json#/objects/61/name,爆裂强袭虫（技能） #6,同对象提示「爆裂强袭虫」；ability=技能。
+explosions/Rupture Spewer (inventory detonation),explosions,Rupture Spewer (inventory detonation),editor-catalog-explosions.json#/objects/62/name,爆裂喷涌虫（携带物起爆）,同对象提示「爆裂喷涌虫」；inventory detonation=库存起爆。 Inventory detonation 暂作「携带物起爆」，具体触发待总验收核对。
+explosions/scavenger_gloom (behavior),explosions,scavenger_gloom (behavior),editor-catalog-explosions.json#/objects/63/name,孢裂食腐虫（行为）,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/scavenger_spitter (behavior),explosions,scavenger_spitter (behavior),editor-catalog-explosions.json#/objects/64/name,胆汁吐沫虫（行为）,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/siege_engine (ability),explosions,siege_engine (ability),editor-catalog-explosions.json#/objects/65/name,噪轰引擎（技能）,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/siege_engine (ability) #2,explosions,siege_engine (ability) #2,editor-catalog-explosions.json#/objects/66/name,噪轰引擎（技能） #2,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/siege_engine (ability) #3,explosions,siege_engine (ability) #3,editor-catalog-explosions.json#/objects/67/name,噪轰引擎（技能） #3,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/siege_engine (ability) #4,explosions,siege_engine (ability) #4,editor-catalog-explosions.json#/objects/68/name,攻城引擎（技能） #4,沿用对应效果选择器定稿译名。
+explosions/siege_engine (ability) #5,explosions,siege_engine (ability) #5,editor-catalog-explosions.json#/objects/69/name,噪轰引擎（技能） #5,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/siege_engine (impact),explosions,siege_engine (impact),editor-catalog-explosions.json#/objects/70/name,噪轰引擎（撞击）,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/siege_engine (impact) #2,explosions,siege_engine (impact) #2,editor-catalog-explosions.json#/objects/71/name,噪轰引擎（撞击） #2,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/soldier_rpg (behavior),explosions,soldier_rpg (behavior),editor-catalog-explosions.json#/objects/72/name,火箭兵（行为）,沿用对应效果选择器定稿译名。
+explosions/soldier_rpg (impact),explosions,soldier_rpg (impact),editor-catalog-explosions.json#/objects/73/name,火箭蹂躏者（撞击）,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/spawner (ragdoll crash),explosions,spawner (ragdoll crash),editor-catalog-explosions.json#/objects/74/name,移动工厂（布娃娃撞击）,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/Spore Burst Bile Titan (behavior),explosions,Spore Burst Bile Titan (behavior),editor-catalog-explosions.json#/objects/75/name,孢裂吐酸泰坦（行为）,同对象提示「孢裂吐酸泰坦」；behavior=行为。
+explosions/Spore Burst Bile Titan (spray impact),explosions,Spore Burst Bile Titan (spray impact),editor-catalog-explosions.json#/objects/76/name,孢裂吐酸泰坦（喷吐撞击）,同对象提示「孢裂吐酸泰坦」；spray impact=喷吐撞击。
+explosions/Spore Burst Hunter (behavior),explosions,Spore Burst Hunter (behavior),editor-catalog-explosions.json#/objects/77/name,孢裂追猎虫（行为）,同对象提示「孢裂追猎虫」；behavior=行为。
+explosions/Spore Burst Warrior (behavior),explosions,Spore Burst Warrior (behavior),editor-catalog-explosions.json#/objects/78/name,孢裂武斗虫（行为）,同对象提示「孢裂武斗虫」；behavior=行为。
+explosions/tank_rocketlauncher (behavior),explosions,tank_rocketlauncher (behavior),editor-catalog-explosions.json#/objects/79/name,铁幕坦克（行为）,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/tank_turret_base (impact),explosions,tank_turret_base (impact),editor-catalog-explosions.json#/objects/80/name,坦克炮塔基座（撞击）,turret base=炮塔基座；impact=撞击。
+explosions/tank_turret_rocketlauncher (backblast),explosions,tank_turret_rocketlauncher (backblast),editor-catalog-explosions.json#/objects/81/name,坦克炮塔火箭发射器（后喷）,backblast 译“后喷”，指火箭发射器尾部喷流，不是 impact。
+explosions/tank_turret_rocketlauncher (impact),explosions,tank_turret_rocketlauncher (impact),editor-catalog-explosions.json#/objects/82/name,坦克炮塔火箭发射器（撞击）,impact=撞击；与 backblast 条目区分。
+explosions/turret_autocannons (ability),explosions,turret_autocannons (ability),editor-catalog-explosions.json#/objects/83/name,防空炮台（技能）,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/turret_autocannons (ability) #2,explosions,turret_autocannons (ability) #2,editor-catalog-explosions.json#/objects/84/name,防空炮台（技能） #2,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/turret_autocannons (ability) #3,explosions,turret_autocannons (ability) #3,editor-catalog-explosions.json#/objects/85/name,防空炮台（技能） #3,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/turret_autocannons (ability) #4,explosions,turret_autocannons (ability) #4,editor-catalog-explosions.json#/objects/86/name,防空炮台（技能） #4,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/turret_autocannons (ability) #5,explosions,turret_autocannons (ability) #5,editor-catalog-explosions.json#/objects/87/name,防空炮台（技能） #5,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/turret_autocannons (ability) #6,explosions,turret_autocannons (ability) #6,editor-catalog-explosions.json#/objects/88/name,防空炮台（技能） #6,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/turret_autocannons (ability) #7,explosions,turret_autocannons (ability) #7,editor-catalog-explosions.json#/objects/89/name,防空炮台（技能） #7,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/turret_autocannons (behavior),explosions,turret_autocannons (behavior),editor-catalog-explosions.json#/objects/90/name,防空炮台（行为）,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/turret_autocannons (behavior) #2,explosions,turret_autocannons (behavior) #2,editor-catalog-explosions.json#/objects/91/name,防空炮台（行为） #2,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/turret_mortar (impact),explosions,turret_mortar (impact),editor-catalog-explosions.json#/objects/92/name,机器人的迫击炮台（撞击）,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/warrior_acid (behavior),explosions,warrior_acid (behavior),editor-catalog-explosions.json#/objects/93/name,吐酸武斗虫（行为）,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/Watcher (ability),explosions,Watcher (ability),editor-catalog-explosions.json#/objects/94/name,守望者（技能）,同对象提示「守望者」；ability=技能。
+explosions/Watcher (vehicle crash),explosions,Watcher (vehicle crash),editor-catalog-explosions.json#/objects/95/name,守望者（载具撞击）,同对象提示「守望者」；vehicle crash=载具撞击。
+explosions/avatar_helldiver (behavior),explosions,avatar_helldiver (behavior),editor-catalog-explosions.json#/objects/96/name,绝地潜兵化身（行为）,沿用对应效果选择器定稿译名。
+explosions/beamer_champion_gun (impact),explosions,beamer_champion_gun (impact),editor-catalog-explosions.json#/objects/97/name,新月监视者光束枪（撞击）,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/beamer_champion_gun_direct (impact),explosions,beamer_champion_gun_direct (impact),editor-catalog-explosions.json#/objects/98/name,新月监视者光束枪直击（撞击）,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/caltrops_grenade (detonation),explosions,caltrops_grenade (detonation),editor-catalog-explosions.json#/objects/99/name,铁蒺藜榴弹（起爆）,沿用对应效果选择器定稿译名。
+explosions/caltrops_mine (detonation),explosions,caltrops_mine (detonation),editor-catalog-explosions.json#/objects/100/name,铁蒺藜地雷（起爆）,沿用对应效果选择器定稿译名。
+explosions/cha_battlefront_seaf_medic (inventory detonation),explosions,cha_battlefront_seaf_medic (inventory detonation),editor-catalog-explosions.json#/objects/101/name,前线超级地球武装部队医疗兵（携带物起爆）,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。 Inventory detonation 暂作「携带物起爆」，具体触发待总验收核对。
+explosions/cha_hive_lord_back_shell (gib),explosions,cha_hive_lord_back_shell (gib),editor-catalog-explosions.json#/objects/102/name,霸王虫背壳（碎裂）,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/conscript_grenade_incendiary (detonation),explosions,conscript_grenade_incendiary (detonation),editor-catalog-explosions.json#/objects/103/name,装甲兵燃烧手雷（起爆）,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/Cyborg Production Unit (ability),explosions,Cyborg Production Unit (ability),editor-catalog-explosions.json#/objects/104/name,生化人生产单元（技能）,沿用对应效果选择器定稿译名。
+explosions/cyborg_siege_engine_sarcophagus (gib),explosions,cyborg_siege_engine_sarcophagus (gib),editor-catalog-explosions.json#/objects/105/name,噪轰引擎石棺（碎裂）,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/cyborg_siege_engine_sarcophagus_left_door (gib),explosions,cyborg_siege_engine_sarcophagus_left_door (gib),editor-catalog-explosions.json#/objects/106/name,噪轰引擎石棺左门（碎裂）,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/eagle_missile (missile impact),explosions,eagle_missile (missile impact),editor-catalog-explosions.json#/objects/107/name,飞鹰导弹（导弹撞击）,沿用对应效果选择器定稿译名。
+explosions/explosive_gas_chimney (ability),explosions,explosive_gas_chimney (ability),editor-catalog-explosions.json#/objects/108/name,爆炸性气体烟囱（技能）,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/habs_barrel_fuel (detonation),explosions,habs_barrel_fuel (detonation),editor-catalog-explosions.json#/objects/109/name,燃料桶（起爆）,沿用对应效果选择器定稿译名。
+explosions/helldiver_dummy (behavior),explosions,helldiver_dummy (behavior),editor-catalog-explosions.json#/objects/110/name,绝地潜兵假人（行为）,Helldiver=绝地潜兵，dummy=假人；behavior=行为。
+explosions/idle_sam_site (impact),explosions,idle_sam_site (impact),editor-catalog-explosions.json#/objects/111/name,闲置防空导弹阵地（撞击）,沿用对应效果选择器定稿译名。
+explosions/illuminate_adept_circle (detonation),explosions,illuminate_adept_circle (detonation),editor-catalog-explosions.json#/objects/112/name,光能者秘法环（起爆）,adept 暂译“秘法”，circle=环；detonation=起爆。
+explosions/il_city_cannon (impact),explosions,il_city_cannon (impact),editor-catalog-explosions.json#/objects/113/name,光能者城市炮（撞击）,沿用对应效果选择器定稿译名。
+explosions/jet_champion_grenade_he (detonation),explosions,jet_champion_grenade_he (detonation),editor-catalog-explosions.json#/objects/114/name,喷气冠军高爆手榴弹（起爆）,HE=高爆；detonation=起爆；jet_champion 按词义译。
+explosions/pathfinder_lightspear (impact),explosions,pathfinder_lightspear (impact),editor-catalog-explosions.json#/objects/115/name,探路者光矛（撞击）,pathfinder=探路者，lightspear=光矛；impact=撞击。
+explosions/seaf_gun (impact),explosions,seaf_gun (impact),editor-catalog-explosions.json#/objects/116/name,SEAF 舰炮（撞击）,沿用对应效果选择器定稿译名。
+explosions/soldier_riotgun (impact),explosions,soldier_riotgun (impact),editor-catalog-explosions.json#/objects/117/name,防暴枪兵（撞击）,沿用对应效果选择器定稿译名。
+explosions/A/AC-8 Autocannon Sentry (impact),explosions,A/AC-8 Autocannon Sentry (impact),editor-catalog-explosions.json#/objects/118/name,A/AC-8 自动哨戒炮（撞击）,沿用对应效果选择器定稿译名。
+explosions/A/GM-17 Gas Mortar Sentry (impact),explosions,A/GM-17 Gas Mortar Sentry (impact),editor-catalog-explosions.json#/objects/119/name,A/GM-17 瓦斯迫击哨戒炮（撞击）,沿用对应效果选择器定稿译名。
+explosions/A/M-12 Mortar Sentry (impact),explosions,A/M-12 Mortar Sentry (impact),editor-catalog-explosions.json#/objects/120/name,A/M-12 迫击哨戒炮（撞击）,沿用对应效果选择器定稿译名。
+explosions/A/M-23 EMS Mortar Sentry (expiry),explosions,A/M-23 EMS Mortar Sentry (expiry),editor-catalog-explosions.json#/objects/121/name,A/M-23 电磁冲击波迫击哨戒炮（到期）,沿用对应效果选择器定稿译名。
+explosions/A/M-23 EMS Mortar Sentry (impact),explosions,A/M-23 EMS Mortar Sentry (impact),editor-catalog-explosions.json#/objects/122/name,A/M-23 电磁冲击波迫击哨戒炮（撞击）,沿用对应效果选择器定稿译名。
+explosions/A/MLS-4X Rocket Sentry (impact),explosions,A/MLS-4X Rocket Sentry (impact),editor-catalog-explosions.json#/objects/123/name,A/MLS-4X 火箭哨戒炮（撞击）,沿用对应效果选择器定稿译名。
+explosions/E/AT-12 Anti-Tank Emplacement (impact),explosions,E/AT-12 Anti-Tank Emplacement (impact),editor-catalog-explosions.json#/objects/124/name,E/AT-12 反坦克炮台（撞击）,沿用对应效果选择器定稿译名。
+explosions/Eagle 110mm Rocket Pods (impact),explosions,Eagle 110mm Rocket Pods (impact),editor-catalog-explosions.json#/objects/125/name,“飞鹰”110mm火箭巢（撞击）,沿用对应效果选择器定稿译名。
+explosions/Eagle 110mm Rocket Pods (magazine impact),explosions,Eagle 110mm Rocket Pods (magazine impact),editor-catalog-explosions.json#/objects/126/name,“飞鹰”110mm火箭巢（弹匣撞击）,沿用对应效果选择器定稿译名。
+explosions/Eagle 110mm Rocket Pods (magazine impact) #2,explosions,Eagle 110mm Rocket Pods (magazine impact) #2,editor-catalog-explosions.json#/objects/127/name,“飞鹰”110mm火箭巢（弹匣撞击） #2,沿用对应效果选择器定稿译名。
+explosions/Eagle 110mm Rocket Pods (payload impact),explosions,Eagle 110mm Rocket Pods (payload impact),editor-catalog-explosions.json#/objects/128/name,“飞鹰”110mm火箭巢（载荷撞击）,沿用对应效果选择器定稿译名。
+explosions/Eagle 500kg Bomb (payload expiry),explosions,Eagle 500kg Bomb (payload expiry),editor-catalog-explosions.json#/objects/129/name,“飞鹰”500kg炸弹（载荷到期）,沿用对应效果选择器定稿译名。
+explosions/Eagle 500kg Bomb (payload impact),explosions,Eagle 500kg Bomb (payload impact),editor-catalog-explosions.json#/objects/130/name,“飞鹰”500kg炸弹（载荷撞击）,沿用对应效果选择器定稿译名。
+explosions/Eagle Airstrike (payload impact),explosions,Eagle Airstrike (payload impact),editor-catalog-explosions.json#/objects/131/name,“飞鹰”空袭（载荷撞击）,沿用对应效果选择器定稿译名。
+explosions/Eagle Cluster Bomb (payload expiry),explosions,Eagle Cluster Bomb (payload expiry),editor-catalog-explosions.json#/objects/132/name,“飞鹰”集束炸弹（载荷到期）,沿用对应效果选择器定稿译名。
+"explosions/Eagle Cluster Bomb (payload expiry, shrapnel impact)",explosions,"Eagle Cluster Bomb (payload expiry, shrapnel impact)",editor-catalog-explosions.json#/objects/133/name,“飞鹰”集束炸弹（载荷到期、破片撞击）,沿用对应效果选择器定稿译名。
+explosions/Eagle Gas Airstrike (payload impact),explosions,Eagle Gas Airstrike (payload impact),editor-catalog-explosions.json#/objects/134/name,“飞鹰”毒气空袭（载荷撞击）,沿用对应效果选择器定稿译名。
+explosions/Eagle Napalm Airstrike (payload impact),explosions,Eagle Napalm Airstrike (payload impact),editor-catalog-explosions.json#/objects/135/name,“飞鹰”凝固汽油弹空袭（载荷撞击）,沿用对应效果选择器定稿译名。
+explosions/Eagle Smoke Strike (payload impact),explosions,Eagle Smoke Strike (payload impact),editor-catalog-explosions.json#/objects/136/name,“飞鹰”烟雾攻击（载荷撞击）,沿用对应效果选择器定稿译名。
+explosions/EXO-45 Patriot Exosuit (vehicle crash),explosions,EXO-45 Patriot Exosuit (vehicle crash),editor-catalog-explosions.json#/objects/137/name,EXO-45 “爱国者”外骨骼装甲（载具撞击）,沿用对应效果选择器定稿译名。
+explosions/EXO-45 Patriot Exosuit (vehicle crash) #2,explosions,EXO-45 Patriot Exosuit (vehicle crash) #2,editor-catalog-explosions.json#/objects/138/name,EXO-45 “爱国者”外骨骼装甲（载具撞击） #2,沿用对应效果选择器定稿译名。
+explosions/M-102 Gunner FRV (ability),explosions,M-102 Gunner FRV (ability),editor-catalog-explosions.json#/objects/139/name,M-102 炮手快速侦察载具（技能）,沿用对应效果选择器定稿译名。
+explosions/M-104 Incinerator FRV (ability),explosions,M-104 Incinerator FRV (ability),editor-catalog-explosions.json#/objects/140/name,M-104 炽灼型快速侦察载具（技能）,沿用对应效果选择器定稿译名。
+explosions/M-104 Incinerator FRV (ability) #2,explosions,M-104 Incinerator FRV (ability) #2,editor-catalog-explosions.json#/objects/141/name,M-104 炽灼型快速侦察载具（技能） #2,沿用对应效果选择器定稿译名。
+explosions/MD-17 Anti-Tank Mines (mine),explosions,MD-17 Anti-Tank Mines (mine),editor-catalog-explosions.json#/objects/142/name,MD-17 反坦克地雷（地雷）,沿用对应效果选择器定稿译名。
+explosions/MD-6 Anti-Personnel Minefield (mine),explosions,MD-6 Anti-Personnel Minefield (mine),editor-catalog-explosions.json#/objects/143/name,MD-6 反步兵雷区（地雷）,沿用对应效果选择器定稿译名。
+explosions/MD-8 Gas Mines (mine),explosions,MD-8 Gas Mines (mine),editor-catalog-explosions.json#/objects/144/name,MD-8 毒气地雷（地雷）,沿用对应效果选择器定稿译名。
+explosions/MD-I4 Incendiary Mines (mine),explosions,MD-I4 Incendiary Mines (mine),editor-catalog-explosions.json#/objects/145/name,MD-I4 燃烧地雷（地雷）,沿用对应效果选择器定稿译名。
+explosions/NUX-223 Hellbomb (behavior),explosions,NUX-223 Hellbomb (behavior),editor-catalog-explosions.json#/objects/146/name,NUX-223 地狱火炸弹（行为）,沿用对应效果选择器定稿译名。
+explosions/Orbital 120mm HE Barrage (shell impact),explosions,Orbital 120mm HE Barrage (shell impact),editor-catalog-explosions.json#/objects/147/name,轨道120mm高爆弹火力网（炮弹撞击）,沿用对应效果选择器定稿译名。
+explosions/Orbital 120mm HE Barrage (shell impact) #2,explosions,Orbital 120mm HE Barrage (shell impact) #2,editor-catalog-explosions.json#/objects/148/name,轨道120mm高爆弹火力网（炮弹撞击） #2,沿用对应效果选择器定稿译名。
+explosions/Orbital 380mm HE Barrage (shell impact),explosions,Orbital 380mm HE Barrage (shell impact),editor-catalog-explosions.json#/objects/149/name,轨道380mm高爆弹火力网（炮弹撞击）,沿用对应效果选择器定稿译名。
+explosions/Orbital 380mm HE Barrage (shell impact) #2,explosions,Orbital 380mm HE Barrage (shell impact) #2,editor-catalog-explosions.json#/objects/150/name,轨道380mm高爆弹火力网（炮弹撞击） #2,沿用对应效果选择器定稿译名。
+explosions/Orbital Airburst Strike (shell expiry),explosions,Orbital Airburst Strike (shell expiry),editor-catalog-explosions.json#/objects/151/name,轨道空爆攻击（炮弹到期）,沿用对应效果选择器定稿译名。
+"explosions/Orbital Airburst Strike (shell expiry, shrapnel impact)",explosions,"Orbital Airburst Strike (shell expiry, shrapnel impact)",editor-catalog-explosions.json#/objects/152/name,轨道空爆攻击（炮弹到期、破片撞击）,沿用对应效果选择器定稿译名。
+explosions/Orbital EMS Strike (shell impact),explosions,Orbital EMS Strike (shell impact),editor-catalog-explosions.json#/objects/153/name,轨道电磁冲击波攻击（炮弹撞击）,沿用对应效果选择器定稿译名。
+explosions/Orbital Gas Strike (shell impact),explosions,Orbital Gas Strike (shell impact),editor-catalog-explosions.json#/objects/154/name,轨道毒气攻击（炮弹撞击）,沿用对应效果选择器定稿译名。
+explosions/Orbital Gatling Barrage (shell impact),explosions,Orbital Gatling Barrage (shell impact),editor-catalog-explosions.json#/objects/155/name,轨道加特林火力网（炮弹撞击）,沿用对应效果选择器定稿译名。
+explosions/Orbital Napalm Barrage (shell impact),explosions,Orbital Napalm Barrage (shell impact),editor-catalog-explosions.json#/objects/156/name,轨道凝固汽油弹火力网（炮弹撞击）,沿用对应效果选择器定稿译名。
+explosions/Orbital Napalm Barrage (shell impact) #2,explosions,Orbital Napalm Barrage (shell impact) #2,editor-catalog-explosions.json#/objects/157/name,轨道凝固汽油弹火力网（炮弹撞击） #2,沿用对应效果选择器定稿译名。
+explosions/Orbital Precision Strike (shell impact),explosions,Orbital Precision Strike (shell impact),editor-catalog-explosions.json#/objects/158/name,轨道精准攻击（炮弹撞击）,沿用对应效果选择器定稿译名。
+explosions/Orbital Railcannon Strike (orbital expiry),explosions,Orbital Railcannon Strike (orbital expiry),editor-catalog-explosions.json#/objects/159/name,轨道炮攻击（轨道到期）,沿用对应效果选择器定稿译名。
+explosions/40-K Meltagun (overcharge),explosions,40-K Meltagun (overcharge),editor-catalog-explosions.json#/objects/160/name,40-K 热熔枪（过充）,沿用对应效果选择器定稿译名。
+explosions/AC-8 Autocannon (function impact),explosions,AC-8 Autocannon (function impact),editor-catalog-explosions.json#/objects/161/name,AC-8 机炮（功能撞击）,沿用对应效果选择器定稿译名。
+explosions/AC-8 Autocannon (impact),explosions,AC-8 Autocannon (impact),editor-catalog-explosions.json#/objects/162/name,AC-8 机炮（撞击）,沿用对应效果选择器定稿译名。
+explosions/B/FLAM-80 Cremator (ability),explosions,B/FLAM-80 Cremator (ability),editor-catalog-explosions.json#/objects/163/name,B/FLAM-80 焚燃者（技能）,同对象提示「B/FLAM-80 焚燃者」；ability=技能。
+explosions/B/MD C4 Pack (detonation),explosions,B/MD C4 Pack (detonation),editor-catalog-explosions.json#/objects/164/name,B/MD C4背包（起爆）,沿用对应效果选择器定稿译名。
+explosions/CQC-20 Breaching Hammer (ability),explosions,CQC-20 Breaching Hammer (ability),editor-catalog-explosions.json#/objects/165/name,CQC-20 破门锤（技能）,同对象提示「CQC-20 破门锤」；ability=技能。
+explosions/EAT-17 Expendable Anti-Tank (backblast),explosions,EAT-17 Expendable Anti-Tank (backblast),editor-catalog-explosions.json#/objects/166/name,EAT-17 消耗性反坦克武器（后喷）,沿用对应效果选择器定稿译名。
+explosions/EAT-17 Expendable Anti-Tank (impact),explosions,EAT-17 Expendable Anti-Tank (impact),editor-catalog-explosions.json#/objects/167/name,EAT-17 消耗性反坦克武器（撞击）,沿用对应效果选择器定稿译名。
+explosions/EAT-411 Leveller (impact),explosions,EAT-411 Leveller (impact),editor-catalog-explosions.json#/objects/168/name,EAT-411 荡平者（撞击）,沿用对应效果选择器定稿译名。
+explosions/EAT-700 Expendable Napalm (impact),explosions,EAT-700 Expendable Napalm (impact),editor-catalog-explosions.json#/objects/169/name,EAT-700 消耗性凝固汽油弹（撞击）,沿用对应效果选择器定稿译名。
+"explosions/EAT-700 Expendable Napalm (impact, shrapnel impact)",explosions,"EAT-700 Expendable Napalm (impact, shrapnel impact)",editor-catalog-explosions.json#/objects/170/name,EAT-700 消耗性凝固汽油弹（撞击、破片撞击）,沿用对应效果选择器定稿译名。
+explosions/FAF-14 Spear (impact),explosions,FAF-14 Spear (impact),editor-catalog-explosions.json#/objects/171/name,FAF-14 飞矛（撞击）,沿用对应效果选择器定稿译名。
+explosions/GL-21 Grenade Launcher (impact),explosions,GL-21 Grenade Launcher (impact),editor-catalog-explosions.json#/objects/172/name,GL-21 榴弹发射器（撞击）,沿用对应效果选择器定稿译名。
+explosions/GL-28 Belt-Fed Grenade Launcher (impact),explosions,GL-28 Belt-Fed Grenade Launcher (impact),editor-catalog-explosions.json#/objects/173/name,GL-28 弹链式榴弹发射器（撞击）,沿用对应效果选择器定稿译名。
+explosions/GL-52 De-Escalator (impact),explosions,GL-52 De-Escalator (impact),editor-catalog-explosions.json#/objects/174/name,GL-52 缓和使者（撞击）,沿用对应效果选择器定稿译名。
+explosions/GR-8 Recoilless Rifle (backblast),explosions,GR-8 Recoilless Rifle (backblast),editor-catalog-explosions.json#/objects/175/name,GR-8 无后坐力炮（后喷）,沿用对应效果选择器定稿译名。
+explosions/GR-8 Recoilless Rifle (function impact),explosions,GR-8 Recoilless Rifle (function impact),editor-catalog-explosions.json#/objects/176/name,GR-8 无后坐力炮（功能撞击）,沿用对应效果选择器定稿译名。
+explosions/GR-8 Recoilless Rifle (impact),explosions,GR-8 Recoilless Rifle (impact),editor-catalog-explosions.json#/objects/177/name,GR-8 无后坐力炮（撞击）,沿用对应效果选择器定稿译名。
+explosions/LAS-98 Laser Cannon (ability),explosions,LAS-98 Laser Cannon (ability),editor-catalog-explosions.json#/objects/178/name,LAS-98 激光大炮（技能）,沿用对应效果选择器定稿译名。
+explosions/LAS-99 Quasar Cannon (impact),explosions,LAS-99 Quasar Cannon (impact),editor-catalog-explosions.json#/objects/179/name,LAS-99 类星体加农炮（撞击）,沿用对应效果选择器定稿译名。
+explosions/MLS-4X Commando (backblast),explosions,MLS-4X Commando (backblast),editor-catalog-explosions.json#/objects/180/name,MLS-4X 突击兵（后喷）,沿用对应效果选择器定稿译名。
+explosions/MLS-4X Commando (impact),explosions,MLS-4X Commando (impact),editor-catalog-explosions.json#/objects/181/name,MLS-4X 突击兵（撞击）,沿用对应效果选择器定稿译名。
+explosions/MS-11 Solo Silo (ability),explosions,MS-11 Solo Silo (ability),editor-catalog-explosions.json#/objects/182/name,MS-11 单兵导弹发射井（技能）,沿用对应效果选择器定稿译名。
+explosions/MS-11 Solo Silo (detonation),explosions,MS-11 Solo Silo (detonation),editor-catalog-explosions.json#/objects/183/name,MS-11 单兵导弹发射井（起爆）,沿用对应效果选择器定稿译名。
+explosions/MS-11 Solo Silo (explosive 40),explosions,MS-11 Solo Silo (explosive 40),editor-catalog-explosions.json#/objects/184/name,MS-11 单兵导弹发射井（爆炸 40）,沿用对应效果选择器定稿译名。
+explosions/PLAS-45 Epoch (charge 2 expiry),explosions,PLAS-45 Epoch (charge 2 expiry),editor-catalog-explosions.json#/objects/185/name,PLAS-45 纪元（充能 2 到期）,沿用对应效果选择器定稿译名。
+explosions/PLAS-45 Epoch (impact),explosions,PLAS-45 Epoch (impact),editor-catalog-explosions.json#/objects/186/name,PLAS-45 纪元（撞击）,沿用对应效果选择器定稿译名。
+explosions/RL-77 Airburst Rocket Launcher (function expiry),explosions,RL-77 Airburst Rocket Launcher (function expiry),editor-catalog-explosions.json#/objects/187/name,RL-77 空爆火箭弹发射器（功能到期）,沿用对应效果选择器定稿译名。
+"explosions/RL-77 Airburst Rocket Launcher (function expiry, shrapnel expiry)",explosions,"RL-77 Airburst Rocket Launcher (function expiry, shrapnel expiry)",editor-catalog-explosions.json#/objects/188/name,RL-77 空爆火箭弹发射器（功能到期、破片到期）,沿用对应效果选择器定稿译名。
+explosions/RL-77 Airburst Rocket Launcher (impact),explosions,RL-77 Airburst Rocket Launcher (impact),editor-catalog-explosions.json#/objects/189/name,RL-77 空爆火箭弹发射器（撞击）,沿用对应效果选择器定稿译名。
+explosions/S-11 Speargun (expiry),explosions,S-11 Speargun (expiry),editor-catalog-explosions.json#/objects/190/name,S-11 矛枪（到期）,沿用对应效果选择器定稿译名。
+explosions/StA-X3 W.A.S.P. Launcher (function impact),explosions,StA-X3 W.A.S.P. Launcher (function impact),editor-catalog-explosions.json#/objects/191/name,StA-X3 W.A.S.P.发射器（功能撞击）,沿用对应效果选择器定稿译名。
+explosions/StA-X3 W.A.S.P. Launcher (impact),explosions,StA-X3 W.A.S.P. Launcher (impact),editor-catalog-explosions.json#/objects/192/name,StA-X3 W.A.S.P.发射器（撞击）,沿用对应效果选择器定稿译名。
+explosions/G-10 Incendiary (detonation),explosions,G-10 Incendiary (detonation),editor-catalog-explosions.json#/objects/193/name,G-10 燃烧弹（起爆）,沿用对应效果选择器定稿译名。
+explosions/G-109 Urchin (detonation),explosions,G-109 Urchin (detonation),editor-catalog-explosions.json#/objects/194/name,G-109 海胆（起爆）,沿用对应效果选择器定稿译名。
+explosions/G-12 High Explosive (detonation),explosions,G-12 High Explosive (detonation),editor-catalog-explosions.json#/objects/195/name,G-12 高爆弹（起爆）,沿用对应效果选择器定稿译名。
+explosions/G-123 Thermite (detonation),explosions,G-123 Thermite (detonation),editor-catalog-explosions.json#/objects/196/name,G-123 铝热弹（起爆）,沿用对应效果选择器定稿译名。
+explosions/G-13 Incendiary Impact (detonation),explosions,G-13 Incendiary Impact (detonation),editor-catalog-explosions.json#/objects/197/name,G-13 燃烧冲击弹（起爆）,沿用对应效果选择器定稿译名。
+explosions/G-142 Pyrotech (detonation),explosions,G-142 Pyrotech (detonation),editor-catalog-explosions.json#/objects/198/name,G-142 烟花术（起爆）,沿用对应效果选择器定稿译名。
+explosions/G-16 Impact (detonation),explosions,G-16 Impact (detonation),editor-catalog-explosions.json#/objects/199/name,G-16 冲击弹（起爆）,沿用对应效果选择器定稿译名。
+explosions/G-23 Stun (detonation),explosions,G-23 Stun (detonation),editor-catalog-explosions.json#/objects/200/name,G-23 眩晕弹（起爆）,沿用对应效果选择器定稿译名。
+explosions/G-3 Smoke (detonation),explosions,G-3 Smoke (detonation),editor-catalog-explosions.json#/objects/201/name,G-3 烟雾弹（起爆）,沿用对应效果选择器定稿译名。
+explosions/G-31 Arc (detonation),explosions,G-31 Arc (detonation),editor-catalog-explosions.json#/objects/202/name,G-31 电弧（起爆）,沿用对应效果选择器定稿译名。
+explosions/G-4 Gas (detonation),explosions,G-4 Gas (detonation),editor-catalog-explosions.json#/objects/203/name,G-4 毒气榴弹（起爆）,沿用对应效果选择器定稿译名。
+explosions/G-48 Giga Grenade (detonation),explosions,G-48 Giga Grenade (detonation),editor-catalog-explosions.json#/objects/204/name,G-48 千兆级榴弹（起爆）,沿用对应效果选择器定稿译名。
+explosions/G-50 Seeker (detonation),explosions,G-50 Seeker (detonation),editor-catalog-explosions.json#/objects/205/name,G-50 寻踪者（起爆）,沿用对应效果选择器定稿译名。
+explosions/G-6 Frag (detonation),explosions,G-6 Frag (detonation),editor-catalog-explosions.json#/objects/206/name,G-6 破片弹（起爆）,沿用对应效果选择器定稿译名。
+explosions/G-60 Anti-Tank Seeker (detonation),explosions,G-60 Anti-Tank Seeker (detonation),editor-catalog-explosions.json#/objects/207/name,G-60 反坦克追踪者（起爆）,沿用对应效果选择器定稿译名。
+explosions/G-7 Pineapple (detonation),explosions,G-7 Pineapple (detonation),editor-catalog-explosions.json#/objects/208/name,G-7 菠萝（起爆）,沿用对应效果选择器定稿译名。
+"explosions/G-7 Pineapple (detonation, shrapnel expiry)",explosions,"G-7 Pineapple (detonation, shrapnel expiry)",editor-catalog-explosions.json#/objects/209/name,G-7 菠萝（起爆、破片到期）,沿用对应效果选择器定稿译名。
+explosions/G-8 Immolation (detonation),explosions,G-8 Immolation (detonation),editor-catalog-explosions.json#/objects/210/name,G-8 焚身（起爆）,沿用对应效果选择器定稿译名。
+explosions/G-89 Smokescreen (detonation),explosions,G-89 Smokescreen (detonation),editor-catalog-explosions.json#/objects/211/name,G-89 烟幕（起爆）,沿用对应效果选择器定稿译名。
+explosions/G/40-K Melta Mine (detonation),explosions,G/40-K Melta Mine (detonation),editor-catalog-explosions.json#/objects/212/name,G/40-K 热熔地雷（起爆）,沿用对应效果选择器定稿译名。
+explosions/G/SH-39 Shield (detonation),explosions,G/SH-39 Shield (detonation),editor-catalog-explosions.json#/objects/213/name,G/SH-39 盾雷（起爆）,沿用对应效果选择器定稿译名。
+explosions/TED-63 Dynamite (detonation),explosions,TED-63 Dynamite (detonation),editor-catalog-explosions.json#/objects/214/name,TED-63 炸药（起爆）,沿用对应效果选择器定稿译名。
+explosions/TM-1 Lure Mine (detonation),explosions,TM-1 Lure Mine (detonation),editor-catalog-explosions.json#/objects/215/name,TM-1 诱饵地雷（起爆）,沿用对应效果选择器定稿译名。
+explosions/EXO-45 Patriot Exosuit slot 0 (impact),explosions,EXO-45 Patriot Exosuit slot 0 (impact),editor-catalog-explosions.json#/objects/216/name,EXO-45 “爱国者”外骨骼装甲 slot 0（撞击）,沿用对应效果选择器定稿译名。
+explosions/EXO-49 Emancipator Exosuit attach_turret_l (impact),explosions,EXO-49 Emancipator Exosuit attach_turret_l (impact),editor-catalog-explosions.json#/objects/217/name,EXO-49 “解放者”外骨骼装甲左侧炮塔（撞击）,沿用对应效果选择器定稿译名。
+explosions/TD-110 Maelstrom slot 2 (ability),explosions,TD-110 Maelstrom slot 2 (ability),editor-catalog-explosions.json#/objects/218/name,TD-110 风暴漩涡 slot 2（技能）,沿用对应效果选择器定稿译名。
+explosions/TD-110 Maelstrom slot 3 (fired ability),explosions,TD-110 Maelstrom slot 3 (fired ability),editor-catalog-explosions.json#/objects/219/name,TD-110 风暴漩涡 slot 3（发射技能）,沿用对应效果选择器定稿译名。
+explosions/TD-110 Maelstrom slot 3 (fired explosive 40),explosions,TD-110 Maelstrom slot 3 (fired explosive 40),editor-catalog-explosions.json#/objects/220/name,TD-110 风暴漩涡 slot 3（发射爆炸 40）,沿用对应效果选择器定稿译名。
+explosions/TD-220 Bastion MK XVI attach_tank_gun (impact),explosions,TD-220 Bastion MK XVI attach_tank_gun (impact),editor-catalog-explosions.json#/objects/221/name,TD-220 堡垒Mk XVI attach_tank_gun（撞击）,沿用对应效果选择器定稿译名。
+explosions/AR/GL-21 One-Two / underbarrel (impact),explosions,AR/GL-21 One-Two / underbarrel (impact),editor-catalog-explosions.json#/objects/222/name,AR/GL-21 幺二／下挂武器（撞击）,按同资源或板块 2 定稿名称统一来源，保留可识别部件与触发方式。
+explosions/CB-9 Exploding Crossbow (impact),explosions,CB-9 Exploding Crossbow (impact),editor-catalog-explosions.json#/objects/223/name,CB-9 爆燃弩（撞击）,沿用对应效果选择器定稿译名。
+explosions/GL-15 Evictor (impact),explosions,GL-15 Evictor (impact),editor-catalog-explosions.json#/objects/224/name,GL-15 驱逐者（撞击）,沿用对应效果选择器定稿译名。
+explosions/GP-20 Ultimatum (impact),explosions,GP-20 Ultimatum (impact),editor-catalog-explosions.json#/objects/225/name,GP-20 最后通牒（撞击）,沿用对应效果选择器定稿译名。
+explosions/P-33 Missile Pistol (impact),explosions,P-33 Missile Pistol (impact),editor-catalog-explosions.json#/objects/226/name,P-33 制导手枪（撞击）,沿用对应效果选择器定稿译名。
+explosions/P-34 Breacher (fired detonation),explosions,P-34 Breacher (fired detonation),editor-catalog-explosions.json#/objects/227/name,P-34 爆破者（发射起爆）,沿用对应效果选择器定稿译名。
+explosions/P-34 Breacher (impact),explosions,P-34 Breacher (impact),editor-catalog-explosions.json#/objects/228/name,P-34 爆破者（撞击）,沿用对应效果选择器定稿译名。
+explosions/P/40-K Bolt Pistol (impact),explosions,P/40-K Bolt Pistol (impact),editor-catalog-explosions.json#/objects/229/name,P/40-K 爆弹手枪（撞击）,沿用对应效果选择器定稿译名。
+explosions/PLAS-1 Scorcher (impact),explosions,PLAS-1 Scorcher (impact),editor-catalog-explosions.json#/objects/230/name,PLAS-1 焦土（撞击）,沿用对应效果选择器定稿译名。
+explosions/PLAS-101 Purifier (charge 1 impact),explosions,PLAS-101 Purifier (charge 1 impact),editor-catalog-explosions.json#/objects/231/name,PLAS-101 净化者（充能 1 撞击）,沿用对应效果选择器定稿译名。
+explosions/PLAS-101 Purifier (impact),explosions,PLAS-101 Purifier (impact),editor-catalog-explosions.json#/objects/232/name,PLAS-101 净化者（撞击）,沿用对应效果选择器定稿译名。
+explosions/PLAS-101 Purifier (overcharge),explosions,PLAS-101 Purifier (overcharge),editor-catalog-explosions.json#/objects/233/name,PLAS-101 净化者（过充）,沿用对应效果选择器定稿译名。
+explosions/PLAS-15 Loyalist (charge 1 impact),explosions,PLAS-15 Loyalist (charge 1 impact),editor-catalog-explosions.json#/objects/234/name,PLAS-15 忠诚者（充能 1 撞击）,沿用对应效果选择器定稿译名。
+explosions/PLAS-15 Loyalist (charge 2 impact),explosions,PLAS-15 Loyalist (charge 2 impact),editor-catalog-explosions.json#/objects/235/name,PLAS-15 忠诚者（充能 2 撞击）,沿用对应效果选择器定稿译名。
+explosions/PLAS-15 Loyalist (impact),explosions,PLAS-15 Loyalist (impact),editor-catalog-explosions.json#/objects/236/name,PLAS-15 忠诚者（撞击）,沿用对应效果选择器定稿译名。
+explosions/PLAS-39 Accelerator Rifle (impact),explosions,PLAS-39 Accelerator Rifle (impact),editor-catalog-explosions.json#/objects/237/name,PLAS-39 加速步枪（撞击）,沿用对应效果选择器定稿译名。
+explosions/PLAS-39 Accelerator Rifle (overcharge),explosions,PLAS-39 Accelerator Rifle (overcharge),editor-catalog-explosions.json#/objects/238/name,PLAS-39 加速步枪（过充）,沿用对应效果选择器定稿译名。
+explosions/R-36 Eruptor (impact),explosions,R-36 Eruptor (impact),editor-catalog-explosions.json#/objects/239/name,R-36 爆裂铳（撞击）,沿用对应效果选择器定稿译名。
+explosions/SG-8P Punisher Plasma (impact),explosions,SG-8P Punisher Plasma (impact),editor-catalog-explosions.json#/objects/240/name,SG-8P 等离子“制裁者”（撞击）,沿用对应效果选择器定稿译名。
+projectiles/3,projectiles,Projectile 3,editor-catalog-projectiles.json#/objects/0/name,投射物 3,保留原目录编号。
+projectiles/7,projectiles,Projectile 7,editor-catalog-projectiles.json#/objects/1/name,投射物 7,保留原目录编号。
+projectiles/13,projectiles,Projectile 13,editor-catalog-projectiles.json#/objects/2/name,投射物 13,保留原目录编号。
+projectiles/15,projectiles,Projectile 15,editor-catalog-projectiles.json#/objects/3/name,投射物 15,保留原目录编号。
+projectiles/16,projectiles,Projectile 16,editor-catalog-projectiles.json#/objects/4/name,投射物 16,保留原目录编号。
+projectiles/18,projectiles,Projectile 18,editor-catalog-projectiles.json#/objects/5/name,投射物 18,保留原目录编号。
+projectiles/24,projectiles,Projectile 24,editor-catalog-projectiles.json#/objects/6/name,投射物 24,保留原目录编号。
+projectiles/25,projectiles,Projectile 25,editor-catalog-projectiles.json#/objects/7/name,投射物 25,保留原目录编号。
+projectiles/27,projectiles,Projectile 27,editor-catalog-projectiles.json#/objects/8/name,投射物 27,保留原目录编号。
+projectiles/32,projectiles,Projectile 32,editor-catalog-projectiles.json#/objects/9/name,投射物 32,保留原目录编号。
+projectiles/33,projectiles,Projectile 33,editor-catalog-projectiles.json#/objects/10/name,投射物 33,保留原目录编号。
+projectiles/34,projectiles,Projectile 34,editor-catalog-projectiles.json#/objects/11/name,投射物 34,保留原目录编号。
+projectiles/36,projectiles,Projectile 36,editor-catalog-projectiles.json#/objects/12/name,投射物 36,保留原目录编号。
+projectiles/38,projectiles,Projectile 38,editor-catalog-projectiles.json#/objects/13/name,投射物 38,保留原目录编号。
+projectiles/39,projectiles,Projectile 39,editor-catalog-projectiles.json#/objects/14/name,投射物 39,保留原目录编号。
+projectiles/40,projectiles,Projectile 40,editor-catalog-projectiles.json#/objects/15/name,投射物 40,保留原目录编号。
+projectiles/41,projectiles,Projectile 41,editor-catalog-projectiles.json#/objects/16/name,投射物 41,保留原目录编号。
+projectiles/44,projectiles,Projectile 44,editor-catalog-projectiles.json#/objects/17/name,投射物 44,保留原目录编号。
+projectiles/50,projectiles,Projectile 50,editor-catalog-projectiles.json#/objects/18/name,投射物 50,保留原目录编号。
+projectiles/51,projectiles,Projectile 51,editor-catalog-projectiles.json#/objects/19/name,投射物 51,保留原目录编号。
+projectiles/52,projectiles,Projectile 52,editor-catalog-projectiles.json#/objects/20/name,投射物 52,保留原目录编号。
+projectiles/54,projectiles,Projectile 54,editor-catalog-projectiles.json#/objects/21/name,投射物 54,保留原目录编号。
+projectiles/57,projectiles,Projectile 57,editor-catalog-projectiles.json#/objects/22/name,投射物 57,保留原目录编号。
+projectiles/60,projectiles,Projectile 60,editor-catalog-projectiles.json#/objects/23/name,投射物 60,保留原目录编号。
+projectiles/61,projectiles,Projectile 61,editor-catalog-projectiles.json#/objects/24/name,投射物 61,保留原目录编号。
+projectiles/62,projectiles,Projectile 62,editor-catalog-projectiles.json#/objects/25/name,投射物 62,保留原目录编号。
+projectiles/64,projectiles,Projectile 64,editor-catalog-projectiles.json#/objects/26/name,投射物 64,保留原目录编号。
+projectiles/65,projectiles,Projectile 65,editor-catalog-projectiles.json#/objects/27/name,投射物 65,保留原目录编号。
+projectiles/68,projectiles,Projectile 68,editor-catalog-projectiles.json#/objects/28/name,投射物 68,保留原目录编号。
+projectiles/71,projectiles,Projectile 71,editor-catalog-projectiles.json#/objects/29/name,投射物 71,保留原目录编号。
+projectiles/74,projectiles,Projectile 74,editor-catalog-projectiles.json#/objects/30/name,投射物 74,保留原目录编号。
+projectiles/75,projectiles,Projectile 75,editor-catalog-projectiles.json#/objects/31/name,投射物 75,保留原目录编号。
+projectiles/76,projectiles,Projectile 76,editor-catalog-projectiles.json#/objects/32/name,投射物 76,保留原目录编号。
+projectiles/79,projectiles,Projectile 79,editor-catalog-projectiles.json#/objects/33/name,投射物 79,保留原目录编号。
+projectiles/80,projectiles,Projectile 80,editor-catalog-projectiles.json#/objects/34/name,投射物 80,保留原目录编号。
+projectiles/82,projectiles,Projectile 82,editor-catalog-projectiles.json#/objects/35/name,投射物 82,保留原目录编号。
+projectiles/83,projectiles,Projectile 83,editor-catalog-projectiles.json#/objects/36/name,投射物 83,保留原目录编号。
+projectiles/86,projectiles,Projectile 86,editor-catalog-projectiles.json#/objects/37/name,投射物 86,保留原目录编号。
+projectiles/89,projectiles,Projectile 89,editor-catalog-projectiles.json#/objects/38/name,投射物 89,保留原目录编号。
+projectiles/94,projectiles,Projectile 94,editor-catalog-projectiles.json#/objects/39/name,投射物 94,保留原目录编号。
+projectiles/96,projectiles,Projectile 96,editor-catalog-projectiles.json#/objects/40/name,投射物 96,保留原目录编号。
+projectiles/98,projectiles,Projectile 98,editor-catalog-projectiles.json#/objects/41/name,投射物 98,保留原目录编号。
+projectiles/100,projectiles,Projectile 100,editor-catalog-projectiles.json#/objects/42/name,投射物 100,保留原目录编号。
+projectiles/102,projectiles,Projectile 102,editor-catalog-projectiles.json#/objects/43/name,投射物 102,保留原目录编号。
+projectiles/103,projectiles,Projectile 103,editor-catalog-projectiles.json#/objects/44/name,投射物 103,保留原目录编号。
+projectiles/106,projectiles,Projectile 106,editor-catalog-projectiles.json#/objects/45/name,投射物 106,保留原目录编号。
+projectiles/107,projectiles,Projectile 107,editor-catalog-projectiles.json#/objects/46/name,投射物 107,保留原目录编号。
+projectiles/110,projectiles,Projectile 110,editor-catalog-projectiles.json#/objects/47/name,投射物 110,保留原目录编号。
+projectiles/115,projectiles,Projectile 115,editor-catalog-projectiles.json#/objects/48/name,投射物 115,保留原目录编号。
+projectiles/119,projectiles,Projectile 119,editor-catalog-projectiles.json#/objects/49/name,投射物 119,保留原目录编号。
+projectiles/120,projectiles,Projectile 120,editor-catalog-projectiles.json#/objects/50/name,投射物 120,保留原目录编号。
+projectiles/121,projectiles,Projectile 121,editor-catalog-projectiles.json#/objects/51/name,投射物 121,保留原目录编号。
+projectiles/123,projectiles,Projectile 123,editor-catalog-projectiles.json#/objects/52/name,投射物 123,保留原目录编号。
+projectiles/125,projectiles,Projectile 125,editor-catalog-projectiles.json#/objects/53/name,投射物 125,保留原目录编号。
+projectiles/128,projectiles,Projectile 128,editor-catalog-projectiles.json#/objects/54/name,投射物 128,保留原目录编号。
+projectiles/130,projectiles,Projectile 130,editor-catalog-projectiles.json#/objects/55/name,投射物 130,保留原目录编号。
+projectiles/131,projectiles,Projectile 131,editor-catalog-projectiles.json#/objects/56/name,投射物 131,保留原目录编号。
+projectiles/132,projectiles,Projectile 132,editor-catalog-projectiles.json#/objects/57/name,投射物 132,保留原目录编号。
+projectiles/133,projectiles,Projectile 133,editor-catalog-projectiles.json#/objects/58/name,投射物 133,保留原目录编号。
+projectiles/135,projectiles,Projectile 135,editor-catalog-projectiles.json#/objects/59/name,投射物 135,保留原目录编号。
+projectiles/138,projectiles,Projectile 138,editor-catalog-projectiles.json#/objects/60/name,投射物 138,保留原目录编号。
+projectiles/139,projectiles,Projectile 139,editor-catalog-projectiles.json#/objects/61/name,投射物 139,保留原目录编号。
+projectiles/140,projectiles,Projectile 140,editor-catalog-projectiles.json#/objects/62/name,投射物 140,保留原目录编号。
+projectiles/141,projectiles,Projectile 141,editor-catalog-projectiles.json#/objects/63/name,投射物 141,保留原目录编号。
+projectiles/142,projectiles,Projectile 142,editor-catalog-projectiles.json#/objects/64/name,投射物 142,保留原目录编号。
+projectiles/144,projectiles,Projectile 144,editor-catalog-projectiles.json#/objects/65/name,投射物 144,保留原目录编号。
+projectiles/146,projectiles,Projectile 146,editor-catalog-projectiles.json#/objects/66/name,投射物 146,保留原目录编号。
+projectiles/148,projectiles,Projectile 148,editor-catalog-projectiles.json#/objects/67/name,投射物 148,保留原目录编号。
+projectiles/149,projectiles,Projectile 149,editor-catalog-projectiles.json#/objects/68/name,投射物 149,保留原目录编号。
+projectiles/152,projectiles,Projectile 152,editor-catalog-projectiles.json#/objects/69/name,投射物 152,保留原目录编号。
+projectiles/153,projectiles,Projectile 153,editor-catalog-projectiles.json#/objects/70/name,投射物 153,保留原目录编号。
+projectiles/154,projectiles,Projectile 154,editor-catalog-projectiles.json#/objects/71/name,投射物 154,保留原目录编号。
+projectiles/155,projectiles,Projectile 155,editor-catalog-projectiles.json#/objects/72/name,投射物 155,保留原目录编号。
+projectiles/157,projectiles,Projectile 157,editor-catalog-projectiles.json#/objects/73/name,投射物 157,保留原目录编号。
+projectiles/159,projectiles,Projectile 159,editor-catalog-projectiles.json#/objects/74/name,投射物 159,保留原目录编号。
+projectiles/164,projectiles,Projectile 164,editor-catalog-projectiles.json#/objects/75/name,投射物 164,保留原目录编号。
+projectiles/165,projectiles,Projectile 165,editor-catalog-projectiles.json#/objects/76/name,投射物 165,保留原目录编号。
+projectiles/169,projectiles,Projectile 169,editor-catalog-projectiles.json#/objects/77/name,投射物 169,保留原目录编号。
+projectiles/170,projectiles,Projectile 170,editor-catalog-projectiles.json#/objects/78/name,投射物 170,保留原目录编号。
+projectiles/171,projectiles,Projectile 171,editor-catalog-projectiles.json#/objects/79/name,投射物 171,保留原目录编号。
+projectiles/172,projectiles,Projectile 172,editor-catalog-projectiles.json#/objects/80/name,投射物 172,保留原目录编号。
+projectiles/174,projectiles,Projectile 174,editor-catalog-projectiles.json#/objects/81/name,投射物 174,保留原目录编号。
+projectiles/177,projectiles,Projectile 177,editor-catalog-projectiles.json#/objects/82/name,投射物 177,保留原目录编号。
+projectiles/179,projectiles,Projectile 179,editor-catalog-projectiles.json#/objects/83/name,投射物 179,保留原目录编号。
+projectiles/181,projectiles,Projectile 181,editor-catalog-projectiles.json#/objects/84/name,投射物 181,保留原目录编号。
+projectiles/183,projectiles,Projectile 183,editor-catalog-projectiles.json#/objects/85/name,投射物 183,保留原目录编号。
+projectiles/185,projectiles,Projectile 185,editor-catalog-projectiles.json#/objects/86/name,投射物 185,保留原目录编号。
+projectiles/186,projectiles,Projectile 186,editor-catalog-projectiles.json#/objects/87/name,投射物 186,保留原目录编号。
+projectiles/188,projectiles,Projectile 188,editor-catalog-projectiles.json#/objects/88/name,投射物 188,保留原目录编号。
+projectiles/191,projectiles,Projectile 191,editor-catalog-projectiles.json#/objects/89/name,投射物 191,保留原目录编号。
+projectiles/193,projectiles,Projectile 193,editor-catalog-projectiles.json#/objects/90/name,投射物 193,保留原目录编号。
+projectiles/197,projectiles,Projectile 197,editor-catalog-projectiles.json#/objects/91/name,投射物 197,保留原目录编号。
+projectiles/198,projectiles,Projectile 198,editor-catalog-projectiles.json#/objects/92/name,投射物 198,保留原目录编号。
+projectiles/201,projectiles,Projectile 201,editor-catalog-projectiles.json#/objects/93/name,投射物 201,保留原目录编号。
+projectiles/202,projectiles,Projectile 202,editor-catalog-projectiles.json#/objects/94/name,投射物 202,保留原目录编号。
+projectiles/203,projectiles,Projectile 203,editor-catalog-projectiles.json#/objects/95/name,投射物 203,保留原目录编号。
+projectiles/207,projectiles,Projectile 207,editor-catalog-projectiles.json#/objects/96/name,投射物 207,保留原目录编号。
+projectiles/209,projectiles,Projectile 209,editor-catalog-projectiles.json#/objects/97/name,投射物 209,保留原目录编号。
+projectiles/210,projectiles,Projectile 210,editor-catalog-projectiles.json#/objects/98/name,投射物 210,保留原目录编号。
+projectiles/215,projectiles,Projectile 215,editor-catalog-projectiles.json#/objects/99/name,投射物 215,保留原目录编号。
+projectiles/217,projectiles,Projectile 217,editor-catalog-projectiles.json#/objects/100/name,投射物 217,保留原目录编号。
+projectiles/219,projectiles,Projectile 219,editor-catalog-projectiles.json#/objects/101/name,投射物 219,保留原目录编号。
+projectiles/222,projectiles,Projectile 222,editor-catalog-projectiles.json#/objects/102/name,投射物 222,保留原目录编号。
+projectiles/226,projectiles,Projectile 226,editor-catalog-projectiles.json#/objects/103/name,投射物 226,保留原目录编号。
+projectiles/235,projectiles,Projectile 235,editor-catalog-projectiles.json#/objects/104/name,投射物 235,保留原目录编号。
+projectiles/236,projectiles,Projectile 236,editor-catalog-projectiles.json#/objects/105/name,投射物 236,保留原目录编号。
+projectiles/237,projectiles,Projectile 237,editor-catalog-projectiles.json#/objects/106/name,投射物 237,保留原目录编号。
+projectiles/239,projectiles,Projectile 239,editor-catalog-projectiles.json#/objects/107/name,投射物 239,保留原目录编号。
+projectiles/240,projectiles,Projectile 240,editor-catalog-projectiles.json#/objects/108/name,投射物 240,保留原目录编号。
+projectiles/241,projectiles,Projectile 241,editor-catalog-projectiles.json#/objects/109/name,投射物 241,保留原目录编号。
+projectiles/242,projectiles,Projectile 242,editor-catalog-projectiles.json#/objects/110/name,投射物 242,保留原目录编号。
+projectiles/245,projectiles,Projectile 245,editor-catalog-projectiles.json#/objects/111/name,投射物 245,保留原目录编号。
+projectiles/246,projectiles,Projectile 246,editor-catalog-projectiles.json#/objects/112/name,投射物 246,保留原目录编号。
+projectiles/247,projectiles,Projectile 247,editor-catalog-projectiles.json#/objects/113/name,投射物 247,保留原目录编号。
+projectiles/249,projectiles,Projectile 249,editor-catalog-projectiles.json#/objects/114/name,投射物 249,保留原目录编号。
+projectiles/251,projectiles,Projectile 251,editor-catalog-projectiles.json#/objects/115/name,投射物 251,保留原目录编号。
+projectiles/253,projectiles,Projectile 253,editor-catalog-projectiles.json#/objects/116/name,投射物 253,保留原目录编号。
+projectiles/256,projectiles,Projectile 256,editor-catalog-projectiles.json#/objects/117/name,投射物 256,保留原目录编号。
+projectiles/259,projectiles,Projectile 259,editor-catalog-projectiles.json#/objects/118/name,投射物 259,保留原目录编号。
+projectiles/260,projectiles,Projectile 260,editor-catalog-projectiles.json#/objects/119/name,投射物 260,保留原目录编号。
+projectiles/261,projectiles,Projectile 261,editor-catalog-projectiles.json#/objects/120/name,投射物 261,保留原目录编号。
+projectiles/262,projectiles,Projectile 262,editor-catalog-projectiles.json#/objects/121/name,投射物 262,保留原目录编号。
+projectiles/263,projectiles,Projectile 263,editor-catalog-projectiles.json#/objects/122/name,投射物 263,保留原目录编号。
+projectiles/268,projectiles,Projectile 268,editor-catalog-projectiles.json#/objects/123/name,投射物 268,保留原目录编号。
+projectiles/269,projectiles,Projectile 269,editor-catalog-projectiles.json#/objects/124/name,投射物 269,保留原目录编号。
+projectiles/274,projectiles,Projectile 274,editor-catalog-projectiles.json#/objects/125/name,投射物 274,保留原目录编号。
+projectiles/275,projectiles,Projectile 275,editor-catalog-projectiles.json#/objects/126/name,投射物 275,保留原目录编号。
+projectiles/276,projectiles,Projectile 276,editor-catalog-projectiles.json#/objects/127/name,投射物 276,保留原目录编号。
+projectiles/277,projectiles,Projectile 277,editor-catalog-projectiles.json#/objects/128/name,投射物 277,保留原目录编号。
+projectiles/280,projectiles,Projectile 280,editor-catalog-projectiles.json#/objects/129/name,投射物 280,保留原目录编号。
+projectiles/282,projectiles,Projectile 282,editor-catalog-projectiles.json#/objects/130/name,投射物 282,保留原目录编号。
+projectiles/284,projectiles,Projectile 284,editor-catalog-projectiles.json#/objects/131/name,投射物 284,保留原目录编号。
+projectiles/286,projectiles,Projectile 286,editor-catalog-projectiles.json#/objects/132/name,投射物 286,保留原目录编号。
+projectiles/288,projectiles,Projectile 288,editor-catalog-projectiles.json#/objects/133/name,投射物 288,保留原目录编号。
+projectiles/291,projectiles,Projectile 291,editor-catalog-projectiles.json#/objects/134/name,投射物 291,保留原目录编号。
+projectiles/296,projectiles,Projectile 296,editor-catalog-projectiles.json#/objects/135/name,投射物 296,保留原目录编号。
+projectiles/297,projectiles,Projectile 297,editor-catalog-projectiles.json#/objects/136/name,投射物 297,保留原目录编号。
+projectiles/298,projectiles,Projectile 298,editor-catalog-projectiles.json#/objects/137/name,投射物 298,保留原目录编号。
+projectiles/299,projectiles,Projectile 299,editor-catalog-projectiles.json#/objects/138/name,投射物 299,保留原目录编号。
+projectiles/301,projectiles,Projectile 301,editor-catalog-projectiles.json#/objects/139/name,投射物 301,保留原目录编号。
+projectiles/303,projectiles,Projectile 303,editor-catalog-projectiles.json#/objects/140/name,投射物 303,保留原目录编号。
+projectiles/304,projectiles,Projectile 304,editor-catalog-projectiles.json#/objects/141/name,投射物 304,保留原目录编号。
+projectiles/305,projectiles,Projectile 305,editor-catalog-projectiles.json#/objects/142/name,投射物 305,保留原目录编号。
+projectiles/306,projectiles,Projectile 306,editor-catalog-projectiles.json#/objects/143/name,投射物 306,保留原目录编号。
+projectiles/308,projectiles,Projectile 308,editor-catalog-projectiles.json#/objects/144/name,投射物 308,保留原目录编号。
+projectiles/309,projectiles,Projectile 309,editor-catalog-projectiles.json#/objects/145/name,投射物 309,保留原目录编号。
+projectiles/310,projectiles,Projectile 310,editor-catalog-projectiles.json#/objects/146/name,投射物 310,保留原目录编号。
+projectiles/311,projectiles,Projectile 311,editor-catalog-projectiles.json#/objects/147/name,投射物 311,保留原目录编号。
+projectiles/312,projectiles,Projectile 312,editor-catalog-projectiles.json#/objects/148/name,投射物 312,保留原目录编号。
+projectiles/314,projectiles,Projectile 314,editor-catalog-projectiles.json#/objects/149/name,投射物 314,保留原目录编号。
+projectiles/317,projectiles,Projectile 317,editor-catalog-projectiles.json#/objects/150/name,投射物 317,保留原目录编号。
+projectiles/318,projectiles,Projectile 318,editor-catalog-projectiles.json#/objects/151/name,投射物 318,保留原目录编号。
+projectiles/320,projectiles,Projectile 320,editor-catalog-projectiles.json#/objects/152/name,投射物 320,保留原目录编号。
+projectiles/324,projectiles,Projectile 324,editor-catalog-projectiles.json#/objects/153/name,投射物 324,保留原目录编号。
+projectiles/325,projectiles,Projectile 325,editor-catalog-projectiles.json#/objects/154/name,投射物 325,保留原目录编号。
+projectiles/326,projectiles,Projectile 326,editor-catalog-projectiles.json#/objects/155/name,投射物 326,保留原目录编号。
+projectiles/327,projectiles,Projectile 327,editor-catalog-projectiles.json#/objects/156/name,投射物 327,保留原目录编号。
+projectiles/329,projectiles,Projectile 329,editor-catalog-projectiles.json#/objects/157/name,投射物 329,保留原目录编号。
+projectiles/334,projectiles,Projectile 334,editor-catalog-projectiles.json#/objects/158/name,投射物 334,保留原目录编号。
+projectiles/337,projectiles,Projectile 337,editor-catalog-projectiles.json#/objects/159/name,投射物 337,保留原目录编号。
+projectiles/340,projectiles,Projectile 340,editor-catalog-projectiles.json#/objects/160/name,投射物 340,保留原目录编号。
+projectiles/342,projectiles,Projectile 342,editor-catalog-projectiles.json#/objects/161/name,投射物 342,保留原目录编号。
+projectiles/343,projectiles,Projectile 343,editor-catalog-projectiles.json#/objects/162/name,投射物 343,保留原目录编号。
+projectiles/344,projectiles,Projectile 344,editor-catalog-projectiles.json#/objects/163/name,投射物 344,保留原目录编号。
+projectiles/346,projectiles,Projectile 346,editor-catalog-projectiles.json#/objects/164/name,投射物 346,保留原目录编号。
+projectiles/347,projectiles,Projectile 347,editor-catalog-projectiles.json#/objects/165/name,投射物 347,保留原目录编号。
+projectiles/348,projectiles,Projectile 348,editor-catalog-projectiles.json#/objects/166/name,投射物 348,保留原目录编号。
+projectiles/349,projectiles,Projectile 349,editor-catalog-projectiles.json#/objects/167/name,投射物 349,保留原目录编号。
+projectiles/1,projectiles,Projectile 1,editor-catalog-projectiles.json#/objects/168/name,投射物 1,保留原目录编号。
+projectiles/2,projectiles,Projectile 2,editor-catalog-projectiles.json#/objects/169/name,投射物 2,保留原目录编号。
+projectiles/4,projectiles,Projectile 4,editor-catalog-projectiles.json#/objects/170/name,投射物 4,保留原目录编号。
+projectiles/5,projectiles,Projectile 5,editor-catalog-projectiles.json#/objects/171/name,投射物 5,保留原目录编号。
+projectiles/6,projectiles,Projectile 6,editor-catalog-projectiles.json#/objects/172/name,投射物 6,保留原目录编号。
+projectiles/8,projectiles,Projectile 8,editor-catalog-projectiles.json#/objects/173/name,投射物 8,保留原目录编号。
+projectiles/9,projectiles,Projectile 9,editor-catalog-projectiles.json#/objects/174/name,投射物 9,保留原目录编号。
+projectiles/10,projectiles,Projectile 10,editor-catalog-projectiles.json#/objects/175/name,投射物 10,保留原目录编号。
+projectiles/11,projectiles,Projectile 11,editor-catalog-projectiles.json#/objects/176/name,投射物 11,保留原目录编号。
+projectiles/12,projectiles,Projectile 12,editor-catalog-projectiles.json#/objects/177/name,投射物 12,保留原目录编号。
+projectiles/14,projectiles,Projectile 14,editor-catalog-projectiles.json#/objects/178/name,投射物 14,保留原目录编号。
+projectiles/17,projectiles,Projectile 17,editor-catalog-projectiles.json#/objects/179/name,投射物 17,保留原目录编号。
+projectiles/19,projectiles,Projectile 19,editor-catalog-projectiles.json#/objects/180/name,投射物 19,保留原目录编号。
+projectiles/20,projectiles,Projectile 20,editor-catalog-projectiles.json#/objects/181/name,投射物 20,保留原目录编号。
+projectiles/21,projectiles,Projectile 21,editor-catalog-projectiles.json#/objects/182/name,投射物 21,保留原目录编号。
+projectiles/22,projectiles,Projectile 22,editor-catalog-projectiles.json#/objects/183/name,投射物 22,保留原目录编号。
+projectiles/23,projectiles,Projectile 23,editor-catalog-projectiles.json#/objects/184/name,投射物 23,保留原目录编号。
+projectiles/26,projectiles,Projectile 26,editor-catalog-projectiles.json#/objects/185/name,投射物 26,保留原目录编号。
+projectiles/28,projectiles,Projectile 28,editor-catalog-projectiles.json#/objects/186/name,投射物 28,保留原目录编号。
+projectiles/29,projectiles,Projectile 29,editor-catalog-projectiles.json#/objects/187/name,投射物 29,保留原目录编号。
+projectiles/30,projectiles,Projectile 30,editor-catalog-projectiles.json#/objects/188/name,投射物 30,保留原目录编号。
+projectiles/31,projectiles,Projectile 31,editor-catalog-projectiles.json#/objects/189/name,投射物 31,保留原目录编号。
+projectiles/35,projectiles,Projectile 35,editor-catalog-projectiles.json#/objects/190/name,投射物 35,保留原目录编号。
+projectiles/37,projectiles,Projectile 37,editor-catalog-projectiles.json#/objects/191/name,投射物 37,保留原目录编号。
+projectiles/42,projectiles,Projectile 42,editor-catalog-projectiles.json#/objects/192/name,投射物 42,保留原目录编号。
+projectiles/43,projectiles,Projectile 43,editor-catalog-projectiles.json#/objects/193/name,投射物 43,保留原目录编号。
+projectiles/45,projectiles,Projectile 45,editor-catalog-projectiles.json#/objects/194/name,投射物 45,保留原目录编号。
+projectiles/46,projectiles,Projectile 46,editor-catalog-projectiles.json#/objects/195/name,投射物 46,保留原目录编号。
+projectiles/47,projectiles,Projectile 47,editor-catalog-projectiles.json#/objects/196/name,投射物 47,保留原目录编号。
+projectiles/48,projectiles,Projectile 48,editor-catalog-projectiles.json#/objects/197/name,投射物 48,保留原目录编号。
+projectiles/49,projectiles,Projectile 49,editor-catalog-projectiles.json#/objects/198/name,投射物 49,保留原目录编号。
+projectiles/53,projectiles,Projectile 53,editor-catalog-projectiles.json#/objects/199/name,投射物 53,保留原目录编号。
+projectiles/55,projectiles,Projectile 55,editor-catalog-projectiles.json#/objects/200/name,投射物 55,保留原目录编号。
+projectiles/56,projectiles,Projectile 56,editor-catalog-projectiles.json#/objects/201/name,投射物 56,保留原目录编号。
+projectiles/58,projectiles,Projectile 58,editor-catalog-projectiles.json#/objects/202/name,投射物 58,保留原目录编号。
+projectiles/59,projectiles,Projectile 59,editor-catalog-projectiles.json#/objects/203/name,投射物 59,保留原目录编号。
+projectiles/63,projectiles,Projectile 63,editor-catalog-projectiles.json#/objects/204/name,投射物 63,保留原目录编号。
+projectiles/66,projectiles,Projectile 66,editor-catalog-projectiles.json#/objects/205/name,投射物 66,保留原目录编号。
+projectiles/67,projectiles,Projectile 67,editor-catalog-projectiles.json#/objects/206/name,投射物 67,保留原目录编号。
+projectiles/69,projectiles,Projectile 69,editor-catalog-projectiles.json#/objects/207/name,投射物 69,保留原目录编号。
+projectiles/70,projectiles,Projectile 70,editor-catalog-projectiles.json#/objects/208/name,投射物 70,保留原目录编号。
+projectiles/72,projectiles,Projectile 72,editor-catalog-projectiles.json#/objects/209/name,投射物 72,保留原目录编号。
+projectiles/73,projectiles,Projectile 73,editor-catalog-projectiles.json#/objects/210/name,投射物 73,保留原目录编号。
+projectiles/77,projectiles,Projectile 77,editor-catalog-projectiles.json#/objects/211/name,投射物 77,保留原目录编号。
+projectiles/78,projectiles,Projectile 78,editor-catalog-projectiles.json#/objects/212/name,投射物 78,保留原目录编号。
+projectiles/81,projectiles,Projectile 81,editor-catalog-projectiles.json#/objects/213/name,投射物 81,保留原目录编号。
+projectiles/84,projectiles,Projectile 84,editor-catalog-projectiles.json#/objects/214/name,投射物 84,保留原目录编号。
+projectiles/85,projectiles,Projectile 85,editor-catalog-projectiles.json#/objects/215/name,投射物 85,保留原目录编号。
+projectiles/87,projectiles,Projectile 87,editor-catalog-projectiles.json#/objects/216/name,投射物 87,保留原目录编号。
+projectiles/88,projectiles,Projectile 88,editor-catalog-projectiles.json#/objects/217/name,投射物 88,保留原目录编号。
+projectiles/90,projectiles,Projectile 90,editor-catalog-projectiles.json#/objects/218/name,投射物 90,保留原目录编号。
+projectiles/91,projectiles,Projectile 91,editor-catalog-projectiles.json#/objects/219/name,投射物 91,保留原目录编号。
+projectiles/92,projectiles,Projectile 92,editor-catalog-projectiles.json#/objects/220/name,投射物 92,保留原目录编号。
+projectiles/93,projectiles,Projectile 93,editor-catalog-projectiles.json#/objects/221/name,投射物 93,保留原目录编号。
+projectiles/95,projectiles,Projectile 95,editor-catalog-projectiles.json#/objects/222/name,投射物 95,保留原目录编号。
+projectiles/97,projectiles,Projectile 97,editor-catalog-projectiles.json#/objects/223/name,投射物 97,保留原目录编号。
+projectiles/99,projectiles,Projectile 99,editor-catalog-projectiles.json#/objects/224/name,投射物 99,保留原目录编号。
+projectiles/101,projectiles,Projectile 101,editor-catalog-projectiles.json#/objects/225/name,投射物 101,保留原目录编号。
+projectiles/104,projectiles,Projectile 104,editor-catalog-projectiles.json#/objects/226/name,投射物 104,保留原目录编号。
+projectiles/105,projectiles,Projectile 105,editor-catalog-projectiles.json#/objects/227/name,投射物 105,保留原目录编号。
+projectiles/108,projectiles,Projectile 108,editor-catalog-projectiles.json#/objects/228/name,投射物 108,保留原目录编号。
+projectiles/109,projectiles,Projectile 109,editor-catalog-projectiles.json#/objects/229/name,投射物 109,保留原目录编号。
+projectiles/111,projectiles,Projectile 111,editor-catalog-projectiles.json#/objects/230/name,投射物 111,保留原目录编号。
+projectiles/112,projectiles,Projectile 112,editor-catalog-projectiles.json#/objects/231/name,投射物 112,保留原目录编号。
+projectiles/113,projectiles,Projectile 113,editor-catalog-projectiles.json#/objects/232/name,投射物 113,保留原目录编号。
+projectiles/114,projectiles,Projectile 114,editor-catalog-projectiles.json#/objects/233/name,投射物 114,保留原目录编号。
+projectiles/116,projectiles,Projectile 116,editor-catalog-projectiles.json#/objects/234/name,投射物 116,保留原目录编号。
+projectiles/117,projectiles,Projectile 117,editor-catalog-projectiles.json#/objects/235/name,投射物 117,保留原目录编号。
+projectiles/118,projectiles,Projectile 118,editor-catalog-projectiles.json#/objects/236/name,投射物 118,保留原目录编号。
+projectiles/122,projectiles,Projectile 122,editor-catalog-projectiles.json#/objects/237/name,投射物 122,保留原目录编号。
+projectiles/124,projectiles,Projectile 124,editor-catalog-projectiles.json#/objects/238/name,投射物 124,保留原目录编号。
+projectiles/126,projectiles,Projectile 126,editor-catalog-projectiles.json#/objects/239/name,投射物 126,保留原目录编号。
+projectiles/127,projectiles,Projectile 127,editor-catalog-projectiles.json#/objects/240/name,投射物 127,保留原目录编号。
+projectiles/129,projectiles,Projectile 129,editor-catalog-projectiles.json#/objects/241/name,投射物 129,保留原目录编号。
+projectiles/134,projectiles,Projectile 134,editor-catalog-projectiles.json#/objects/242/name,投射物 134,保留原目录编号。
+projectiles/136,projectiles,Projectile 136,editor-catalog-projectiles.json#/objects/243/name,投射物 136,保留原目录编号。
+projectiles/137,projectiles,Projectile 137,editor-catalog-projectiles.json#/objects/244/name,投射物 137,保留原目录编号。
+projectiles/143,projectiles,Projectile 143,editor-catalog-projectiles.json#/objects/245/name,投射物 143,保留原目录编号。
+projectiles/145,projectiles,Projectile 145,editor-catalog-projectiles.json#/objects/246/name,投射物 145,保留原目录编号。
+projectiles/147,projectiles,Projectile 147,editor-catalog-projectiles.json#/objects/247/name,投射物 147,保留原目录编号。
+projectiles/150,projectiles,Projectile 150,editor-catalog-projectiles.json#/objects/248/name,投射物 150,保留原目录编号。
+projectiles/151,projectiles,Projectile 151,editor-catalog-projectiles.json#/objects/249/name,投射物 151,保留原目录编号。
+projectiles/156,projectiles,Projectile 156,editor-catalog-projectiles.json#/objects/250/name,投射物 156,保留原目录编号。
+projectiles/158,projectiles,Projectile 158,editor-catalog-projectiles.json#/objects/251/name,投射物 158,保留原目录编号。
+projectiles/160,projectiles,Projectile 160,editor-catalog-projectiles.json#/objects/252/name,投射物 160,保留原目录编号。
+projectiles/161,projectiles,Projectile 161,editor-catalog-projectiles.json#/objects/253/name,投射物 161,保留原目录编号。
+projectiles/162,projectiles,Projectile 162,editor-catalog-projectiles.json#/objects/254/name,投射物 162,保留原目录编号。
+projectiles/163,projectiles,Projectile 163,editor-catalog-projectiles.json#/objects/255/name,投射物 163,保留原目录编号。
+projectiles/166,projectiles,Projectile 166,editor-catalog-projectiles.json#/objects/256/name,投射物 166,保留原目录编号。
+projectiles/167,projectiles,Projectile 167,editor-catalog-projectiles.json#/objects/257/name,投射物 167,保留原目录编号。
+projectiles/168,projectiles,Projectile 168,editor-catalog-projectiles.json#/objects/258/name,投射物 168,保留原目录编号。
+projectiles/173,projectiles,Projectile 173,editor-catalog-projectiles.json#/objects/259/name,投射物 173,保留原目录编号。
+projectiles/175,projectiles,Projectile 175,editor-catalog-projectiles.json#/objects/260/name,投射物 175,保留原目录编号。
+projectiles/176,projectiles,Projectile 176,editor-catalog-projectiles.json#/objects/261/name,投射物 176,保留原目录编号。
+projectiles/178,projectiles,Projectile 178,editor-catalog-projectiles.json#/objects/262/name,投射物 178,保留原目录编号。
+projectiles/180,projectiles,Projectile 180,editor-catalog-projectiles.json#/objects/263/name,投射物 180,保留原目录编号。
+projectiles/182,projectiles,Projectile 182,editor-catalog-projectiles.json#/objects/264/name,投射物 182,保留原目录编号。
+projectiles/184,projectiles,Projectile 184,editor-catalog-projectiles.json#/objects/265/name,投射物 184,保留原目录编号。
+projectiles/187,projectiles,Projectile 187,editor-catalog-projectiles.json#/objects/266/name,投射物 187,保留原目录编号。
+projectiles/189,projectiles,Projectile 189,editor-catalog-projectiles.json#/objects/267/name,投射物 189,保留原目录编号。
+projectiles/190,projectiles,Projectile 190,editor-catalog-projectiles.json#/objects/268/name,投射物 190,保留原目录编号。
+projectiles/192,projectiles,Projectile 192,editor-catalog-projectiles.json#/objects/269/name,投射物 192,保留原目录编号。
+projectiles/194,projectiles,Projectile 194,editor-catalog-projectiles.json#/objects/270/name,投射物 194,保留原目录编号。
+projectiles/195,projectiles,Projectile 195,editor-catalog-projectiles.json#/objects/271/name,投射物 195,保留原目录编号。
+projectiles/196,projectiles,Projectile 196,editor-catalog-projectiles.json#/objects/272/name,投射物 196,保留原目录编号。
+projectiles/199,projectiles,Projectile 199,editor-catalog-projectiles.json#/objects/273/name,投射物 199,保留原目录编号。
+projectiles/200,projectiles,Projectile 200,editor-catalog-projectiles.json#/objects/274/name,投射物 200,保留原目录编号。
+projectiles/204,projectiles,Projectile 204,editor-catalog-projectiles.json#/objects/275/name,投射物 204,保留原目录编号。
+projectiles/205,projectiles,Projectile 205,editor-catalog-projectiles.json#/objects/276/name,投射物 205,保留原目录编号。
+projectiles/206,projectiles,Projectile 206,editor-catalog-projectiles.json#/objects/277/name,投射物 206,保留原目录编号。
+projectiles/208,projectiles,Projectile 208,editor-catalog-projectiles.json#/objects/278/name,投射物 208,保留原目录编号。
+projectiles/211,projectiles,Projectile 211,editor-catalog-projectiles.json#/objects/279/name,投射物 211,保留原目录编号。
+projectiles/212,projectiles,Projectile 212,editor-catalog-projectiles.json#/objects/280/name,投射物 212,保留原目录编号。
+projectiles/213,projectiles,Projectile 213,editor-catalog-projectiles.json#/objects/281/name,投射物 213,保留原目录编号。
+projectiles/214,projectiles,Projectile 214,editor-catalog-projectiles.json#/objects/282/name,投射物 214,保留原目录编号。
+projectiles/216,projectiles,Projectile 216,editor-catalog-projectiles.json#/objects/283/name,投射物 216,保留原目录编号。
+projectiles/218,projectiles,Projectile 218,editor-catalog-projectiles.json#/objects/284/name,投射物 218,保留原目录编号。
+projectiles/220,projectiles,Projectile 220,editor-catalog-projectiles.json#/objects/285/name,投射物 220,保留原目录编号。
+projectiles/221,projectiles,Projectile 221,editor-catalog-projectiles.json#/objects/286/name,投射物 221,保留原目录编号。
+projectiles/223,projectiles,Projectile 223,editor-catalog-projectiles.json#/objects/287/name,投射物 223,保留原目录编号。
+projectiles/224,projectiles,Projectile 224,editor-catalog-projectiles.json#/objects/288/name,投射物 224,保留原目录编号。
+projectiles/225,projectiles,Projectile 225,editor-catalog-projectiles.json#/objects/289/name,投射物 225,保留原目录编号。
+projectiles/227,projectiles,Projectile 227,editor-catalog-projectiles.json#/objects/290/name,投射物 227,保留原目录编号。
+projectiles/228,projectiles,Projectile 228,editor-catalog-projectiles.json#/objects/291/name,投射物 228,保留原目录编号。
+projectiles/229,projectiles,Projectile 229,editor-catalog-projectiles.json#/objects/292/name,投射物 229,保留原目录编号。
+projectiles/230,projectiles,Projectile 230,editor-catalog-projectiles.json#/objects/293/name,投射物 230,保留原目录编号。
+projectiles/231,projectiles,Projectile 231,editor-catalog-projectiles.json#/objects/294/name,投射物 231,保留原目录编号。
+projectiles/232,projectiles,Projectile 232,editor-catalog-projectiles.json#/objects/295/name,投射物 232,保留原目录编号。
+projectiles/233,projectiles,Projectile 233,editor-catalog-projectiles.json#/objects/296/name,投射物 233,保留原目录编号。
+projectiles/234,projectiles,Projectile 234,editor-catalog-projectiles.json#/objects/297/name,投射物 234,保留原目录编号。
+projectiles/238,projectiles,Projectile 238,editor-catalog-projectiles.json#/objects/298/name,投射物 238,保留原目录编号。
+projectiles/243,projectiles,Projectile 243,editor-catalog-projectiles.json#/objects/299/name,投射物 243,保留原目录编号。
+projectiles/244,projectiles,Projectile 244,editor-catalog-projectiles.json#/objects/300/name,投射物 244,保留原目录编号。
+projectiles/248,projectiles,Projectile 248,editor-catalog-projectiles.json#/objects/301/name,投射物 248,保留原目录编号。
+projectiles/250,projectiles,Projectile 250,editor-catalog-projectiles.json#/objects/302/name,投射物 250,保留原目录编号。
+projectiles/252,projectiles,Projectile 252,editor-catalog-projectiles.json#/objects/303/name,投射物 252,保留原目录编号。
+projectiles/254,projectiles,Projectile 254,editor-catalog-projectiles.json#/objects/304/name,投射物 254,保留原目录编号。
+projectiles/255,projectiles,Projectile 255,editor-catalog-projectiles.json#/objects/305/name,投射物 255,保留原目录编号。
+projectiles/257,projectiles,Projectile 257,editor-catalog-projectiles.json#/objects/306/name,投射物 257,保留原目录编号。
+projectiles/258,projectiles,Projectile 258,editor-catalog-projectiles.json#/objects/307/name,投射物 258,保留原目录编号。
+projectiles/264,projectiles,Projectile 264,editor-catalog-projectiles.json#/objects/308/name,投射物 264,保留原目录编号。
+projectiles/265,projectiles,Projectile 265,editor-catalog-projectiles.json#/objects/309/name,投射物 265,保留原目录编号。
+projectiles/266,projectiles,Projectile 266,editor-catalog-projectiles.json#/objects/310/name,投射物 266,保留原目录编号。
+projectiles/267,projectiles,Projectile 267,editor-catalog-projectiles.json#/objects/311/name,投射物 267,保留原目录编号。
+projectiles/270,projectiles,Projectile 270,editor-catalog-projectiles.json#/objects/312/name,投射物 270,保留原目录编号。
+projectiles/271,projectiles,Projectile 271,editor-catalog-projectiles.json#/objects/313/name,投射物 271,保留原目录编号。
+projectiles/272,projectiles,Projectile 272,editor-catalog-projectiles.json#/objects/314/name,投射物 272,保留原目录编号。
+projectiles/273,projectiles,Projectile 273,editor-catalog-projectiles.json#/objects/315/name,投射物 273,保留原目录编号。
+projectiles/278,projectiles,Projectile 278,editor-catalog-projectiles.json#/objects/316/name,投射物 278,保留原目录编号。
+projectiles/279,projectiles,Projectile 279,editor-catalog-projectiles.json#/objects/317/name,投射物 279,保留原目录编号。
+projectiles/281,projectiles,Projectile 281,editor-catalog-projectiles.json#/objects/318/name,投射物 281,保留原目录编号。
+projectiles/283,projectiles,Projectile 283,editor-catalog-projectiles.json#/objects/319/name,投射物 283,保留原目录编号。
+projectiles/285,projectiles,Projectile 285,editor-catalog-projectiles.json#/objects/320/name,投射物 285,保留原目录编号。
+projectiles/287,projectiles,Projectile 287,editor-catalog-projectiles.json#/objects/321/name,投射物 287,保留原目录编号。
+projectiles/289,projectiles,Projectile 289,editor-catalog-projectiles.json#/objects/322/name,投射物 289,保留原目录编号。
+projectiles/290,projectiles,Projectile 290,editor-catalog-projectiles.json#/objects/323/name,投射物 290,保留原目录编号。
+projectiles/292,projectiles,Projectile 292,editor-catalog-projectiles.json#/objects/324/name,投射物 292,保留原目录编号。
+projectiles/293,projectiles,Projectile 293,editor-catalog-projectiles.json#/objects/325/name,投射物 293,保留原目录编号。
+projectiles/294,projectiles,Projectile 294,editor-catalog-projectiles.json#/objects/326/name,投射物 294,保留原目录编号。
+projectiles/295,projectiles,Projectile 295,editor-catalog-projectiles.json#/objects/327/name,投射物 295,保留原目录编号。
+projectiles/300,projectiles,Projectile 300,editor-catalog-projectiles.json#/objects/328/name,投射物 300,保留原目录编号。
+projectiles/302,projectiles,Projectile 302,editor-catalog-projectiles.json#/objects/329/name,投射物 302,保留原目录编号。
+projectiles/307,projectiles,Projectile 307,editor-catalog-projectiles.json#/objects/330/name,投射物 307,保留原目录编号。
+projectiles/313,projectiles,Projectile 313,editor-catalog-projectiles.json#/objects/331/name,投射物 313,保留原目录编号。
+projectiles/315,projectiles,Projectile 315,editor-catalog-projectiles.json#/objects/332/name,投射物 315,保留原目录编号。
+projectiles/316,projectiles,Projectile 316,editor-catalog-projectiles.json#/objects/333/name,投射物 316,保留原目录编号。
+projectiles/319,projectiles,Projectile 319,editor-catalog-projectiles.json#/objects/334/name,投射物 319,保留原目录编号。
+projectiles/321,projectiles,Projectile 321,editor-catalog-projectiles.json#/objects/335/name,投射物 321,保留原目录编号。
+projectiles/322,projectiles,Projectile 322,editor-catalog-projectiles.json#/objects/336/name,投射物 322,保留原目录编号。
+projectiles/323,projectiles,Projectile 323,editor-catalog-projectiles.json#/objects/337/name,投射物 323,保留原目录编号。
+projectiles/328,projectiles,Projectile 328,editor-catalog-projectiles.json#/objects/338/name,投射物 328,保留原目录编号。
+projectiles/330,projectiles,Projectile 330,editor-catalog-projectiles.json#/objects/339/name,投射物 330,保留原目录编号。
+projectiles/331,projectiles,Projectile 331,editor-catalog-projectiles.json#/objects/340/name,投射物 331,保留原目录编号。
+projectiles/332,projectiles,Projectile 332,editor-catalog-projectiles.json#/objects/341/name,投射物 332,保留原目录编号。
+projectiles/333,projectiles,Projectile 333,editor-catalog-projectiles.json#/objects/342/name,投射物 333,保留原目录编号。
+projectiles/335,projectiles,Projectile 335,editor-catalog-projectiles.json#/objects/343/name,投射物 335,保留原目录编号。
+projectiles/336,projectiles,Projectile 336,editor-catalog-projectiles.json#/objects/344/name,投射物 336,保留原目录编号。
+projectiles/338,projectiles,Projectile 338,editor-catalog-projectiles.json#/objects/345/name,投射物 338,保留原目录编号。
+projectiles/339,projectiles,Projectile 339,editor-catalog-projectiles.json#/objects/346/name,投射物 339,保留原目录编号。
+projectiles/341,projectiles,Projectile 341,editor-catalog-projectiles.json#/objects/347/name,投射物 341,保留原目录编号。
+projectiles/345,projectiles,Projectile 345,editor-catalog-projectiles.json#/objects/348/name,投射物 345,保留原目录编号。
+projectiles/350,projectiles,Projectile 350,editor-catalog-projectiles.json#/objects/349/name,投射物 350,保留原目录编号。
+damage/1,damage,Damage type 1,editor-catalog-damage.json#/objects/0/name,伤害类型 1,保留原目录编号。
+damage/2,damage,Damage type 2,editor-catalog-damage.json#/objects/1/name,伤害类型 2,保留原目录编号。
+damage/3,damage,Damage type 3,editor-catalog-damage.json#/objects/2/name,伤害类型 3,保留原目录编号。
+damage/4,damage,Damage type 4,editor-catalog-damage.json#/objects/3/name,伤害类型 4,保留原目录编号。
+damage/5,damage,Damage type 5,editor-catalog-damage.json#/objects/4/name,伤害类型 5,保留原目录编号。
+damage/7,damage,Damage type 7,editor-catalog-damage.json#/objects/5/name,伤害类型 7,保留原目录编号。
+damage/8,damage,Damage type 8,editor-catalog-damage.json#/objects/6/name,伤害类型 8,保留原目录编号。
+damage/9,damage,Damage type 9,editor-catalog-damage.json#/objects/7/name,伤害类型 9,保留原目录编号。
+damage/10,damage,Damage type 10,editor-catalog-damage.json#/objects/8/name,伤害类型 10,保留原目录编号。
+damage/12,damage,Damage type 12,editor-catalog-damage.json#/objects/9/name,伤害类型 12,保留原目录编号。
+damage/13,damage,Damage type 13,editor-catalog-damage.json#/objects/10/name,伤害类型 13,保留原目录编号。
+damage/14,damage,Damage type 14,editor-catalog-damage.json#/objects/11/name,伤害类型 14,保留原目录编号。
+damage/15,damage,Damage type 15,editor-catalog-damage.json#/objects/12/name,伤害类型 15,保留原目录编号。
+damage/16,damage,Damage type 16,editor-catalog-damage.json#/objects/13/name,伤害类型 16,保留原目录编号。
+damage/17,damage,Damage type 17,editor-catalog-damage.json#/objects/14/name,伤害类型 17,保留原目录编号。
+damage/18,damage,Damage type 18,editor-catalog-damage.json#/objects/15/name,伤害类型 18,保留原目录编号。
+damage/20,damage,Damage type 20,editor-catalog-damage.json#/objects/16/name,伤害类型 20,保留原目录编号。
+damage/21,damage,Damage type 21,editor-catalog-damage.json#/objects/17/name,伤害类型 21,保留原目录编号。
+damage/22,damage,Damage type 22,editor-catalog-damage.json#/objects/18/name,伤害类型 22,保留原目录编号。
+damage/26,damage,Damage type 26,editor-catalog-damage.json#/objects/19/name,伤害类型 26,保留原目录编号。
+damage/27,damage,Damage type 27,editor-catalog-damage.json#/objects/20/name,伤害类型 27,保留原目录编号。
+damage/28,damage,Damage type 28,editor-catalog-damage.json#/objects/21/name,伤害类型 28,保留原目录编号。
+damage/29,damage,Damage type 29,editor-catalog-damage.json#/objects/22/name,伤害类型 29,保留原目录编号。
+damage/30,damage,Damage type 30,editor-catalog-damage.json#/objects/23/name,伤害类型 30,保留原目录编号。
+damage/31,damage,Damage type 31,editor-catalog-damage.json#/objects/24/name,伤害类型 31,保留原目录编号。
+damage/32,damage,Damage type 32,editor-catalog-damage.json#/objects/25/name,伤害类型 32,保留原目录编号。
+damage/33,damage,Damage type 33,editor-catalog-damage.json#/objects/26/name,伤害类型 33,保留原目录编号。
+damage/38,damage,Damage type 38,editor-catalog-damage.json#/objects/27/name,伤害类型 38,保留原目录编号。
+damage/39,damage,Damage type 39,editor-catalog-damage.json#/objects/28/name,伤害类型 39,保留原目录编号。
+damage/40,damage,Damage type 40,editor-catalog-damage.json#/objects/29/name,伤害类型 40,保留原目录编号。
+damage/42,damage,Damage type 42,editor-catalog-damage.json#/objects/30/name,伤害类型 42,保留原目录编号。
+damage/43,damage,Damage type 43,editor-catalog-damage.json#/objects/31/name,伤害类型 43,保留原目录编号。
+damage/44,damage,Damage type 44,editor-catalog-damage.json#/objects/32/name,伤害类型 44,保留原目录编号。
+damage/46,damage,Damage type 46,editor-catalog-damage.json#/objects/33/name,伤害类型 46,保留原目录编号。
+damage/47,damage,Damage type 47,editor-catalog-damage.json#/objects/34/name,伤害类型 47,保留原目录编号。
+damage/48,damage,Damage type 48,editor-catalog-damage.json#/objects/35/name,伤害类型 48,保留原目录编号。
+damage/49,damage,Damage type 49,editor-catalog-damage.json#/objects/36/name,伤害类型 49,保留原目录编号。
+damage/50,damage,Damage type 50,editor-catalog-damage.json#/objects/37/name,伤害类型 50,保留原目录编号。
+damage/51,damage,Damage type 51,editor-catalog-damage.json#/objects/38/name,伤害类型 51,保留原目录编号。
+damage/52,damage,Damage type 52,editor-catalog-damage.json#/objects/39/name,伤害类型 52,保留原目录编号。
+damage/54,damage,Damage type 54,editor-catalog-damage.json#/objects/40/name,伤害类型 54,保留原目录编号。
+damage/56,damage,Damage type 56,editor-catalog-damage.json#/objects/41/name,伤害类型 56,保留原目录编号。
+damage/57,damage,Damage type 57,editor-catalog-damage.json#/objects/42/name,伤害类型 57,保留原目录编号。
+damage/58,damage,Damage type 58,editor-catalog-damage.json#/objects/43/name,伤害类型 58,保留原目录编号。
+damage/59,damage,Damage type 59,editor-catalog-damage.json#/objects/44/name,伤害类型 59,保留原目录编号。
+damage/60,damage,Damage type 60,editor-catalog-damage.json#/objects/45/name,伤害类型 60,保留原目录编号。
+damage/61,damage,Damage type 61,editor-catalog-damage.json#/objects/46/name,伤害类型 61,保留原目录编号。
+damage/63,damage,Damage type 63,editor-catalog-damage.json#/objects/47/name,伤害类型 63,保留原目录编号。
+damage/64,damage,Damage type 64,editor-catalog-damage.json#/objects/48/name,伤害类型 64,保留原目录编号。
+damage/65,damage,Damage type 65,editor-catalog-damage.json#/objects/49/name,伤害类型 65,保留原目录编号。
+damage/66,damage,Damage type 66,editor-catalog-damage.json#/objects/50/name,伤害类型 66,保留原目录编号。
+damage/67,damage,Damage type 67,editor-catalog-damage.json#/objects/51/name,伤害类型 67,保留原目录编号。
+damage/69,damage,Damage type 69,editor-catalog-damage.json#/objects/52/name,伤害类型 69,保留原目录编号。
+damage/71,damage,Damage type 71,editor-catalog-damage.json#/objects/53/name,伤害类型 71,保留原目录编号。
+damage/73,damage,Damage type 73,editor-catalog-damage.json#/objects/54/name,伤害类型 73,保留原目录编号。
+damage/74,damage,Damage type 74,editor-catalog-damage.json#/objects/55/name,伤害类型 74,保留原目录编号。
+damage/75,damage,Damage type 75,editor-catalog-damage.json#/objects/56/name,伤害类型 75,保留原目录编号。
+damage/76,damage,Damage type 76,editor-catalog-damage.json#/objects/57/name,伤害类型 76,保留原目录编号。
+damage/77,damage,Damage type 77,editor-catalog-damage.json#/objects/58/name,伤害类型 77,保留原目录编号。
+damage/83,damage,Damage type 83,editor-catalog-damage.json#/objects/59/name,伤害类型 83,保留原目录编号。
+damage/90,damage,Damage type 90,editor-catalog-damage.json#/objects/60/name,伤害类型 90,保留原目录编号。
+damage/91,damage,Damage type 91,editor-catalog-damage.json#/objects/61/name,伤害类型 91,保留原目录编号。
+damage/92,damage,Damage type 92,editor-catalog-damage.json#/objects/62/name,伤害类型 92,保留原目录编号。
+damage/93,damage,Damage type 93,editor-catalog-damage.json#/objects/63/name,伤害类型 93,保留原目录编号。
+damage/94,damage,Damage type 94,editor-catalog-damage.json#/objects/64/name,伤害类型 94,保留原目录编号。
+damage/95,damage,Damage type 95,editor-catalog-damage.json#/objects/65/name,伤害类型 95,保留原目录编号。
+damage/96,damage,Damage type 96,editor-catalog-damage.json#/objects/66/name,伤害类型 96,保留原目录编号。
+damage/97,damage,Damage type 97,editor-catalog-damage.json#/objects/67/name,伤害类型 97,保留原目录编号。
+damage/99,damage,Damage type 99,editor-catalog-damage.json#/objects/68/name,伤害类型 99,保留原目录编号。
+damage/105,damage,Damage type 105,editor-catalog-damage.json#/objects/69/name,伤害类型 105,保留原目录编号。
+damage/107,damage,Damage type 107,editor-catalog-damage.json#/objects/70/name,伤害类型 107,保留原目录编号。
+damage/108,damage,Damage type 108,editor-catalog-damage.json#/objects/71/name,伤害类型 108,保留原目录编号。
+damage/114,damage,Damage type 114,editor-catalog-damage.json#/objects/72/name,伤害类型 114,保留原目录编号。
+damage/116,damage,Damage type 116,editor-catalog-damage.json#/objects/73/name,伤害类型 116,保留原目录编号。
+damage/117,damage,Damage type 117,editor-catalog-damage.json#/objects/74/name,伤害类型 117,保留原目录编号。
+damage/118,damage,Damage type 118,editor-catalog-damage.json#/objects/75/name,伤害类型 118,保留原目录编号。
+damage/125,damage,Damage type 125,editor-catalog-damage.json#/objects/76/name,伤害类型 125,保留原目录编号。
+damage/127,damage,Damage type 127,editor-catalog-damage.json#/objects/77/name,伤害类型 127,保留原目录编号。
+damage/130,damage,Damage type 130,editor-catalog-damage.json#/objects/78/name,伤害类型 130,保留原目录编号。
+damage/132,damage,Damage type 132,editor-catalog-damage.json#/objects/79/name,伤害类型 132,保留原目录编号。
+damage/133,damage,Damage type 133,editor-catalog-damage.json#/objects/80/name,伤害类型 133,保留原目录编号。
+damage/134,damage,Damage type 134,editor-catalog-damage.json#/objects/81/name,伤害类型 134,保留原目录编号。
+damage/135,damage,Damage type 135,editor-catalog-damage.json#/objects/82/name,伤害类型 135,保留原目录编号。
+damage/136,damage,Damage type 136,editor-catalog-damage.json#/objects/83/name,伤害类型 136,保留原目录编号。
+damage/137,damage,Damage type 137,editor-catalog-damage.json#/objects/84/name,伤害类型 137,保留原目录编号。
+damage/138,damage,Damage type 138,editor-catalog-damage.json#/objects/85/name,伤害类型 138,保留原目录编号。
+damage/139,damage,Damage type 139,editor-catalog-damage.json#/objects/86/name,伤害类型 139,保留原目录编号。
+damage/141,damage,Damage type 141,editor-catalog-damage.json#/objects/87/name,伤害类型 141,保留原目录编号。
+damage/142,damage,Damage type 142,editor-catalog-damage.json#/objects/88/name,伤害类型 142,保留原目录编号。
+damage/143,damage,Damage type 143,editor-catalog-damage.json#/objects/89/name,伤害类型 143,保留原目录编号。
+damage/149,damage,Damage type 149,editor-catalog-damage.json#/objects/90/name,伤害类型 149,保留原目录编号。
+damage/153,damage,Damage type 153,editor-catalog-damage.json#/objects/91/name,伤害类型 153,保留原目录编号。
+damage/156,damage,Damage type 156,editor-catalog-damage.json#/objects/92/name,伤害类型 156,保留原目录编号。
+damage/157,damage,Damage type 157,editor-catalog-damage.json#/objects/93/name,伤害类型 157,保留原目录编号。
+damage/158,damage,Damage type 158,editor-catalog-damage.json#/objects/94/name,伤害类型 158,保留原目录编号。
+damage/159,damage,Damage type 159,editor-catalog-damage.json#/objects/95/name,伤害类型 159,保留原目录编号。
+damage/161,damage,Damage type 161,editor-catalog-damage.json#/objects/96/name,伤害类型 161,保留原目录编号。
+damage/163,damage,Damage type 163,editor-catalog-damage.json#/objects/97/name,伤害类型 163,保留原目录编号。
+damage/164,damage,Damage type 164,editor-catalog-damage.json#/objects/98/name,伤害类型 164,保留原目录编号。
+damage/166,damage,Damage type 166,editor-catalog-damage.json#/objects/99/name,伤害类型 166,保留原目录编号。
+damage/169,damage,Damage type 169,editor-catalog-damage.json#/objects/100/name,伤害类型 169,保留原目录编号。
+damage/175,damage,Damage type 175,editor-catalog-damage.json#/objects/101/name,伤害类型 175,保留原目录编号。
+damage/176,damage,Damage type 176,editor-catalog-damage.json#/objects/102/name,伤害类型 176,保留原目录编号。
+damage/178,damage,Damage type 178,editor-catalog-damage.json#/objects/103/name,伤害类型 178,保留原目录编号。
+damage/179,damage,Damage type 179,editor-catalog-damage.json#/objects/104/name,伤害类型 179,保留原目录编号。
+damage/182,damage,Damage type 182,editor-catalog-damage.json#/objects/105/name,伤害类型 182,保留原目录编号。
+damage/188,damage,Damage type 188,editor-catalog-damage.json#/objects/106/name,伤害类型 188,保留原目录编号。
+damage/189,damage,Damage type 189,editor-catalog-damage.json#/objects/107/name,伤害类型 189,保留原目录编号。
+damage/197,damage,Damage type 197,editor-catalog-damage.json#/objects/108/name,伤害类型 197,保留原目录编号。
+damage/199,damage,Damage type 199,editor-catalog-damage.json#/objects/109/name,伤害类型 199,保留原目录编号。
+damage/200,damage,Damage type 200,editor-catalog-damage.json#/objects/110/name,伤害类型 200,保留原目录编号。
+damage/201,damage,Damage type 201,editor-catalog-damage.json#/objects/111/name,伤害类型 201,保留原目录编号。
+damage/202,damage,Damage type 202,editor-catalog-damage.json#/objects/112/name,伤害类型 202,保留原目录编号。
+damage/203,damage,Damage type 203,editor-catalog-damage.json#/objects/113/name,伤害类型 203,保留原目录编号。
+damage/204,damage,Damage type 204,editor-catalog-damage.json#/objects/114/name,伤害类型 204,保留原目录编号。
+damage/205,damage,Damage type 205,editor-catalog-damage.json#/objects/115/name,伤害类型 205,保留原目录编号。
+damage/206,damage,Damage type 206,editor-catalog-damage.json#/objects/116/name,伤害类型 206,保留原目录编号。
+damage/208,damage,Damage type 208,editor-catalog-damage.json#/objects/117/name,伤害类型 208,保留原目录编号。
+damage/209,damage,Damage type 209,editor-catalog-damage.json#/objects/118/name,伤害类型 209,保留原目录编号。
+damage/210,damage,Damage type 210,editor-catalog-damage.json#/objects/119/name,伤害类型 210,保留原目录编号。
+damage/211,damage,Damage type 211,editor-catalog-damage.json#/objects/120/name,伤害类型 211,保留原目录编号。
+damage/212,damage,Damage type 212,editor-catalog-damage.json#/objects/121/name,伤害类型 212,保留原目录编号。
+damage/213,damage,Damage type 213,editor-catalog-damage.json#/objects/122/name,伤害类型 213,保留原目录编号。
+damage/215,damage,Damage type 215,editor-catalog-damage.json#/objects/123/name,伤害类型 215,保留原目录编号。
+damage/216,damage,Damage type 216,editor-catalog-damage.json#/objects/124/name,伤害类型 216,保留原目录编号。
+damage/218,damage,Damage type 218,editor-catalog-damage.json#/objects/125/name,伤害类型 218,保留原目录编号。
+damage/220,damage,Damage type 220,editor-catalog-damage.json#/objects/126/name,伤害类型 220,保留原目录编号。
+damage/222,damage,Damage type 222,editor-catalog-damage.json#/objects/127/name,伤害类型 222,保留原目录编号。
+damage/225,damage,Damage type 225,editor-catalog-damage.json#/objects/128/name,伤害类型 225,保留原目录编号。
+damage/226,damage,Damage type 226,editor-catalog-damage.json#/objects/129/name,伤害类型 226,保留原目录编号。
+damage/227,damage,Damage type 227,editor-catalog-damage.json#/objects/130/name,伤害类型 227,保留原目录编号。
+damage/228,damage,Damage type 228,editor-catalog-damage.json#/objects/131/name,伤害类型 228,保留原目录编号。
+damage/232,damage,Damage type 232,editor-catalog-damage.json#/objects/132/name,伤害类型 232,保留原目录编号。
+damage/234,damage,Damage type 234,editor-catalog-damage.json#/objects/133/name,伤害类型 234,保留原目录编号。
+damage/235,damage,Damage type 235,editor-catalog-damage.json#/objects/134/name,伤害类型 235,保留原目录编号。
+damage/237,damage,Damage type 237,editor-catalog-damage.json#/objects/135/name,伤害类型 237,保留原目录编号。
+damage/239,damage,Damage type 239,editor-catalog-damage.json#/objects/136/name,伤害类型 239,保留原目录编号。
+damage/240,damage,Damage type 240,editor-catalog-damage.json#/objects/137/name,伤害类型 240,保留原目录编号。
+damage/244,damage,Damage type 244,editor-catalog-damage.json#/objects/138/name,伤害类型 244,保留原目录编号。
+damage/245,damage,Damage type 245,editor-catalog-damage.json#/objects/139/name,伤害类型 245,保留原目录编号。
+damage/248,damage,Damage type 248,editor-catalog-damage.json#/objects/140/name,伤害类型 248,保留原目录编号。
+damage/249,damage,Damage type 249,editor-catalog-damage.json#/objects/141/name,伤害类型 249,保留原目录编号。
+damage/251,damage,Damage type 251,editor-catalog-damage.json#/objects/142/name,伤害类型 251,保留原目录编号。
+damage/252,damage,Damage type 252,editor-catalog-damage.json#/objects/143/name,伤害类型 252,保留原目录编号。
+damage/254,damage,Damage type 254,editor-catalog-damage.json#/objects/144/name,伤害类型 254,保留原目录编号。
+damage/255,damage,Damage type 255,editor-catalog-damage.json#/objects/145/name,伤害类型 255,保留原目录编号。
+damage/260,damage,Damage type 260,editor-catalog-damage.json#/objects/146/name,伤害类型 260,保留原目录编号。
+damage/261,damage,Damage type 261,editor-catalog-damage.json#/objects/147/name,伤害类型 261,保留原目录编号。
+damage/262,damage,Damage type 262,editor-catalog-damage.json#/objects/148/name,伤害类型 262,保留原目录编号。
+damage/263,damage,Damage type 263,editor-catalog-damage.json#/objects/149/name,伤害类型 263,保留原目录编号。
+damage/264,damage,Damage type 264,editor-catalog-damage.json#/objects/150/name,伤害类型 264,保留原目录编号。
+damage/265,damage,Damage type 265,editor-catalog-damage.json#/objects/151/name,伤害类型 265,保留原目录编号。
+damage/266,damage,Damage type 266,editor-catalog-damage.json#/objects/152/name,伤害类型 266,保留原目录编号。
+damage/267,damage,Damage type 267,editor-catalog-damage.json#/objects/153/name,伤害类型 267,保留原目录编号。
+damage/270,damage,Damage type 270,editor-catalog-damage.json#/objects/154/name,伤害类型 270,保留原目录编号。
+damage/272,damage,Damage type 272,editor-catalog-damage.json#/objects/155/name,伤害类型 272,保留原目录编号。
+damage/274,damage,Damage type 274,editor-catalog-damage.json#/objects/156/name,伤害类型 274,保留原目录编号。
+damage/276,damage,Damage type 276,editor-catalog-damage.json#/objects/157/name,伤害类型 276,保留原目录编号。
+damage/277,damage,Damage type 277,editor-catalog-damage.json#/objects/158/name,伤害类型 277,保留原目录编号。
+damage/279,damage,Damage type 279,editor-catalog-damage.json#/objects/159/name,伤害类型 279,保留原目录编号。
+damage/280,damage,Damage type 280,editor-catalog-damage.json#/objects/160/name,伤害类型 280,保留原目录编号。
+damage/281,damage,Damage type 281,editor-catalog-damage.json#/objects/161/name,伤害类型 281,保留原目录编号。
+damage/288,damage,Damage type 288,editor-catalog-damage.json#/objects/162/name,伤害类型 288,保留原目录编号。
+damage/289,damage,Damage type 289,editor-catalog-damage.json#/objects/163/name,伤害类型 289,保留原目录编号。
+damage/291,damage,Damage type 291,editor-catalog-damage.json#/objects/164/name,伤害类型 291,保留原目录编号。
+damage/292,damage,Damage type 292,editor-catalog-damage.json#/objects/165/name,伤害类型 292,保留原目录编号。
+damage/293,damage,Damage type 293,editor-catalog-damage.json#/objects/166/name,伤害类型 293,保留原目录编号。
+damage/294,damage,Damage type 294,editor-catalog-damage.json#/objects/167/name,伤害类型 294,保留原目录编号。
+damage/295,damage,Damage type 295,editor-catalog-damage.json#/objects/168/name,伤害类型 295,保留原目录编号。
+damage/296,damage,Damage type 296,editor-catalog-damage.json#/objects/169/name,伤害类型 296,保留原目录编号。
+damage/297,damage,Damage type 297,editor-catalog-damage.json#/objects/170/name,伤害类型 297,保留原目录编号。
+damage/298,damage,Damage type 298,editor-catalog-damage.json#/objects/171/name,伤害类型 298,保留原目录编号。
+damage/300,damage,Damage type 300,editor-catalog-damage.json#/objects/172/name,伤害类型 300,保留原目录编号。
+damage/303,damage,Damage type 303,editor-catalog-damage.json#/objects/173/name,伤害类型 303,保留原目录编号。
+damage/305,damage,Damage type 305,editor-catalog-damage.json#/objects/174/name,伤害类型 305,保留原目录编号。
+damage/306,damage,Damage type 306,editor-catalog-damage.json#/objects/175/name,伤害类型 306,保留原目录编号。
+damage/308,damage,Damage type 308,editor-catalog-damage.json#/objects/176/name,伤害类型 308,保留原目录编号。
+damage/309,damage,Damage type 309,editor-catalog-damage.json#/objects/177/name,伤害类型 309,保留原目录编号。
+damage/311,damage,Damage type 311,editor-catalog-damage.json#/objects/178/name,伤害类型 311,保留原目录编号。
+damage/312,damage,Damage type 312,editor-catalog-damage.json#/objects/179/name,伤害类型 312,保留原目录编号。
+damage/313,damage,Damage type 313,editor-catalog-damage.json#/objects/180/name,伤害类型 313,保留原目录编号。
+damage/314,damage,Damage type 314,editor-catalog-damage.json#/objects/181/name,伤害类型 314,保留原目录编号。
+damage/315,damage,Damage type 315,editor-catalog-damage.json#/objects/182/name,伤害类型 315,保留原目录编号。
+damage/316,damage,Damage type 316,editor-catalog-damage.json#/objects/183/name,伤害类型 316,保留原目录编号。
+damage/318,damage,Damage type 318,editor-catalog-damage.json#/objects/184/name,伤害类型 318,保留原目录编号。
+damage/319,damage,Damage type 319,editor-catalog-damage.json#/objects/185/name,伤害类型 319,保留原目录编号。
+damage/320,damage,Damage type 320,editor-catalog-damage.json#/objects/186/name,伤害类型 320,保留原目录编号。
+damage/321,damage,Damage type 321,editor-catalog-damage.json#/objects/187/name,伤害类型 321,保留原目录编号。
+damage/324,damage,Damage type 324,editor-catalog-damage.json#/objects/188/name,伤害类型 324,保留原目录编号。
+damage/325,damage,Damage type 325,editor-catalog-damage.json#/objects/189/name,伤害类型 325,保留原目录编号。
+damage/326,damage,Damage type 326,editor-catalog-damage.json#/objects/190/name,伤害类型 326,保留原目录编号。
+damage/327,damage,Damage type 327,editor-catalog-damage.json#/objects/191/name,伤害类型 327,保留原目录编号。
+damage/328,damage,Damage type 328,editor-catalog-damage.json#/objects/192/name,伤害类型 328,保留原目录编号。
+damage/330,damage,Damage type 330,editor-catalog-damage.json#/objects/193/name,伤害类型 330,保留原目录编号。
+damage/331,damage,Damage type 331,editor-catalog-damage.json#/objects/194/name,伤害类型 331,保留原目录编号。
+damage/335,damage,Damage type 335,editor-catalog-damage.json#/objects/195/name,伤害类型 335,保留原目录编号。
+damage/336,damage,Damage type 336,editor-catalog-damage.json#/objects/196/name,伤害类型 336,保留原目录编号。
+damage/337,damage,Damage type 337,editor-catalog-damage.json#/objects/197/name,伤害类型 337,保留原目录编号。
+damage/338,damage,Damage type 338,editor-catalog-damage.json#/objects/198/name,伤害类型 338,保留原目录编号。
+damage/339,damage,Damage type 339,editor-catalog-damage.json#/objects/199/name,伤害类型 339,保留原目录编号。
+damage/340,damage,Damage type 340,editor-catalog-damage.json#/objects/200/name,伤害类型 340,保留原目录编号。
+damage/341,damage,Damage type 341,editor-catalog-damage.json#/objects/201/name,伤害类型 341,保留原目录编号。
+damage/342,damage,Damage type 342,editor-catalog-damage.json#/objects/202/name,伤害类型 342,保留原目录编号。
+damage/343,damage,Damage type 343,editor-catalog-damage.json#/objects/203/name,伤害类型 343,保留原目录编号。
+damage/344,damage,Damage type 344,editor-catalog-damage.json#/objects/204/name,伤害类型 344,保留原目录编号。
+damage/345,damage,Damage type 345,editor-catalog-damage.json#/objects/205/name,伤害类型 345,保留原目录编号。
+damage/346,damage,Damage type 346,editor-catalog-damage.json#/objects/206/name,伤害类型 346,保留原目录编号。
+damage/347,damage,Damage type 347,editor-catalog-damage.json#/objects/207/name,伤害类型 347,保留原目录编号。
+damage/348,damage,Damage type 348,editor-catalog-damage.json#/objects/208/name,伤害类型 348,保留原目录编号。
+damage/349,damage,Damage type 349,editor-catalog-damage.json#/objects/209/name,伤害类型 349,保留原目录编号。
+damage/350,damage,Damage type 350,editor-catalog-damage.json#/objects/210/name,伤害类型 350,保留原目录编号。
+damage/351,damage,Damage type 351,editor-catalog-damage.json#/objects/211/name,伤害类型 351,保留原目录编号。
+damage/352,damage,Damage type 352,editor-catalog-damage.json#/objects/212/name,伤害类型 352,保留原目录编号。
+damage/353,damage,Damage type 353,editor-catalog-damage.json#/objects/213/name,伤害类型 353,保留原目录编号。
+damage/355,damage,Damage type 355,editor-catalog-damage.json#/objects/214/name,伤害类型 355,保留原目录编号。
+damage/356,damage,Damage type 356,editor-catalog-damage.json#/objects/215/name,伤害类型 356,保留原目录编号。
+damage/357,damage,Damage type 357,editor-catalog-damage.json#/objects/216/name,伤害类型 357,保留原目录编号。
+damage/358,damage,Damage type 358,editor-catalog-damage.json#/objects/217/name,伤害类型 358,保留原目录编号。
+damage/359,damage,Damage type 359,editor-catalog-damage.json#/objects/218/name,伤害类型 359,保留原目录编号。
+damage/360,damage,Damage type 360,editor-catalog-damage.json#/objects/219/name,伤害类型 360,保留原目录编号。
+damage/362,damage,Damage type 362,editor-catalog-damage.json#/objects/220/name,伤害类型 362,保留原目录编号。
+damage/363,damage,Damage type 363,editor-catalog-damage.json#/objects/221/name,伤害类型 363,保留原目录编号。
+damage/364,damage,Damage type 364,editor-catalog-damage.json#/objects/222/name,伤害类型 364,保留原目录编号。
+damage/366,damage,Damage type 366,editor-catalog-damage.json#/objects/223/name,伤害类型 366,保留原目录编号。
+damage/367,damage,Damage type 367,editor-catalog-damage.json#/objects/224/name,伤害类型 367,保留原目录编号。
+damage/370,damage,Damage type 370,editor-catalog-damage.json#/objects/225/name,伤害类型 370,保留原目录编号。
+damage/371,damage,Damage type 371,editor-catalog-damage.json#/objects/226/name,伤害类型 371,保留原目录编号。
+damage/373,damage,Damage type 373,editor-catalog-damage.json#/objects/227/name,伤害类型 373,保留原目录编号。
+damage/374,damage,Damage type 374,editor-catalog-damage.json#/objects/228/name,伤害类型 374,保留原目录编号。
+damage/375,damage,Damage type 375,editor-catalog-damage.json#/objects/229/name,伤害类型 375,保留原目录编号。
+damage/376,damage,Damage type 376,editor-catalog-damage.json#/objects/230/name,伤害类型 376,保留原目录编号。
+damage/379,damage,Damage type 379,editor-catalog-damage.json#/objects/231/name,伤害类型 379,保留原目录编号。
+damage/380,damage,Damage type 380,editor-catalog-damage.json#/objects/232/name,伤害类型 380,保留原目录编号。
+damage/381,damage,Damage type 381,editor-catalog-damage.json#/objects/233/name,伤害类型 381,保留原目录编号。
+damage/382,damage,Damage type 382,editor-catalog-damage.json#/objects/234/name,伤害类型 382,保留原目录编号。
+damage/383,damage,Damage type 383,editor-catalog-damage.json#/objects/235/name,伤害类型 383,保留原目录编号。
+damage/384,damage,Damage type 384,editor-catalog-damage.json#/objects/236/name,伤害类型 384,保留原目录编号。
+damage/388,damage,Damage type 388,editor-catalog-damage.json#/objects/237/name,伤害类型 388,保留原目录编号。
+damage/390,damage,Damage type 390,editor-catalog-damage.json#/objects/238/name,伤害类型 390,保留原目录编号。
+damage/391,damage,Damage type 391,editor-catalog-damage.json#/objects/239/name,伤害类型 391,保留原目录编号。
+damage/392,damage,Damage type 392,editor-catalog-damage.json#/objects/240/name,伤害类型 392,保留原目录编号。
+damage/394,damage,Damage type 394,editor-catalog-damage.json#/objects/241/name,伤害类型 394,保留原目录编号。
+damage/395,damage,Damage type 395,editor-catalog-damage.json#/objects/242/name,伤害类型 395,保留原目录编号。
+damage/396,damage,Damage type 396,editor-catalog-damage.json#/objects/243/name,伤害类型 396,保留原目录编号。
+damage/397,damage,Damage type 397,editor-catalog-damage.json#/objects/244/name,伤害类型 397,保留原目录编号。
+damage/398,damage,Damage type 398,editor-catalog-damage.json#/objects/245/name,伤害类型 398,保留原目录编号。
+damage/401,damage,Damage type 401,editor-catalog-damage.json#/objects/246/name,伤害类型 401,保留原目录编号。
+damage/403,damage,Damage type 403,editor-catalog-damage.json#/objects/247/name,伤害类型 403,保留原目录编号。
+damage/404,damage,Damage type 404,editor-catalog-damage.json#/objects/248/name,伤害类型 404,保留原目录编号。
+damage/406,damage,Damage type 406,editor-catalog-damage.json#/objects/249/name,伤害类型 406,保留原目录编号。
+damage/407,damage,Damage type 407,editor-catalog-damage.json#/objects/250/name,伤害类型 407,保留原目录编号。
+damage/408,damage,Damage type 408,editor-catalog-damage.json#/objects/251/name,伤害类型 408,保留原目录编号。
+damage/409,damage,Damage type 409,editor-catalog-damage.json#/objects/252/name,伤害类型 409,保留原目录编号。
+damage/410,damage,Damage type 410,editor-catalog-damage.json#/objects/253/name,伤害类型 410,保留原目录编号。
+damage/411,damage,Damage type 411,editor-catalog-damage.json#/objects/254/name,伤害类型 411,保留原目录编号。
+damage/413,damage,Damage type 413,editor-catalog-damage.json#/objects/255/name,伤害类型 413,保留原目录编号。
+damage/415,damage,Damage type 415,editor-catalog-damage.json#/objects/256/name,伤害类型 415,保留原目录编号。
+damage/416,damage,Damage type 416,editor-catalog-damage.json#/objects/257/name,伤害类型 416,保留原目录编号。
+damage/418,damage,Damage type 418,editor-catalog-damage.json#/objects/258/name,伤害类型 418,保留原目录编号。
+damage/419,damage,Damage type 419,editor-catalog-damage.json#/objects/259/name,伤害类型 419,保留原目录编号。
+damage/421,damage,Damage type 421,editor-catalog-damage.json#/objects/260/name,伤害类型 421,保留原目录编号。
+damage/422,damage,Damage type 422,editor-catalog-damage.json#/objects/261/name,伤害类型 422,保留原目录编号。
+damage/424,damage,Damage type 424,editor-catalog-damage.json#/objects/262/name,伤害类型 424,保留原目录编号。
+damage/425,damage,Damage type 425,editor-catalog-damage.json#/objects/263/name,伤害类型 425,保留原目录编号。
+damage/427,damage,Damage type 427,editor-catalog-damage.json#/objects/264/name,伤害类型 427,保留原目录编号。
+damage/428,damage,Damage type 428,editor-catalog-damage.json#/objects/265/name,伤害类型 428,保留原目录编号。
+damage/431,damage,Damage type 431,editor-catalog-damage.json#/objects/266/name,伤害类型 431,保留原目录编号。
+damage/432,damage,Damage type 432,editor-catalog-damage.json#/objects/267/name,伤害类型 432,保留原目录编号。
+damage/433,damage,Damage type 433,editor-catalog-damage.json#/objects/268/name,伤害类型 433,保留原目录编号。
+damage/435,damage,Damage type 435,editor-catalog-damage.json#/objects/269/name,伤害类型 435,保留原目录编号。
+damage/436,damage,Damage type 436,editor-catalog-damage.json#/objects/270/name,伤害类型 436,保留原目录编号。
+damage/437,damage,Damage type 437,editor-catalog-damage.json#/objects/271/name,伤害类型 437,保留原目录编号。
+damage/438,damage,Damage type 438,editor-catalog-damage.json#/objects/272/name,伤害类型 438,保留原目录编号。
+damage/439,damage,Damage type 439,editor-catalog-damage.json#/objects/273/name,伤害类型 439,保留原目录编号。
+damage/442,damage,Damage type 442,editor-catalog-damage.json#/objects/274/name,伤害类型 442,保留原目录编号。
+damage/443,damage,Damage type 443,editor-catalog-damage.json#/objects/275/name,伤害类型 443,保留原目录编号。
+damage/444,damage,Damage type 444,editor-catalog-damage.json#/objects/276/name,伤害类型 444,保留原目录编号。
+damage/445,damage,Damage type 445,editor-catalog-damage.json#/objects/277/name,伤害类型 445,保留原目录编号。
+damage/446,damage,Damage type 446,editor-catalog-damage.json#/objects/278/name,伤害类型 446,保留原目录编号。
+damage/447,damage,Damage type 447,editor-catalog-damage.json#/objects/279/name,伤害类型 447,保留原目录编号。
+damage/448,damage,Damage type 448,editor-catalog-damage.json#/objects/280/name,伤害类型 448,保留原目录编号。
+damage/449,damage,Damage type 449,editor-catalog-damage.json#/objects/281/name,伤害类型 449,保留原目录编号。
+damage/451,damage,Damage type 451,editor-catalog-damage.json#/objects/282/name,伤害类型 451,保留原目录编号。
+damage/453,damage,Damage type 453,editor-catalog-damage.json#/objects/283/name,伤害类型 453,保留原目录编号。
+damage/454,damage,Damage type 454,editor-catalog-damage.json#/objects/284/name,伤害类型 454,保留原目录编号。
+damage/455,damage,Damage type 455,editor-catalog-damage.json#/objects/285/name,伤害类型 455,保留原目录编号。
+damage/456,damage,Damage type 456,editor-catalog-damage.json#/objects/286/name,伤害类型 456,保留原目录编号。
+damage/457,damage,Damage type 457,editor-catalog-damage.json#/objects/287/name,伤害类型 457,保留原目录编号。
+damage/458,damage,Damage type 458,editor-catalog-damage.json#/objects/288/name,伤害类型 458,保留原目录编号。
+damage/459,damage,Damage type 459,editor-catalog-damage.json#/objects/289/name,伤害类型 459,保留原目录编号。
+damage/460,damage,Damage type 460,editor-catalog-damage.json#/objects/290/name,伤害类型 460,保留原目录编号。
+damage/461,damage,Damage type 461,editor-catalog-damage.json#/objects/291/name,伤害类型 461,保留原目录编号。
+damage/462,damage,Damage type 462,editor-catalog-damage.json#/objects/292/name,伤害类型 462,保留原目录编号。
+damage/464,damage,Damage type 464,editor-catalog-damage.json#/objects/293/name,伤害类型 464,保留原目录编号。
+damage/466,damage,Damage type 466,editor-catalog-damage.json#/objects/294/name,伤害类型 466,保留原目录编号。
+damage/467,damage,Damage type 467,editor-catalog-damage.json#/objects/295/name,伤害类型 467,保留原目录编号。
+damage/468,damage,Damage type 468,editor-catalog-damage.json#/objects/296/name,伤害类型 468,保留原目录编号。
+damage/470,damage,Damage type 470,editor-catalog-damage.json#/objects/297/name,伤害类型 470,保留原目录编号。
+damage/471,damage,Damage type 471,editor-catalog-damage.json#/objects/298/name,伤害类型 471,保留原目录编号。
+damage/473,damage,Damage type 473,editor-catalog-damage.json#/objects/299/name,伤害类型 473,保留原目录编号。
+damage/479,damage,Damage type 479,editor-catalog-damage.json#/objects/300/name,伤害类型 479,保留原目录编号。
+damage/480,damage,Damage type 480,editor-catalog-damage.json#/objects/301/name,伤害类型 480,保留原目录编号。
+damage/483,damage,Damage type 483,editor-catalog-damage.json#/objects/302/name,伤害类型 483,保留原目录编号。
+damage/484,damage,Damage type 484,editor-catalog-damage.json#/objects/303/name,伤害类型 484,保留原目录编号。
+damage/490,damage,Damage type 490,editor-catalog-damage.json#/objects/304/name,伤害类型 490,保留原目录编号。
+damage/492,damage,Damage type 492,editor-catalog-damage.json#/objects/305/name,伤害类型 492,保留原目录编号。
+damage/497,damage,Damage type 497,editor-catalog-damage.json#/objects/306/name,伤害类型 497,保留原目录编号。
+damage/500,damage,Damage type 500,editor-catalog-damage.json#/objects/307/name,伤害类型 500,保留原目录编号。
+damage/501,damage,Damage type 501,editor-catalog-damage.json#/objects/308/name,伤害类型 501,保留原目录编号。
+damage/503,damage,Damage type 503,editor-catalog-damage.json#/objects/309/name,伤害类型 503,保留原目录编号。
+damage/507,damage,Damage type 507,editor-catalog-damage.json#/objects/310/name,伤害类型 507,保留原目录编号。
+damage/508,damage,Damage type 508,editor-catalog-damage.json#/objects/311/name,伤害类型 508,保留原目录编号。
+damage/509,damage,Damage type 509,editor-catalog-damage.json#/objects/312/name,伤害类型 509,保留原目录编号。
+damage/510,damage,Damage type 510,editor-catalog-damage.json#/objects/313/name,伤害类型 510,保留原目录编号。
+damage/513,damage,Damage type 513,editor-catalog-damage.json#/objects/314/name,伤害类型 513,保留原目录编号。
+damage/519,damage,Damage type 519,editor-catalog-damage.json#/objects/315/name,伤害类型 519,保留原目录编号。
+damage/520,damage,Damage type 520,editor-catalog-damage.json#/objects/316/name,伤害类型 520,保留原目录编号。
+damage/521,damage,Damage type 521,editor-catalog-damage.json#/objects/317/name,伤害类型 521,保留原目录编号。
+damage/522,damage,Damage type 522,editor-catalog-damage.json#/objects/318/name,伤害类型 522,保留原目录编号。
+damage/523,damage,Damage type 523,editor-catalog-damage.json#/objects/319/name,伤害类型 523,保留原目录编号。
+damage/524,damage,Damage type 524,editor-catalog-damage.json#/objects/320/name,伤害类型 524,保留原目录编号。
+damage/525,damage,Damage type 525,editor-catalog-damage.json#/objects/321/name,伤害类型 525,保留原目录编号。
+damage/526,damage,Damage type 526,editor-catalog-damage.json#/objects/322/name,伤害类型 526,保留原目录编号。
+damage/527,damage,Damage type 527,editor-catalog-damage.json#/objects/323/name,伤害类型 527,保留原目录编号。
+damage/528,damage,Damage type 528,editor-catalog-damage.json#/objects/324/name,伤害类型 528,保留原目录编号。
+damage/529,damage,Damage type 529,editor-catalog-damage.json#/objects/325/name,伤害类型 529,保留原目录编号。
+damage/530,damage,Damage type 530,editor-catalog-damage.json#/objects/326/name,伤害类型 530,保留原目录编号。
+damage/531,damage,Damage type 531,editor-catalog-damage.json#/objects/327/name,伤害类型 531,保留原目录编号。
+damage/532,damage,Damage type 532,editor-catalog-damage.json#/objects/328/name,伤害类型 532,保留原目录编号。
+damage/534,damage,Damage type 534,editor-catalog-damage.json#/objects/329/name,伤害类型 534,保留原目录编号。
+damage/535,damage,Damage type 535,editor-catalog-damage.json#/objects/330/name,伤害类型 535,保留原目录编号。
+damage/536,damage,Damage type 536,editor-catalog-damage.json#/objects/331/name,伤害类型 536,保留原目录编号。
+damage/537,damage,Damage type 537,editor-catalog-damage.json#/objects/332/name,伤害类型 537,保留原目录编号。
+damage/538,damage,Damage type 538,editor-catalog-damage.json#/objects/333/name,伤害类型 538,保留原目录编号。
+damage/540,damage,Damage type 540,editor-catalog-damage.json#/objects/334/name,伤害类型 540,保留原目录编号。
+damage/541,damage,Damage type 541,editor-catalog-damage.json#/objects/335/name,伤害类型 541,保留原目录编号。
+damage/542,damage,Damage type 542,editor-catalog-damage.json#/objects/336/name,伤害类型 542,保留原目录编号。
+damage/543,damage,Damage type 543,editor-catalog-damage.json#/objects/337/name,伤害类型 543,保留原目录编号。
+damage/544,damage,Damage type 544,editor-catalog-damage.json#/objects/338/name,伤害类型 544,保留原目录编号。
+damage/545,damage,Damage type 545,editor-catalog-damage.json#/objects/339/name,伤害类型 545,保留原目录编号。
+damage/546,damage,Damage type 546,editor-catalog-damage.json#/objects/340/name,伤害类型 546,保留原目录编号。
+damage/548,damage,Damage type 548,editor-catalog-damage.json#/objects/341/name,伤害类型 548,保留原目录编号。
+damage/550,damage,Damage type 550,editor-catalog-damage.json#/objects/342/name,伤害类型 550,保留原目录编号。
+damage/551,damage,Damage type 551,editor-catalog-damage.json#/objects/343/name,伤害类型 551,保留原目录编号。
+damage/552,damage,Damage type 552,editor-catalog-damage.json#/objects/344/name,伤害类型 552,保留原目录编号。
+damage/553,damage,Damage type 553,editor-catalog-damage.json#/objects/345/name,伤害类型 553,保留原目录编号。
+damage/554,damage,Damage type 554,editor-catalog-damage.json#/objects/346/name,伤害类型 554,保留原目录编号。
+damage/557,damage,Damage type 557,editor-catalog-damage.json#/objects/347/name,伤害类型 557,保留原目录编号。
+damage/558,damage,Damage type 558,editor-catalog-damage.json#/objects/348/name,伤害类型 558,保留原目录编号。
+damage/559,damage,Damage type 559,editor-catalog-damage.json#/objects/349/name,伤害类型 559,保留原目录编号。
+damage/560,damage,Damage type 560,editor-catalog-damage.json#/objects/350/name,伤害类型 560,保留原目录编号。
+damage/562,damage,Damage type 562,editor-catalog-damage.json#/objects/351/name,伤害类型 562,保留原目录编号。
+damage/563,damage,Damage type 563,editor-catalog-damage.json#/objects/352/name,伤害类型 563,保留原目录编号。
+damage/578,damage,Damage type 578,editor-catalog-damage.json#/objects/353/name,伤害类型 578,保留原目录编号。
+damage/579,damage,Damage type 579,editor-catalog-damage.json#/objects/354/name,伤害类型 579,保留原目录编号。
+damage/636,damage,Damage type 636,editor-catalog-damage.json#/objects/355/name,伤害类型 636,保留原目录编号。
+damage/641,damage,Damage type 641,editor-catalog-damage.json#/objects/356/name,伤害类型 641,保留原目录编号。
+damage/643,damage,Damage type 643,editor-catalog-damage.json#/objects/357/name,伤害类型 643,保留原目录编号。
+damage/644,damage,Damage type 644,editor-catalog-damage.json#/objects/358/name,伤害类型 644,保留原目录编号。
+damage/645,damage,Damage type 645,editor-catalog-damage.json#/objects/359/name,伤害类型 645,保留原目录编号。
+damage/646,damage,Damage type 646,editor-catalog-damage.json#/objects/360/name,伤害类型 646,保留原目录编号。
+damage/649,damage,Damage type 649,editor-catalog-damage.json#/objects/361/name,伤害类型 649,保留原目录编号。
+damage/6,damage,Damage type 6,editor-catalog-damage.json#/objects/362/name,伤害类型 6,保留原目录编号。
+damage/11,damage,Damage type 11,editor-catalog-damage.json#/objects/363/name,伤害类型 11,保留原目录编号。
+damage/19,damage,Damage type 19,editor-catalog-damage.json#/objects/364/name,伤害类型 19,保留原目录编号。
+damage/23,damage,Damage type 23,editor-catalog-damage.json#/objects/365/name,伤害类型 23,保留原目录编号。
+damage/24,damage,Damage type 24,editor-catalog-damage.json#/objects/366/name,伤害类型 24,保留原目录编号。
+damage/25,damage,Damage type 25,editor-catalog-damage.json#/objects/367/name,伤害类型 25,保留原目录编号。
+damage/34,damage,Damage type 34,editor-catalog-damage.json#/objects/368/name,伤害类型 34,保留原目录编号。
+damage/35,damage,Damage type 35,editor-catalog-damage.json#/objects/369/name,伤害类型 35,保留原目录编号。
+damage/36,damage,Damage type 36,editor-catalog-damage.json#/objects/370/name,伤害类型 36,保留原目录编号。
+damage/37,damage,Damage type 37,editor-catalog-damage.json#/objects/371/name,伤害类型 37,保留原目录编号。
+damage/41,damage,Damage type 41,editor-catalog-damage.json#/objects/372/name,伤害类型 41,保留原目录编号。
+damage/45,damage,Damage type 45,editor-catalog-damage.json#/objects/373/name,伤害类型 45,保留原目录编号。
+damage/53,damage,Damage type 53,editor-catalog-damage.json#/objects/374/name,伤害类型 53,保留原目录编号。
+damage/55,damage,Damage type 55,editor-catalog-damage.json#/objects/375/name,伤害类型 55,保留原目录编号。
+damage/62,damage,Damage type 62,editor-catalog-damage.json#/objects/376/name,伤害类型 62,保留原目录编号。
+damage/68,damage,Damage type 68,editor-catalog-damage.json#/objects/377/name,伤害类型 68,保留原目录编号。
+damage/70,damage,Damage type 70,editor-catalog-damage.json#/objects/378/name,伤害类型 70,保留原目录编号。
+damage/72,damage,Damage type 72,editor-catalog-damage.json#/objects/379/name,伤害类型 72,保留原目录编号。
+damage/78,damage,Damage type 78,editor-catalog-damage.json#/objects/380/name,伤害类型 78,保留原目录编号。
+damage/79,damage,Damage type 79,editor-catalog-damage.json#/objects/381/name,伤害类型 79,保留原目录编号。
+damage/80,damage,Damage type 80,editor-catalog-damage.json#/objects/382/name,伤害类型 80,保留原目录编号。
+damage/81,damage,Damage type 81,editor-catalog-damage.json#/objects/383/name,伤害类型 81,保留原目录编号。
+damage/82,damage,Damage type 82,editor-catalog-damage.json#/objects/384/name,伤害类型 82,保留原目录编号。
+damage/84,damage,Damage type 84,editor-catalog-damage.json#/objects/385/name,伤害类型 84,保留原目录编号。
+damage/85,damage,Damage type 85,editor-catalog-damage.json#/objects/386/name,伤害类型 85,保留原目录编号。
+damage/86,damage,Damage type 86,editor-catalog-damage.json#/objects/387/name,伤害类型 86,保留原目录编号。
+damage/87,damage,Damage type 87,editor-catalog-damage.json#/objects/388/name,伤害类型 87,保留原目录编号。
+damage/88,damage,Damage type 88,editor-catalog-damage.json#/objects/389/name,伤害类型 88,保留原目录编号。
+damage/89,damage,Damage type 89,editor-catalog-damage.json#/objects/390/name,伤害类型 89,保留原目录编号。
+damage/98,damage,Damage type 98,editor-catalog-damage.json#/objects/391/name,伤害类型 98,保留原目录编号。
+damage/100,damage,Damage type 100,editor-catalog-damage.json#/objects/392/name,伤害类型 100,保留原目录编号。
+damage/101,damage,Damage type 101,editor-catalog-damage.json#/objects/393/name,伤害类型 101,保留原目录编号。
+damage/102,damage,Damage type 102,editor-catalog-damage.json#/objects/394/name,伤害类型 102,保留原目录编号。
+damage/103,damage,Damage type 103,editor-catalog-damage.json#/objects/395/name,伤害类型 103,保留原目录编号。
+damage/104,damage,Damage type 104,editor-catalog-damage.json#/objects/396/name,伤害类型 104,保留原目录编号。
+damage/106,damage,Damage type 106,editor-catalog-damage.json#/objects/397/name,伤害类型 106,保留原目录编号。
+damage/109,damage,Damage type 109,editor-catalog-damage.json#/objects/398/name,伤害类型 109,保留原目录编号。
+damage/110,damage,Damage type 110,editor-catalog-damage.json#/objects/399/name,伤害类型 110,保留原目录编号。
+damage/111,damage,Damage type 111,editor-catalog-damage.json#/objects/400/name,伤害类型 111,保留原目录编号。
+damage/112,damage,Damage type 112,editor-catalog-damage.json#/objects/401/name,伤害类型 112,保留原目录编号。
+damage/113,damage,Damage type 113,editor-catalog-damage.json#/objects/402/name,伤害类型 113,保留原目录编号。
+damage/115,damage,Damage type 115,editor-catalog-damage.json#/objects/403/name,伤害类型 115,保留原目录编号。
+damage/119,damage,Damage type 119,editor-catalog-damage.json#/objects/404/name,伤害类型 119,保留原目录编号。
+damage/120,damage,Damage type 120,editor-catalog-damage.json#/objects/405/name,伤害类型 120,保留原目录编号。
+damage/121,damage,Damage type 121,editor-catalog-damage.json#/objects/406/name,伤害类型 121,保留原目录编号。
+damage/122,damage,Damage type 122,editor-catalog-damage.json#/objects/407/name,伤害类型 122,保留原目录编号。
+damage/123,damage,Damage type 123,editor-catalog-damage.json#/objects/408/name,伤害类型 123,保留原目录编号。
+damage/124,damage,Damage type 124,editor-catalog-damage.json#/objects/409/name,伤害类型 124,保留原目录编号。
+damage/126,damage,Damage type 126,editor-catalog-damage.json#/objects/410/name,伤害类型 126,保留原目录编号。
+damage/128,damage,Damage type 128,editor-catalog-damage.json#/objects/411/name,伤害类型 128,保留原目录编号。
+damage/129,damage,Damage type 129,editor-catalog-damage.json#/objects/412/name,伤害类型 129,保留原目录编号。
+damage/131,damage,Damage type 131,editor-catalog-damage.json#/objects/413/name,伤害类型 131,保留原目录编号。
+damage/140,damage,Damage type 140,editor-catalog-damage.json#/objects/414/name,伤害类型 140,保留原目录编号。
+damage/144,damage,Damage type 144,editor-catalog-damage.json#/objects/415/name,伤害类型 144,保留原目录编号。
+damage/145,damage,Damage type 145,editor-catalog-damage.json#/objects/416/name,伤害类型 145,保留原目录编号。
+damage/146,damage,Damage type 146,editor-catalog-damage.json#/objects/417/name,伤害类型 146,保留原目录编号。
+damage/147,damage,Damage type 147,editor-catalog-damage.json#/objects/418/name,伤害类型 147,保留原目录编号。
+damage/148,damage,Damage type 148,editor-catalog-damage.json#/objects/419/name,伤害类型 148,保留原目录编号。
+damage/150,damage,Damage type 150,editor-catalog-damage.json#/objects/420/name,伤害类型 150,保留原目录编号。
+damage/151,damage,Damage type 151,editor-catalog-damage.json#/objects/421/name,伤害类型 151,保留原目录编号。
+damage/152,damage,Damage type 152,editor-catalog-damage.json#/objects/422/name,伤害类型 152,保留原目录编号。
+damage/154,damage,Damage type 154,editor-catalog-damage.json#/objects/423/name,伤害类型 154,保留原目录编号。
+damage/155,damage,Damage type 155,editor-catalog-damage.json#/objects/424/name,伤害类型 155,保留原目录编号。
+damage/160,damage,Damage type 160,editor-catalog-damage.json#/objects/425/name,伤害类型 160,保留原目录编号。
+damage/162,damage,Damage type 162,editor-catalog-damage.json#/objects/426/name,伤害类型 162,保留原目录编号。
+damage/165,damage,Damage type 165,editor-catalog-damage.json#/objects/427/name,伤害类型 165,保留原目录编号。
+damage/167,damage,Damage type 167,editor-catalog-damage.json#/objects/428/name,伤害类型 167,保留原目录编号。
+damage/168,damage,Damage type 168,editor-catalog-damage.json#/objects/429/name,伤害类型 168,保留原目录编号。
+damage/170,damage,Damage type 170,editor-catalog-damage.json#/objects/430/name,伤害类型 170,保留原目录编号。
+damage/171,damage,Damage type 171,editor-catalog-damage.json#/objects/431/name,伤害类型 171,保留原目录编号。
+damage/172,damage,Damage type 172,editor-catalog-damage.json#/objects/432/name,伤害类型 172,保留原目录编号。
+damage/173,damage,Damage type 173,editor-catalog-damage.json#/objects/433/name,伤害类型 173,保留原目录编号。
+damage/174,damage,Damage type 174,editor-catalog-damage.json#/objects/434/name,伤害类型 174,保留原目录编号。
+damage/177,damage,Damage type 177,editor-catalog-damage.json#/objects/435/name,伤害类型 177,保留原目录编号。
+damage/180,damage,Damage type 180,editor-catalog-damage.json#/objects/436/name,伤害类型 180,保留原目录编号。
+damage/181,damage,Damage type 181,editor-catalog-damage.json#/objects/437/name,伤害类型 181,保留原目录编号。
+damage/183,damage,Damage type 183,editor-catalog-damage.json#/objects/438/name,伤害类型 183,保留原目录编号。
+damage/184,damage,Damage type 184,editor-catalog-damage.json#/objects/439/name,伤害类型 184,保留原目录编号。
+damage/185,damage,Damage type 185,editor-catalog-damage.json#/objects/440/name,伤害类型 185,保留原目录编号。
+damage/186,damage,Damage type 186,editor-catalog-damage.json#/objects/441/name,伤害类型 186,保留原目录编号。
+damage/187,damage,Damage type 187,editor-catalog-damage.json#/objects/442/name,伤害类型 187,保留原目录编号。
+damage/190,damage,Damage type 190,editor-catalog-damage.json#/objects/443/name,伤害类型 190,保留原目录编号。
+damage/191,damage,Damage type 191,editor-catalog-damage.json#/objects/444/name,伤害类型 191,保留原目录编号。
+damage/192,damage,Damage type 192,editor-catalog-damage.json#/objects/445/name,伤害类型 192,保留原目录编号。
+damage/193,damage,Damage type 193,editor-catalog-damage.json#/objects/446/name,伤害类型 193,保留原目录编号。
+damage/194,damage,Damage type 194,editor-catalog-damage.json#/objects/447/name,伤害类型 194,保留原目录编号。
+damage/195,damage,Damage type 195,editor-catalog-damage.json#/objects/448/name,伤害类型 195,保留原目录编号。
+damage/196,damage,Damage type 196,editor-catalog-damage.json#/objects/449/name,伤害类型 196,保留原目录编号。
+damage/198,damage,Damage type 198,editor-catalog-damage.json#/objects/450/name,伤害类型 198,保留原目录编号。
+damage/207,damage,Damage type 207,editor-catalog-damage.json#/objects/451/name,伤害类型 207,保留原目录编号。
+damage/214,damage,Damage type 214,editor-catalog-damage.json#/objects/452/name,伤害类型 214,保留原目录编号。
+damage/217,damage,Damage type 217,editor-catalog-damage.json#/objects/453/name,伤害类型 217,保留原目录编号。
+damage/219,damage,Damage type 219,editor-catalog-damage.json#/objects/454/name,伤害类型 219,保留原目录编号。
+damage/221,damage,Damage type 221,editor-catalog-damage.json#/objects/455/name,伤害类型 221,保留原目录编号。
+damage/223,damage,Damage type 223,editor-catalog-damage.json#/objects/456/name,伤害类型 223,保留原目录编号。
+damage/224,damage,Damage type 224,editor-catalog-damage.json#/objects/457/name,伤害类型 224,保留原目录编号。
+damage/229,damage,Damage type 229,editor-catalog-damage.json#/objects/458/name,伤害类型 229,保留原目录编号。
+damage/230,damage,Damage type 230,editor-catalog-damage.json#/objects/459/name,伤害类型 230,保留原目录编号。
+damage/231,damage,Damage type 231,editor-catalog-damage.json#/objects/460/name,伤害类型 231,保留原目录编号。
+damage/233,damage,Damage type 233,editor-catalog-damage.json#/objects/461/name,伤害类型 233,保留原目录编号。
+damage/236,damage,Damage type 236,editor-catalog-damage.json#/objects/462/name,伤害类型 236,保留原目录编号。
+damage/238,damage,Damage type 238,editor-catalog-damage.json#/objects/463/name,伤害类型 238,保留原目录编号。
+damage/241,damage,Damage type 241,editor-catalog-damage.json#/objects/464/name,伤害类型 241,保留原目录编号。
+damage/242,damage,Damage type 242,editor-catalog-damage.json#/objects/465/name,伤害类型 242,保留原目录编号。
+damage/243,damage,Damage type 243,editor-catalog-damage.json#/objects/466/name,伤害类型 243,保留原目录编号。
+damage/246,damage,Damage type 246,editor-catalog-damage.json#/objects/467/name,伤害类型 246,保留原目录编号。
+damage/247,damage,Damage type 247,editor-catalog-damage.json#/objects/468/name,伤害类型 247,保留原目录编号。
+damage/250,damage,Damage type 250,editor-catalog-damage.json#/objects/469/name,伤害类型 250,保留原目录编号。
+damage/253,damage,Damage type 253,editor-catalog-damage.json#/objects/470/name,伤害类型 253,保留原目录编号。
+damage/256,damage,Damage type 256,editor-catalog-damage.json#/objects/471/name,伤害类型 256,保留原目录编号。
+damage/257,damage,Damage type 257,editor-catalog-damage.json#/objects/472/name,伤害类型 257,保留原目录编号。
+damage/258,damage,Damage type 258,editor-catalog-damage.json#/objects/473/name,伤害类型 258,保留原目录编号。
+damage/259,damage,Damage type 259,editor-catalog-damage.json#/objects/474/name,伤害类型 259,保留原目录编号。
+damage/268,damage,Damage type 268,editor-catalog-damage.json#/objects/475/name,伤害类型 268,保留原目录编号。
+damage/269,damage,Damage type 269,editor-catalog-damage.json#/objects/476/name,伤害类型 269,保留原目录编号。
+damage/271,damage,Damage type 271,editor-catalog-damage.json#/objects/477/name,伤害类型 271,保留原目录编号。
+damage/273,damage,Damage type 273,editor-catalog-damage.json#/objects/478/name,伤害类型 273,保留原目录编号。
+damage/275,damage,Damage type 275,editor-catalog-damage.json#/objects/479/name,伤害类型 275,保留原目录编号。
+damage/278,damage,Damage type 278,editor-catalog-damage.json#/objects/480/name,伤害类型 278,保留原目录编号。
+damage/282,damage,Damage type 282,editor-catalog-damage.json#/objects/481/name,伤害类型 282,保留原目录编号。
+damage/283,damage,Damage type 283,editor-catalog-damage.json#/objects/482/name,伤害类型 283,保留原目录编号。
+damage/284,damage,Damage type 284,editor-catalog-damage.json#/objects/483/name,伤害类型 284,保留原目录编号。
+damage/285,damage,Damage type 285,editor-catalog-damage.json#/objects/484/name,伤害类型 285,保留原目录编号。
+damage/286,damage,Damage type 286,editor-catalog-damage.json#/objects/485/name,伤害类型 286,保留原目录编号。
+damage/287,damage,Damage type 287,editor-catalog-damage.json#/objects/486/name,伤害类型 287,保留原目录编号。
+damage/290,damage,Damage type 290,editor-catalog-damage.json#/objects/487/name,伤害类型 290,保留原目录编号。
+damage/299,damage,Damage type 299,editor-catalog-damage.json#/objects/488/name,伤害类型 299,保留原目录编号。
+damage/301,damage,Damage type 301,editor-catalog-damage.json#/objects/489/name,伤害类型 301,保留原目录编号。
+damage/302,damage,Damage type 302,editor-catalog-damage.json#/objects/490/name,伤害类型 302,保留原目录编号。
+damage/304,damage,Damage type 304,editor-catalog-damage.json#/objects/491/name,伤害类型 304,保留原目录编号。
+damage/307,damage,Damage type 307,editor-catalog-damage.json#/objects/492/name,伤害类型 307,保留原目录编号。
+damage/310,damage,Damage type 310,editor-catalog-damage.json#/objects/493/name,伤害类型 310,保留原目录编号。
+damage/317,damage,Damage type 317,editor-catalog-damage.json#/objects/494/name,伤害类型 317,保留原目录编号。
+damage/322,damage,Damage type 322,editor-catalog-damage.json#/objects/495/name,伤害类型 322,保留原目录编号。
+damage/323,damage,Damage type 323,editor-catalog-damage.json#/objects/496/name,伤害类型 323,保留原目录编号。
+damage/329,damage,Damage type 329,editor-catalog-damage.json#/objects/497/name,伤害类型 329,保留原目录编号。
+damage/332,damage,Damage type 332,editor-catalog-damage.json#/objects/498/name,伤害类型 332,保留原目录编号。
+damage/333,damage,Damage type 333,editor-catalog-damage.json#/objects/499/name,伤害类型 333,保留原目录编号。
+damage/334,damage,Damage type 334,editor-catalog-damage.json#/objects/500/name,伤害类型 334,保留原目录编号。
+damage/354,damage,Damage type 354,editor-catalog-damage.json#/objects/501/name,伤害类型 354,保留原目录编号。
+damage/361,damage,Damage type 361,editor-catalog-damage.json#/objects/502/name,伤害类型 361,保留原目录编号。
+damage/365,damage,Damage type 365,editor-catalog-damage.json#/objects/503/name,伤害类型 365,保留原目录编号。
+damage/368,damage,Damage type 368,editor-catalog-damage.json#/objects/504/name,伤害类型 368,保留原目录编号。
+damage/369,damage,Damage type 369,editor-catalog-damage.json#/objects/505/name,伤害类型 369,保留原目录编号。
+damage/372,damage,Damage type 372,editor-catalog-damage.json#/objects/506/name,伤害类型 372,保留原目录编号。
+damage/377,damage,Damage type 377,editor-catalog-damage.json#/objects/507/name,伤害类型 377,保留原目录编号。
+damage/378,damage,Damage type 378,editor-catalog-damage.json#/objects/508/name,伤害类型 378,保留原目录编号。
+damage/385,damage,Damage type 385,editor-catalog-damage.json#/objects/509/name,伤害类型 385,保留原目录编号。
+damage/386,damage,Damage type 386,editor-catalog-damage.json#/objects/510/name,伤害类型 386,保留原目录编号。
+damage/387,damage,Damage type 387,editor-catalog-damage.json#/objects/511/name,伤害类型 387,保留原目录编号。
+damage/389,damage,Damage type 389,editor-catalog-damage.json#/objects/512/name,伤害类型 389,保留原目录编号。
+damage/393,damage,Damage type 393,editor-catalog-damage.json#/objects/513/name,伤害类型 393,保留原目录编号。
+damage/399,damage,Damage type 399,editor-catalog-damage.json#/objects/514/name,伤害类型 399,保留原目录编号。
+damage/400,damage,Damage type 400,editor-catalog-damage.json#/objects/515/name,伤害类型 400,保留原目录编号。
+damage/402,damage,Damage type 402,editor-catalog-damage.json#/objects/516/name,伤害类型 402,保留原目录编号。
+damage/405,damage,Damage type 405,editor-catalog-damage.json#/objects/517/name,伤害类型 405,保留原目录编号。
+damage/412,damage,Damage type 412,editor-catalog-damage.json#/objects/518/name,伤害类型 412,保留原目录编号。
+damage/414,damage,Damage type 414,editor-catalog-damage.json#/objects/519/name,伤害类型 414,保留原目录编号。
+damage/417,damage,Damage type 417,editor-catalog-damage.json#/objects/520/name,伤害类型 417,保留原目录编号。
+damage/420,damage,Damage type 420,editor-catalog-damage.json#/objects/521/name,伤害类型 420,保留原目录编号。
+damage/423,damage,Damage type 423,editor-catalog-damage.json#/objects/522/name,伤害类型 423,保留原目录编号。
+damage/426,damage,Damage type 426,editor-catalog-damage.json#/objects/523/name,伤害类型 426,保留原目录编号。
+damage/429,damage,Damage type 429,editor-catalog-damage.json#/objects/524/name,伤害类型 429,保留原目录编号。
+damage/430,damage,Damage type 430,editor-catalog-damage.json#/objects/525/name,伤害类型 430,保留原目录编号。
+damage/434,damage,Damage type 434,editor-catalog-damage.json#/objects/526/name,伤害类型 434,保留原目录编号。
+damage/440,damage,Damage type 440,editor-catalog-damage.json#/objects/527/name,伤害类型 440,保留原目录编号。
+damage/441,damage,Damage type 441,editor-catalog-damage.json#/objects/528/name,伤害类型 441,保留原目录编号。
+damage/450,damage,Damage type 450,editor-catalog-damage.json#/objects/529/name,伤害类型 450,保留原目录编号。
+damage/452,damage,Damage type 452,editor-catalog-damage.json#/objects/530/name,伤害类型 452,保留原目录编号。
+damage/463,damage,Damage type 463,editor-catalog-damage.json#/objects/531/name,伤害类型 463,保留原目录编号。
+damage/465,damage,Damage type 465,editor-catalog-damage.json#/objects/532/name,伤害类型 465,保留原目录编号。
+damage/469,damage,Damage type 469,editor-catalog-damage.json#/objects/533/name,伤害类型 469,保留原目录编号。
+damage/472,damage,Damage type 472,editor-catalog-damage.json#/objects/534/name,伤害类型 472,保留原目录编号。
+damage/474,damage,Damage type 474,editor-catalog-damage.json#/objects/535/name,伤害类型 474,保留原目录编号。
+damage/475,damage,Damage type 475,editor-catalog-damage.json#/objects/536/name,伤害类型 475,保留原目录编号。
+damage/476,damage,Damage type 476,editor-catalog-damage.json#/objects/537/name,伤害类型 476,保留原目录编号。
+damage/477,damage,Damage type 477,editor-catalog-damage.json#/objects/538/name,伤害类型 477,保留原目录编号。
+damage/478,damage,Damage type 478,editor-catalog-damage.json#/objects/539/name,伤害类型 478,保留原目录编号。
+damage/481,damage,Damage type 481,editor-catalog-damage.json#/objects/540/name,伤害类型 481,保留原目录编号。
+damage/482,damage,Damage type 482,editor-catalog-damage.json#/objects/541/name,伤害类型 482,保留原目录编号。
+damage/485,damage,Damage type 485,editor-catalog-damage.json#/objects/542/name,伤害类型 485,保留原目录编号。
+damage/486,damage,Damage type 486,editor-catalog-damage.json#/objects/543/name,伤害类型 486,保留原目录编号。
+damage/487,damage,Damage type 487,editor-catalog-damage.json#/objects/544/name,伤害类型 487,保留原目录编号。
+damage/488,damage,Damage type 488,editor-catalog-damage.json#/objects/545/name,伤害类型 488,保留原目录编号。
+damage/489,damage,Damage type 489,editor-catalog-damage.json#/objects/546/name,伤害类型 489,保留原目录编号。
+damage/491,damage,Damage type 491,editor-catalog-damage.json#/objects/547/name,伤害类型 491,保留原目录编号。
+damage/493,damage,Damage type 493,editor-catalog-damage.json#/objects/548/name,伤害类型 493,保留原目录编号。
+damage/494,damage,Damage type 494,editor-catalog-damage.json#/objects/549/name,伤害类型 494,保留原目录编号。
+damage/495,damage,Damage type 495,editor-catalog-damage.json#/objects/550/name,伤害类型 495,保留原目录编号。
+damage/496,damage,Damage type 496,editor-catalog-damage.json#/objects/551/name,伤害类型 496,保留原目录编号。
+damage/498,damage,Damage type 498,editor-catalog-damage.json#/objects/552/name,伤害类型 498,保留原目录编号。
+damage/499,damage,Damage type 499,editor-catalog-damage.json#/objects/553/name,伤害类型 499,保留原目录编号。
+damage/502,damage,Damage type 502,editor-catalog-damage.json#/objects/554/name,伤害类型 502,保留原目录编号。
+damage/504,damage,Damage type 504,editor-catalog-damage.json#/objects/555/name,伤害类型 504,保留原目录编号。
+damage/505,damage,Damage type 505,editor-catalog-damage.json#/objects/556/name,伤害类型 505,保留原目录编号。
+damage/506,damage,Damage type 506,editor-catalog-damage.json#/objects/557/name,伤害类型 506,保留原目录编号。
+damage/511,damage,Damage type 511,editor-catalog-damage.json#/objects/558/name,伤害类型 511,保留原目录编号。
+damage/512,damage,Damage type 512,editor-catalog-damage.json#/objects/559/name,伤害类型 512,保留原目录编号。
+damage/514,damage,Damage type 514,editor-catalog-damage.json#/objects/560/name,伤害类型 514,保留原目录编号。
+damage/515,damage,Damage type 515,editor-catalog-damage.json#/objects/561/name,伤害类型 515,保留原目录编号。
+damage/516,damage,Damage type 516,editor-catalog-damage.json#/objects/562/name,伤害类型 516,保留原目录编号。
+damage/517,damage,Damage type 517,editor-catalog-damage.json#/objects/563/name,伤害类型 517,保留原目录编号。
+damage/518,damage,Damage type 518,editor-catalog-damage.json#/objects/564/name,伤害类型 518,保留原目录编号。
+damage/533,damage,Damage type 533,editor-catalog-damage.json#/objects/565/name,伤害类型 533,保留原目录编号。
+damage/539,damage,Damage type 539,editor-catalog-damage.json#/objects/566/name,伤害类型 539,保留原目录编号。
+damage/547,damage,Damage type 547,editor-catalog-damage.json#/objects/567/name,伤害类型 547,保留原目录编号。
+damage/549,damage,Damage type 549,editor-catalog-damage.json#/objects/568/name,伤害类型 549,保留原目录编号。
+damage/555,damage,Damage type 555,editor-catalog-damage.json#/objects/569/name,伤害类型 555,保留原目录编号。
+damage/556,damage,Damage type 556,editor-catalog-damage.json#/objects/570/name,伤害类型 556,保留原目录编号。
+damage/561,damage,Damage type 561,editor-catalog-damage.json#/objects/571/name,伤害类型 561,保留原目录编号。
+damage/564,damage,Damage type 564,editor-catalog-damage.json#/objects/572/name,伤害类型 564,保留原目录编号。
+damage/565,damage,Damage type 565,editor-catalog-damage.json#/objects/573/name,伤害类型 565,保留原目录编号。
+damage/566,damage,Damage type 566,editor-catalog-damage.json#/objects/574/name,伤害类型 566,保留原目录编号。
+damage/567,damage,Damage type 567,editor-catalog-damage.json#/objects/575/name,伤害类型 567,保留原目录编号。
+damage/568,damage,Damage type 568,editor-catalog-damage.json#/objects/576/name,伤害类型 568,保留原目录编号。
+damage/569,damage,Damage type 569,editor-catalog-damage.json#/objects/577/name,伤害类型 569,保留原目录编号。
+damage/570,damage,Damage type 570,editor-catalog-damage.json#/objects/578/name,伤害类型 570,保留原目录编号。
+damage/571,damage,Damage type 571,editor-catalog-damage.json#/objects/579/name,伤害类型 571,保留原目录编号。
+damage/572,damage,Damage type 572,editor-catalog-damage.json#/objects/580/name,伤害类型 572,保留原目录编号。
+damage/573,damage,Damage type 573,editor-catalog-damage.json#/objects/581/name,伤害类型 573,保留原目录编号。
+damage/574,damage,Damage type 574,editor-catalog-damage.json#/objects/582/name,伤害类型 574,保留原目录编号。
+damage/575,damage,Damage type 575,editor-catalog-damage.json#/objects/583/name,伤害类型 575,保留原目录编号。
+damage/576,damage,Damage type 576,editor-catalog-damage.json#/objects/584/name,伤害类型 576,保留原目录编号。
+damage/577,damage,Damage type 577,editor-catalog-damage.json#/objects/585/name,伤害类型 577,保留原目录编号。
+damage/580,damage,Damage type 580,editor-catalog-damage.json#/objects/586/name,伤害类型 580,保留原目录编号。
+damage/581,damage,Damage type 581,editor-catalog-damage.json#/objects/587/name,伤害类型 581,保留原目录编号。
+damage/582,damage,Damage type 582,editor-catalog-damage.json#/objects/588/name,伤害类型 582,保留原目录编号。
+damage/583,damage,Damage type 583,editor-catalog-damage.json#/objects/589/name,伤害类型 583,保留原目录编号。
+damage/584,damage,Damage type 584,editor-catalog-damage.json#/objects/590/name,伤害类型 584,保留原目录编号。
+damage/585,damage,Damage type 585,editor-catalog-damage.json#/objects/591/name,伤害类型 585,保留原目录编号。
+damage/586,damage,Damage type 586,editor-catalog-damage.json#/objects/592/name,伤害类型 586,保留原目录编号。
+damage/587,damage,Damage type 587,editor-catalog-damage.json#/objects/593/name,伤害类型 587,保留原目录编号。
+damage/588,damage,Damage type 588,editor-catalog-damage.json#/objects/594/name,伤害类型 588,保留原目录编号。
+damage/589,damage,Damage type 589,editor-catalog-damage.json#/objects/595/name,伤害类型 589,保留原目录编号。
+damage/590,damage,Damage type 590,editor-catalog-damage.json#/objects/596/name,伤害类型 590,保留原目录编号。
+damage/591,damage,Damage type 591,editor-catalog-damage.json#/objects/597/name,伤害类型 591,保留原目录编号。
+damage/592,damage,Damage type 592,editor-catalog-damage.json#/objects/598/name,伤害类型 592,保留原目录编号。
+damage/593,damage,Damage type 593,editor-catalog-damage.json#/objects/599/name,伤害类型 593,保留原目录编号。
+damage/594,damage,Damage type 594,editor-catalog-damage.json#/objects/600/name,伤害类型 594,保留原目录编号。
+damage/595,damage,Damage type 595,editor-catalog-damage.json#/objects/601/name,伤害类型 595,保留原目录编号。
+damage/596,damage,Damage type 596,editor-catalog-damage.json#/objects/602/name,伤害类型 596,保留原目录编号。
+damage/597,damage,Damage type 597,editor-catalog-damage.json#/objects/603/name,伤害类型 597,保留原目录编号。
+damage/598,damage,Damage type 598,editor-catalog-damage.json#/objects/604/name,伤害类型 598,保留原目录编号。
+damage/599,damage,Damage type 599,editor-catalog-damage.json#/objects/605/name,伤害类型 599,保留原目录编号。
+damage/600,damage,Damage type 600,editor-catalog-damage.json#/objects/606/name,伤害类型 600,保留原目录编号。
+damage/601,damage,Damage type 601,editor-catalog-damage.json#/objects/607/name,伤害类型 601,保留原目录编号。
+damage/602,damage,Damage type 602,editor-catalog-damage.json#/objects/608/name,伤害类型 602,保留原目录编号。
+damage/603,damage,Damage type 603,editor-catalog-damage.json#/objects/609/name,伤害类型 603,保留原目录编号。
+damage/604,damage,Damage type 604,editor-catalog-damage.json#/objects/610/name,伤害类型 604,保留原目录编号。
+damage/605,damage,Damage type 605,editor-catalog-damage.json#/objects/611/name,伤害类型 605,保留原目录编号。
+damage/606,damage,Damage type 606,editor-catalog-damage.json#/objects/612/name,伤害类型 606,保留原目录编号。
+damage/607,damage,Damage type 607,editor-catalog-damage.json#/objects/613/name,伤害类型 607,保留原目录编号。
+damage/608,damage,Damage type 608,editor-catalog-damage.json#/objects/614/name,伤害类型 608,保留原目录编号。
+damage/609,damage,Damage type 609,editor-catalog-damage.json#/objects/615/name,伤害类型 609,保留原目录编号。
+damage/610,damage,Damage type 610,editor-catalog-damage.json#/objects/616/name,伤害类型 610,保留原目录编号。
+damage/611,damage,Damage type 611,editor-catalog-damage.json#/objects/617/name,伤害类型 611,保留原目录编号。
+damage/612,damage,Damage type 612,editor-catalog-damage.json#/objects/618/name,伤害类型 612,保留原目录编号。
+damage/613,damage,Damage type 613,editor-catalog-damage.json#/objects/619/name,伤害类型 613,保留原目录编号。
+damage/614,damage,Damage type 614,editor-catalog-damage.json#/objects/620/name,伤害类型 614,保留原目录编号。
+damage/615,damage,Damage type 615,editor-catalog-damage.json#/objects/621/name,伤害类型 615,保留原目录编号。
+damage/616,damage,Damage type 616,editor-catalog-damage.json#/objects/622/name,伤害类型 616,保留原目录编号。
+damage/617,damage,Damage type 617,editor-catalog-damage.json#/objects/623/name,伤害类型 617,保留原目录编号。
+damage/618,damage,Damage type 618,editor-catalog-damage.json#/objects/624/name,伤害类型 618,保留原目录编号。
+damage/619,damage,Damage type 619,editor-catalog-damage.json#/objects/625/name,伤害类型 619,保留原目录编号。
+damage/620,damage,Damage type 620,editor-catalog-damage.json#/objects/626/name,伤害类型 620,保留原目录编号。
+damage/621,damage,Damage type 621,editor-catalog-damage.json#/objects/627/name,伤害类型 621,保留原目录编号。
+damage/622,damage,Damage type 622,editor-catalog-damage.json#/objects/628/name,伤害类型 622,保留原目录编号。
+damage/623,damage,Damage type 623,editor-catalog-damage.json#/objects/629/name,伤害类型 623,保留原目录编号。
+damage/624,damage,Damage type 624,editor-catalog-damage.json#/objects/630/name,伤害类型 624,保留原目录编号。
+damage/625,damage,Damage type 625,editor-catalog-damage.json#/objects/631/name,伤害类型 625,保留原目录编号。
+damage/626,damage,Damage type 626,editor-catalog-damage.json#/objects/632/name,伤害类型 626,保留原目录编号。
+damage/627,damage,Damage type 627,editor-catalog-damage.json#/objects/633/name,伤害类型 627,保留原目录编号。
+damage/628,damage,Damage type 628,editor-catalog-damage.json#/objects/634/name,伤害类型 628,保留原目录编号。
+damage/629,damage,Damage type 629,editor-catalog-damage.json#/objects/635/name,伤害类型 629,保留原目录编号。
+damage/630,damage,Damage type 630,editor-catalog-damage.json#/objects/636/name,伤害类型 630,保留原目录编号。
+damage/631,damage,Damage type 631,editor-catalog-damage.json#/objects/637/name,伤害类型 631,保留原目录编号。
+damage/632,damage,Damage type 632,editor-catalog-damage.json#/objects/638/name,伤害类型 632,保留原目录编号。
+damage/633,damage,Damage type 633,editor-catalog-damage.json#/objects/639/name,伤害类型 633,保留原目录编号。
+damage/634,damage,Damage type 634,editor-catalog-damage.json#/objects/640/name,伤害类型 634,保留原目录编号。
+damage/635,damage,Damage type 635,editor-catalog-damage.json#/objects/641/name,伤害类型 635,保留原目录编号。
+damage/637,damage,Damage type 637,editor-catalog-damage.json#/objects/642/name,伤害类型 637,保留原目录编号。
+damage/638,damage,Damage type 638,editor-catalog-damage.json#/objects/643/name,伤害类型 638,保留原目录编号。
+damage/639,damage,Damage type 639,editor-catalog-damage.json#/objects/644/name,伤害类型 639,保留原目录编号。
+damage/640,damage,Damage type 640,editor-catalog-damage.json#/objects/645/name,伤害类型 640,保留原目录编号。
+damage/642,damage,Damage type 642,editor-catalog-damage.json#/objects/646/name,伤害类型 642,保留原目录编号。
+damage/647,damage,Damage type 647,editor-catalog-damage.json#/objects/647/name,伤害类型 647,保留原目录编号。
+damage/648,damage,Damage type 648,editor-catalog-damage.json#/objects/648/name,伤害类型 648,保留原目录编号。

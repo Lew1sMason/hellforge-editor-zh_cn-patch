@@ -135,12 +135,12 @@ static bool EquipmentInput(HWND window, unsigned frame)
     return true;
 }
 
-static bool CatalogueSearchInput(HWND window, unsigned frame, unsigned pageCount, bool spawning)
+static bool CatalogueSearchInput(HWND window, unsigned frame, unsigned pageCount, bool spawning, bool effects)
 {
     const wchar_t* const entityQueries[] = {
         L"\u963f\u5c14\u6cd5\u6307\u6325\u5b98", // Alpha Commander
-        L"\u6218\u4e89\u7eb5\u6b65\u8005", // War Strider
-        L"\u65b0\u6708\u76d1\u89c6\u8005", // Crescent Overseer
+        L"\u6218\u4e89\u7eb5\u6b65\u8005 \u7a81\u51fb\u7eb5\u6b65\u8005", // War Strider's entity page
+        L"\u65b0\u6708\u76d1\u89c6\u8005 illuminate", // Crescent Overseer's entity page
         L"\u5f02\u754c\u5c16\u5854\u6838\u5fc3", // Exospire Core
         L"\u751f\u547d\u5305\u67b6", // Health Pack Rack
     };
@@ -150,7 +150,13 @@ static bool CatalogueSearchInput(HWND window, unsigned frame, unsigned pageCount
         L"\u673a\u5668\u4eba \u7cfb\u5217 1 \u7b2c 0 \u884c",
         L"\u5730\u72f1\u706b\u70b8\u5f39 templates",
     };
-    const wchar_t* const* search = spawning ? spawningQueries : entityQueries;
+    const wchar_t* const effectQueries[] = {
+        L"\u9178\u6db2\u98de\u6e85",
+        L"B-100 \u4fbf\u643a\u5f0f\u5730\u72f1\u706b\u70b8\u5f39 \u884c\u4e3a",
+        L"\u6295\u5c04\u7269 106",
+        L"\u4f24\u5bb3\u7c7b\u578b 107",
+    };
+    const wchar_t* const* search = spawning ? spawningQueries : effects ? effectQueries : entityQueries;
     const unsigned pageFrames = spawning ? 50 : 20;
     if (frame < 20 || frame >= 20 + pageFrames * pageCount) return true;
     const unsigned step = frame - 20;
@@ -229,12 +235,13 @@ int main(int argc, char** argv)
     const bool entityNames = argc == 5 && strcmp(argv[4], "--entity-names") == 0;
     const bool factionNames = entityNames || (argc == 5 && strcmp(argv[4], "--faction-names") == 0);
     const bool spawning = argc == 5 && strcmp(argv[4], "--spawning") == 0;
-    const bool catalogueSearch = factionNames || spawning;
+    const bool effects = argc == 5 && strcmp(argv[4], "--effects") == 0;
+    const bool catalogueSearch = factionNames || spawning || effects;
     const bool sweep = equipment || catalogueSearch || (argc == 5 && strcmp(argv[4], "--sweep") == 0);
     if ((argc != 4 && !sweep) || strlen(argv[2]) >= sizeof g_folder ||
         (sweep && strlen(argv[3]) >= sizeof g_logsFolder)) {
         fputs("Usage: inspect-overlay.exe <editor.dll> <test catalogue folder> <initial.bmp>\n"
-              "       inspect-overlay.exe <editor.dll> <isolated catalogue folder> <output directory> --sweep|--equipment|--faction-names|--entity-names|--spawning\n", stderr);
+              "       inspect-overlay.exe <editor.dll> <isolated catalogue folder> <output directory> --sweep|--equipment|--faction-names|--entity-names|--spawning|--effects\n", stderr);
         return 2;
     }
     setvbuf(stdout, nullptr, _IONBF, 0);
@@ -327,6 +334,7 @@ int main(int argc, char** argv)
     const char* const tabs[] = {"01-browse", "02-search", "03-changes", "04-mods", "05-presets", "06-logs", "07-settings"};
     const char* const entities[] = {"01-terminid", "02-automaton", "03-illuminate", "04-structure", "05-other-entity"};
     const char* const spawningPages[] = {"01-difficulty", "02-roster", "03-composition", "04-demolition"};
+    const char* const effectPages[] = {"01-status", "02-explosion", "03-projectile", "04-damage-type"};
     const char* const samples[] = {"01-search", "02-primary", "03-secondary", "04-mods", "05-presets", "06-changes",
                                    "07-offensive", "08-defensive", "09-support", "10-projectile-explosion",
                                    "11-armory", "12-armor-penetration-picker", "13-melee", "14-underbarrel",
@@ -337,9 +345,11 @@ int main(int argc, char** argv)
                                    "30-warp-pack", "31-spear-fields", "32-patriot-fields", "33-maelstrom-fields",
                                    "34-gater-fields", "35-resupply-fields", "36-booster-fields", "37-helldiver-fields",
                                    "38-armor-perk-detail", "39-throwable-fields"};
-    const char* const* pages = equipment ? samples : spawning ? spawningPages : factionNames ? entities : tabs;
+    const char* const* pages = equipment ? samples : spawning ? spawningPages : effects ? effectPages :
+        factionNames ? entities : tabs;
     const unsigned pageCount = equipment ? sizeof samples / sizeof *samples :
         spawning ? sizeof spawningPages / sizeof *spawningPages :
+        effects ? sizeof effectPages / sizeof *effectPages :
         entityNames ? sizeof entities / sizeof *entities : factionNames ? 3 : sizeof tabs / sizeof *tabs;
     std::vector<uint64_t> pageHashes(pageCount);
     unsigned captured = 0;
@@ -354,7 +364,7 @@ int main(int argc, char** argv)
         if (!sweep && IsIconic(window)) { Sleep(80); continue; }
         if (frame == 8) Key(window, VK_F8);
         if ((equipment && !EquipmentInput(window, frame)) ||
-            (catalogueSearch && !CatalogueSearchInput(window, frame, pageCount, spawning))) {
+            (catalogueSearch && !CatalogueSearchInput(window, frame, pageCount, spawning, effects))) {
             fputs("Could not send the scripted search or Ctrl+Down to the inspection window.\n", stderr);
             return 1;
         }

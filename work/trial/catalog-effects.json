@@ -1,0 +1,33 @@
+{
+  "editorVersion": "0.4.2",
+  "gameBuild": "25480438",
+  "objectCounts": {"statuses": 71, "explosions": 241, "projectiles": 350, "damage": 649},
+  "fieldRecords": 213,
+  "fieldOccurrences": 20201,
+  "reusedOrNumberedNames": 1173,
+  "reusedFields": 179,
+  "namesCsvSha256": "8AB1CC85EBD5AD659B9CCC63B4139CF6F81AFE6805C631F3620B6C9C2BAD1D5A",
+  "fieldsCsvSha256": "8C4A9F42302AF79D949E0544AEF96B2F3D4AB78DC8FF660A392FAD950A36DB53",
+  "previewDllSha256": "185A9CE610D7CF4673CA37696B7ED968DC9B420CA4D19AF0D5C6C30C6FBF90CA",
+  "firstReviews": [
+    "work/trial/catalog-effects-status-fields-first-review.md",
+    "work/trial/catalog-effects-explosion-first-review.md"
+  ],
+  "secondReview": "按同资源修订爆炸来源并保留部件和变体。EXO-49 左侧炮塔同步落入选择器。保留 Hotshot 标签、触发方式与字段行为待 F8 验收；不推断纯粹伤害的减免规则。",
+  "verification": {
+    "allCatalogueDisplayNames": 3400,
+    "offlineScales": [90, 100, 150],
+    "effectsFrames": 4,
+    "spawningRegressionFrames": 4,
+    "entityRegressionFrames": 5,
+    "equipmentRegressionFrames": 39,
+    "selectorNameMatches": {"status": 35, "explosion": 139},
+    "byteIdenticalCatalogueFiles": 26,
+    "bundledAndInstalledDllSha256": "73989B7828219A86E8C562247C78DCD56AA1C3077D284C825A9F221429221FB3",
+    "packageSmoke": "从 ZIP 解压至隔离目录，确认两份 DLL 的安装、重复安装、恢复及重复恢复的哈希与预期一致。",
+    "gameF8": "pending_user_acceptance"
+  },
+  "localPreview": "work/build/editor-0.4.2/inspection-sweep/run-effects/open-inspection.bat",
+  "package": "work/build/editor-0.4.2/HellForge-Editor-0.4.2-zh-CN-F8-185A9CE6.zip",
+  "packageSha256": "62451C5F39D3C78A1844056DC2CFD1B77972C179286698CC01B8400ADA48EB38"
+}

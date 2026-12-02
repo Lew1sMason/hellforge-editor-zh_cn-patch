@@ -434,7 +434,7 @@ label,explosion,422,EXO-45 Patriot Exosuit (vehicle crash) #2,editor-catalog.jso
 note,explosion,422,explosion 422 · loads its package first,editor-catalog.json#/references/explosion/111/note,爆炸 422 · 先加载它的资源包,
 label,explosion,416,EXO-45 Patriot Exosuit slot 0 (impact),editor-catalog.json#/references/explosion/112/label,EXO-45 “爱国者”外骨骼装甲 slot 0（撞击）,
 note,explosion,416,explosion 416 · loads its package first,editor-catalog.json#/references/explosion/112/note,爆炸 416 · 先加载它的资源包,
-label,explosion,235,EXO-49 Emancipator Exosuit attach_turret_l (impact),editor-catalog.json#/references/explosion/113/label,EXO-49 “解放者”外骨骼装甲 attach_turret_l（撞击）,
+label,explosion,235,EXO-49 Emancipator Exosuit attach_turret_l (impact),editor-catalog.json#/references/explosion/113/label,EXO-49 “解放者”外骨骼装甲左侧炮塔（撞击）,attach_turret_l 为左侧炮塔；与爆炸目录名称一致。
 note,explosion,235,explosion 235 · loads its package first,editor-catalog.json#/references/explosion/113/note,爆炸 235 · 先加载它的资源包,
 label,explosion,179,M-102 Gunner FRV (ability),editor-catalog.json#/references/explosion/114/label,M-102 炮手快速侦察载具（技能）,
 note,explosion,179,explosion 179 · loads its package first,editor-catalog.json#/references/explosion/114/note,爆炸 179 · 先加载它的资源包,

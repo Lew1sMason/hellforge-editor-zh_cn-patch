@@ -1,0 +1,37 @@
+﻿category	source	translation	note
+statuses	Backpack Chemicals	背包化学品	直译；化学品状态，保留「背包」前缀
+statuses	Barbwire	铁丝网	直译；铁丝网障碍状态
+statuses	Blizzard	暴风雪	天气状态，直译
+statuses	BushLarge	大型灌木	植被状态，Large 表尺寸
+statuses	BushSmall	小型灌木	植被状态，Small 表尺寸
+statuses	Cactus	仙人掌	植被状态，直译
+statuses	Constitution	宪法	沿用已定译名；两候选同义同对象：0xc5975f5b、0xcb604c5a
+statuses	Constitution Booster Armor Resistance	宪法强化装甲抗性	沿用「宪法」，Booster 作强化，整体表强化带来的装甲抗性
+statuses	Dark Fluid (dark fluid 2)	暗液体（2）	沿用「暗液体」，保留变体编号 2
+statuses	Dark Fluid (dark fluid)	暗液体	沿用「暗液体」，基础变体无编号
+statuses	Death March	死亡行军	直译；状态名
+statuses	Extreme Cold	极寒	沿用已定译名；两候选同义同对象：0xd27d371f、0xe506574c
+statuses	Flashlighted	手电筒照射	被动照射状态，取「被手电筒照到」义
+statuses	Hidden	隐藏	沿用已定译名；候选同对象：0xaae829ed
+statuses	Hotshot Laser Rifle (hotshot laser rifle 2)	热射激光步枪（2）	Hotshot 取高热射击义；保留变体编号 2
+statuses	Hotshot Laser Rifle (hotshot laser rifle 3)	热射激光步枪（3）	Hotshot 取高热射击义；保留变体编号 3
+statuses	Hotshot Laser Rifle (hotshot laser rifle)	热射激光步枪	基础变体无编号；Hotshot 取高热射击义
+statuses	Illuminate Scrambler	光能者干扰	Illuminate 沿用「光能者」，Scrambler 作干扰
+statuses	Intense Heat	极暑	沿用已定译名；两候选同义同对象：0x4a6e6895、0xcb224a16
+statuses	Mud	泥泞	地形减速状态
+statuses	PoisonVulnerability	毒素易伤	易伤类减益，拆为毒素＋易伤
+statuses	Post Mortem Explosion	死后爆炸	直译；死亡触发爆炸状态
+statuses	Pure Damage	纯粹伤害	伤害类型，取不受减免的纯伤害义
+statuses	Sand	沙地	地形状态，与 Sandstorm 区分
+statuses	Sandstorm	沙尘暴	天气状态，直译
+statuses	Smoke Covered	烟雾笼罩	烟雾遮蔽状态
+statuses	Snow	雪地	地形状态，与 Blizzard 区分
+statuses	Stim Combat Drugs	治疗剂战斗药物	Stim 沿用「治疗剂」，Combat Drugs 作战斗药物
+statuses	Stim Cooldown	治疗剂冷却	Stim 冷却状态
+statuses	Stim Fx	治疗剂特效	Fx 作特效
+statuses	Stim Heal	治疗剂治疗	治疗生效状态
+statuses	Stim Pistol Heal	治疗剂手枪治疗	手枪触发的治疗状态
+statuses	Stim Stamina	治疗剂耐力	耐力恢复状态
+statuses	Submerged	浸没	水面以下状态
+statuses	Thornbush	荆棘丛	植被状态，直译
+statuses	Weather Insulated	天气隔绝	天气防护状态，Insulated 取隔绝义

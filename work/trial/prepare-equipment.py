@@ -122,6 +122,7 @@ scoped_draft = [(row, supported_categories[row['id']]) for row in draft]
 for section, categories in (
     ('entity', ('terminids', 'automatons', 'illuminate', 'structures', 'entities')),
     ('spawning', ('difficulty', 'rosters', 'compositions', 'demolition')),
+    ('effects', ('statuses', 'explosions', 'projectiles', 'damage')),
 ):
     source = rows(f'catalog-{section}-fields-source.csv')
     reviewed = rows(f'catalog-{section}-fields-draft.csv')

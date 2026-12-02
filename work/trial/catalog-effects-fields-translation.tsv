@@ -1,0 +1,35 @@
+﻿kind	source	translation	note
+field_label	AP direct	护甲穿透：直击	沿用既定术语；damage/1 的显示名，与 ap_direct 为同一概念
+field_label	AP extreme	护甲穿透：极限角度	沿用既定术语；与 ap_extreme 为同一概念
+field_label	AP large	护甲穿透：大角度	沿用既定术语；与 ap_large 为同一概念
+field_label	AP slight	护甲穿透：小角度	沿用既定术语；与 ap_slight 为同一概念
+field_label	ap_direct	护甲穿透：直击	对同键实体沿用 AP direct 的译法；数值单位由 UI 另行展示
+field_label	ap_extreme	护甲穿透：极限角度	对同键实体沿用 AP extreme 的译法；数值单位另行展示
+field_label	ap_large	护甲穿透：大角度	对同键实体沿用 AP large 的译法；数值单位另行展示
+field_label	ap_slight	护甲穿透：小角度	对同键实体沿用 AP slight 的译法；数值单位另行展示
+field_label	Damage type	伤害类型	此处 projectiles/3 的 damage 字段是类型选择器；由于下拉选项的名称优先，字段标签取「类型」义
+field_label	demolition	拆毁强度	沿用既定术语；对应 damage.demolition
+field_label	Drag	阻力	投射物物理参数，与重力、质量、速率同组；无既有候选
+field_label	durable_damage	耐久伤害	沿用既定术语
+field_label	Duration	持续时间	秒单位由数值旁既有的单位文本「s」另行展示，标签不带单位
+field_label	Gravity	重力	投射物物理参数；无既有候选
+field_label	Mass	质量	投射物物理参数；无既有候选
+field_label	Pellet count	弹丸数量	多弹丸投射物的字段；无既有候选
+field_label	push_force	推力	沿用既定术语
+field_label	stagger	硬直	沿用既定术语
+field_label	standard_damage	标准伤害	沿用既定术语
+field_label	Status applied per hit	每次命中施加的状态效果	对应 damage/26 的 strength 字段；数值单位「×」由 UI 另行展示
+field_label	Velocity	速率	沿用游戏简中同对象候选：速率 0x6f739478
+group_title	Explosion	爆炸	沿用游戏简中同对象候选：爆炸 0xb78fd1ce
+object_subtitle	Applied by damage	由伤害施加	状态类对象 subtitle，表示该状态经伤害施加；无既有候选
+object_subtitle	Backpack	背包	沿用游戏简中同对象候选：背包 0xfc15dc0b；另一候选为具体物品名，不适合作类别 subtitle
+object_subtitle	Enemy	敌人	沿用游戏简中同对象候选：敌人 0x2a89b720
+object_subtitle	Entity	实体	角色类对象 subtitle，无既有候选，按语义直译
+object_subtitle	Stratagem	战略配备	沿用游戏简中同对象候选：战略配备 0xe708ad4b
+object_subtitle	Support weapon	支援武器	沿用游戏简中同对象候选：支援武器 0xcd5bbd4b
+object_subtitle	Throwable	投掷武器	沿用游戏简中同对象候选：投掷武器 0xcfa3465a
+object_subtitle	Unused	未使用	projectiles 条目的 subtitle，表示该条目未被使用；无既有候选
+object_subtitle	Used	已使用	projectiles 条目的 subtitle，表示该条目已被使用；无既有候选
+object_subtitle	Vehicle	载具	沿用游戏简中同对象候选：载具 0xdaed577b
+object_subtitle	Weapon	武器	武器类对象 subtitle，与支援武器、投掷武器区分；无既有候选
+row_prefix	Status effect	状态效果	状态表行前缀，沿用既定术语

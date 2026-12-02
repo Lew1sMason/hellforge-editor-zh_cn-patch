@@ -1,0 +1,72 @@
+﻿category	source	translation	note
+explosions	assault_walker (impact)	突击步行者（撞击）	impact 统一译“撞击”；assault_walker 按词义译，无同对象提示。
+explosions	assault_walker (inventory detonation)	突击步行者（库存起爆）	inventory detonation 统一译“库存起爆”，指库存/背包内引爆，区别于场景起爆；无同对象提示。
+explosions	big_walker_turret_cannon (impact)	大型步行者炮塔加农炮（撞击）	impact=撞击；big_walker_turret_cannon 按词义拆分译，无同对象提示。
+explosions	Bile Titan (ability)	吐酸泰坦（技能）	板块 2 有同对象提示「吐酸泰坦」，优先采用；字符串 ID：Bile Titan；ability=技能。
+explosions	Bile Titan (ragdoll crash)	吐酸泰坦（布娃娃撞击）	同对象提示「吐酸泰坦」；字符串 ID：Bile Titan；ragdoll crash 译“布娃娃撞击”，指布娃娃物理碰撞，不并入普通 impact。
+explosions	Bile Titan (spray impact)	吐酸泰坦（喷吐撞击）	同对象提示「吐酸泰坦」；字符串 ID：Bile Titan；spray impact 译“喷吐撞击”，指喷吐物命中爆炸。
+explosions	boomer (ability)	boomer（技能）	boomer 对象不明且无同对象提示，保留内部代号；ability=技能。
+explosions	boomer (impact)	boomer（撞击）	保留内部代号 boomer；impact=撞击。
+explosions	bug_larva_container_backpack (behavior)	虫类幼虫容器背包（行为）	behavior=行为；bug_larva_container_backpack 按词义译，无同对象提示。
+explosions	canister (detonation)	canister（起爆）	canister 具体对象不明，保留内部代号；detonation=起爆统一。
+explosions	conscript_backpack_lmg (detonation)	应征兵背包轻机枪（起爆）	conscript 暂译“应征兵”，LMG=轻机枪；detonation=起爆。
+explosions	conscript_jumppack (detonation)	应征兵跳跃背包（起爆）	jumppack=跳跃背包；detonation=起爆；无同对象提示。
+explosions	conscript_shotgun (detonation)	应征兵霰弹枪（起爆）	shotgun=霰弹枪；detonation=起爆；无同对象提示。
+explosions	Crusher (ability)	粉碎者（技能）	板块 2 有同对象提示「粉碎者」，优先采用；字符串 ID：Crusher；ability=技能。
+explosions	cyborg_elite (impact)	生化人精英（撞击）	cyborg=生化人，elite=精英；impact=撞击；无同对象提示。
+explosions	cyborg_elite_female (inventory detonation)	女性生化人精英（库存起爆）	female 作限定词前置译“女性”；inventory detonation=库存起爆。
+explosions	cyborg_elite_rusher (inventory detonation)	生化人精英突击兵（库存起爆）	rusher=突击兵；inventory detonation=库存起爆。
+explosions	Dropship (behavior)	运输舰（行为）	Dropship 按游戏内常用译名“运输舰”；behavior=行为；无同对象提示。
+explosions	Dropship (vehicle crash)	运输舰（载具撞击）	vehicle crash 译“载具撞击”，crash 统一作撞击；Dropship=运输舰。
+explosions	Gatekeeper (impact)	御门者（撞击）	板块 2 有同对象提示「御门者」；字符串 ID：Gatekeeper；impact=撞击。
+explosions	Gazer (behavior)	凝视者（行为）	Gazer 按词义暂译“凝视者”，无同对象提示；behavior=行为。
+explosions	Gunship (behavior)	炮舰（行为）	同对象提示「炮舰」；字符串 ID：Gunship；behavior=行为。
+explosions	Gunship (vehicle crash)	炮舰（载具撞击）	同对象提示「炮舰」；字符串 ID：Gunship；vehicle crash=载具撞击。
+explosions	hive_lord (ability)	巢穴领主（技能）	hive_lord 按词义译“巢穴领主”，无同对象提示；ability=技能。
+explosions	hive_lord (ability, shrapnel impact)	巢穴领主（技能，破片撞击）	ability=技能；shrapnel impact=破片撞击；无同对象提示。
+explosions	hive_lord (impact)	巢穴领主（撞击）	impact=撞击；hive_lord=巢穴领主。
+explosions	illuminate_attack_ship (impact)	光能者攻击舰（撞击）	Illuminate=光能者，attack ship=攻击舰；impact=撞击。
+explosions	illuminate_attack_ship (vehicle crash)	光能者攻击舰（载具撞击）	vehicle crash=载具撞击；光能者攻击舰同上。
+explosions	illuminate_warmachine_bombball (detonation)	光能者战争机器炸弹球（起爆）	warmachine=战争机器，bombball=炸弹球；detonation=起爆。
+explosions	illuminate_war_machine (ragdoll crash)	光能者战争机器（布娃娃撞击）	ragdoll crash=布娃娃撞击，独立于普通 impact；光能者战争机器。
+explosions	impaler_tentacle (ability)	穿刺者触手（技能）	impaler 暂译“穿刺者”，tentacle=触手；ability=技能。
+explosions	lieutenant_jetpack (detonation)	中尉喷气背包（起爆）	lieutenant=中尉，jetpack=喷气背包；detonation=起爆。
+explosions	obj_asset_hijack_tech_hub_nexus_machine (ability)	obj_asset_hijack_tech_hub_nexus_machine（技能）	任务资源代号语义不明且无同对象提示，整体保留；仅译 ability=技能。
+explosions	power_generator (behavior)	发电机（行为）	power_generator 按词义译“发电机”；behavior=行为。
+explosions	Rupture Charger (ability)	爆裂强袭虫（技能）	同对象提示「爆裂强袭虫」；字符串 ID：Rupture Charger；ability=技能。
+explosions	Rupture Spewer (inventory detonation)	爆裂喷涌虫（库存起爆）	同对象提示「爆裂喷涌虫」；字符串 ID：Rupture Spewer；inventory detonation=库存起爆。
+explosions	scavenger_gloom (behavior)	幽暗食腐虫（行为）	scavenger 按同族译“食腐虫”，gloom=幽暗；behavior=行为。
+explosions	scavenger_spitter (behavior)	喷吐食腐虫（行为）	spitter=喷吐者；behavior=行为；无同对象提示。
+explosions	siege_engine (ability)	攻城引擎（技能）	siege engine=攻城引擎；ability=技能。
+explosions	siege_engine (impact)	攻城引擎（撞击）	impact=撞击；攻城引擎同上。
+explosions	soldier_rpg (impact)	士兵火箭筒（撞击）	soldier=士兵，RPG=火箭筒；impact=撞击。
+explosions	spawner (ragdoll crash)	生成器（布娃娃撞击）	spawner 暂译“生成器”；ragdoll crash=布娃娃撞击。
+explosions	Spore Burst Bile Titan (behavior)	孢裂吐酸泰坦（行为）	同对象提示「孢裂吐酸泰坦」；字符串 ID：Spore Burst Bile Titan；behavior=行为。
+explosions	Spore Burst Bile Titan (spray impact)	孢裂吐酸泰坦（喷吐撞击）	同对象提示「孢裂吐酸泰坦」；spray impact=喷吐撞击。
+explosions	Spore Burst Hunter (behavior)	孢裂追猎虫（行为）	同对象提示「孢裂追猎虫」；字符串 ID：Spore Burst Hunter；behavior=行为。
+explosions	Spore Burst Warrior (behavior)	孢裂武斗虫（行为）	同对象提示「孢裂武斗虫」；字符串 ID：Spore Burst Warrior；behavior=行为。
+explosions	tank_rocketlauncher (behavior)	坦克火箭发射器（行为）	tank=坦克，rocket launcher=火箭发射器；behavior=行为。
+explosions	tank_turret_base (impact)	坦克炮塔基座（撞击）	turret base=炮塔基座；impact=撞击。
+explosions	tank_turret_rocketlauncher (backblast)	坦克炮塔火箭发射器（后喷）	backblast 译“后喷”，指火箭发射器尾部喷流，不是 impact。
+explosions	tank_turret_rocketlauncher (impact)	坦克炮塔火箭发射器（撞击）	impact=撞击；与 backblast 条目区分。
+explosions	turret_autocannons (ability)	自动加农炮塔（技能）	autocannons=自动加农炮；ability=技能。
+explosions	turret_autocannons (behavior)	自动加农炮塔（行为）	behavior=行为；炮塔名同上。
+explosions	turret_mortar (impact)	迫击炮塔（撞击）	mortar=迫击炮；impact=撞击。
+explosions	warrior_acid (behavior)	酸液武斗虫（行为）	warrior 依同族译“武斗虫”，acid=酸液；behavior=行为。
+explosions	Watcher (ability)	守望者（技能）	同对象提示「守望者」；字符串 ID：Watcher；ability=技能。
+explosions	Watcher (vehicle crash)	守望者（载具撞击）	同对象提示「守望者」；vehicle crash=载具撞击。
+explosions	beamer_champion_gun (impact)	光束冠军枪（撞击）	beamer=光束，champion=冠军；impact=撞击；无同对象提示。
+explosions	beamer_champion_gun_direct (impact)	光束冠军枪直击（撞击）	direct=直击，表示直击型爆炸；impact=撞击。
+explosions	cha_battlefront_seaf_medic (inventory detonation)	cha_前线SEAF医疗兵（库存起爆）	cha_ 前缀含义不明，保留原样；battlefront=前线，SEAF 不译；inventory detonation=库存起爆。
+explosions	cha_hive_lord_back_shell (gib)	cha_巢穴领主背壳（碎裂）	cha_ 前缀保留；hive_lord=巢穴领主，back_shell=背壳；gib=碎裂。
+explosions	conscript_grenade_incendiary (detonation)	应征兵燃烧手榴弹（起爆）	incendiary=燃烧，grenade=手榴弹；detonation=起爆。
+explosions	cyborg_siege_engine_sarcophagus (gib)	生化人攻城引擎石棺（碎裂）	sarcophagus 暂译“石棺”；gib=碎裂。
+explosions	cyborg_siege_engine_sarcophagus_left_door (gib)	生化人攻城引擎石棺左门（碎裂）	left_door=左门；gib=碎裂；其余同上。
+explosions	explosive_gas_chimney (ability)	爆炸气体烟囱（技能）	explosive gas chimney=爆炸气体烟囱；ability=技能。
+explosions	helldiver_dummy (behavior)	绝地潜兵假人（行为）	Helldiver=绝地潜兵，dummy=假人；behavior=行为。
+explosions	illuminate_adept_circle (detonation)	光能者秘法环（起爆）	adept 暂译“秘法”，circle=环；detonation=起爆。
+explosions	jet_champion_grenade_he (detonation)	喷气冠军高爆手榴弹（起爆）	HE=高爆；detonation=起爆；jet_champion 按词义译。
+explosions	pathfinder_lightspear (impact)	探路者光矛（撞击）	pathfinder=探路者，lightspear=光矛；impact=撞击。
+explosions	B/FLAM-80 Cremator (ability)	B/FLAM-80 焚燃者（技能）	同对象提示「B/FLAM-80 焚燃者」；字符串 ID：B/FLAM-80 Cremator；ability=技能。
+explosions	CQC-20 Breaching Hammer (ability)	CQC-20 破门锤（技能）	同对象提示「CQC-20 破门锤」；字符串 ID：CQC-20 Breaching Hammer；ability=技能。
+explosions	AR/GL-21 One-Two / underbarrel (impact)	AR/GL-21 One-Two / 下挂（撞击）	型号保留；underbarrel=下挂（榴弹发射器），impact=撞击；无同对象提示。

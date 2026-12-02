@@ -27,7 +27,7 @@ metadata = ['id', 'category', 'source', 'locator']
 draft = []
 for batch in ('catalog-equipment-names', 'catalog-entity-names-factions',
               'catalog-entity-names-structures', 'catalog-entity-names-entities',
-              'catalog-spawning-names'):
+              'catalog-spawning-names', 'catalog-effects-names'):
     source = read_csv(batch, 'source')
     reviewed = read_csv(batch, 'draft')
     if len(source) != len(reviewed) or [list(row) for row in reviewed] != [metadata + ['translation', 'note']] * len(source):
