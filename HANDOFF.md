@@ -4,6 +4,8 @@
 
 ## 当前接续点
 
+- 板块 3 已定稿并合入预览。任务难度、生成名单、生成组合与拆毁模板通过四类页面的独立回归。 [构建与核对](work/trial/catalog-spawning.json)
+
 - 板块 2 已完成。428 个建筑名称与 584 个其他实体名称已合入预览，三档离线、五类中文搜索及 Ctrl+↓ 展开、39 帧装备回归均通过。下一步是板块 3 的任务难度、生成名单、生成组合与拆毁模板。 [构建与核对](work/trial/catalog-entity-names-remaining.json)
 
 - 板块 2 共用字段已合入独立预览。1,861 条译文覆盖 55,380 处显示位置，三档离线检查、三阵营中文搜索与 Ctrl+↓ 展开、39 帧装备回归均通过。建筑及其他实体名称继续在审译。 [构建与核对](work/trial/catalog-entity-fields.json)
@@ -33,7 +35,7 @@
 
 ## 打开独立预览
 
-在 Windows 文件资源管理器中打开本仓库的 `work/build/editor-0.4.2/inspection-sweep/run-entity-names`，双击 `open-inspection.bat`。停止 Codex 任务或关闭聊天后，也可用同一脚本打开最近一次成功构建。若窗口已打开但面板未显示，按 F8。在「搜索」页输入 `阿尔法指挥官`、`战争纵步者` 或 `新月监视者`，也可搜索「异界尖塔核心」或「生命包架」。选中结果后按 Enter 跳到浏览页，再按 → 把焦点移到右侧字段区，按 Ctrl+↓ 全展开。按 PgDn 向下检查，按 Alt+F4 关闭窗口。 [独立预览脚本](work/build/editor-0.4.2/inspection-sweep/run-entity-names/open-inspection.bat)
+在 Windows 文件资源管理器中打开本仓库的 `work/build/editor-0.4.2/inspection-sweep/run-spawning`，双击 `open-inspection.bat`。停止 Codex 任务或关闭聊天后，也可用同一脚本打开最近一次成功构建。若窗口已打开但面板未显示，按 F8。在「搜索」页输入 `阿尔法指挥官`、`战争纵步者` 或 `新月监视者`，也可搜索「异界尖塔核心」或「生命包架」。选中结果后按 Enter 跳到浏览页，再按 → 把焦点移到右侧字段区，按 Ctrl+↓ 全展开。按 PgDn 向下检查，按 Alt+F4 关闭窗口。 [独立预览脚本](work/build/editor-0.4.2/inspection-sweep/run-spawning/open-inspection.bat)
 
 ## 目标与基线
 
@@ -116,12 +118,6 @@ Excel 批注保存在对应的 [浏览首批译表](work/trial/browse-draft.csv)
 
 ## 当前执行断点
 
-- **停工指令（2026-12-02）**：委托方要求到下一断点暂停所有工作并记录 Git。本次停在板块 3 独立一审收件。已核查两棵 Editor 工作树没有运行中的 DSH 会话，独立检查和 Zig 构建进程均已结束。恢复须等委托方指令。
-- **2026-12-02 恢复**：委托方指示按交接续做，Git 自停工提交 `f2d0a69` 恢复。第 1 批原会话两次未交付，改由独立会话 `session-3c09f876-12bd-4b00-bdec-c2a3bbfbb5ec`（`op-5`）补审。第 2 批 `session-d6c40f77-6ca4-48d5-9b32-16249dc7db7e`（`op-7`）及第 3 批 `session-826e6fb8-df6d-41e9-a905-41a22e57d223`（`op-6`）均在原会话改为文本交付，三批报告已归档。
-- **最近通过验证的成果**：[板块 2 名称预览](work/trial/catalog-entity-names-remaining.json)，入口 `inspection-sweep/run-entity-names`，DLL SHA-256 `506E81D97D1358AD491A7C79CD8E15B7D9FC7DFFE6155297FED94DABB36EFFBE`。90%、100%、150% 三档离线、5 帧名称回归及 39 帧装备回归全部通过。内置及已部署源 DLL 哈希均与基线一致。
-- **续接位置**：板块 3。已有 663 个生成板块对象和 430 条可见字段与标题记录，合计 11,130 处。191 个生成名单名称中有 159 个可直接复用实体定稿名，其余 32 个对象共 9 种显示名，可复用基名并按原标记补齐。组合长标题的 6 个非精确匹配实体也在这 9 种显示名中。
-- **恢复后的下一步**：对照一审意见完成板块 3 二审，更新生成字段及名称译表，再做最终独立构建与回归。验证完成后衔接板块 4。游戏内 F8 验收继续集中在四块完成后。
-- **板块 3 新译已收**：`work/build/editor-0.4.2/catalog-spawning-queue.tsv` 共 55 组，SHA-256 `139AE38ED652FEFFD65E0F2CA17178D116F90BC62DDF02C6546E6704168DCEBA`。译稿 `work/build/editor-0.4.2/catalog-spawning-translated.tsv` 在原 DSH 会话 `session-ea9e6307-6cdc-4ee0-b5ec-3a882ed63346` 的 `op-9` 收齐，SHA-256 `834ABC1147688C871859D637132CE7A835E4F81B4949ACF4C72A31C3A23F3746`，55 组顺序与源队列一致。已复用 653/663 个名称与 352/430 条字段与标题。
-- **板块 3 一审已收**：独立会话 `session-558a6801-4f53-455e-81da-05d9dd7d164a` 的 `op-11` 完成 55/55 组审校，2 条措辞调整、6 条待裁定，未发现编号错配或覆盖缺失。已关闭工单并存档[一审报告](work/trial/catalog-spawning-first-review.md)。二审尚未开始。
-- **板块 3 候选预览**：`inspection-sweep/run-spawning-hover`，DLL SHA-256 `D38204B4730B6DCCE8B342D547FC238D08CF8F7CB23A9417B1492ED8C76D449A`。通过三档离线核验和四类页面的独立 D3D11 搜索。键盘选中长分组时已实测显示完整成员列表。[组合截图](work/qa/editor-0.4.2-spawning-composition.png)。26 份目录 JSON 与原测试目录逐字节相同。交付入口暂用板块 2 预览。
-- **板块 4 准备**：1,311 个名称中 1,173 个可复用选择器用名或按原目录编号显示，余 107 组。213 条字段记录覆盖 20,201 处，6 条可直接复用，余 166 组。各队列已生成，待板块 3 定稿验证后派发。
+- **2026-12-02 恢复**：委托方指示继续。由 `9b3bc57` 续做板块 3 二审。板块 3 已定稿，覆盖 663 个名称及 430 条字段与标题。三档离线和 4 帧生成、5 帧实体、39 帧装备回归均通过。26 份目录 JSON 与测试基线逐字节相同，源 DLL 哈希与原件一致。[构建与核对](work/trial/catalog-spawning.json)
+- **当前验证通过的入口**：`work/build/editor-0.4.2/inspection-sweep/run-spawning/open-inspection.bat`，DLL SHA-256 `EB94E3CB6841700F1C17063179AC3929AA6EA752F6C8E6425DA85009C31FD696`。
+- **板块 4 工单候派**：1,311 个名称中 1,173 个已复用或保留数字编号，`catalog-effects-names-queue.tsv` 余 36 组状态名、71 组爆炸名。213 条字段中，按相同原文、内部字段键和单位复用 179 条；`catalog-effects-fields-queue.tsv` 余 34 组。各队列在 `work/build/editor-0.4.2`，结果先回传 TSV，收到后核验落盘。

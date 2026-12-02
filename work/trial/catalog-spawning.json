@@ -1,0 +1,23 @@
+{
+  "editorVersion": "0.4.2",
+  "gameBuild": "25480438",
+  "objectCounts": {"difficulty": 11, "rosters": 191, "compositions": 452, "demolition": 9},
+  "fieldRecords": 430,
+  "fieldOccurrences": 11130,
+  "reusedNames": 653,
+  "reusedFields": 352,
+  "namesCsvSha256": "8662BC9349EC55DA91F6C70587544EFFC1B5502AA1AF67E212E6941C04A38269",
+  "fieldsCsvSha256": "82BEE36D3D8705DBBA4625E89B2B3C3E1FE22C8AFB51F9606CF38125B59D853D",
+  "previewDllSha256": "EB94E3CB6841700F1C17063179AC3929AA6EA752F6C8E6425DA85009C31FD696",
+  "firstReview": "work/trial/catalog-spawning-first-review.md",
+  "secondReview": "修订 7 组。D11 保留模组条件，三项拆毁模板用顿号分隔来源，两条条件说明按 SDK 澄清。投放时间和调度结束后时长的行为待 F8 核对。",
+  "verification": {
+    "offlineScales": [90, 100, 150],
+    "spawningFrames": 4,
+    "entityRegressionFrames": 5,
+    "equipmentRegressionFrames": 39,
+    "byteIdenticalCatalogueFiles": 26,
+    "bundledAndInstalledDllSha256": "73989B7828219A86E8C562247C78DCD56AA1C3077D284C825A9F221429221FB3"
+  },
+  "localPreview": "work/build/editor-0.4.2/inspection-sweep/run-spawning/open-inspection.bat"
+}

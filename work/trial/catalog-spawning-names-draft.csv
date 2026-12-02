@@ -9,7 +9,7 @@ difficulty/7,difficulty,D7 · Suicide Mission,editor-catalog-difficulty.json#/ob
 difficulty/8,difficulty,D8 · Impossible,editor-catalog-difficulty.json#/objects/7/name,D8 · 不可能的任务,采用同版本难度名称 0x1d0172dc，保留目录难度档。
 difficulty/9,difficulty,D9 · Helldive,editor-catalog-difficulty.json#/objects/8/name,D9 · 绝境,采用同版本难度名称 0xfd771327，保留目录难度档。
 difficulty/10,difficulty,D10 · Super Helldive,editor-catalog-difficulty.json#/objects/9/name,D10 · 超级绝地俯冲,采用同版本难度名称 0x7fc1819e，保留目录难度档。
-difficulty/11,difficulty,D11 · with a mod that adds it,editor-catalog-difficulty.json#/objects/10/name,D11 · 需安装可添加该难度的模组,沿用目录「Dn · 名称」格式并保留 D11；模组新增难度无官方简中名，「with a mod that adds it」按需安装该模组意译，待裁定。
+difficulty/11,difficulty,D11 · with a mod that adds it,editor-catalog-difficulty.json#/objects/10/name,D11 · 需模组添加,保留档位 D11；此难度需由模组添加。
 rosters/automatons/row_57,rosters,Agitator - Elite,editor-catalog-rosters.json#/objects/0/name,惑乱者 - 精英,沿用板块 2 实体定稿名。
 rosters/automatons/row_59,rosters,Agitator - Elite Female,editor-catalog-rosters.json#/objects/1/name,惑乱者 - 精英（雌性）,沿用板块 2 实体定稿名。
 rosters/automatons/row_30,rosters,Annihilator Tank - Tank Heavycannon,editor-catalog-rosters.json#/objects/2/name,湮灭坦克 - 重炮型,沿用板块 2 实体定稿名。
@@ -653,12 +653,12 @@ compositions/terminids/family_6/row_6,compositions,Terminids · Family 6 · Row 
 compositions/terminids/family_6/row_7,compositions,Terminids · Family 6 · Row 7,editor-catalog-compositions.json#/objects/449/name,终结族 · 系列 6 · 第 7 行,沿用阵营名，保留系列和目录行号。
 compositions/terminids/family_7/row_0,compositions,Terminids · Family 7 · Row 0,editor-catalog-compositions.json#/objects/450/name,终结族 · 系列 7 · 第 0 行,沿用阵营名，保留系列和目录行号。
 compositions/terminids/family_8/row_0,compositions,Terminids · Family 8 · Row 0,editor-catalog-compositions.json#/objects/451/name,终结族 · 系列 8 · 第 0 行,沿用阵营名，保留系列和目录行号。
-demolition/Autocannon_Charger_Recoilless_LAV,demolition,Autocannon Charger Recoilless LAV,editor-catalog-demolition.json#/objects/0/name,机炮 强袭虫 无后坐力炮 轻甲载具,拆毁模板显示名；各段沿用游戏简中「机炮」0x2b564d8e、「强袭虫」0x4d7811ff、「无后坐力炮」0x69333b2b、「轻甲载具」0xe8adb2c4，按原序以空格保留。
+demolition/Autocannon_Charger_Recoilless_LAV,demolition,Autocannon Charger Recoilless LAV,editor-catalog-demolition.json#/objects/0/name,机炮、强袭虫、无后坐力炮、轻甲载具,采用同版本 0x2b564d8e、0x4d7811ff、0x69333b2b、0xe8adb2c4，保留各来源顺序。
 demolition/ExplodingBarrel,demolition,ExplodingBarrel,editor-catalog-demolition.json#/objects/1/name,爆炸桶,拆毁模板显示名；沿用同版本游戏简中「爆炸桶」0x6c601eb7，英文连写不拆段。
 demolition/ForceDestroyTrees,demolition,ForceDestroyTrees,editor-catalog-demolition.json#/objects/2/name,强制摧毁树木,拆毁模板显示名；Force 强制、Destroy 摧毁、Trees 树木直译；无同对象游戏字符串。
-demolition/FragGrenade_HeavyMachinegun_Sniper_Car_Mech,demolition,FragGrenade HeavyMachinegun Sniper Car Mech,editor-catalog-demolition.json#/objects/3/name,破片手雷 重机枪 狙击步枪 载具 机甲,拆毁模板显示名；FragGrenade 沿用投掷物「破片手雷」写法、HeavyMachinegun「重机枪」0x64a0a14d、Sniper「狙击步枪」0x93e5870f、Mech 沿用板块 2「机甲」；Car 指载具撞击来源，暂译「载具」，待裁定。
+demolition/FragGrenade_HeavyMachinegun_Sniper_Car_Mech,demolition,FragGrenade HeavyMachinegun Sniper Car Mech,editor-catalog-demolition.json#/objects/3/name,破片弹、重机枪、狙击步枪、载具、机甲,破片弹参照装备名称 0x7222be4b，重机枪 0x64a0a14d，狙击步枪 0x93e5870f。
 demolition/Hellbomb,demolition,Hellbomb,editor-catalog-demolition.json#/objects/4/name,地狱火炸弹,拆毁模板显示名；沿用同版本游戏简中「地狱火炸弹」0xef0d2866，与板块 2 实体定稿名一致。
 demolition/OrbitalBombardment,demolition,OrbitalBombardment,editor-catalog-demolition.json#/objects/5/name,轨道轰炸,拆毁模板显示名；Orbital 轨道、Bombardment 轰炸直译；无同对象游戏字符串。
 demolition/Script,demolition,Script,editor-catalog-demolition.json#/objects/6/name,脚本,拆毁模板显示名；指内部脚本触发的拆毁来源，无游戏文案，保留「脚本」，待裁定。
 demolition/SmallArms,demolition,SmallArms,editor-catalog-demolition.json#/objects/7/name,轻武器,拆毁模板显示名；Small Arms 为枪械类来源，按军用术语译「轻武器」；无同对象游戏字符串。
-demolition/Strider_EagleRockets,demolition,Strider EagleRockets,editor-catalog-demolition.json#/objects/8/name,纵步者 飞鹰火箭弹,拆毁模板显示名；Strider 沿用「纵步者」0x013bf5fe，EagleRockets 沿用「飞鹰」载荷译法 0x28671978；若此处指泰坦内部代号 Strider 则待裁定。
+demolition/Strider_EagleRockets,demolition,Strider EagleRockets,editor-catalog-demolition.json#/objects/8/name,纵步者、飞鹰火箭弹,0x013bf5fe 对应侦察纵步者。模板未指明子型，保留泛称。飞鹰词根参照 0x28671978。

@@ -550,6 +550,17 @@
         "work/trial/catalog-entity-names-entities-3-first-review.md"
       ],
       "status": "pending_final_acceptance"
+    },
+    {
+      "id": "spawning_composition_timing",
+      "source": "Emission time / Post schedule duration",
+      "context": "生成组合 / 分组与选择",
+      "provisional": "投放时间／调度结束后时长",
+      "reason": "SDK 对两项秒数的行为仍标为未验证。按目录含义暂译，游戏内总验收时核对生效时机。",
+      "references": [
+        "work/trial/catalog-spawning-first-review.md"
+      ],
+      "status": "pending_final_acceptance"
     }
   ],
   "equipmentNames": {

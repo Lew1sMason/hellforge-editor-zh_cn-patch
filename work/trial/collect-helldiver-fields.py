@@ -96,6 +96,14 @@ write_csv((trial if selection == 'helldiver' else build) / f'{batch}-source.csv'
 
 exact = defaultdict(dict)
 shared_field = defaultdict(dict)
+effect_fields = defaultdict(dict)
+
+
+def effect_field_key(source, context):
+    key, _, unit = context.partition('\t')
+    return source, key.rsplit(':', 1)[-1].rsplit('.', 1)[-1], unit
+
+
 earlier_batches = ['equipment', 'projectile', 'weapon-details', 'weapon-remaining',
                    'stratagem-fields', 'support-fields', 'vehicle-fields']
 if selection != 'helldiver':
@@ -110,6 +118,8 @@ for name in earlier_batches:
         exact[key][row['translation']] = note
         if row['kind'] in ('field_label', 'row_note'):
             shared_field[key[:2] + (key[2].rsplit(':', 1)[-1],)][row['translation']] = note
+        if selection == 'effects' and row['kind'] == 'field_label':
+            effect_fields[effect_field_key(row['source'], row['lookup_context'])][row['translation']] = note
 
 tags = re.compile(r'<c=[^<>]+>|</c>', flags=re.IGNORECASE)
 
@@ -138,6 +148,8 @@ for row in inventory:
     candidates = exact[kind, source, context]
     if not candidates and selection != 'helldiver' and kind in ('field_label', 'row_note'):
         candidates = shared_field[kind, source, context.rsplit(':', 1)[-1]]
+    if not candidates and selection == 'effects' and kind == 'field_label':
+        candidates = effect_fields[effect_field_key(source, context)]
     if len(candidates) == 1:
         translation, note = next(iter(candidates.items()))
         reused.append(dict(row, translation=translation, note=note))
@@ -180,17 +192,14 @@ print(f'{len(inventory)} records, {sum(row["occurrences"] for row in inventory)}
       f'{len(reused)} reused, {len(pending)} pending in {len(groups)} groups')
 
 if selection == 'effects':
-    orders = list(groups.items())
-    for offset in range(0, len(orders), 85):
-        number = offset // 85 + 1
-        path = build / f'{batch}-{number}-queue.tsv'
-        with path.open('w', encoding='utf-8-sig', newline='') as file:
-            writer = csv.writer(file, delimiter='\t')
-            writer.writerow(('kind', 'source', 'example_object', 'example_key', 'game_text_candidates'))
-            for (kind, source), group in orders[offset:offset + 85]:
-                _, key, obj, _ = group[0]
-                candidates = ' | '.join(f'{term["translation"]} {term["id"]}' for term in hints.get(source, []))
-                writer.writerow((kind, source, obj, key.replace('\t', ' / '), candidates))
+    path = build / f'{batch}-queue.tsv'
+    with path.open('w', encoding='utf-8-sig', newline='') as file:
+        writer = csv.writer(file, delimiter='\t')
+        writer.writerow(('kind', 'source', 'example_object', 'example_key', 'game_text_candidates'))
+        for (kind, source), group in groups.items():
+            _, key, obj, _ = group[0]
+            candidates = ' | '.join(f'{term["translation"]} {term["id"]}' for term in hints.get(source, []))
+            writer.writerow((kind, source, obj, key.replace('\t', ' / '), candidates))
 
 if selection == 'entity':
     # Zone indices identify the same raw catalogue slots in each language.
