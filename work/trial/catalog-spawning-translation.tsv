@@ -1,0 +1,56 @@
+﻿kind	source	translation	note
+difficulty	D11 · with a mod that adds it	D11 · 需安装可添加该难度的模组	沿用目录「Dn · 名称」格式并保留 D11；模组新增难度无官方简中名，「with a mod that adds it」按需安装该模组意译，待裁定。
+demolition	Autocannon Charger Recoilless LAV	机炮 强袭虫 无后坐力炮 轻甲载具	拆毁模板显示名；各段沿用游戏简中「机炮」0x2b564d8e、「强袭虫」0x4d7811ff、「无后坐力炮」0x69333b2b、「轻甲载具」0xe8adb2c4，按原序以空格保留。
+demolition	ExplodingBarrel	爆炸桶	拆毁模板显示名；沿用同版本游戏简中「爆炸桶」0x6c601eb7，英文连写不拆段。
+demolition	ForceDestroyTrees	强制摧毁树木	拆毁模板显示名；Force 强制、Destroy 摧毁、Trees 树木直译；无同对象游戏字符串。
+demolition	FragGrenade HeavyMachinegun Sniper Car Mech	破片手雷 重机枪 狙击步枪 载具 机甲	拆毁模板显示名；FragGrenade 沿用投掷物「破片手雷」写法、HeavyMachinegun「重机枪」0x64a0a14d、Sniper「狙击步枪」0x93e5870f、Mech 沿用板块 2「机甲」；Car 指载具撞击来源，暂译「载具」，待裁定。
+demolition	Hellbomb	地狱火炸弹	拆毁模板显示名；沿用同版本游戏简中「地狱火炸弹」0xef0d2866，与板块 2 实体定稿名一致。
+demolition	OrbitalBombardment	轨道轰炸	拆毁模板显示名；Orbital 轨道、Bombardment 轰炸直译；无同对象游戏字符串。
+demolition	Script	脚本	拆毁模板显示名；指内部脚本触发的拆毁来源，无游戏文案，保留「脚本」，待裁定。
+demolition	SmallArms	轻武器	拆毁模板显示名；Small Arms 为枪械类来源，按军用术语译「轻武器」；无同对象游戏字符串。
+demolition	Strider EagleRockets	纵步者 飞鹰火箭弹	拆毁模板显示名；Strider 沿用「纵步者」0x013bf5fe，EagleRockets 沿用「飞鹰」载荷译法 0x28671978；若此处指泰坦内部代号 Strider 则待裁定。
+field_label	Cost multiplier	费用倍率	生成组合选择字段；Cost multiplier 按费用倍率直译；无同对象游戏字符串。
+field_label	Count	数量	生成组合分组计数标签；Count 数量；无同对象游戏字符串。
+field_label	D1 weight	D1 权重	生成名单难度权重标签；保留 Dn 前缀与数字，weight 统一「权重」；无同对象游戏字符串。
+field_label	D10 weight	D10 权重	生成名单难度权重标签；保留 Dn 前缀与数字，weight 统一「权重」；无同对象游戏字符串。
+field_label	D11 weight	D11 权重	生成名单难度权重标签；保留 D11 与数字，weight 统一「权重」；无同对象游戏字符串。
+field_label	D2 weight	D2 权重	生成名单难度权重标签；保留 Dn 前缀与数字，weight 统一「权重」；无同对象游戏字符串。
+field_label	D3 weight	D3 权重	生成名单难度权重标签；保留 Dn 前缀与数字，weight 统一「权重」；无同对象游戏字符串。
+field_label	D4 weight	D4 权重	生成名单难度权重标签；保留 Dn 前缀与数字，weight 统一「权重」；无同对象游戏字符串。
+field_label	D5 weight	D5 权重	生成名单难度权重标签；保留 Dn 前缀与数字，weight 统一「权重」；无同对象游戏字符串。
+field_label	D6 weight	D6 权重	生成名单难度权重标签；保留 Dn 前缀与数字，weight 统一「权重」；无同对象游戏字符串。
+field_label	D7 weight	D7 权重	生成名单难度权重标签；保留 Dn 前缀与数字，weight 统一「权重」；无同对象游戏字符串。
+field_label	D8 weight	D8 权重	生成名单难度权重标签；保留 Dn 前缀与数字，weight 统一「权重」；无同对象游戏字符串。
+field_label	D9 weight	D9 权重	生成名单难度权重标签；保留 Dn 前缀与数字，weight 统一「权重」；无同对象游戏字符串。
+field_label	Emission time	投放时间	生成组合分组字段，单位 s 保留；emission 指小队投放，按投放译，待裁定。
+field_label	Encounter points	遭遇点数	难度预算字段；Encounter 遭遇、points 点数；无同对象游戏字符串。
+field_label	Force required	所需拆毁强度	拆毁模板字段；沿用「拆毁强度」术语，Force required 译所需拆毁强度。
+field_label	Guard force points	守卫部队点数	难度预算字段；Guard force 守卫部队、points 点数；无同对象游戏字符串。
+field_label	Maximum players	最大玩家数	生成组合资格字段；Maximum 最大、players 玩家数；无同对象游戏字符串。
+field_label	Maximum tech level	最高科技等级	生成组合资格字段；tech level 科技等级，Maximum 取最高。
+field_label	Minimum players	最小玩家数	生成组合资格字段；Minimum 最小、players 玩家数；无同对象游戏字符串。
+field_label	Minimum tech level	最低科技等级	生成组合资格字段；tech level 科技等级，Minimum 取最低。
+field_label	Optional objectives	可选目标	采用同版本游戏字符串 0xb29c6cf3「可选目标」；难度目标字段，同对象语境。
+field_label	Patrol cap: Automatons	巡逻上限：机器人	难度巡逻字段；patrol cap 巡逻上限，冒号格式保留；阵营沿用「机器人」0x3e519867。
+field_label	Patrol cap: Illuminate	巡逻上限：光能者	难度巡逻字段；patrol cap 巡逻上限，冒号格式保留；阵营沿用「光能者」0xc69d03a7。
+field_label	Patrol cap: Terminids	巡逻上限：终结族	难度巡逻字段；patrol cap 巡逻上限，冒号格式保留；阵营沿用「终结族」0xecd1f609。
+field_label	Patrol interval: Automatons	巡逻间隔：机器人	难度巡逻字段；patrol interval 巡逻间隔，冒号格式保留；阵营沿用「机器人」0x3e519867。
+field_label	Patrol interval: Illuminate	巡逻间隔：光能者	难度巡逻字段；patrol interval 巡逻间隔，冒号格式保留；阵营沿用「光能者」0xc69d03a7。
+field_label	Patrol interval: Terminids	巡逻间隔：终结族	难度巡逻字段；patrol interval 巡逻间隔，冒号格式保留；阵营沿用「终结族」0xecd1f609。
+field_label	Post schedule duration	生成点排程时长	生成组合字段，单位 s 保留；post 指巡逻生成点，schedule duration 排程时长；无同对象字符串，待裁定。
+field_label	Secondary objectives	次要目标	采用同版本游戏字符串 0xdca7ab32「次要目标」；目录键为 major_objectives，按难度目标页同对象采用。
+field_label	Spawner cooldown	生成器冷却	难度预算字段，单位 s 保留；spawner 沿用板块 2「生成器」，cooldown 冷却。
+field_label	Weight	权重	生成组合选择字段；Weight 权重，与生成名单权重统一。
+group_title	Budgets	预算	难度页分组标题；Budgets 预算，统辖遭遇点数与守卫部队点数。
+group_title	Eligibility	资格	生成组合分组标题；Eligibility 资格，统辖玩家数与科技等级限制。
+group_title	Objectives	目标	采用同版本游戏字符串 0x6e823f80「目标」；难度页分组标题，同对象。
+group_title	Patrols	巡逻	难度页分组标题；Patrols 巡逻，统辖巡逻间隔与巡逻上限。
+group_title	Selection	选择	生成组合首页分组标题；Selection 选择，统辖权重与费用倍率。
+group_title	Spawn weights	生成权重	生成名单分组标题；Spawn 沿用「生成」，weights 权重。
+row_note	Applies from the next mission; only the host's values decide what spawns.	从下次任务起生效；只有房主的设置决定生成内容。	沿用已定「下次任务」「生成」；host 按房主译。
+row_note	Difficulty levels; 11 only with a mod that adds it.	按难度档取值；11 仅在安装可添加该难度的模组时可用。	保留数字 11；难度档沿用 difficulty 名称，不译 D 编号。
+row_note	Only with a mod that adds difficulty 11 (it starts as difficulty 10's).	仅在安装可添加难度 11 的模组时可用（初始数值与难度 10 相同）。	保留数字 11、10；括号说明按原文译。
+row_note	Only with a mod that adds difficulty 11. Applies from the next mission; only the host's values decide what spawns.	仅在安装可添加难度 11 的模组时可用。从下次任务起生效；只有房主的设置决定生成内容。	保留数字 11；合并难度页与房主说明，生成口径统一。
+row_note	Shared by every destruction stage that names this template. Stages are passed in order: an earlier unmet stage can keep a later one from being reached.	所有引用此拆毁模板的拆毁阶段共用该值。各阶段按顺序判定：先前未满足的阶段可能使后续阶段无法到达。	沿用「拆毁模板」「拆毁强度」语境；stage 按拆毁阶段译，待一审。
+row_note	The groups total at most 32 enemies (the squad queue's capacity).	各组敌人合计最多 32 个（小队队列容量）。	保留数字 32；squad queue 小队队列，按原文容量说明译。
+row_prefix	Demolition	拆毁模板	沿用二审已定「拆毁模板」，作拆毁页折叠行前缀。

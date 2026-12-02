@@ -16,6 +16,7 @@ category_sets = {
     'helldiver': ('boosters', 'helldiver', 'perks', 'throwables'),
     'entity': ('terminids', 'automatons', 'illuminate', 'structures', 'entities'),
     'spawning': ('difficulty', 'rosters', 'compositions', 'demolition'),
+    'effects': ('statuses', 'explosions', 'projectiles', 'damage'),
 }
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('batch', choices=category_sets, nargs='?', default='helldiver')
@@ -99,7 +100,7 @@ earlier_batches = ['equipment', 'projectile', 'weapon-details', 'weapon-remainin
                    'stratagem-fields', 'support-fields', 'vehicle-fields']
 if selection != 'helldiver':
     earlier_batches.append('helldiver-fields')
-if selection == 'spawning':
+if selection in ('spawning', 'effects'):
     earlier_batches.append('entity-fields')
 for name in earlier_batches:
     path = trial / f'catalog-{name}-draft.csv'
@@ -177,6 +178,19 @@ work_order = dict(gameBuild=index['gameBuild'], groups=[
 write_csv(build / f'{batch}-reused.csv', reused, columns + ['translation', 'note'])
 print(f'{len(inventory)} records, {sum(row["occurrences"] for row in inventory)} occurrences; '
       f'{len(reused)} reused, {len(pending)} pending in {len(groups)} groups')
+
+if selection == 'effects':
+    orders = list(groups.items())
+    for offset in range(0, len(orders), 85):
+        number = offset // 85 + 1
+        path = build / f'{batch}-{number}-queue.tsv'
+        with path.open('w', encoding='utf-8-sig', newline='') as file:
+            writer = csv.writer(file, delimiter='\t')
+            writer.writerow(('kind', 'source', 'example_object', 'example_key', 'game_text_candidates'))
+            for (kind, source), group in orders[offset:offset + 85]:
+                _, key, obj, _ = group[0]
+                candidates = ' | '.join(f'{term["translation"]} {term["id"]}' for term in hints.get(source, []))
+                writer.writerow((kind, source, obj, key.replace('\t', ' / '), candidates))
 
 if selection == 'entity':
     # Zone indices identify the same raw catalogue slots in each language.

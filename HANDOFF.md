@@ -120,4 +120,7 @@ Excel 批注保存在对应的 [浏览首批译表](work/trial/browse-draft.csv)
 - **最近通过验证的成果**：[板块 2 名称预览](work/trial/catalog-entity-names-remaining.json)，入口 `inspection-sweep/run-entity-names`，DLL SHA-256 `506E81D97D1358AD491A7C79CD8E15B7D9FC7DFFE6155297FED94DABB36EFFBE`。90%、100%、150% 三档离线、5 帧名称回归及 39 帧装备回归全部通过。内置及已部署源 DLL 哈希均与基线一致。
 - **续接位置**：板块 3。已有 663 个生成板块对象和 430 条可见字段与标题记录，合计 11,130 处。191 个生成名单名称中有 159 个可直接复用实体定稿名，其余 32 个对象共 9 种显示名，可复用基名并按原标记补齐。组合长标题的 6 个非精确匹配实体也在这 9 种显示名中。
 - **当前下一步**：板块 3 已生成复用译表与新译队列。先收新译，再派独立一审，完成整合验证。游戏内 F8 验收继续集中在四块完成后。
-- **板块 3 新译在途**：work/build/editor-0.4.2/catalog-spawning-queue.tsv 共 55 组，SHA-256 139AE38ED652FEFFD65E0F2CA17178D116F90BC62DDF02C6546E6704168DCEBA。已复用 653/663 个名称和 352/430 条字段与标题。译文输出为 work/build/editor-0.4.2/catalog-spawning-translated.tsv。
+- **板块 3 新译已收**：`work/build/editor-0.4.2/catalog-spawning-queue.tsv` 共 55 组，SHA-256 `139AE38ED652FEFFD65E0F2CA17178D116F90BC62DDF02C6546E6704168DCEBA`。译稿 `work/build/editor-0.4.2/catalog-spawning-translated.tsv` 在原 DSH 会话 `session-ea9e6307-6cdc-4ee0-b5ec-3a882ed63346` 的 `op-9` 收齐，SHA-256 `834ABC1147688C871859D637132CE7A835E4F81B4949ACF4C72A31C3A23F3746`，55 组顺序与源队列一致。已复用 653/663 个名称与 352/430 条字段与标题。
+- **板块 3 一审在途**：独立会话 `session-558a6801-4f53-455e-81da-05d9dd7d164a` 核对 55 组新译的目录语境、参考与字符串 ID，并抽查沿用实体显示名的生成名单、组合成员和难度正式名。`op-10` 未回传，原会话 `op-11` 继续。报告 `work/trial/catalog-spawning-first-review.md`。
+- **板块 3 候选预览**：`inspection-sweep/run-spawning-hover` 通过三档离线核验和四类页面的独立 D3D11 搜索。键盘选中长分组时已实测显示完整成员列表。26 份目录 JSON 与原测试目录逐字节相同。待一审及最终构建后更新交付入口。
+- **板块 4 准备**：1,311 个名称中 1,173 个可复用选择器用名或按原目录编号显示，余 107 组。213 条字段记录覆盖 20,201 处，6 条可直接复用，余 166 组。各队列已生成，待板块 3 定稿验证后派发。

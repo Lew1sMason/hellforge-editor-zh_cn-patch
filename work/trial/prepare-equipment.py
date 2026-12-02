@@ -119,15 +119,18 @@ draft += helldiver_draft
 if len({row['id'] for row in draft}) != len(draft):
     raise ValueError('The merged equipment draft has duplicate ids')
 scoped_draft = [(row, supported_categories[row['id']]) for row in draft]
-entity_categories = ('terminids', 'automatons', 'illuminate', 'structures', 'entities')
-entity_source = rows('catalog-entity-fields-source.csv')
-entity_draft = rows('catalog-entity-fields-draft.csv')
-if ([list(row) for row in entity_draft] != [COLUMNS] * len(entity_source)
-        or [{key: row[key] for key in SOURCE_COLUMNS} for row in entity_draft] != entity_source
-        or len({row['id'] for row in entity_draft}) != len(entity_draft)):
-    raise ValueError('The entity draft does not match its source inventory')
-scoped_draft.extend((row, entity_categories) for row in entity_draft)
-draft += entity_draft
+for section, categories in (
+    ('entity', ('terminids', 'automatons', 'illuminate', 'structures', 'entities')),
+    ('spawning', ('difficulty', 'rosters', 'compositions', 'demolition')),
+):
+    source = rows(f'catalog-{section}-fields-source.csv')
+    reviewed = rows(f'catalog-{section}-fields-draft.csv')
+    if ([list(row) for row in reviewed] != [COLUMNS] * len(source)
+            or [{key: row[key] for key in SOURCE_COLUMNS} for row in reviewed] != source
+            or len({row['id'] for row in reviewed}) != len(reviewed)):
+        raise ValueError(f'The {section} draft does not match its source inventory')
+    scoped_draft.extend((row, categories) for row in reviewed)
+    draft += reviewed
 for row in draft:
     if not row['translation'].strip() or row['translation'] != row['translation'].strip():
         raise ValueError(f'{row["id"]}: the translation is empty or has edge spaces')
@@ -310,6 +313,42 @@ updated = replace(updated, filter_table, 'static const BrowseLabel FIELD_UNITS[]
                   'app_browse.cpp: field units')
 updated = replace(updated, 'g_cv.Text(row->unit, x + FX_UNIT, cy,',
                   'g_cv.Text(BrowseText(row->unit, FIELD_UNITS), x + FX_UNIT, cy,', 'app_browse.cpp: field unit')
+updated = replace(updated, '    o.draw = [&](int i, float x, float y, float lw, float rowH, bool hovered) {\n'
+                  '        const Item& item = items[i];',
+                  '''    std::string groupHover;
+    float groupRowY = 0;
+    o.draw = [&](int i, float x, float y, float lw, float rowH, bool hovered) {
+        const Item& item = items[i];
+        if (object->category == "compositions" && (hovered || (focused && i == g_field && groupHover.empty())))
+        {
+            if (item.header && item.title.rfind("Group ", 0) == 0)
+            {
+                groupHover = CatalogHeadingText(item);
+                groupRowY = y;
+            }
+            else if (item.row && item.prefix.rfind("Group ", 0) == 0)
+            {
+                groupHover = std::string(CatalogRowPrefix(item)) + SEP + CatalogFieldName(*item.row);
+                groupRowY = y;
+            }
+        }''', 'app_browse.cpp: capture spawning group under cursor')
+updated = replace(updated, '    List(o);\n}\n\n/* ---- the status bar and the footer ---- */',
+                  '''    List(o);
+    if (!groupHover.empty() && g_cv.Measure(groupHover, SZ_LABEL) > 195)
+    {
+        const float width = w - 28;
+        const auto lines = g_cv.Wrap(groupHover, width - 24, SZ_SMALL);
+        const float height = 12 + 18 * lines.size();
+        const float below = groupRowY + rh;
+        const float top = below + height <= o.y + o.h ? below : std::max(o.y, groupRowY - height);
+        g_cv.Rect(x0 + 14, top, width, height, PANEL, 10);
+        g_cv.Frame(x0 + 14, top, width, height, GOLD_DIM, 11);
+        for (size_t i = 0; i < lines.size(); ++i)
+            g_cv.Text(lines[i], x0 + 26, top + 15 + 18 * i, T(SZ_SMALL, TEXT, ui::BODY, ui::LEFT, 0, 11));
+    }
+}
+
+/* ---- the status bar and the footer ---- */''', 'app_browse.cpp: show full spawning group')
 edits.append(('native/editor/app_browse.cpp', browse, updated))
 
 page = (target / 'app_page.cpp').read_text(encoding='utf-8')
@@ -445,6 +484,9 @@ for row in draft:
     cases = layouts[row['kind']]
     if row['kind'] == 'choice_label' and row['lookup_context'] == 'stratagem.rearm_pool\t':
         cases = [(15, True, 104), (13, True, 84)]
+    if row['kind'] in ('group_title', 'row_prefix') and row['source'].startswith('Group ') and row['categories'] == 'compositions':
+        # These generated member lists are clipped in the row and wrap in the hover panel.
+        cases = [(size, body, 0) for size, body, _ in cases]
     for size, body, limit in cases:
         lines.append(f'{{"{row["id"]}", {cpp(row["translation"])}, {size}, {str(body).lower()}, {limit}}},')
 for ident, _, localized, size, body, limit in picker_text + staging_text:

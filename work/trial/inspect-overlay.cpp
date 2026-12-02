@@ -135,22 +135,36 @@ static bool EquipmentInput(HWND window, unsigned frame)
     return true;
 }
 
-static bool EntityInput(HWND window, unsigned frame, unsigned pageCount)
+static bool CatalogueSearchInput(HWND window, unsigned frame, unsigned pageCount, bool spawning)
 {
-    const wchar_t* const search[] = {
+    const wchar_t* const entityQueries[] = {
         L"\u963f\u5c14\u6cd5\u6307\u6325\u5b98", // Alpha Commander
         L"\u6218\u4e89\u7eb5\u6b65\u8005", // War Strider
         L"\u65b0\u6708\u76d1\u89c6\u8005", // Crescent Overseer
         L"\u5f02\u754c\u5c16\u5854\u6838\u5fc3", // Exospire Core
         L"\u751f\u547d\u5305\u67b6", // Health Pack Rack
     };
-    if (frame < 20 || frame >= 20 + 20 * pageCount) return true;
+    const wchar_t* const spawningQueries[] = {
+        L"D3 \u666e\u901a",
+        L"\u5f3a\u5316\u4fa6\u5bdf\u7eb5\u6b65\u8005 \u672a\u547d\u540d\u5b9e\u4f53",
+        L"\u673a\u5668\u4eba \u7cfb\u5217 1 \u7b2c 0 \u884c",
+        L"\u5730\u72f1\u706b\u70b8\u5f39 templates",
+    };
+    const wchar_t* const* search = spawning ? spawningQueries : entityQueries;
+    const unsigned pageFrames = spawning ? 50 : 20;
+    if (frame < 20 || frame >= 20 + pageFrames * pageCount) return true;
     const unsigned step = frame - 20;
-    switch (step % 20) {
-    case 0: Key(window, VK_F6); break;
+    const unsigned page = step / pageFrames;
+    const unsigned input = step % pageFrames;
+    if (spawning && page == 2 && input >= 13 && input <= 37 && (input - 13) % 3 == 0)
+        Key(window, VK_DOWN);
+    switch (input) {
+    case 0:
+        Key(window, VK_F6);
+        break;
     case 2: Key(window, VK_DELETE); break;
     case 4:
-        for (const wchar_t* p = search[step / 20]; *p; ++p) SendMessageW(window, WM_CHAR, *p, 0);
+        for (const wchar_t* p = search[page]; *p; ++p) SendMessageW(window, WM_CHAR, *p, 0);
         break;
     case 7: Key(window, VK_RETURN); break;
     case 9: Key(window, VK_RIGHT); break;
@@ -214,11 +228,13 @@ int main(int argc, char** argv)
     const bool equipment = argc == 5 && strcmp(argv[4], "--equipment") == 0;
     const bool entityNames = argc == 5 && strcmp(argv[4], "--entity-names") == 0;
     const bool factionNames = entityNames || (argc == 5 && strcmp(argv[4], "--faction-names") == 0);
-    const bool sweep = equipment || factionNames || (argc == 5 && strcmp(argv[4], "--sweep") == 0);
+    const bool spawning = argc == 5 && strcmp(argv[4], "--spawning") == 0;
+    const bool catalogueSearch = factionNames || spawning;
+    const bool sweep = equipment || catalogueSearch || (argc == 5 && strcmp(argv[4], "--sweep") == 0);
     if ((argc != 4 && !sweep) || strlen(argv[2]) >= sizeof g_folder ||
         (sweep && strlen(argv[3]) >= sizeof g_logsFolder)) {
         fputs("Usage: inspect-overlay.exe <editor.dll> <test catalogue folder> <initial.bmp>\n"
-              "       inspect-overlay.exe <editor.dll> <isolated catalogue folder> <output directory> --sweep|--equipment|--faction-names|--entity-names\n", stderr);
+              "       inspect-overlay.exe <editor.dll> <isolated catalogue folder> <output directory> --sweep|--equipment|--faction-names|--entity-names|--spawning\n", stderr);
         return 2;
     }
     setvbuf(stdout, nullptr, _IONBF, 0);
@@ -310,6 +326,7 @@ int main(int argc, char** argv)
     const float clear[4] = {0.032f, 0.037f, 0.05f, 1.0f};
     const char* const tabs[] = {"01-browse", "02-search", "03-changes", "04-mods", "05-presets", "06-logs", "07-settings"};
     const char* const entities[] = {"01-terminid", "02-automaton", "03-illuminate", "04-structure", "05-other-entity"};
+    const char* const spawningPages[] = {"01-difficulty", "02-roster", "03-composition", "04-demolition"};
     const char* const samples[] = {"01-search", "02-primary", "03-secondary", "04-mods", "05-presets", "06-changes",
                                    "07-offensive", "08-defensive", "09-support", "10-projectile-explosion",
                                    "11-armory", "12-armor-penetration-picker", "13-melee", "14-underbarrel",
@@ -320,8 +337,9 @@ int main(int argc, char** argv)
                                    "30-warp-pack", "31-spear-fields", "32-patriot-fields", "33-maelstrom-fields",
                                    "34-gater-fields", "35-resupply-fields", "36-booster-fields", "37-helldiver-fields",
                                    "38-armor-perk-detail", "39-throwable-fields"};
-    const char* const* pages = equipment ? samples : factionNames ? entities : tabs;
+    const char* const* pages = equipment ? samples : spawning ? spawningPages : factionNames ? entities : tabs;
     const unsigned pageCount = equipment ? sizeof samples / sizeof *samples :
+        spawning ? sizeof spawningPages / sizeof *spawningPages :
         entityNames ? sizeof entities / sizeof *entities : factionNames ? 3 : sizeof tabs / sizeof *tabs;
     std::vector<uint64_t> pageHashes(pageCount);
     unsigned captured = 0;
@@ -335,7 +353,8 @@ int main(int argc, char** argv)
         if (!IsWindow(window)) break;
         if (!sweep && IsIconic(window)) { Sleep(80); continue; }
         if (frame == 8) Key(window, VK_F8);
-        if ((equipment && !EquipmentInput(window, frame)) || (factionNames && !EntityInput(window, frame, pageCount))) {
+        if ((equipment && !EquipmentInput(window, frame)) ||
+            (catalogueSearch && !CatalogueSearchInput(window, frame, pageCount, spawning))) {
             fputs("Could not send the scripted search or Ctrl+Down to the inspection window.\n", stderr);
             return 1;
         }
@@ -347,7 +366,8 @@ int main(int argc, char** argv)
             return 1;
         }
         const unsigned extraFrames = equipment ? 20 * ((captured >= 10) + (captured >= 15) + (captured >= 17)) : 0;
-        const unsigned captureFrame = 35 + captured * (equipment || factionNames ? 20 : 8) + extraFrames;
+        const unsigned captureFrame = spawning ? 65 + captured * 50 :
+            35 + captured * (equipment || catalogueSearch ? 20 : 8) + extraFrames;
         if (sweep && frame == captureFrame) {
             char path[MAX_PATH];
             const int length = snprintf(path, sizeof path, "%s\\%s.bmp", argv[3], pages[captured]);
@@ -368,7 +388,7 @@ int main(int argc, char** argv)
                    check.contrastingPixels);
             pageHashes[captured++] = check.rgbHash;
             if (captured == pageCount) break;
-            if (!equipment && !factionNames) Key(window, VK_F6);
+            if (!equipment && !catalogueSearch) Key(window, VK_F6);
         } else if (!sweep && frame == 35) {
             if (g_drawing && SaveFrame(argv[3], device, context, target))
                 printf("Inspection ready: %u x %u, screenshot saved.\n", width, height);

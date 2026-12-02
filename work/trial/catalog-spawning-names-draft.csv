@@ -1,0 +1,664 @@
+﻿id,category,source,locator,translation,note
+difficulty/1,difficulty,D1 · Trivial,editor-catalog-difficulty.json#/objects/0/name,D1 · 易如反掌,采用同版本难度名称 0x577155af，保留目录难度档。
+difficulty/2,difficulty,D2 · Easy,editor-catalog-difficulty.json#/objects/1/name,D2 · 简单,采用同版本难度名称 0x5cbb0b2f，保留目录难度档。
+difficulty/3,difficulty,D3 · Medium,editor-catalog-difficulty.json#/objects/2/name,D3 · 普通,采用同版本难度名称 0xa77b24af，保留目录难度档。
+difficulty/4,difficulty,D4 · Challenging,editor-catalog-difficulty.json#/objects/3/name,D4 · 充满挑战,采用同版本难度名称 0xa821e3ea，保留目录难度档。
+difficulty/5,difficulty,D5 · Hard,editor-catalog-difficulty.json#/objects/4/name,D5 · 困难,采用同版本难度名称 0xadd41f13，保留目录难度档。
+difficulty/6,difficulty,D6 · Extreme,editor-catalog-difficulty.json#/objects/5/name,D6 · 极端,采用同版本难度名称 0x1bdc90df，保留目录难度档。
+difficulty/7,difficulty,D7 · Suicide Mission,editor-catalog-difficulty.json#/objects/6/name,D7 · 玩命任务,采用同版本难度名称 0xcac37cfa，保留目录难度档。
+difficulty/8,difficulty,D8 · Impossible,editor-catalog-difficulty.json#/objects/7/name,D8 · 不可能的任务,采用同版本难度名称 0x1d0172dc，保留目录难度档。
+difficulty/9,difficulty,D9 · Helldive,editor-catalog-difficulty.json#/objects/8/name,D9 · 绝境,采用同版本难度名称 0xfd771327，保留目录难度档。
+difficulty/10,difficulty,D10 · Super Helldive,editor-catalog-difficulty.json#/objects/9/name,D10 · 超级绝地俯冲,采用同版本难度名称 0x7fc1819e，保留目录难度档。
+difficulty/11,difficulty,D11 · with a mod that adds it,editor-catalog-difficulty.json#/objects/10/name,D11 · 需安装可添加该难度的模组,沿用目录「Dn · 名称」格式并保留 D11；模组新增难度无官方简中名，「with a mod that adds it」按需安装该模组意译，待裁定。
+rosters/automatons/row_57,rosters,Agitator - Elite,editor-catalog-rosters.json#/objects/0/name,惑乱者 - 精英,沿用板块 2 实体定稿名。
+rosters/automatons/row_59,rosters,Agitator - Elite Female,editor-catalog-rosters.json#/objects/1/name,惑乱者 - 精英（雌性）,沿用板块 2 实体定稿名。
+rosters/automatons/row_30,rosters,Annihilator Tank - Tank Heavycannon,editor-catalog-rosters.json#/objects/2/name,湮灭坦克 - 重炮型,沿用板块 2 实体定稿名。
+rosters/automatons/row_45,rosters,Annihilator Tank - Tank Heavycannon,editor-catalog-rosters.json#/objects/3/name,湮灭坦克 - 重炮型,沿用板块 2 实体定稿名。
+rosters/automatons/row_5,rosters,Assault Raider - Conscript Jump Melee,editor-catalog-rosters.json#/objects/4/name,特攻奇袭者 - 装甲兵跳跃近战型,沿用板块 2 实体定稿名。
+rosters/automatons/row_17,rosters,Assault Raider - Conscript Jump Melee,editor-catalog-rosters.json#/objects/5/name,特攻奇袭者 - 装甲兵跳跃近战型,沿用板块 2 实体定稿名。
+rosters/automatons/row_32,rosters,Barrager Tank - Tank Rocketlauncher,editor-catalog-rosters.json#/objects/6/name,铁幕坦克 - 坦克火箭发射器,沿用板块 2 实体定稿名。
+rosters/automatons/row_19,rosters,Berserker,editor-catalog-rosters.json#/objects/7/name,狂暴者,沿用板块 2 实体定稿名。
+rosters/automatons/row_47,rosters,Berserker,editor-catalog-rosters.json#/objects/8/name,狂暴者,沿用板块 2 实体定稿名。
+rosters/automatons/row_3,rosters,Brawler - Conscript Melee,editor-catalog-rosters.json#/objects/9/name,乱斗者 - 近战型,沿用板块 2 实体定稿名。
+rosters/automatons/row_4,rosters,Brawler - Conscript Melee,editor-catalog-rosters.json#/objects/10/name,乱斗者 - 近战型,沿用板块 2 实体定稿名。
+rosters/automatons/row_13,rosters,Brawler - Conscript Melee,editor-catalog-rosters.json#/objects/11/name,乱斗者 - 近战型,沿用板块 2 实体定稿名。
+rosters/automatons/row_14,rosters,Commissar - Conscript Commander,editor-catalog-rosters.json#/objects/12/name,机械统帅 - 装甲兵指挥官,沿用板块 2 实体定稿名。
+rosters/automatons/row_48,rosters,Conflagration Devastator - Soldier Shotgun Ivory Legion,editor-catalog-rosters.json#/objects/13/name,烈火蹂躏者 - 象牙军团霰弹兵,沿用板块 2 实体定稿名。
+rosters/automatons/row_20,rosters,Devastator - Soldier,editor-catalog-rosters.json#/objects/14/name,蹂躏者 - 战士,沿用板块 2 实体定稿名。
+rosters/automatons/row_37,rosters,Devastator - Soldier,editor-catalog-rosters.json#/objects/15/name,蹂躏者 - 战士,沿用板块 2 实体定稿名。
+rosters/automatons/row_52,rosters,Devastator - Soldier Jumppack,editor-catalog-rosters.json#/objects/16/name,蹂躏者 - 喷射背包战士,沿用板块 2 实体定稿名。
+rosters/automatons/row_53,rosters,Devastator - Soldier Jumppack,editor-catalog-rosters.json#/objects/17/name,蹂躏者 - 喷射背包战士,沿用板块 2 实体定稿名。
+rosters/automatons/row_33,rosters,Factory Strider - Spawner,editor-catalog-rosters.json#/objects/18/name,移动工厂 - 生成器,沿用板块 2 实体定稿名。
+rosters/automatons/row_44,rosters,Factory Strider - Spawner Jammer,editor-catalog-rosters.json#/objects/19/name,移动工厂 - 生成器干扰装置,沿用板块 2 实体定稿名。
+rosters/automatons/row_42,rosters,Gunship,editor-catalog-rosters.json#/objects/20/name,炮舰,沿用板块 2 实体定稿名。
+rosters/automatons/row_21,rosters,Heavy Devastator - Soldier MG,editor-catalog-rosters.json#/objects/21/name,重型蹂躏者 - 机枪型,沿用板块 2 实体定稿名。
+rosters/automatons/row_38,rosters,Heavy Devastator - Soldier MG,editor-catalog-rosters.json#/objects/22/name,重型蹂躏者 - 机枪型,沿用板块 2 实体定稿名。
+rosters/automatons/row_40,rosters,Heavy Devastator - Soldier MG,editor-catalog-rosters.json#/objects/23/name,重型蹂躏者 - 机枪型,沿用板块 2 实体定稿名。
+rosters/automatons/row_35,rosters,Heavy Devastator - Soldier MG Assassinate,editor-catalog-rosters.json#/objects/24/name,重型蹂躏者 - 机枪刺杀型,沿用板块 2 实体定稿名。
+rosters/automatons/row_25,rosters,Hulk Bruiser - Lieutenant Suppressor,editor-catalog-rosters.json#/objects/25/name,巨型碾压者 - 中尉压制型,沿用板块 2 实体定稿名。
+rosters/automatons/row_27,rosters,Hulk Bruiser - Lieutenant Suppressor,editor-catalog-rosters.json#/objects/26/name,巨型碾压者 - 中尉压制型,沿用板块 2 实体定稿名。
+rosters/automatons/row_29,rosters,Hulk Bruiser - Lieutenant Suppressor,editor-catalog-rosters.json#/objects/27/name,巨型碾压者 - 中尉压制型,沿用板块 2 实体定稿名。
+rosters/automatons/row_34,rosters,Hulk Obliterator - Lieutenant Artillery,editor-catalog-rosters.json#/objects/28/name,巨型抹煞者 - 炮兵中尉,沿用板块 2 实体定稿名。
+rosters/automatons/row_24,rosters,Hulk Scorcher - Lieutenant Assault,editor-catalog-rosters.json#/objects/29/name,巨型炙炎者 - 突击中尉,沿用板块 2 实体定稿名。
+rosters/automatons/row_26,rosters,Hulk Scorcher - Lieutenant Assault,editor-catalog-rosters.json#/objects/30/name,巨型炙炎者 - 突击中尉,沿用板块 2 实体定稿名。
+rosters/automatons/row_28,rosters,Hulk Scorcher - Lieutenant Assault,editor-catalog-rosters.json#/objects/31/name,巨型炙炎者 - 突击中尉,沿用板块 2 实体定稿名。
+rosters/automatons/row_46,rosters,Hulk Scorcher - Lieutenant Assault,editor-catalog-rosters.json#/objects/32/name,巨型炙炎者 - 突击中尉,沿用板块 2 实体定稿名。
+rosters/automatons/row_2,rosters,Marauder - Conscript Tier 3,editor-catalog-rosters.json#/objects/33/name,劫掠者 - 装甲兵3级,沿用板块 2 实体定稿名。
+rosters/automatons/row_12,rosters,Marauder - Conscript Tier 3,editor-catalog-rosters.json#/objects/34/name,劫掠者 - 装甲兵3级,沿用板块 2 实体定稿名。
+rosters/automatons/row_6,rosters,MG Raider - Unnamed Entity,editor-catalog-rosters.json#/objects/35/name,机枪奇袭者 - 未命名实体,沿用板块 2 实体定稿名。
+rosters/automatons/row_7,rosters,MG Raider - Unnamed Entity,editor-catalog-rosters.json#/objects/36/name,机枪奇袭者 - 未命名实体,沿用板块 2 实体定稿名。
+rosters/automatons/row_16,rosters,MG Raider - Unnamed Entity,editor-catalog-rosters.json#/objects/37/name,机枪奇袭者 - 未命名实体,沿用板块 2 实体定稿名。
+rosters/automatons/row_49,rosters,Pyro Trooper - Conscript Flamer,editor-catalog-rosters.json#/objects/38/name,炙焰装甲兵 - 喷火兵,沿用板块 2 实体定稿名。
+rosters/automatons/row_50,rosters,Pyro Trooper - Conscript Flamer,editor-catalog-rosters.json#/objects/39/name,炙焰装甲兵 - 喷火兵,沿用板块 2 实体定稿名。
+rosters/automatons/row_51,rosters,Pyro Trooper - Conscript Flamer,editor-catalog-rosters.json#/objects/40/name,炙焰装甲兵 - 喷火兵,沿用板块 2 实体定稿名。
+rosters/automatons/row_58,rosters,Radical - Elite Rusher,editor-catalog-rosters.json#/objects/41/name,激进先锋 - 精英先锋,沿用板块 2 实体定稿名。
+rosters/automatons/row_60,rosters,Radical - Elite Rusher Female,editor-catalog-rosters.json#/objects/42/name,激进先锋 - 精英先锋（雌性）,沿用板块 2 实体定稿名。
+rosters/automatons/row_1,rosters,Raider - Conscript Tier 2,editor-catalog-rosters.json#/objects/43/name,奇袭者 - 装甲兵2级,沿用板块 2 实体定稿名。
+rosters/automatons/row_11,rosters,Raider - Conscript Tier 2,editor-catalog-rosters.json#/objects/44/name,奇袭者 - 装甲兵2级,沿用板块 2 实体定稿名。
+rosters/automatons/row_43,rosters,Reinforced Scout Strider - Unnamed Entity,editor-catalog-rosters.json#/objects/45/name,强化侦察纵步者 - 未命名实体,沿用板块 2 实体定稿名。
+rosters/automatons/row_22,rosters,Rocket Devastator - Soldier RPG,editor-catalog-rosters.json#/objects/46/name,火箭蹂躏者 - 火箭筒战士,沿用板块 2 实体定稿名。
+rosters/automatons/row_39,rosters,Rocket Devastator - Soldier RPG,editor-catalog-rosters.json#/objects/47/name,火箭蹂躏者 - 火箭筒战士,沿用板块 2 实体定稿名。
+rosters/automatons/row_41,rosters,Rocket Devastator - Soldier RPG,editor-catalog-rosters.json#/objects/48/name,火箭蹂躏者 - 火箭筒战士,沿用板块 2 实体定稿名。
+rosters/automatons/row_36,rosters,Rocket Devastator - Soldier RPG Assassinate,editor-catalog-rosters.json#/objects/49/name,火箭蹂躏者 - 火箭筒战士（刺杀）,沿用板块 2 实体定稿名。
+rosters/automatons/row_8,rosters,Rocket Raider - Unnamed Entity,editor-catalog-rosters.json#/objects/50/name,火箭奇袭者 - 未命名实体,沿用板块 2 实体定稿名。
+rosters/automatons/row_9,rosters,Rocket Raider - Unnamed Entity,editor-catalog-rosters.json#/objects/51/name,火箭奇袭者 - 未命名实体,沿用板块 2 实体定稿名。
+rosters/automatons/row_18,rosters,Rocket Raider - Unnamed Entity,editor-catalog-rosters.json#/objects/52/name,火箭奇袭者 - 未命名实体,沿用板块 2 实体定稿名。
+rosters/automatons/row_15,rosters,Scout Raider - Conscript Scout,editor-catalog-rosters.json#/objects/53/name,侦查奇袭者 - 侦察装甲兵,沿用板块 2 实体定稿名。
+rosters/automatons/row_23,rosters,Scout Strider - Walker Scout,editor-catalog-rosters.json#/objects/54/name,侦察纵步者 - 纵步侦察型,沿用板块 2 实体定稿名。
+rosters/automatons/row_31,rosters,Shredder Tank - Tank Autocannons,editor-catalog-rosters.json#/objects/55/name,碎裂坦克 - 坦克机炮,沿用板块 2 实体定稿名。
+rosters/automatons/row_55,rosters,Trooper - Conscript Scout Walker Rider,editor-catalog-rosters.json#/objects/56/name,装甲兵 - 侦察纵步者骑手,沿用板块 2 实体定稿名。
+rosters/automatons/row_0,rosters,Trooper - Conscript Tier 1,editor-catalog-rosters.json#/objects/57/name,装甲兵 - 1级,沿用板块 2 实体定稿名。
+rosters/automatons/row_10,rosters,Trooper - Conscript Tier 1,editor-catalog-rosters.json#/objects/58/name,装甲兵 - 1级,沿用板块 2 实体定稿名。
+rosters/automatons/row_56,rosters,Vox Engine - Siege Engine,editor-catalog-rosters.json#/objects/59/name,噪轰引擎 - 攻城引擎,沿用板块 2 实体定稿名。
+rosters/automatons/row_54,rosters,War Strider - Assault Walker,editor-catalog-rosters.json#/objects/60/name,战争纵步者 - 突击纵步者,沿用板块 2 实体定稿名。
+rosters/illuminate/row_15,rosters,Crescent Overseer - Beamer Champion,editor-catalog-rosters.json#/objects/61/name,新月监视者 - 光束冠军,沿用板块 2 实体定稿名。
+rosters/illuminate/row_16,rosters,Crescent Overseer - Beamer Champion,editor-catalog-rosters.json#/objects/62/name,新月监视者 - 光束冠军,沿用板块 2 实体定稿名。
+rosters/illuminate/row_22,rosters,Crescent Overseer - Beamer Champion,editor-catalog-rosters.json#/objects/63/name,新月监视者 - 光束冠军,沿用板块 2 实体定稿名。
+rosters/illuminate/row_25,rosters,Crescent Overseer - Beamer Champion,editor-catalog-rosters.json#/objects/64/name,新月监视者 - 光束冠军,沿用板块 2 实体定稿名。
+rosters/illuminate/row_38,rosters,Crusher - Bodyhorror Helmetguy,editor-catalog-rosters.json#/objects/65/name,粉碎者 - Bodyhorror Helmetguy,沿用板块 2 实体定稿名。
+rosters/illuminate/row_44,rosters,Crusher - Bodyhorror Helmetguy,editor-catalog-rosters.json#/objects/66/name,粉碎者 - Bodyhorror Helmetguy,沿用板块 2 实体定稿名。
+rosters/illuminate/row_0,rosters,Elevated Overseer - Jet Champion,editor-catalog-rosters.json#/objects/67/name,崇高监视者 - 喷气冠军,沿用板块 2 实体定稿名。
+rosters/illuminate/row_14,rosters,Elevated Overseer - Jet Champion,editor-catalog-rosters.json#/objects/68/name,崇高监视者 - 喷气冠军,沿用板块 2 实体定稿名。
+rosters/illuminate/row_21,rosters,Elevated Overseer - Jet Champion,editor-catalog-rosters.json#/objects/69/name,崇高监视者 - 喷气冠军,沿用板块 2 实体定稿名。
+rosters/illuminate/row_26,rosters,Elevated Overseer - Jet Champion,editor-catalog-rosters.json#/objects/70/name,崇高监视者 - 喷气冠军,沿用板块 2 实体定稿名。
+rosters/illuminate/row_8,rosters,Fleshmob - Meatglue,editor-catalog-rosters.json#/objects/71/name,肉瘤体 - Meatglue,沿用板块 2 实体定稿名。
+rosters/illuminate/row_36,rosters,Fleshmob - Meatglue,editor-catalog-rosters.json#/objects/72/name,肉瘤体 - Meatglue,沿用板块 2 实体定稿名。
+rosters/illuminate/row_28,rosters,Gatekeeper - Exomech Ranged,editor-catalog-rosters.json#/objects/73/name,御门者 - Exomech Ranged,沿用板块 2 实体定稿名。
+rosters/illuminate/row_30,rosters,Gatekeeper - Exomech Ranged,editor-catalog-rosters.json#/objects/74/name,御门者 - Exomech Ranged,沿用板块 2 实体定稿名。
+rosters/illuminate/row_1,rosters,Harvester - Tripod,editor-catalog-rosters.json#/objects/75/name,猎杀器 - 三足型,沿用板块 2 实体定稿名。
+rosters/illuminate/row_45,rosters,Harvester - Tripod,editor-catalog-rosters.json#/objects/76/name,猎杀器 - 三足型,沿用板块 2 实体定稿名。
+rosters/illuminate/row_9,rosters,Leviathan - War Machine,editor-catalog-rosters.json#/objects/77/name,利维坦 - 战争机器,沿用板块 2 实体定稿名。
+rosters/illuminate/row_35,rosters,Obtruder - Unnamed Entity,editor-catalog-rosters.json#/objects/78/name,突入者 - 未命名实体,沿用板块 2 实体定稿名。
+rosters/illuminate/row_37,rosters,Obtruder - Unnamed Entity,editor-catalog-rosters.json#/objects/79/name,突入者 - 未命名实体,沿用板块 2 实体定稿名。
+rosters/illuminate/row_3,rosters,Overseer - Guy Staff,editor-catalog-rosters.json#/objects/80/name,监视者 - Guy Staff,沿用板块 2 实体定稿名。
+rosters/illuminate/row_13,rosters,Overseer - Guy Staff,editor-catalog-rosters.json#/objects/81/name,监视者 - Guy Staff,沿用板块 2 实体定稿名。
+rosters/illuminate/row_20,rosters,Overseer - Guy Staff,editor-catalog-rosters.json#/objects/82/name,监视者 - Guy Staff,沿用板块 2 实体定稿名。
+rosters/illuminate/row_24,rosters,Overseer - Guy Staff,editor-catalog-rosters.json#/objects/83/name,监视者 - Guy Staff,沿用板块 2 实体定稿名。
+rosters/illuminate/row_41,rosters,Overseer - Guy Staff,editor-catalog-rosters.json#/objects/84/name,监视者 - Guy Staff,沿用板块 2 实体定稿名。
+rosters/illuminate/row_42,rosters,Overseer - Guy Staff,editor-catalog-rosters.json#/objects/85/name,监视者 - Guy Staff,沿用板块 2 实体定稿名。
+rosters/illuminate/row_7,rosters,Stingray - Attack Ship,editor-catalog-rosters.json#/objects/86/name,刺魟 - 攻击舰,沿用板块 2 实体定稿名。
+rosters/illuminate/row_23,rosters,Unidentified Enemy,editor-catalog-rosters.json#/objects/87/name,未识别敌人,沿用板块 2 实体定稿名。
+rosters/illuminate/row_29,rosters,Unidentified Enemy,editor-catalog-rosters.json#/objects/88/name,未识别敌人,沿用板块 2 实体定稿名。
+rosters/illuminate/row_27,rosters,Veracitor - Exomech Melee,editor-catalog-rosters.json#/objects/89/name,证真者 - Exomech Melee,沿用板块 2 实体定稿名。
+rosters/illuminate/row_31,rosters,Veracitor - Exomech Melee,editor-catalog-rosters.json#/objects/90/name,证真者 - Exomech Melee,沿用板块 2 实体定稿名。
+rosters/illuminate/row_4,rosters,Voteless - Corrupted,editor-catalog-rosters.json#/objects/91/name,无票者 - 腐化型,沿用板块 2 实体定稿名。
+rosters/illuminate/row_10,rosters,Voteless - Corrupted,editor-catalog-rosters.json#/objects/92/name,无票者 - 腐化型,沿用板块 2 实体定稿名。
+rosters/illuminate/row_17,rosters,Voteless - Corrupted,editor-catalog-rosters.json#/objects/93/name,无票者 - 腐化型,沿用板块 2 实体定稿名。
+rosters/illuminate/row_33,rosters,Voteless - Corrupted,editor-catalog-rosters.json#/objects/94/name,无票者 - 腐化型,沿用板块 2 实体定稿名。
+rosters/illuminate/row_5,rosters,Voteless - Corrupted V2,editor-catalog-rosters.json#/objects/95/name,无票者 - 腐化型V2,沿用板块 2 实体定稿名。
+rosters/illuminate/row_11,rosters,Voteless - Corrupted V2,editor-catalog-rosters.json#/objects/96/name,无票者 - 腐化型V2,沿用板块 2 实体定稿名。
+rosters/illuminate/row_18,rosters,Voteless - Corrupted V2,editor-catalog-rosters.json#/objects/97/name,无票者 - 腐化型V2,沿用板块 2 实体定稿名。
+rosters/illuminate/row_34,rosters,Voteless - Corrupted V2,editor-catalog-rosters.json#/objects/98/name,无票者 - 腐化型V2,沿用板块 2 实体定稿名。
+rosters/illuminate/row_6,rosters,Voteless - Corrupted V3,editor-catalog-rosters.json#/objects/99/name,无票者 - 腐化型V3,沿用板块 2 实体定稿名。
+rosters/illuminate/row_12,rosters,Voteless - Corrupted V3,editor-catalog-rosters.json#/objects/100/name,无票者 - 腐化型V3,沿用板块 2 实体定稿名。
+rosters/illuminate/row_19,rosters,Voteless - Corrupted V3,editor-catalog-rosters.json#/objects/101/name,无票者 - 腐化型V3,沿用板块 2 实体定稿名。
+rosters/illuminate/row_32,rosters,Voteless - Corrupted V3,editor-catalog-rosters.json#/objects/102/name,无票者 - 腐化型V3,沿用板块 2 实体定稿名。
+rosters/illuminate/row_2,rosters,Watcher - Observer,editor-catalog-rosters.json#/objects/103/name,守望者 - 观察者,沿用板块 2 实体定稿名。
+rosters/illuminate/row_39,rosters,Wretch - Bodyhorror Bladed,editor-catalog-rosters.json#/objects/104/name,悲怜体 - Bodyhorror Bladed,沿用板块 2 实体定稿名。
+rosters/illuminate/row_40,rosters,Wretch - Bodyhorror Bladed,editor-catalog-rosters.json#/objects/105/name,悲怜体 - Bodyhorror Bladed,沿用板块 2 实体定稿名。
+rosters/illuminate/row_43,rosters,Wretch - Bodyhorror Bladed,editor-catalog-rosters.json#/objects/106/name,悲怜体 - Bodyhorror Bladed,沿用板块 2 实体定稿名。
+rosters/alternate_670/row_1,rosters,Battlefront SEAF,editor-catalog-rosters.json#/objects/107/name,前线超级地球武装部队,沿用板块 2 实体定稿名。
+rosters/alternate_670/row_16,rosters,Battlefront SEAF,editor-catalog-rosters.json#/objects/108/name,前线超级地球武装部队,沿用板块 2 实体定稿名。
+rosters/alternate_670/row_10,rosters,Battlefront SEAF 2,editor-catalog-rosters.json#/objects/109/name,前线超级地球武装部队 2,沿用板块 2 实体定稿名。
+rosters/alternate_670/row_20,rosters,Battlefront SEAF 2,editor-catalog-rosters.json#/objects/110/name,前线超级地球武装部队 2,沿用板块 2 实体定稿名。
+rosters/alternate_670/row_11,rosters,Battlefront SEAF 3,editor-catalog-rosters.json#/objects/111/name,前线超级地球武装部队 3,沿用板块 2 实体定稿名。
+rosters/alternate_670/row_21,rosters,Battlefront SEAF 3,editor-catalog-rosters.json#/objects/112/name,前线超级地球武装部队 3,沿用板块 2 实体定稿名。
+rosters/alternate_670/row_25,rosters,Battlefront SEAF 4,editor-catalog-rosters.json#/objects/113/name,前线超级地球武装部队 4,沿用板块 2 实体定稿名。
+rosters/alternate_670/row_9,rosters,Battlefront SEAF Leader,editor-catalog-rosters.json#/objects/114/name,前线超级地球武装部队队长,沿用板块 2 实体定稿名。
+rosters/alternate_670/row_17,rosters,Battlefront SEAF Leader,editor-catalog-rosters.json#/objects/115/name,前线超级地球武装部队队长,沿用板块 2 实体定稿名。
+rosters/alternate_670/row_24,rosters,Battlefront SEAF Leader 2,editor-catalog-rosters.json#/objects/116/name,前线超级地球武装部队队长 2,沿用板块 2 实体定稿名。
+rosters/alternate_670/row_13,rosters,Battlefront SEAF Medic,editor-catalog-rosters.json#/objects/117/name,前线超级地球武装部队医疗兵,沿用板块 2 实体定稿名。
+rosters/alternate_670/row_19,rosters,Battlefront SEAF Medic,editor-catalog-rosters.json#/objects/118/name,前线超级地球武装部队医疗兵,沿用板块 2 实体定稿名。
+rosters/alternate_670/row_15,rosters,Battlefront SEAF Medic 2,editor-catalog-rosters.json#/objects/119/name,前线超级地球武装部队医疗兵 2,沿用板块 2 实体定稿名。
+rosters/alternate_670/row_23,rosters,Battlefront SEAF Medic 2,editor-catalog-rosters.json#/objects/120/name,前线超级地球武装部队医疗兵 2,沿用板块 2 实体定稿名。
+rosters/alternate_670/row_26,rosters,Battlefront SEAF Medic 3,editor-catalog-rosters.json#/objects/121/name,前线超级地球武装部队医疗兵 3,沿用板块 2 实体定稿名。
+rosters/alternate_670/row_14,rosters,Battlefront SEAF Specialist,editor-catalog-rosters.json#/objects/122/name,前线超级地球武装部队专家,沿用板块 2 实体定稿名。
+rosters/alternate_670/row_18,rosters,Battlefront SEAF Specialist,editor-catalog-rosters.json#/objects/123/name,前线超级地球武装部队专家,沿用板块 2 实体定稿名。
+rosters/alternate_670/row_12,rosters,Battlefront SEAF Specialist 2,editor-catalog-rosters.json#/objects/124/name,前线超级地球武装部队专家 2,沿用板块 2 实体定稿名。
+rosters/alternate_670/row_22,rosters,Battlefront SEAF Specialist 2,editor-catalog-rosters.json#/objects/125/name,前线超级地球武装部队专家 2,沿用板块 2 实体定稿名。
+rosters/alternate_670/row_0,rosters,SEAF City Civ,editor-catalog-rosters.json#/objects/126/name,超级地球武装部队城市平民,沿用板块 2 实体定稿名。
+rosters/terminids/row_30,rosters,Alpha Commander - Warrior Big Tier2,editor-catalog-rosters.json#/objects/127/name,阿尔法指挥官 - 大型武斗虫2级,沿用板块 2 实体定稿名。
+rosters/terminids/row_15,rosters,Bile Spewer - Boomer,editor-catalog-rosters.json#/objects/128/name,胆汁喷涌虫 - Boomer,沿用板块 2 实体定稿名。
+rosters/terminids/row_16,rosters,Bile Spewer - Boomer Tier 2,editor-catalog-rosters.json#/objects/129/name,胆汁喷涌虫 - Boomer Tier 2,沿用板块 2 实体定稿名。
+rosters/terminids/row_2,rosters,Bile Spitter - Scavenger Spitter,editor-catalog-rosters.json#/objects/130/name,胆汁吐沫虫 - 食腐吐沫型,沿用板块 2 实体定稿名。
+rosters/terminids/row_17,rosters,Bile Titan - Strider,editor-catalog-rosters.json#/objects/131/name,吐酸泰坦 - Strider,沿用板块 2 实体定稿名。
+rosters/terminids/row_8,rosters,Bile Warrior - Warrior Acid,editor-catalog-rosters.json#/objects/132/name,吐酸武斗虫 - 酸液型,沿用板块 2 实体定稿名。
+rosters/terminids/row_12,rosters,Brood Commander - Warrior Big,editor-catalog-rosters.json#/objects/133/name,虫族指挥官 - 大型武斗虫,沿用板块 2 实体定稿名。
+rosters/terminids/row_13,rosters,Charger,editor-catalog-rosters.json#/objects/134/name,强袭虫,沿用板块 2 实体定稿名。
+rosters/terminids/row_24,rosters,Charger Behemoth - Charger Bull,editor-catalog-rosters.json#/objects/135/name,巨兽级强袭虫 - 公牛型,沿用板块 2 实体定稿名。
+rosters/terminids/row_14,rosters,Charger Behemoth - Charger Tier2,editor-catalog-rosters.json#/objects/136/name,巨兽级强袭虫 - 2级,沿用板块 2 实体定稿名。
+rosters/terminids/row_43,rosters,Charger Behemoth - Unnamed Entity,editor-catalog-rosters.json#/objects/137/name,巨兽级强袭虫 - 未命名实体,沿用板块 2 实体定稿名。
+rosters/terminids/row_35,rosters,Dragonroach - Dragon,editor-catalog-rosters.json#/objects/138/name,蟑龙 - 龙型,沿用板块 2 实体定稿名。
+rosters/terminids/row_6,rosters,Hive Guard - Warrior Plus,editor-catalog-rosters.json#/objects/139/name,虫窝护卫 - 强化武斗虫型,沿用板块 2 实体定稿名。
+rosters/terminids/row_7,rosters,Hive Guard - Warrior Plus,editor-catalog-rosters.json#/objects/140/name,虫窝护卫 - 强化武斗虫型,沿用板块 2 实体定稿名。
+rosters/terminids/row_9,rosters,Hive Guard - Warrior Plus,editor-catalog-rosters.json#/objects/141/name,虫窝护卫 - 强化武斗虫型,沿用板块 2 实体定稿名。
+rosters/terminids/row_23,rosters,Hive Guard - Warrior Plus,editor-catalog-rosters.json#/objects/142/name,虫窝护卫 - 强化武斗虫型,沿用板块 2 实体定稿名。
+rosters/terminids/row_34,rosters,Hive Lord,editor-catalog-rosters.json#/objects/143/name,霸王虫,沿用板块 2 实体定稿名。
+rosters/terminids/row_10,rosters,Hunter - Hunter Tier 1,editor-catalog-rosters.json#/objects/144/name,追猎虫 - 1级,沿用板块 2 实体定稿名。
+rosters/terminids/row_11,rosters,Hunter - Hunter Tier 2,editor-catalog-rosters.json#/objects/145/name,追猎虫 - 2级,沿用板块 2 实体定稿名。
+rosters/terminids/row_28,rosters,Impaler,editor-catalog-rosters.json#/objects/146/name,穿刺虫,沿用板块 2 实体定稿名。
+rosters/terminids/row_29,rosters,Impaler - Impaler Tentacle,editor-catalog-rosters.json#/objects/147/name,穿刺虫 - 触手,沿用板块 2 实体定稿名。
+rosters/terminids/row_21,rosters,Nursing Spewer - Boomer Nurser,editor-catalog-rosters.json#/objects/148/name,抚育喷涌虫 - Boomer Nurser,沿用板块 2 实体定稿名。
+rosters/terminids/row_26,rosters,Nursing Spewer - Boomer Nurser Mission,editor-catalog-rosters.json#/objects/149/name,抚育喷涌虫 - Boomer Nurser Mission,沿用板块 2 实体定稿名。
+rosters/terminids/row_3,rosters,Pouncer - Scavenger Predator,editor-catalog-rosters.json#/objects/150/name,猛扑虫 - 食腐掠食型,沿用板块 2 实体定稿名。
+rosters/terminids/row_33,rosters,Predator Stalker - Unnamed Entity,editor-catalog-rosters.json#/objects/151/name,掠食追踪虫 - 未命名实体,沿用板块 2 实体定稿名。
+rosters/terminids/row_38,rosters,Rupture Charger - Charger Burrower,editor-catalog-rosters.json#/objects/152/name,爆裂强袭虫 - 遁地型,沿用板块 2 实体定稿名。
+rosters/terminids/row_36,rosters,Rupture Spewer - Boomer Burrower,editor-catalog-rosters.json#/objects/153/name,爆裂喷涌虫 - Boomer 遁地型,沿用板块 2 实体定稿名。
+rosters/terminids/row_37,rosters,Rupture Warrior - Warrior Burrower,editor-catalog-rosters.json#/objects/154/name,爆裂武斗虫 - 遁地型,沿用板块 2 实体定稿名。
+rosters/terminids/row_0,rosters,Scavenger - Scavenger Tier 1,editor-catalog-rosters.json#/objects/155/name,食腐虫 - 1级,沿用板块 2 实体定稿名。
+rosters/terminids/row_19,rosters,Scavenger - Scavenger Tier 1 Captive,editor-catalog-rosters.json#/objects/156/name,食腐虫 - 1级（捕获）,沿用板块 2 实体定稿名。
+rosters/terminids/row_1,rosters,Scavenger - Scavenger Tier 2,editor-catalog-rosters.json#/objects/157/name,食腐虫 - 2级,沿用板块 2 实体定稿名。
+rosters/terminids/row_25,rosters,Shrieker,editor-catalog-rosters.json#/objects/158/name,尖啸虫,沿用板块 2 实体定稿名。
+rosters/terminids/row_44,rosters,Shrieker,editor-catalog-rosters.json#/objects/159/name,尖啸虫,沿用板块 2 实体定稿名。
+rosters/terminids/row_39,rosters,Spore Burst Bile Titan - Strider Gloom,editor-catalog-rosters.json#/objects/160/name,孢裂吐酸泰坦 - Strider 阴霾型,沿用板块 2 实体定稿名。
+rosters/terminids/row_41,rosters,Spore Burst Hunter - Hunter Gloom,editor-catalog-rosters.json#/objects/161/name,孢裂追猎虫 - 阴霾型,沿用板块 2 实体定稿名。
+rosters/terminids/row_42,rosters,Spore Burst Scavenger - Scavenger Gloom,editor-catalog-rosters.json#/objects/162/name,孢裂食腐虫 - 阴霾型,沿用板块 2 实体定稿名。
+rosters/terminids/row_40,rosters,Spore Burst Warrior - Warrior Gloom,editor-catalog-rosters.json#/objects/163/name,孢裂武斗虫 - 阴霾型,沿用板块 2 实体定稿名。
+rosters/terminids/row_32,rosters,Spore Charger - Charger Acid,editor-catalog-rosters.json#/objects/164/name,孢子强袭虫 - 酸液型,沿用板块 2 实体定稿名。
+rosters/terminids/row_18,rosters,Stalker,editor-catalog-rosters.json#/objects/165/name,追踪虫,沿用板块 2 实体定稿名。
+rosters/terminids/row_4,rosters,Warrior - Warrior Tier 1,editor-catalog-rosters.json#/objects/166/name,武斗虫 - 1级,沿用板块 2 实体定稿名。
+rosters/terminids/row_27,rosters,Warrior - Warrior Tier 1,editor-catalog-rosters.json#/objects/167/name,武斗虫 - 1级,沿用板块 2 实体定稿名。
+rosters/terminids/row_20,rosters,Warrior - Warrior Tier 1 Captive,editor-catalog-rosters.json#/objects/168/name,武斗虫 - 1级（捕获）,沿用板块 2 实体定稿名。
+rosters/terminids/row_5,rosters,Warrior - Warrior Tier 2,editor-catalog-rosters.json#/objects/169/name,武斗虫 - 2级,沿用板块 2 实体定稿名。
+rosters/terminids/row_22,rosters,Warrior - Warrior Tier 2,editor-catalog-rosters.json#/objects/170/name,武斗虫 - 2级,沿用板块 2 实体定稿名。
+rosters/terminids/row_31,rosters,Warrior - Warrior Tier 2 Guard,editor-catalog-rosters.json#/objects/171/name,武斗虫 - 2级（守卫）,沿用板块 2 实体定稿名。
+rosters/alternate_668/row_4,rosters,Unidentified Damageable Entity - Entry entity,editor-catalog-rosters.json#/objects/172/name,未识别可损伤实体 - 条目 entity,沿用板块 2 实体定稿名。
+rosters/alternate_668/row_5,rosters,Unidentified Damageable Entity - Entry entity,editor-catalog-rosters.json#/objects/173/name,未识别可损伤实体 - 条目 entity,沿用板块 2 实体定稿名。
+rosters/alternate_668/row_6,rosters,Unidentified Damageable Entity - Entry entity,editor-catalog-rosters.json#/objects/174/name,未识别可损伤实体 - 条目 entity,沿用板块 2 实体定稿名。
+rosters/alternate_668/row_7,rosters,Unidentified Damageable Entity - Entry entity,editor-catalog-rosters.json#/objects/175/name,未识别可损伤实体 - 条目 entity,沿用板块 2 实体定稿名。
+rosters/alternate_668/row_8,rosters,Unidentified Damageable Entity - Entry entity,editor-catalog-rosters.json#/objects/176/name,未识别可损伤实体 - 条目 entity,沿用板块 2 实体定稿名。
+rosters/alternate_668/row_9,rosters,Unidentified Damageable Entity - Entry entity,editor-catalog-rosters.json#/objects/177/name,未识别可损伤实体 - 条目 entity,沿用板块 2 实体定稿名。
+rosters/alternate_668/row_10,rosters,Unidentified Damageable Entity - Entry entity,editor-catalog-rosters.json#/objects/178/name,未识别可损伤实体 - 条目 entity,沿用板块 2 实体定稿名。
+rosters/alternate_668/row_11,rosters,Unidentified Damageable Entity - Entry entity,editor-catalog-rosters.json#/objects/179/name,未识别可损伤实体 - 条目 entity,沿用板块 2 实体定稿名。
+rosters/alternate_668/row_0,rosters,Unidentified Enemy,editor-catalog-rosters.json#/objects/180/name,未识别敌人,沿用板块 2 实体定稿名。
+rosters/alternate_668/row_1,rosters,Unidentified Enemy,editor-catalog-rosters.json#/objects/181/name,未识别敌人,沿用板块 2 实体定稿名。
+rosters/alternate_668/row_2,rosters,Unidentified Enemy,editor-catalog-rosters.json#/objects/182/name,未识别敌人,沿用板块 2 实体定稿名。
+rosters/alternate_668/row_3,rosters,Unidentified Enemy,editor-catalog-rosters.json#/objects/183/name,未识别敌人,沿用板块 2 实体定稿名。
+rosters/alternate_670/row_2,rosters,Unidentified Enemy - Entry entity,editor-catalog-rosters.json#/objects/184/name,未识别敌人 - 条目 entity,沿用板块 2 实体定稿名。
+rosters/alternate_670/row_3,rosters,Unidentified Enemy - Entry entity,editor-catalog-rosters.json#/objects/185/name,未识别敌人 - 条目 entity,沿用板块 2 实体定稿名。
+rosters/alternate_670/row_4,rosters,Unidentified Enemy - Entry entity,editor-catalog-rosters.json#/objects/186/name,未识别敌人 - 条目 entity,沿用板块 2 实体定稿名。
+rosters/alternate_670/row_5,rosters,Unidentified Enemy - Entry entity,editor-catalog-rosters.json#/objects/187/name,未识别敌人 - 条目 entity,沿用板块 2 实体定稿名。
+rosters/alternate_670/row_6,rosters,Unidentified Enemy - Entry entity,editor-catalog-rosters.json#/objects/188/name,未识别敌人 - 条目 entity,沿用板块 2 实体定稿名。
+rosters/alternate_670/row_7,rosters,Unidentified Enemy - Entry entity,editor-catalog-rosters.json#/objects/189/name,未识别敌人 - 条目 entity,沿用板块 2 实体定稿名。
+rosters/alternate_670/row_8,rosters,Unidentified Enemy - Entry entity,editor-catalog-rosters.json#/objects/190/name,未识别敌人 - 条目 entity,沿用板块 2 实体定稿名。
+compositions/automatons/family_1/row_0,compositions,Automatons · Family 1 · Row 0,editor-catalog-compositions.json#/objects/0/name,机器人 · 系列 1 · 第 0 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_1/row_1,compositions,Automatons · Family 1 · Row 1,editor-catalog-compositions.json#/objects/1/name,机器人 · 系列 1 · 第 1 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_1/row_10,compositions,Automatons · Family 1 · Row 10,editor-catalog-compositions.json#/objects/2/name,机器人 · 系列 1 · 第 10 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_1/row_11,compositions,Automatons · Family 1 · Row 11,editor-catalog-compositions.json#/objects/3/name,机器人 · 系列 1 · 第 11 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_1/row_12,compositions,Automatons · Family 1 · Row 12,editor-catalog-compositions.json#/objects/4/name,机器人 · 系列 1 · 第 12 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_1/row_13,compositions,Automatons · Family 1 · Row 13,editor-catalog-compositions.json#/objects/5/name,机器人 · 系列 1 · 第 13 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_1/row_14,compositions,Automatons · Family 1 · Row 14,editor-catalog-compositions.json#/objects/6/name,机器人 · 系列 1 · 第 14 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_1/row_15,compositions,Automatons · Family 1 · Row 15,editor-catalog-compositions.json#/objects/7/name,机器人 · 系列 1 · 第 15 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_1/row_16,compositions,Automatons · Family 1 · Row 16,editor-catalog-compositions.json#/objects/8/name,机器人 · 系列 1 · 第 16 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_1/row_17,compositions,Automatons · Family 1 · Row 17,editor-catalog-compositions.json#/objects/9/name,机器人 · 系列 1 · 第 17 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_1/row_18,compositions,Automatons · Family 1 · Row 18,editor-catalog-compositions.json#/objects/10/name,机器人 · 系列 1 · 第 18 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_1/row_19,compositions,Automatons · Family 1 · Row 19,editor-catalog-compositions.json#/objects/11/name,机器人 · 系列 1 · 第 19 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_1/row_2,compositions,Automatons · Family 1 · Row 2,editor-catalog-compositions.json#/objects/12/name,机器人 · 系列 1 · 第 2 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_1/row_20,compositions,Automatons · Family 1 · Row 20,editor-catalog-compositions.json#/objects/13/name,机器人 · 系列 1 · 第 20 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_1/row_21,compositions,Automatons · Family 1 · Row 21,editor-catalog-compositions.json#/objects/14/name,机器人 · 系列 1 · 第 21 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_1/row_22,compositions,Automatons · Family 1 · Row 22,editor-catalog-compositions.json#/objects/15/name,机器人 · 系列 1 · 第 22 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_1/row_23,compositions,Automatons · Family 1 · Row 23,editor-catalog-compositions.json#/objects/16/name,机器人 · 系列 1 · 第 23 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_1/row_24,compositions,Automatons · Family 1 · Row 24,editor-catalog-compositions.json#/objects/17/name,机器人 · 系列 1 · 第 24 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_1/row_25,compositions,Automatons · Family 1 · Row 25,editor-catalog-compositions.json#/objects/18/name,机器人 · 系列 1 · 第 25 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_1/row_26,compositions,Automatons · Family 1 · Row 26,editor-catalog-compositions.json#/objects/19/name,机器人 · 系列 1 · 第 26 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_1/row_27,compositions,Automatons · Family 1 · Row 27,editor-catalog-compositions.json#/objects/20/name,机器人 · 系列 1 · 第 27 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_1/row_28,compositions,Automatons · Family 1 · Row 28,editor-catalog-compositions.json#/objects/21/name,机器人 · 系列 1 · 第 28 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_1/row_29,compositions,Automatons · Family 1 · Row 29,editor-catalog-compositions.json#/objects/22/name,机器人 · 系列 1 · 第 29 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_1/row_3,compositions,Automatons · Family 1 · Row 3,editor-catalog-compositions.json#/objects/23/name,机器人 · 系列 1 · 第 3 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_1/row_30,compositions,Automatons · Family 1 · Row 30,editor-catalog-compositions.json#/objects/24/name,机器人 · 系列 1 · 第 30 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_1/row_31,compositions,Automatons · Family 1 · Row 31,editor-catalog-compositions.json#/objects/25/name,机器人 · 系列 1 · 第 31 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_1/row_32,compositions,Automatons · Family 1 · Row 32,editor-catalog-compositions.json#/objects/26/name,机器人 · 系列 1 · 第 32 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_1/row_33,compositions,Automatons · Family 1 · Row 33,editor-catalog-compositions.json#/objects/27/name,机器人 · 系列 1 · 第 33 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_1/row_34,compositions,Automatons · Family 1 · Row 34,editor-catalog-compositions.json#/objects/28/name,机器人 · 系列 1 · 第 34 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_1/row_35,compositions,Automatons · Family 1 · Row 35,editor-catalog-compositions.json#/objects/29/name,机器人 · 系列 1 · 第 35 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_1/row_36,compositions,Automatons · Family 1 · Row 36,editor-catalog-compositions.json#/objects/30/name,机器人 · 系列 1 · 第 36 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_1/row_37,compositions,Automatons · Family 1 · Row 37,editor-catalog-compositions.json#/objects/31/name,机器人 · 系列 1 · 第 37 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_1/row_38,compositions,Automatons · Family 1 · Row 38,editor-catalog-compositions.json#/objects/32/name,机器人 · 系列 1 · 第 38 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_1/row_39,compositions,Automatons · Family 1 · Row 39,editor-catalog-compositions.json#/objects/33/name,机器人 · 系列 1 · 第 39 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_1/row_4,compositions,Automatons · Family 1 · Row 4,editor-catalog-compositions.json#/objects/34/name,机器人 · 系列 1 · 第 4 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_1/row_40,compositions,Automatons · Family 1 · Row 40,editor-catalog-compositions.json#/objects/35/name,机器人 · 系列 1 · 第 40 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_1/row_41,compositions,Automatons · Family 1 · Row 41,editor-catalog-compositions.json#/objects/36/name,机器人 · 系列 1 · 第 41 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_1/row_42,compositions,Automatons · Family 1 · Row 42,editor-catalog-compositions.json#/objects/37/name,机器人 · 系列 1 · 第 42 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_1/row_43,compositions,Automatons · Family 1 · Row 43,editor-catalog-compositions.json#/objects/38/name,机器人 · 系列 1 · 第 43 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_1/row_5,compositions,Automatons · Family 1 · Row 5,editor-catalog-compositions.json#/objects/39/name,机器人 · 系列 1 · 第 5 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_1/row_6,compositions,Automatons · Family 1 · Row 6,editor-catalog-compositions.json#/objects/40/name,机器人 · 系列 1 · 第 6 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_1/row_7,compositions,Automatons · Family 1 · Row 7,editor-catalog-compositions.json#/objects/41/name,机器人 · 系列 1 · 第 7 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_1/row_8,compositions,Automatons · Family 1 · Row 8,editor-catalog-compositions.json#/objects/42/name,机器人 · 系列 1 · 第 8 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_1/row_9,compositions,Automatons · Family 1 · Row 9,editor-catalog-compositions.json#/objects/43/name,机器人 · 系列 1 · 第 9 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_2/row_0,compositions,Automatons · Family 2 · Row 0,editor-catalog-compositions.json#/objects/44/name,机器人 · 系列 2 · 第 0 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_3/row_0,compositions,Automatons · Family 3 · Row 0,editor-catalog-compositions.json#/objects/45/name,机器人 · 系列 3 · 第 0 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_3/row_1,compositions,Automatons · Family 3 · Row 1,editor-catalog-compositions.json#/objects/46/name,机器人 · 系列 3 · 第 1 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_3/row_10,compositions,Automatons · Family 3 · Row 10,editor-catalog-compositions.json#/objects/47/name,机器人 · 系列 3 · 第 10 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_3/row_11,compositions,Automatons · Family 3 · Row 11,editor-catalog-compositions.json#/objects/48/name,机器人 · 系列 3 · 第 11 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_3/row_12,compositions,Automatons · Family 3 · Row 12,editor-catalog-compositions.json#/objects/49/name,机器人 · 系列 3 · 第 12 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_3/row_13,compositions,Automatons · Family 3 · Row 13,editor-catalog-compositions.json#/objects/50/name,机器人 · 系列 3 · 第 13 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_3/row_14,compositions,Automatons · Family 3 · Row 14,editor-catalog-compositions.json#/objects/51/name,机器人 · 系列 3 · 第 14 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_3/row_15,compositions,Automatons · Family 3 · Row 15,editor-catalog-compositions.json#/objects/52/name,机器人 · 系列 3 · 第 15 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_3/row_16,compositions,Automatons · Family 3 · Row 16,editor-catalog-compositions.json#/objects/53/name,机器人 · 系列 3 · 第 16 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_3/row_17,compositions,Automatons · Family 3 · Row 17,editor-catalog-compositions.json#/objects/54/name,机器人 · 系列 3 · 第 17 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_3/row_18,compositions,Automatons · Family 3 · Row 18,editor-catalog-compositions.json#/objects/55/name,机器人 · 系列 3 · 第 18 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_3/row_19,compositions,Automatons · Family 3 · Row 19,editor-catalog-compositions.json#/objects/56/name,机器人 · 系列 3 · 第 19 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_3/row_2,compositions,Automatons · Family 3 · Row 2,editor-catalog-compositions.json#/objects/57/name,机器人 · 系列 3 · 第 2 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_3/row_20,compositions,Automatons · Family 3 · Row 20,editor-catalog-compositions.json#/objects/58/name,机器人 · 系列 3 · 第 20 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_3/row_21,compositions,Automatons · Family 3 · Row 21,editor-catalog-compositions.json#/objects/59/name,机器人 · 系列 3 · 第 21 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_3/row_22,compositions,Automatons · Family 3 · Row 22,editor-catalog-compositions.json#/objects/60/name,机器人 · 系列 3 · 第 22 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_3/row_23,compositions,Automatons · Family 3 · Row 23,editor-catalog-compositions.json#/objects/61/name,机器人 · 系列 3 · 第 23 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_3/row_24,compositions,Automatons · Family 3 · Row 24,editor-catalog-compositions.json#/objects/62/name,机器人 · 系列 3 · 第 24 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_3/row_25,compositions,Automatons · Family 3 · Row 25,editor-catalog-compositions.json#/objects/63/name,机器人 · 系列 3 · 第 25 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_3/row_26,compositions,Automatons · Family 3 · Row 26,editor-catalog-compositions.json#/objects/64/name,机器人 · 系列 3 · 第 26 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_3/row_27,compositions,Automatons · Family 3 · Row 27,editor-catalog-compositions.json#/objects/65/name,机器人 · 系列 3 · 第 27 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_3/row_28,compositions,Automatons · Family 3 · Row 28,editor-catalog-compositions.json#/objects/66/name,机器人 · 系列 3 · 第 28 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_3/row_29,compositions,Automatons · Family 3 · Row 29,editor-catalog-compositions.json#/objects/67/name,机器人 · 系列 3 · 第 29 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_3/row_3,compositions,Automatons · Family 3 · Row 3,editor-catalog-compositions.json#/objects/68/name,机器人 · 系列 3 · 第 3 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_3/row_30,compositions,Automatons · Family 3 · Row 30,editor-catalog-compositions.json#/objects/69/name,机器人 · 系列 3 · 第 30 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_3/row_31,compositions,Automatons · Family 3 · Row 31,editor-catalog-compositions.json#/objects/70/name,机器人 · 系列 3 · 第 31 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_3/row_4,compositions,Automatons · Family 3 · Row 4,editor-catalog-compositions.json#/objects/71/name,机器人 · 系列 3 · 第 4 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_3/row_5,compositions,Automatons · Family 3 · Row 5,editor-catalog-compositions.json#/objects/72/name,机器人 · 系列 3 · 第 5 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_3/row_6,compositions,Automatons · Family 3 · Row 6,editor-catalog-compositions.json#/objects/73/name,机器人 · 系列 3 · 第 6 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_3/row_7,compositions,Automatons · Family 3 · Row 7,editor-catalog-compositions.json#/objects/74/name,机器人 · 系列 3 · 第 7 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_3/row_8,compositions,Automatons · Family 3 · Row 8,editor-catalog-compositions.json#/objects/75/name,机器人 · 系列 3 · 第 8 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_3/row_9,compositions,Automatons · Family 3 · Row 9,editor-catalog-compositions.json#/objects/76/name,机器人 · 系列 3 · 第 9 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_0,compositions,Automatons · Family 4 · Row 0,editor-catalog-compositions.json#/objects/77/name,机器人 · 系列 4 · 第 0 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_1,compositions,Automatons · Family 4 · Row 1,editor-catalog-compositions.json#/objects/78/name,机器人 · 系列 4 · 第 1 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_10,compositions,Automatons · Family 4 · Row 10,editor-catalog-compositions.json#/objects/79/name,机器人 · 系列 4 · 第 10 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_11,compositions,Automatons · Family 4 · Row 11,editor-catalog-compositions.json#/objects/80/name,机器人 · 系列 4 · 第 11 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_12,compositions,Automatons · Family 4 · Row 12,editor-catalog-compositions.json#/objects/81/name,机器人 · 系列 4 · 第 12 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_13,compositions,Automatons · Family 4 · Row 13,editor-catalog-compositions.json#/objects/82/name,机器人 · 系列 4 · 第 13 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_14,compositions,Automatons · Family 4 · Row 14,editor-catalog-compositions.json#/objects/83/name,机器人 · 系列 4 · 第 14 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_15,compositions,Automatons · Family 4 · Row 15,editor-catalog-compositions.json#/objects/84/name,机器人 · 系列 4 · 第 15 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_16,compositions,Automatons · Family 4 · Row 16,editor-catalog-compositions.json#/objects/85/name,机器人 · 系列 4 · 第 16 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_17,compositions,Automatons · Family 4 · Row 17,editor-catalog-compositions.json#/objects/86/name,机器人 · 系列 4 · 第 17 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_18,compositions,Automatons · Family 4 · Row 18,editor-catalog-compositions.json#/objects/87/name,机器人 · 系列 4 · 第 18 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_19,compositions,Automatons · Family 4 · Row 19,editor-catalog-compositions.json#/objects/88/name,机器人 · 系列 4 · 第 19 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_2,compositions,Automatons · Family 4 · Row 2,editor-catalog-compositions.json#/objects/89/name,机器人 · 系列 4 · 第 2 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_20,compositions,Automatons · Family 4 · Row 20,editor-catalog-compositions.json#/objects/90/name,机器人 · 系列 4 · 第 20 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_21,compositions,Automatons · Family 4 · Row 21,editor-catalog-compositions.json#/objects/91/name,机器人 · 系列 4 · 第 21 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_22,compositions,Automatons · Family 4 · Row 22,editor-catalog-compositions.json#/objects/92/name,机器人 · 系列 4 · 第 22 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_23,compositions,Automatons · Family 4 · Row 23,editor-catalog-compositions.json#/objects/93/name,机器人 · 系列 4 · 第 23 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_24,compositions,Automatons · Family 4 · Row 24,editor-catalog-compositions.json#/objects/94/name,机器人 · 系列 4 · 第 24 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_25,compositions,Automatons · Family 4 · Row 25,editor-catalog-compositions.json#/objects/95/name,机器人 · 系列 4 · 第 25 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_26,compositions,Automatons · Family 4 · Row 26,editor-catalog-compositions.json#/objects/96/name,机器人 · 系列 4 · 第 26 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_27,compositions,Automatons · Family 4 · Row 27,editor-catalog-compositions.json#/objects/97/name,机器人 · 系列 4 · 第 27 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_28,compositions,Automatons · Family 4 · Row 28,editor-catalog-compositions.json#/objects/98/name,机器人 · 系列 4 · 第 28 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_29,compositions,Automatons · Family 4 · Row 29,editor-catalog-compositions.json#/objects/99/name,机器人 · 系列 4 · 第 29 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_3,compositions,Automatons · Family 4 · Row 3,editor-catalog-compositions.json#/objects/100/name,机器人 · 系列 4 · 第 3 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_30,compositions,Automatons · Family 4 · Row 30,editor-catalog-compositions.json#/objects/101/name,机器人 · 系列 4 · 第 30 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_31,compositions,Automatons · Family 4 · Row 31,editor-catalog-compositions.json#/objects/102/name,机器人 · 系列 4 · 第 31 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_32,compositions,Automatons · Family 4 · Row 32,editor-catalog-compositions.json#/objects/103/name,机器人 · 系列 4 · 第 32 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_33,compositions,Automatons · Family 4 · Row 33,editor-catalog-compositions.json#/objects/104/name,机器人 · 系列 4 · 第 33 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_34,compositions,Automatons · Family 4 · Row 34,editor-catalog-compositions.json#/objects/105/name,机器人 · 系列 4 · 第 34 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_35,compositions,Automatons · Family 4 · Row 35,editor-catalog-compositions.json#/objects/106/name,机器人 · 系列 4 · 第 35 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_36,compositions,Automatons · Family 4 · Row 36,editor-catalog-compositions.json#/objects/107/name,机器人 · 系列 4 · 第 36 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_37,compositions,Automatons · Family 4 · Row 37,editor-catalog-compositions.json#/objects/108/name,机器人 · 系列 4 · 第 37 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_38,compositions,Automatons · Family 4 · Row 38,editor-catalog-compositions.json#/objects/109/name,机器人 · 系列 4 · 第 38 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_39,compositions,Automatons · Family 4 · Row 39,editor-catalog-compositions.json#/objects/110/name,机器人 · 系列 4 · 第 39 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_4,compositions,Automatons · Family 4 · Row 4,editor-catalog-compositions.json#/objects/111/name,机器人 · 系列 4 · 第 4 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_40,compositions,Automatons · Family 4 · Row 40,editor-catalog-compositions.json#/objects/112/name,机器人 · 系列 4 · 第 40 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_41,compositions,Automatons · Family 4 · Row 41,editor-catalog-compositions.json#/objects/113/name,机器人 · 系列 4 · 第 41 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_42,compositions,Automatons · Family 4 · Row 42,editor-catalog-compositions.json#/objects/114/name,机器人 · 系列 4 · 第 42 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_43,compositions,Automatons · Family 4 · Row 43,editor-catalog-compositions.json#/objects/115/name,机器人 · 系列 4 · 第 43 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_44,compositions,Automatons · Family 4 · Row 44,editor-catalog-compositions.json#/objects/116/name,机器人 · 系列 4 · 第 44 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_45,compositions,Automatons · Family 4 · Row 45,editor-catalog-compositions.json#/objects/117/name,机器人 · 系列 4 · 第 45 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_46,compositions,Automatons · Family 4 · Row 46,editor-catalog-compositions.json#/objects/118/name,机器人 · 系列 4 · 第 46 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_47,compositions,Automatons · Family 4 · Row 47,editor-catalog-compositions.json#/objects/119/name,机器人 · 系列 4 · 第 47 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_48,compositions,Automatons · Family 4 · Row 48,editor-catalog-compositions.json#/objects/120/name,机器人 · 系列 4 · 第 48 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_49,compositions,Automatons · Family 4 · Row 49,editor-catalog-compositions.json#/objects/121/name,机器人 · 系列 4 · 第 49 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_5,compositions,Automatons · Family 4 · Row 5,editor-catalog-compositions.json#/objects/122/name,机器人 · 系列 4 · 第 5 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_6,compositions,Automatons · Family 4 · Row 6,editor-catalog-compositions.json#/objects/123/name,机器人 · 系列 4 · 第 6 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_7,compositions,Automatons · Family 4 · Row 7,editor-catalog-compositions.json#/objects/124/name,机器人 · 系列 4 · 第 7 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_8,compositions,Automatons · Family 4 · Row 8,editor-catalog-compositions.json#/objects/125/name,机器人 · 系列 4 · 第 8 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_4/row_9,compositions,Automatons · Family 4 · Row 9,editor-catalog-compositions.json#/objects/126/name,机器人 · 系列 4 · 第 9 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_5/row_0,compositions,Automatons · Family 5 · Row 0,editor-catalog-compositions.json#/objects/127/name,机器人 · 系列 5 · 第 0 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_5/row_1,compositions,Automatons · Family 5 · Row 1,editor-catalog-compositions.json#/objects/128/name,机器人 · 系列 5 · 第 1 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_5/row_2,compositions,Automatons · Family 5 · Row 2,editor-catalog-compositions.json#/objects/129/name,机器人 · 系列 5 · 第 2 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_5/row_3,compositions,Automatons · Family 5 · Row 3,editor-catalog-compositions.json#/objects/130/name,机器人 · 系列 5 · 第 3 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_6/row_0,compositions,Automatons · Family 6 · Row 0,editor-catalog-compositions.json#/objects/131/name,机器人 · 系列 6 · 第 0 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_6/row_1,compositions,Automatons · Family 6 · Row 1,editor-catalog-compositions.json#/objects/132/name,机器人 · 系列 6 · 第 1 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_6/row_2,compositions,Automatons · Family 6 · Row 2,editor-catalog-compositions.json#/objects/133/name,机器人 · 系列 6 · 第 2 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_6/row_3,compositions,Automatons · Family 6 · Row 3,editor-catalog-compositions.json#/objects/134/name,机器人 · 系列 6 · 第 3 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_6/row_4,compositions,Automatons · Family 6 · Row 4,editor-catalog-compositions.json#/objects/135/name,机器人 · 系列 6 · 第 4 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_6/row_5,compositions,Automatons · Family 6 · Row 5,editor-catalog-compositions.json#/objects/136/name,机器人 · 系列 6 · 第 5 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_6/row_6,compositions,Automatons · Family 6 · Row 6,editor-catalog-compositions.json#/objects/137/name,机器人 · 系列 6 · 第 6 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_6/row_7,compositions,Automatons · Family 6 · Row 7,editor-catalog-compositions.json#/objects/138/name,机器人 · 系列 6 · 第 7 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_7/row_0,compositions,Automatons · Family 7 · Row 0,editor-catalog-compositions.json#/objects/139/name,机器人 · 系列 7 · 第 0 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_7/row_1,compositions,Automatons · Family 7 · Row 1,editor-catalog-compositions.json#/objects/140/name,机器人 · 系列 7 · 第 1 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_7/row_2,compositions,Automatons · Family 7 · Row 2,editor-catalog-compositions.json#/objects/141/name,机器人 · 系列 7 · 第 2 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_7/row_3,compositions,Automatons · Family 7 · Row 3,editor-catalog-compositions.json#/objects/142/name,机器人 · 系列 7 · 第 3 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_7/row_4,compositions,Automatons · Family 7 · Row 4,editor-catalog-compositions.json#/objects/143/name,机器人 · 系列 7 · 第 4 行,沿用阵营名，保留系列和目录行号。
+compositions/automatons/family_8/row_0,compositions,Automatons · Family 8 · Row 0,editor-catalog-compositions.json#/objects/144/name,机器人 · 系列 8 · 第 0 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_0,compositions,Illuminate · Family 1 · Row 0,editor-catalog-compositions.json#/objects/145/name,光能者 · 系列 1 · 第 0 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_1,compositions,Illuminate · Family 1 · Row 1,editor-catalog-compositions.json#/objects/146/name,光能者 · 系列 1 · 第 1 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_10,compositions,Illuminate · Family 1 · Row 10,editor-catalog-compositions.json#/objects/147/name,光能者 · 系列 1 · 第 10 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_11,compositions,Illuminate · Family 1 · Row 11,editor-catalog-compositions.json#/objects/148/name,光能者 · 系列 1 · 第 11 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_12,compositions,Illuminate · Family 1 · Row 12,editor-catalog-compositions.json#/objects/149/name,光能者 · 系列 1 · 第 12 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_13,compositions,Illuminate · Family 1 · Row 13,editor-catalog-compositions.json#/objects/150/name,光能者 · 系列 1 · 第 13 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_14,compositions,Illuminate · Family 1 · Row 14,editor-catalog-compositions.json#/objects/151/name,光能者 · 系列 1 · 第 14 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_15,compositions,Illuminate · Family 1 · Row 15,editor-catalog-compositions.json#/objects/152/name,光能者 · 系列 1 · 第 15 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_16,compositions,Illuminate · Family 1 · Row 16,editor-catalog-compositions.json#/objects/153/name,光能者 · 系列 1 · 第 16 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_17,compositions,Illuminate · Family 1 · Row 17,editor-catalog-compositions.json#/objects/154/name,光能者 · 系列 1 · 第 17 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_18,compositions,Illuminate · Family 1 · Row 18,editor-catalog-compositions.json#/objects/155/name,光能者 · 系列 1 · 第 18 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_19,compositions,Illuminate · Family 1 · Row 19,editor-catalog-compositions.json#/objects/156/name,光能者 · 系列 1 · 第 19 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_2,compositions,Illuminate · Family 1 · Row 2,editor-catalog-compositions.json#/objects/157/name,光能者 · 系列 1 · 第 2 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_20,compositions,Illuminate · Family 1 · Row 20,editor-catalog-compositions.json#/objects/158/name,光能者 · 系列 1 · 第 20 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_21,compositions,Illuminate · Family 1 · Row 21,editor-catalog-compositions.json#/objects/159/name,光能者 · 系列 1 · 第 21 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_22,compositions,Illuminate · Family 1 · Row 22,editor-catalog-compositions.json#/objects/160/name,光能者 · 系列 1 · 第 22 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_23,compositions,Illuminate · Family 1 · Row 23,editor-catalog-compositions.json#/objects/161/name,光能者 · 系列 1 · 第 23 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_24,compositions,Illuminate · Family 1 · Row 24,editor-catalog-compositions.json#/objects/162/name,光能者 · 系列 1 · 第 24 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_25,compositions,Illuminate · Family 1 · Row 25,editor-catalog-compositions.json#/objects/163/name,光能者 · 系列 1 · 第 25 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_26,compositions,Illuminate · Family 1 · Row 26,editor-catalog-compositions.json#/objects/164/name,光能者 · 系列 1 · 第 26 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_27,compositions,Illuminate · Family 1 · Row 27,editor-catalog-compositions.json#/objects/165/name,光能者 · 系列 1 · 第 27 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_28,compositions,Illuminate · Family 1 · Row 28,editor-catalog-compositions.json#/objects/166/name,光能者 · 系列 1 · 第 28 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_29,compositions,Illuminate · Family 1 · Row 29,editor-catalog-compositions.json#/objects/167/name,光能者 · 系列 1 · 第 29 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_3,compositions,Illuminate · Family 1 · Row 3,editor-catalog-compositions.json#/objects/168/name,光能者 · 系列 1 · 第 3 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_30,compositions,Illuminate · Family 1 · Row 30,editor-catalog-compositions.json#/objects/169/name,光能者 · 系列 1 · 第 30 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_31,compositions,Illuminate · Family 1 · Row 31,editor-catalog-compositions.json#/objects/170/name,光能者 · 系列 1 · 第 31 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_32,compositions,Illuminate · Family 1 · Row 32,editor-catalog-compositions.json#/objects/171/name,光能者 · 系列 1 · 第 32 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_33,compositions,Illuminate · Family 1 · Row 33,editor-catalog-compositions.json#/objects/172/name,光能者 · 系列 1 · 第 33 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_34,compositions,Illuminate · Family 1 · Row 34,editor-catalog-compositions.json#/objects/173/name,光能者 · 系列 1 · 第 34 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_35,compositions,Illuminate · Family 1 · Row 35,editor-catalog-compositions.json#/objects/174/name,光能者 · 系列 1 · 第 35 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_36,compositions,Illuminate · Family 1 · Row 36,editor-catalog-compositions.json#/objects/175/name,光能者 · 系列 1 · 第 36 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_37,compositions,Illuminate · Family 1 · Row 37,editor-catalog-compositions.json#/objects/176/name,光能者 · 系列 1 · 第 37 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_38,compositions,Illuminate · Family 1 · Row 38,editor-catalog-compositions.json#/objects/177/name,光能者 · 系列 1 · 第 38 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_39,compositions,Illuminate · Family 1 · Row 39,editor-catalog-compositions.json#/objects/178/name,光能者 · 系列 1 · 第 39 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_4,compositions,Illuminate · Family 1 · Row 4,editor-catalog-compositions.json#/objects/179/name,光能者 · 系列 1 · 第 4 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_40,compositions,Illuminate · Family 1 · Row 40,editor-catalog-compositions.json#/objects/180/name,光能者 · 系列 1 · 第 40 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_41,compositions,Illuminate · Family 1 · Row 41,editor-catalog-compositions.json#/objects/181/name,光能者 · 系列 1 · 第 41 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_42,compositions,Illuminate · Family 1 · Row 42,editor-catalog-compositions.json#/objects/182/name,光能者 · 系列 1 · 第 42 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_43,compositions,Illuminate · Family 1 · Row 43,editor-catalog-compositions.json#/objects/183/name,光能者 · 系列 1 · 第 43 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_44,compositions,Illuminate · Family 1 · Row 44,editor-catalog-compositions.json#/objects/184/name,光能者 · 系列 1 · 第 44 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_45,compositions,Illuminate · Family 1 · Row 45,editor-catalog-compositions.json#/objects/185/name,光能者 · 系列 1 · 第 45 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_46,compositions,Illuminate · Family 1 · Row 46,editor-catalog-compositions.json#/objects/186/name,光能者 · 系列 1 · 第 46 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_47,compositions,Illuminate · Family 1 · Row 47,editor-catalog-compositions.json#/objects/187/name,光能者 · 系列 1 · 第 47 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_48,compositions,Illuminate · Family 1 · Row 48,editor-catalog-compositions.json#/objects/188/name,光能者 · 系列 1 · 第 48 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_49,compositions,Illuminate · Family 1 · Row 49,editor-catalog-compositions.json#/objects/189/name,光能者 · 系列 1 · 第 49 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_5,compositions,Illuminate · Family 1 · Row 5,editor-catalog-compositions.json#/objects/190/name,光能者 · 系列 1 · 第 5 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_50,compositions,Illuminate · Family 1 · Row 50,editor-catalog-compositions.json#/objects/191/name,光能者 · 系列 1 · 第 50 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_51,compositions,Illuminate · Family 1 · Row 51,editor-catalog-compositions.json#/objects/192/name,光能者 · 系列 1 · 第 51 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_52,compositions,Illuminate · Family 1 · Row 52,editor-catalog-compositions.json#/objects/193/name,光能者 · 系列 1 · 第 52 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_53,compositions,Illuminate · Family 1 · Row 53,editor-catalog-compositions.json#/objects/194/name,光能者 · 系列 1 · 第 53 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_54,compositions,Illuminate · Family 1 · Row 54,editor-catalog-compositions.json#/objects/195/name,光能者 · 系列 1 · 第 54 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_55,compositions,Illuminate · Family 1 · Row 55,editor-catalog-compositions.json#/objects/196/name,光能者 · 系列 1 · 第 55 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_56,compositions,Illuminate · Family 1 · Row 56,editor-catalog-compositions.json#/objects/197/name,光能者 · 系列 1 · 第 56 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_57,compositions,Illuminate · Family 1 · Row 57,editor-catalog-compositions.json#/objects/198/name,光能者 · 系列 1 · 第 57 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_58,compositions,Illuminate · Family 1 · Row 58,editor-catalog-compositions.json#/objects/199/name,光能者 · 系列 1 · 第 58 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_59,compositions,Illuminate · Family 1 · Row 59,editor-catalog-compositions.json#/objects/200/name,光能者 · 系列 1 · 第 59 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_6,compositions,Illuminate · Family 1 · Row 6,editor-catalog-compositions.json#/objects/201/name,光能者 · 系列 1 · 第 6 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_60,compositions,Illuminate · Family 1 · Row 60,editor-catalog-compositions.json#/objects/202/name,光能者 · 系列 1 · 第 60 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_61,compositions,Illuminate · Family 1 · Row 61,editor-catalog-compositions.json#/objects/203/name,光能者 · 系列 1 · 第 61 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_62,compositions,Illuminate · Family 1 · Row 62,editor-catalog-compositions.json#/objects/204/name,光能者 · 系列 1 · 第 62 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_63,compositions,Illuminate · Family 1 · Row 63,editor-catalog-compositions.json#/objects/205/name,光能者 · 系列 1 · 第 63 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_64,compositions,Illuminate · Family 1 · Row 64,editor-catalog-compositions.json#/objects/206/name,光能者 · 系列 1 · 第 64 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_65,compositions,Illuminate · Family 1 · Row 65,editor-catalog-compositions.json#/objects/207/name,光能者 · 系列 1 · 第 65 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_66,compositions,Illuminate · Family 1 · Row 66,editor-catalog-compositions.json#/objects/208/name,光能者 · 系列 1 · 第 66 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_67,compositions,Illuminate · Family 1 · Row 67,editor-catalog-compositions.json#/objects/209/name,光能者 · 系列 1 · 第 67 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_68,compositions,Illuminate · Family 1 · Row 68,editor-catalog-compositions.json#/objects/210/name,光能者 · 系列 1 · 第 68 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_69,compositions,Illuminate · Family 1 · Row 69,editor-catalog-compositions.json#/objects/211/name,光能者 · 系列 1 · 第 69 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_7,compositions,Illuminate · Family 1 · Row 7,editor-catalog-compositions.json#/objects/212/name,光能者 · 系列 1 · 第 7 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_70,compositions,Illuminate · Family 1 · Row 70,editor-catalog-compositions.json#/objects/213/name,光能者 · 系列 1 · 第 70 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_71,compositions,Illuminate · Family 1 · Row 71,editor-catalog-compositions.json#/objects/214/name,光能者 · 系列 1 · 第 71 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_72,compositions,Illuminate · Family 1 · Row 72,editor-catalog-compositions.json#/objects/215/name,光能者 · 系列 1 · 第 72 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_73,compositions,Illuminate · Family 1 · Row 73,editor-catalog-compositions.json#/objects/216/name,光能者 · 系列 1 · 第 73 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_74,compositions,Illuminate · Family 1 · Row 74,editor-catalog-compositions.json#/objects/217/name,光能者 · 系列 1 · 第 74 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_75,compositions,Illuminate · Family 1 · Row 75,editor-catalog-compositions.json#/objects/218/name,光能者 · 系列 1 · 第 75 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_76,compositions,Illuminate · Family 1 · Row 76,editor-catalog-compositions.json#/objects/219/name,光能者 · 系列 1 · 第 76 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_77,compositions,Illuminate · Family 1 · Row 77,editor-catalog-compositions.json#/objects/220/name,光能者 · 系列 1 · 第 77 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_78,compositions,Illuminate · Family 1 · Row 78,editor-catalog-compositions.json#/objects/221/name,光能者 · 系列 1 · 第 78 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_8,compositions,Illuminate · Family 1 · Row 8,editor-catalog-compositions.json#/objects/222/name,光能者 · 系列 1 · 第 8 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_1/row_9,compositions,Illuminate · Family 1 · Row 9,editor-catalog-compositions.json#/objects/223/name,光能者 · 系列 1 · 第 9 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_2/row_0,compositions,Illuminate · Family 2 · Row 0,editor-catalog-compositions.json#/objects/224/name,光能者 · 系列 2 · 第 0 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_3/row_0,compositions,Illuminate · Family 3 · Row 0,editor-catalog-compositions.json#/objects/225/name,光能者 · 系列 3 · 第 0 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_3/row_1,compositions,Illuminate · Family 3 · Row 1,editor-catalog-compositions.json#/objects/226/name,光能者 · 系列 3 · 第 1 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_3/row_10,compositions,Illuminate · Family 3 · Row 10,editor-catalog-compositions.json#/objects/227/name,光能者 · 系列 3 · 第 10 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_3/row_11,compositions,Illuminate · Family 3 · Row 11,editor-catalog-compositions.json#/objects/228/name,光能者 · 系列 3 · 第 11 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_3/row_12,compositions,Illuminate · Family 3 · Row 12,editor-catalog-compositions.json#/objects/229/name,光能者 · 系列 3 · 第 12 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_3/row_13,compositions,Illuminate · Family 3 · Row 13,editor-catalog-compositions.json#/objects/230/name,光能者 · 系列 3 · 第 13 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_3/row_14,compositions,Illuminate · Family 3 · Row 14,editor-catalog-compositions.json#/objects/231/name,光能者 · 系列 3 · 第 14 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_3/row_15,compositions,Illuminate · Family 3 · Row 15,editor-catalog-compositions.json#/objects/232/name,光能者 · 系列 3 · 第 15 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_3/row_16,compositions,Illuminate · Family 3 · Row 16,editor-catalog-compositions.json#/objects/233/name,光能者 · 系列 3 · 第 16 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_3/row_2,compositions,Illuminate · Family 3 · Row 2,editor-catalog-compositions.json#/objects/234/name,光能者 · 系列 3 · 第 2 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_3/row_3,compositions,Illuminate · Family 3 · Row 3,editor-catalog-compositions.json#/objects/235/name,光能者 · 系列 3 · 第 3 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_3/row_4,compositions,Illuminate · Family 3 · Row 4,editor-catalog-compositions.json#/objects/236/name,光能者 · 系列 3 · 第 4 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_3/row_5,compositions,Illuminate · Family 3 · Row 5,editor-catalog-compositions.json#/objects/237/name,光能者 · 系列 3 · 第 5 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_3/row_6,compositions,Illuminate · Family 3 · Row 6,editor-catalog-compositions.json#/objects/238/name,光能者 · 系列 3 · 第 6 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_3/row_7,compositions,Illuminate · Family 3 · Row 7,editor-catalog-compositions.json#/objects/239/name,光能者 · 系列 3 · 第 7 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_3/row_8,compositions,Illuminate · Family 3 · Row 8,editor-catalog-compositions.json#/objects/240/name,光能者 · 系列 3 · 第 8 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_3/row_9,compositions,Illuminate · Family 3 · Row 9,editor-catalog-compositions.json#/objects/241/name,光能者 · 系列 3 · 第 9 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_0,compositions,Illuminate · Family 4 · Row 0,editor-catalog-compositions.json#/objects/242/name,光能者 · 系列 4 · 第 0 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_1,compositions,Illuminate · Family 4 · Row 1,editor-catalog-compositions.json#/objects/243/name,光能者 · 系列 4 · 第 1 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_10,compositions,Illuminate · Family 4 · Row 10,editor-catalog-compositions.json#/objects/244/name,光能者 · 系列 4 · 第 10 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_11,compositions,Illuminate · Family 4 · Row 11,editor-catalog-compositions.json#/objects/245/name,光能者 · 系列 4 · 第 11 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_12,compositions,Illuminate · Family 4 · Row 12,editor-catalog-compositions.json#/objects/246/name,光能者 · 系列 4 · 第 12 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_13,compositions,Illuminate · Family 4 · Row 13,editor-catalog-compositions.json#/objects/247/name,光能者 · 系列 4 · 第 13 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_14,compositions,Illuminate · Family 4 · Row 14,editor-catalog-compositions.json#/objects/248/name,光能者 · 系列 4 · 第 14 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_15,compositions,Illuminate · Family 4 · Row 15,editor-catalog-compositions.json#/objects/249/name,光能者 · 系列 4 · 第 15 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_16,compositions,Illuminate · Family 4 · Row 16,editor-catalog-compositions.json#/objects/250/name,光能者 · 系列 4 · 第 16 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_17,compositions,Illuminate · Family 4 · Row 17,editor-catalog-compositions.json#/objects/251/name,光能者 · 系列 4 · 第 17 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_18,compositions,Illuminate · Family 4 · Row 18,editor-catalog-compositions.json#/objects/252/name,光能者 · 系列 4 · 第 18 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_19,compositions,Illuminate · Family 4 · Row 19,editor-catalog-compositions.json#/objects/253/name,光能者 · 系列 4 · 第 19 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_2,compositions,Illuminate · Family 4 · Row 2,editor-catalog-compositions.json#/objects/254/name,光能者 · 系列 4 · 第 2 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_20,compositions,Illuminate · Family 4 · Row 20,editor-catalog-compositions.json#/objects/255/name,光能者 · 系列 4 · 第 20 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_21,compositions,Illuminate · Family 4 · Row 21,editor-catalog-compositions.json#/objects/256/name,光能者 · 系列 4 · 第 21 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_22,compositions,Illuminate · Family 4 · Row 22,editor-catalog-compositions.json#/objects/257/name,光能者 · 系列 4 · 第 22 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_23,compositions,Illuminate · Family 4 · Row 23,editor-catalog-compositions.json#/objects/258/name,光能者 · 系列 4 · 第 23 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_24,compositions,Illuminate · Family 4 · Row 24,editor-catalog-compositions.json#/objects/259/name,光能者 · 系列 4 · 第 24 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_25,compositions,Illuminate · Family 4 · Row 25,editor-catalog-compositions.json#/objects/260/name,光能者 · 系列 4 · 第 25 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_26,compositions,Illuminate · Family 4 · Row 26,editor-catalog-compositions.json#/objects/261/name,光能者 · 系列 4 · 第 26 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_27,compositions,Illuminate · Family 4 · Row 27,editor-catalog-compositions.json#/objects/262/name,光能者 · 系列 4 · 第 27 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_28,compositions,Illuminate · Family 4 · Row 28,editor-catalog-compositions.json#/objects/263/name,光能者 · 系列 4 · 第 28 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_29,compositions,Illuminate · Family 4 · Row 29,editor-catalog-compositions.json#/objects/264/name,光能者 · 系列 4 · 第 29 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_3,compositions,Illuminate · Family 4 · Row 3,editor-catalog-compositions.json#/objects/265/name,光能者 · 系列 4 · 第 3 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_30,compositions,Illuminate · Family 4 · Row 30,editor-catalog-compositions.json#/objects/266/name,光能者 · 系列 4 · 第 30 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_31,compositions,Illuminate · Family 4 · Row 31,editor-catalog-compositions.json#/objects/267/name,光能者 · 系列 4 · 第 31 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_32,compositions,Illuminate · Family 4 · Row 32,editor-catalog-compositions.json#/objects/268/name,光能者 · 系列 4 · 第 32 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_33,compositions,Illuminate · Family 4 · Row 33,editor-catalog-compositions.json#/objects/269/name,光能者 · 系列 4 · 第 33 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_34,compositions,Illuminate · Family 4 · Row 34,editor-catalog-compositions.json#/objects/270/name,光能者 · 系列 4 · 第 34 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_35,compositions,Illuminate · Family 4 · Row 35,editor-catalog-compositions.json#/objects/271/name,光能者 · 系列 4 · 第 35 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_36,compositions,Illuminate · Family 4 · Row 36,editor-catalog-compositions.json#/objects/272/name,光能者 · 系列 4 · 第 36 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_37,compositions,Illuminate · Family 4 · Row 37,editor-catalog-compositions.json#/objects/273/name,光能者 · 系列 4 · 第 37 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_38,compositions,Illuminate · Family 4 · Row 38,editor-catalog-compositions.json#/objects/274/name,光能者 · 系列 4 · 第 38 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_39,compositions,Illuminate · Family 4 · Row 39,editor-catalog-compositions.json#/objects/275/name,光能者 · 系列 4 · 第 39 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_4,compositions,Illuminate · Family 4 · Row 4,editor-catalog-compositions.json#/objects/276/name,光能者 · 系列 4 · 第 4 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_40,compositions,Illuminate · Family 4 · Row 40,editor-catalog-compositions.json#/objects/277/name,光能者 · 系列 4 · 第 40 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_41,compositions,Illuminate · Family 4 · Row 41,editor-catalog-compositions.json#/objects/278/name,光能者 · 系列 4 · 第 41 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_42,compositions,Illuminate · Family 4 · Row 42,editor-catalog-compositions.json#/objects/279/name,光能者 · 系列 4 · 第 42 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_43,compositions,Illuminate · Family 4 · Row 43,editor-catalog-compositions.json#/objects/280/name,光能者 · 系列 4 · 第 43 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_44,compositions,Illuminate · Family 4 · Row 44,editor-catalog-compositions.json#/objects/281/name,光能者 · 系列 4 · 第 44 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_45,compositions,Illuminate · Family 4 · Row 45,editor-catalog-compositions.json#/objects/282/name,光能者 · 系列 4 · 第 45 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_46,compositions,Illuminate · Family 4 · Row 46,editor-catalog-compositions.json#/objects/283/name,光能者 · 系列 4 · 第 46 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_47,compositions,Illuminate · Family 4 · Row 47,editor-catalog-compositions.json#/objects/284/name,光能者 · 系列 4 · 第 47 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_48,compositions,Illuminate · Family 4 · Row 48,editor-catalog-compositions.json#/objects/285/name,光能者 · 系列 4 · 第 48 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_49,compositions,Illuminate · Family 4 · Row 49,editor-catalog-compositions.json#/objects/286/name,光能者 · 系列 4 · 第 49 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_5,compositions,Illuminate · Family 4 · Row 5,editor-catalog-compositions.json#/objects/287/name,光能者 · 系列 4 · 第 5 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_50,compositions,Illuminate · Family 4 · Row 50,editor-catalog-compositions.json#/objects/288/name,光能者 · 系列 4 · 第 50 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_6,compositions,Illuminate · Family 4 · Row 6,editor-catalog-compositions.json#/objects/289/name,光能者 · 系列 4 · 第 6 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_7,compositions,Illuminate · Family 4 · Row 7,editor-catalog-compositions.json#/objects/290/name,光能者 · 系列 4 · 第 7 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_8,compositions,Illuminate · Family 4 · Row 8,editor-catalog-compositions.json#/objects/291/name,光能者 · 系列 4 · 第 8 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_4/row_9,compositions,Illuminate · Family 4 · Row 9,editor-catalog-compositions.json#/objects/292/name,光能者 · 系列 4 · 第 9 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_5/row_0,compositions,Illuminate · Family 5 · Row 0,editor-catalog-compositions.json#/objects/293/name,光能者 · 系列 5 · 第 0 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_6/row_0,compositions,Illuminate · Family 6 · Row 0,editor-catalog-compositions.json#/objects/294/name,光能者 · 系列 6 · 第 0 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_6/row_1,compositions,Illuminate · Family 6 · Row 1,editor-catalog-compositions.json#/objects/295/name,光能者 · 系列 6 · 第 1 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_6/row_10,compositions,Illuminate · Family 6 · Row 10,editor-catalog-compositions.json#/objects/296/name,光能者 · 系列 6 · 第 10 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_6/row_11,compositions,Illuminate · Family 6 · Row 11,editor-catalog-compositions.json#/objects/297/name,光能者 · 系列 6 · 第 11 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_6/row_12,compositions,Illuminate · Family 6 · Row 12,editor-catalog-compositions.json#/objects/298/name,光能者 · 系列 6 · 第 12 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_6/row_13,compositions,Illuminate · Family 6 · Row 13,editor-catalog-compositions.json#/objects/299/name,光能者 · 系列 6 · 第 13 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_6/row_14,compositions,Illuminate · Family 6 · Row 14,editor-catalog-compositions.json#/objects/300/name,光能者 · 系列 6 · 第 14 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_6/row_15,compositions,Illuminate · Family 6 · Row 15,editor-catalog-compositions.json#/objects/301/name,光能者 · 系列 6 · 第 15 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_6/row_16,compositions,Illuminate · Family 6 · Row 16,editor-catalog-compositions.json#/objects/302/name,光能者 · 系列 6 · 第 16 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_6/row_17,compositions,Illuminate · Family 6 · Row 17,editor-catalog-compositions.json#/objects/303/name,光能者 · 系列 6 · 第 17 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_6/row_18,compositions,Illuminate · Family 6 · Row 18,editor-catalog-compositions.json#/objects/304/name,光能者 · 系列 6 · 第 18 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_6/row_19,compositions,Illuminate · Family 6 · Row 19,editor-catalog-compositions.json#/objects/305/name,光能者 · 系列 6 · 第 19 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_6/row_2,compositions,Illuminate · Family 6 · Row 2,editor-catalog-compositions.json#/objects/306/name,光能者 · 系列 6 · 第 2 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_6/row_20,compositions,Illuminate · Family 6 · Row 20,editor-catalog-compositions.json#/objects/307/name,光能者 · 系列 6 · 第 20 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_6/row_3,compositions,Illuminate · Family 6 · Row 3,editor-catalog-compositions.json#/objects/308/name,光能者 · 系列 6 · 第 3 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_6/row_4,compositions,Illuminate · Family 6 · Row 4,editor-catalog-compositions.json#/objects/309/name,光能者 · 系列 6 · 第 4 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_6/row_5,compositions,Illuminate · Family 6 · Row 5,editor-catalog-compositions.json#/objects/310/name,光能者 · 系列 6 · 第 5 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_6/row_6,compositions,Illuminate · Family 6 · Row 6,editor-catalog-compositions.json#/objects/311/name,光能者 · 系列 6 · 第 6 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_6/row_7,compositions,Illuminate · Family 6 · Row 7,editor-catalog-compositions.json#/objects/312/name,光能者 · 系列 6 · 第 7 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_6/row_8,compositions,Illuminate · Family 6 · Row 8,editor-catalog-compositions.json#/objects/313/name,光能者 · 系列 6 · 第 8 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_6/row_9,compositions,Illuminate · Family 6 · Row 9,editor-catalog-compositions.json#/objects/314/name,光能者 · 系列 6 · 第 9 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_7/row_0,compositions,Illuminate · Family 7 · Row 0,editor-catalog-compositions.json#/objects/315/name,光能者 · 系列 7 · 第 0 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_8/row_0,compositions,Illuminate · Family 8 · Row 0,editor-catalog-compositions.json#/objects/316/name,光能者 · 系列 8 · 第 0 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_8/row_1,compositions,Illuminate · Family 8 · Row 1,editor-catalog-compositions.json#/objects/317/name,光能者 · 系列 8 · 第 1 行,沿用阵营名，保留系列和目录行号。
+compositions/illuminate/family_8/row_2,compositions,Illuminate · Family 8 · Row 2,editor-catalog-compositions.json#/objects/318/name,光能者 · 系列 8 · 第 2 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_1/row_0,compositions,Terminids · Family 1 · Row 0,editor-catalog-compositions.json#/objects/319/name,终结族 · 系列 1 · 第 0 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_1/row_1,compositions,Terminids · Family 1 · Row 1,editor-catalog-compositions.json#/objects/320/name,终结族 · 系列 1 · 第 1 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_1/row_10,compositions,Terminids · Family 1 · Row 10,editor-catalog-compositions.json#/objects/321/name,终结族 · 系列 1 · 第 10 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_1/row_11,compositions,Terminids · Family 1 · Row 11,editor-catalog-compositions.json#/objects/322/name,终结族 · 系列 1 · 第 11 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_1/row_12,compositions,Terminids · Family 1 · Row 12,editor-catalog-compositions.json#/objects/323/name,终结族 · 系列 1 · 第 12 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_1/row_13,compositions,Terminids · Family 1 · Row 13,editor-catalog-compositions.json#/objects/324/name,终结族 · 系列 1 · 第 13 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_1/row_14,compositions,Terminids · Family 1 · Row 14,editor-catalog-compositions.json#/objects/325/name,终结族 · 系列 1 · 第 14 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_1/row_15,compositions,Terminids · Family 1 · Row 15,editor-catalog-compositions.json#/objects/326/name,终结族 · 系列 1 · 第 15 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_1/row_16,compositions,Terminids · Family 1 · Row 16,editor-catalog-compositions.json#/objects/327/name,终结族 · 系列 1 · 第 16 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_1/row_17,compositions,Terminids · Family 1 · Row 17,editor-catalog-compositions.json#/objects/328/name,终结族 · 系列 1 · 第 17 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_1/row_18,compositions,Terminids · Family 1 · Row 18,editor-catalog-compositions.json#/objects/329/name,终结族 · 系列 1 · 第 18 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_1/row_19,compositions,Terminids · Family 1 · Row 19,editor-catalog-compositions.json#/objects/330/name,终结族 · 系列 1 · 第 19 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_1/row_2,compositions,Terminids · Family 1 · Row 2,editor-catalog-compositions.json#/objects/331/name,终结族 · 系列 1 · 第 2 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_1/row_20,compositions,Terminids · Family 1 · Row 20,editor-catalog-compositions.json#/objects/332/name,终结族 · 系列 1 · 第 20 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_1/row_21,compositions,Terminids · Family 1 · Row 21,editor-catalog-compositions.json#/objects/333/name,终结族 · 系列 1 · 第 21 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_1/row_22,compositions,Terminids · Family 1 · Row 22,editor-catalog-compositions.json#/objects/334/name,终结族 · 系列 1 · 第 22 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_1/row_23,compositions,Terminids · Family 1 · Row 23,editor-catalog-compositions.json#/objects/335/name,终结族 · 系列 1 · 第 23 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_1/row_24,compositions,Terminids · Family 1 · Row 24,editor-catalog-compositions.json#/objects/336/name,终结族 · 系列 1 · 第 24 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_1/row_25,compositions,Terminids · Family 1 · Row 25,editor-catalog-compositions.json#/objects/337/name,终结族 · 系列 1 · 第 25 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_1/row_26,compositions,Terminids · Family 1 · Row 26,editor-catalog-compositions.json#/objects/338/name,终结族 · 系列 1 · 第 26 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_1/row_27,compositions,Terminids · Family 1 · Row 27,editor-catalog-compositions.json#/objects/339/name,终结族 · 系列 1 · 第 27 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_1/row_28,compositions,Terminids · Family 1 · Row 28,editor-catalog-compositions.json#/objects/340/name,终结族 · 系列 1 · 第 28 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_1/row_29,compositions,Terminids · Family 1 · Row 29,editor-catalog-compositions.json#/objects/341/name,终结族 · 系列 1 · 第 29 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_1/row_3,compositions,Terminids · Family 1 · Row 3,editor-catalog-compositions.json#/objects/342/name,终结族 · 系列 1 · 第 3 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_1/row_30,compositions,Terminids · Family 1 · Row 30,editor-catalog-compositions.json#/objects/343/name,终结族 · 系列 1 · 第 30 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_1/row_31,compositions,Terminids · Family 1 · Row 31,editor-catalog-compositions.json#/objects/344/name,终结族 · 系列 1 · 第 31 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_1/row_32,compositions,Terminids · Family 1 · Row 32,editor-catalog-compositions.json#/objects/345/name,终结族 · 系列 1 · 第 32 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_1/row_33,compositions,Terminids · Family 1 · Row 33,editor-catalog-compositions.json#/objects/346/name,终结族 · 系列 1 · 第 33 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_1/row_34,compositions,Terminids · Family 1 · Row 34,editor-catalog-compositions.json#/objects/347/name,终结族 · 系列 1 · 第 34 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_1/row_35,compositions,Terminids · Family 1 · Row 35,editor-catalog-compositions.json#/objects/348/name,终结族 · 系列 1 · 第 35 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_1/row_36,compositions,Terminids · Family 1 · Row 36,editor-catalog-compositions.json#/objects/349/name,终结族 · 系列 1 · 第 36 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_1/row_37,compositions,Terminids · Family 1 · Row 37,editor-catalog-compositions.json#/objects/350/name,终结族 · 系列 1 · 第 37 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_1/row_38,compositions,Terminids · Family 1 · Row 38,editor-catalog-compositions.json#/objects/351/name,终结族 · 系列 1 · 第 38 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_1/row_4,compositions,Terminids · Family 1 · Row 4,editor-catalog-compositions.json#/objects/352/name,终结族 · 系列 1 · 第 4 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_1/row_5,compositions,Terminids · Family 1 · Row 5,editor-catalog-compositions.json#/objects/353/name,终结族 · 系列 1 · 第 5 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_1/row_6,compositions,Terminids · Family 1 · Row 6,editor-catalog-compositions.json#/objects/354/name,终结族 · 系列 1 · 第 6 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_1/row_7,compositions,Terminids · Family 1 · Row 7,editor-catalog-compositions.json#/objects/355/name,终结族 · 系列 1 · 第 7 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_1/row_8,compositions,Terminids · Family 1 · Row 8,editor-catalog-compositions.json#/objects/356/name,终结族 · 系列 1 · 第 8 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_1/row_9,compositions,Terminids · Family 1 · Row 9,editor-catalog-compositions.json#/objects/357/name,终结族 · 系列 1 · 第 9 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_2/row_0,compositions,Terminids · Family 2 · Row 0,editor-catalog-compositions.json#/objects/358/name,终结族 · 系列 2 · 第 0 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_3/row_0,compositions,Terminids · Family 3 · Row 0,editor-catalog-compositions.json#/objects/359/name,终结族 · 系列 3 · 第 0 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_3/row_1,compositions,Terminids · Family 3 · Row 1,editor-catalog-compositions.json#/objects/360/name,终结族 · 系列 3 · 第 1 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_3/row_10,compositions,Terminids · Family 3 · Row 10,editor-catalog-compositions.json#/objects/361/name,终结族 · 系列 3 · 第 10 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_3/row_11,compositions,Terminids · Family 3 · Row 11,editor-catalog-compositions.json#/objects/362/name,终结族 · 系列 3 · 第 11 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_3/row_12,compositions,Terminids · Family 3 · Row 12,editor-catalog-compositions.json#/objects/363/name,终结族 · 系列 3 · 第 12 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_3/row_13,compositions,Terminids · Family 3 · Row 13,editor-catalog-compositions.json#/objects/364/name,终结族 · 系列 3 · 第 13 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_3/row_14,compositions,Terminids · Family 3 · Row 14,editor-catalog-compositions.json#/objects/365/name,终结族 · 系列 3 · 第 14 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_3/row_15,compositions,Terminids · Family 3 · Row 15,editor-catalog-compositions.json#/objects/366/name,终结族 · 系列 3 · 第 15 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_3/row_16,compositions,Terminids · Family 3 · Row 16,editor-catalog-compositions.json#/objects/367/name,终结族 · 系列 3 · 第 16 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_3/row_17,compositions,Terminids · Family 3 · Row 17,editor-catalog-compositions.json#/objects/368/name,终结族 · 系列 3 · 第 17 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_3/row_18,compositions,Terminids · Family 3 · Row 18,editor-catalog-compositions.json#/objects/369/name,终结族 · 系列 3 · 第 18 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_3/row_19,compositions,Terminids · Family 3 · Row 19,editor-catalog-compositions.json#/objects/370/name,终结族 · 系列 3 · 第 19 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_3/row_2,compositions,Terminids · Family 3 · Row 2,editor-catalog-compositions.json#/objects/371/name,终结族 · 系列 3 · 第 2 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_3/row_20,compositions,Terminids · Family 3 · Row 20,editor-catalog-compositions.json#/objects/372/name,终结族 · 系列 3 · 第 20 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_3/row_21,compositions,Terminids · Family 3 · Row 21,editor-catalog-compositions.json#/objects/373/name,终结族 · 系列 3 · 第 21 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_3/row_22,compositions,Terminids · Family 3 · Row 22,editor-catalog-compositions.json#/objects/374/name,终结族 · 系列 3 · 第 22 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_3/row_23,compositions,Terminids · Family 3 · Row 23,editor-catalog-compositions.json#/objects/375/name,终结族 · 系列 3 · 第 23 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_3/row_24,compositions,Terminids · Family 3 · Row 24,editor-catalog-compositions.json#/objects/376/name,终结族 · 系列 3 · 第 24 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_3/row_25,compositions,Terminids · Family 3 · Row 25,editor-catalog-compositions.json#/objects/377/name,终结族 · 系列 3 · 第 25 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_3/row_26,compositions,Terminids · Family 3 · Row 26,editor-catalog-compositions.json#/objects/378/name,终结族 · 系列 3 · 第 26 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_3/row_3,compositions,Terminids · Family 3 · Row 3,editor-catalog-compositions.json#/objects/379/name,终结族 · 系列 3 · 第 3 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_3/row_4,compositions,Terminids · Family 3 · Row 4,editor-catalog-compositions.json#/objects/380/name,终结族 · 系列 3 · 第 4 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_3/row_5,compositions,Terminids · Family 3 · Row 5,editor-catalog-compositions.json#/objects/381/name,终结族 · 系列 3 · 第 5 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_3/row_6,compositions,Terminids · Family 3 · Row 6,editor-catalog-compositions.json#/objects/382/name,终结族 · 系列 3 · 第 6 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_3/row_7,compositions,Terminids · Family 3 · Row 7,editor-catalog-compositions.json#/objects/383/name,终结族 · 系列 3 · 第 7 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_3/row_8,compositions,Terminids · Family 3 · Row 8,editor-catalog-compositions.json#/objects/384/name,终结族 · 系列 3 · 第 8 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_3/row_9,compositions,Terminids · Family 3 · Row 9,editor-catalog-compositions.json#/objects/385/name,终结族 · 系列 3 · 第 9 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_0,compositions,Terminids · Family 4 · Row 0,editor-catalog-compositions.json#/objects/386/name,终结族 · 系列 4 · 第 0 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_1,compositions,Terminids · Family 4 · Row 1,editor-catalog-compositions.json#/objects/387/name,终结族 · 系列 4 · 第 1 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_10,compositions,Terminids · Family 4 · Row 10,editor-catalog-compositions.json#/objects/388/name,终结族 · 系列 4 · 第 10 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_11,compositions,Terminids · Family 4 · Row 11,editor-catalog-compositions.json#/objects/389/name,终结族 · 系列 4 · 第 11 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_12,compositions,Terminids · Family 4 · Row 12,editor-catalog-compositions.json#/objects/390/name,终结族 · 系列 4 · 第 12 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_13,compositions,Terminids · Family 4 · Row 13,editor-catalog-compositions.json#/objects/391/name,终结族 · 系列 4 · 第 13 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_14,compositions,Terminids · Family 4 · Row 14,editor-catalog-compositions.json#/objects/392/name,终结族 · 系列 4 · 第 14 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_15,compositions,Terminids · Family 4 · Row 15,editor-catalog-compositions.json#/objects/393/name,终结族 · 系列 4 · 第 15 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_16,compositions,Terminids · Family 4 · Row 16,editor-catalog-compositions.json#/objects/394/name,终结族 · 系列 4 · 第 16 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_17,compositions,Terminids · Family 4 · Row 17,editor-catalog-compositions.json#/objects/395/name,终结族 · 系列 4 · 第 17 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_18,compositions,Terminids · Family 4 · Row 18,editor-catalog-compositions.json#/objects/396/name,终结族 · 系列 4 · 第 18 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_19,compositions,Terminids · Family 4 · Row 19,editor-catalog-compositions.json#/objects/397/name,终结族 · 系列 4 · 第 19 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_2,compositions,Terminids · Family 4 · Row 2,editor-catalog-compositions.json#/objects/398/name,终结族 · 系列 4 · 第 2 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_20,compositions,Terminids · Family 4 · Row 20,editor-catalog-compositions.json#/objects/399/name,终结族 · 系列 4 · 第 20 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_21,compositions,Terminids · Family 4 · Row 21,editor-catalog-compositions.json#/objects/400/name,终结族 · 系列 4 · 第 21 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_22,compositions,Terminids · Family 4 · Row 22,editor-catalog-compositions.json#/objects/401/name,终结族 · 系列 4 · 第 22 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_23,compositions,Terminids · Family 4 · Row 23,editor-catalog-compositions.json#/objects/402/name,终结族 · 系列 4 · 第 23 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_24,compositions,Terminids · Family 4 · Row 24,editor-catalog-compositions.json#/objects/403/name,终结族 · 系列 4 · 第 24 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_25,compositions,Terminids · Family 4 · Row 25,editor-catalog-compositions.json#/objects/404/name,终结族 · 系列 4 · 第 25 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_26,compositions,Terminids · Family 4 · Row 26,editor-catalog-compositions.json#/objects/405/name,终结族 · 系列 4 · 第 26 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_27,compositions,Terminids · Family 4 · Row 27,editor-catalog-compositions.json#/objects/406/name,终结族 · 系列 4 · 第 27 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_28,compositions,Terminids · Family 4 · Row 28,editor-catalog-compositions.json#/objects/407/name,终结族 · 系列 4 · 第 28 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_29,compositions,Terminids · Family 4 · Row 29,editor-catalog-compositions.json#/objects/408/name,终结族 · 系列 4 · 第 29 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_3,compositions,Terminids · Family 4 · Row 3,editor-catalog-compositions.json#/objects/409/name,终结族 · 系列 4 · 第 3 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_30,compositions,Terminids · Family 4 · Row 30,editor-catalog-compositions.json#/objects/410/name,终结族 · 系列 4 · 第 30 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_31,compositions,Terminids · Family 4 · Row 31,editor-catalog-compositions.json#/objects/411/name,终结族 · 系列 4 · 第 31 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_32,compositions,Terminids · Family 4 · Row 32,editor-catalog-compositions.json#/objects/412/name,终结族 · 系列 4 · 第 32 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_33,compositions,Terminids · Family 4 · Row 33,editor-catalog-compositions.json#/objects/413/name,终结族 · 系列 4 · 第 33 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_34,compositions,Terminids · Family 4 · Row 34,editor-catalog-compositions.json#/objects/414/name,终结族 · 系列 4 · 第 34 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_35,compositions,Terminids · Family 4 · Row 35,editor-catalog-compositions.json#/objects/415/name,终结族 · 系列 4 · 第 35 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_36,compositions,Terminids · Family 4 · Row 36,editor-catalog-compositions.json#/objects/416/name,终结族 · 系列 4 · 第 36 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_37,compositions,Terminids · Family 4 · Row 37,editor-catalog-compositions.json#/objects/417/name,终结族 · 系列 4 · 第 37 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_38,compositions,Terminids · Family 4 · Row 38,editor-catalog-compositions.json#/objects/418/name,终结族 · 系列 4 · 第 38 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_39,compositions,Terminids · Family 4 · Row 39,editor-catalog-compositions.json#/objects/419/name,终结族 · 系列 4 · 第 39 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_4,compositions,Terminids · Family 4 · Row 4,editor-catalog-compositions.json#/objects/420/name,终结族 · 系列 4 · 第 4 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_40,compositions,Terminids · Family 4 · Row 40,editor-catalog-compositions.json#/objects/421/name,终结族 · 系列 4 · 第 40 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_41,compositions,Terminids · Family 4 · Row 41,editor-catalog-compositions.json#/objects/422/name,终结族 · 系列 4 · 第 41 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_42,compositions,Terminids · Family 4 · Row 42,editor-catalog-compositions.json#/objects/423/name,终结族 · 系列 4 · 第 42 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_43,compositions,Terminids · Family 4 · Row 43,editor-catalog-compositions.json#/objects/424/name,终结族 · 系列 4 · 第 43 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_44,compositions,Terminids · Family 4 · Row 44,editor-catalog-compositions.json#/objects/425/name,终结族 · 系列 4 · 第 44 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_45,compositions,Terminids · Family 4 · Row 45,editor-catalog-compositions.json#/objects/426/name,终结族 · 系列 4 · 第 45 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_46,compositions,Terminids · Family 4 · Row 46,editor-catalog-compositions.json#/objects/427/name,终结族 · 系列 4 · 第 46 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_47,compositions,Terminids · Family 4 · Row 47,editor-catalog-compositions.json#/objects/428/name,终结族 · 系列 4 · 第 47 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_48,compositions,Terminids · Family 4 · Row 48,editor-catalog-compositions.json#/objects/429/name,终结族 · 系列 4 · 第 48 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_49,compositions,Terminids · Family 4 · Row 49,editor-catalog-compositions.json#/objects/430/name,终结族 · 系列 4 · 第 49 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_5,compositions,Terminids · Family 4 · Row 5,editor-catalog-compositions.json#/objects/431/name,终结族 · 系列 4 · 第 5 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_6,compositions,Terminids · Family 4 · Row 6,editor-catalog-compositions.json#/objects/432/name,终结族 · 系列 4 · 第 6 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_7,compositions,Terminids · Family 4 · Row 7,editor-catalog-compositions.json#/objects/433/name,终结族 · 系列 4 · 第 7 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_8,compositions,Terminids · Family 4 · Row 8,editor-catalog-compositions.json#/objects/434/name,终结族 · 系列 4 · 第 8 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_4/row_9,compositions,Terminids · Family 4 · Row 9,editor-catalog-compositions.json#/objects/435/name,终结族 · 系列 4 · 第 9 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_5/row_0,compositions,Terminids · Family 5 · Row 0,editor-catalog-compositions.json#/objects/436/name,终结族 · 系列 5 · 第 0 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_5/row_1,compositions,Terminids · Family 5 · Row 1,editor-catalog-compositions.json#/objects/437/name,终结族 · 系列 5 · 第 1 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_5/row_2,compositions,Terminids · Family 5 · Row 2,editor-catalog-compositions.json#/objects/438/name,终结族 · 系列 5 · 第 2 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_5/row_3,compositions,Terminids · Family 5 · Row 3,editor-catalog-compositions.json#/objects/439/name,终结族 · 系列 5 · 第 3 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_5/row_4,compositions,Terminids · Family 5 · Row 4,editor-catalog-compositions.json#/objects/440/name,终结族 · 系列 5 · 第 4 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_5/row_5,compositions,Terminids · Family 5 · Row 5,editor-catalog-compositions.json#/objects/441/name,终结族 · 系列 5 · 第 5 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_6/row_0,compositions,Terminids · Family 6 · Row 0,editor-catalog-compositions.json#/objects/442/name,终结族 · 系列 6 · 第 0 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_6/row_1,compositions,Terminids · Family 6 · Row 1,editor-catalog-compositions.json#/objects/443/name,终结族 · 系列 6 · 第 1 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_6/row_2,compositions,Terminids · Family 6 · Row 2,editor-catalog-compositions.json#/objects/444/name,终结族 · 系列 6 · 第 2 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_6/row_3,compositions,Terminids · Family 6 · Row 3,editor-catalog-compositions.json#/objects/445/name,终结族 · 系列 6 · 第 3 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_6/row_4,compositions,Terminids · Family 6 · Row 4,editor-catalog-compositions.json#/objects/446/name,终结族 · 系列 6 · 第 4 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_6/row_5,compositions,Terminids · Family 6 · Row 5,editor-catalog-compositions.json#/objects/447/name,终结族 · 系列 6 · 第 5 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_6/row_6,compositions,Terminids · Family 6 · Row 6,editor-catalog-compositions.json#/objects/448/name,终结族 · 系列 6 · 第 6 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_6/row_7,compositions,Terminids · Family 6 · Row 7,editor-catalog-compositions.json#/objects/449/name,终结族 · 系列 6 · 第 7 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_7/row_0,compositions,Terminids · Family 7 · Row 0,editor-catalog-compositions.json#/objects/450/name,终结族 · 系列 7 · 第 0 行,沿用阵营名，保留系列和目录行号。
+compositions/terminids/family_8/row_0,compositions,Terminids · Family 8 · Row 0,editor-catalog-compositions.json#/objects/451/name,终结族 · 系列 8 · 第 0 行,沿用阵营名，保留系列和目录行号。
+demolition/Autocannon_Charger_Recoilless_LAV,demolition,Autocannon Charger Recoilless LAV,editor-catalog-demolition.json#/objects/0/name,机炮 强袭虫 无后坐力炮 轻甲载具,拆毁模板显示名；各段沿用游戏简中「机炮」0x2b564d8e、「强袭虫」0x4d7811ff、「无后坐力炮」0x69333b2b、「轻甲载具」0xe8adb2c4，按原序以空格保留。
+demolition/ExplodingBarrel,demolition,ExplodingBarrel,editor-catalog-demolition.json#/objects/1/name,爆炸桶,拆毁模板显示名；沿用同版本游戏简中「爆炸桶」0x6c601eb7，英文连写不拆段。
+demolition/ForceDestroyTrees,demolition,ForceDestroyTrees,editor-catalog-demolition.json#/objects/2/name,强制摧毁树木,拆毁模板显示名；Force 强制、Destroy 摧毁、Trees 树木直译；无同对象游戏字符串。
+demolition/FragGrenade_HeavyMachinegun_Sniper_Car_Mech,demolition,FragGrenade HeavyMachinegun Sniper Car Mech,editor-catalog-demolition.json#/objects/3/name,破片手雷 重机枪 狙击步枪 载具 机甲,拆毁模板显示名；FragGrenade 沿用投掷物「破片手雷」写法、HeavyMachinegun「重机枪」0x64a0a14d、Sniper「狙击步枪」0x93e5870f、Mech 沿用板块 2「机甲」；Car 指载具撞击来源，暂译「载具」，待裁定。
+demolition/Hellbomb,demolition,Hellbomb,editor-catalog-demolition.json#/objects/4/name,地狱火炸弹,拆毁模板显示名；沿用同版本游戏简中「地狱火炸弹」0xef0d2866，与板块 2 实体定稿名一致。
+demolition/OrbitalBombardment,demolition,OrbitalBombardment,editor-catalog-demolition.json#/objects/5/name,轨道轰炸,拆毁模板显示名；Orbital 轨道、Bombardment 轰炸直译；无同对象游戏字符串。
+demolition/Script,demolition,Script,editor-catalog-demolition.json#/objects/6/name,脚本,拆毁模板显示名；指内部脚本触发的拆毁来源，无游戏文案，保留「脚本」，待裁定。
+demolition/SmallArms,demolition,SmallArms,editor-catalog-demolition.json#/objects/7/name,轻武器,拆毁模板显示名；Small Arms 为枪械类来源，按军用术语译「轻武器」；无同对象游戏字符串。
+demolition/Strider_EagleRockets,demolition,Strider EagleRockets,editor-catalog-demolition.json#/objects/8/name,纵步者 飞鹰火箭弹,拆毁模板显示名；Strider 沿用「纵步者」0x013bf5fe，EagleRockets 沿用「飞鹰」载荷译法 0x28671978；若此处指泰坦内部代号 Strider 则待裁定。

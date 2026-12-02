@@ -2,7 +2,8 @@ param(
     [string]$Dll,
     [ValidatePattern('^run-[a-z0-9-]+$')][string]$RunName = 'run-equipment',
     [switch]$FactionNames,
-    [switch]$EntityNames
+    [switch]$EntityNames,
+    [switch]$Spawning
 )
 
 $ErrorActionPreference = 'Stop'
@@ -48,14 +49,19 @@ $secondary = $nameDraft | Where-Object id -CEQ 'weapons/P-2 Peacemaker'
 $previousQuery = $env:HF_INSPECTION_SECONDARY_QUERY
 try {
     $env:HF_INSPECTION_SECONDARY_QUERY = $secondary.translation.Split(' ', 2)[1]
-    $mode = if ($EntityNames) { '--entity-names' } elseif ($FactionNames) { '--faction-names' } else { '--equipment' }
+    $mode = if ($Spawning) { '--spawning' } elseif ($EntityNames) { '--entity-names' } elseif ($FactionNames) { '--faction-names' } else { '--equipment' }
     & (Join-Path $run 'inspect-overlay.exe') (Join-Path $run 'hellforge_editor.dll') $catalog $screenshots $mode
 } finally {
     $env:HF_INSPECTION_SECONDARY_QUERY = $previousQuery
 }
 
 $open = (Get-Content -Raw -LiteralPath (Join-Path $catalog 'editor-settings.json') | ConvertFrom-Json).open
-$samples = if ($FactionNames -or $EntityNames) {
+$samples = if ($Spawning) {
+    ,@('difficulty', 'difficulty/3')
+    ,@('rosters', 'rosters/automatons/row_43')
+    ,@('compositions', 'compositions/automatons/family_1/row_0')
+    ,@('demolition', 'demolition/Hellbomb')
+} elseif ($FactionNames -or $EntityNames) {
     ,@('terminids', 'enemies/warrior_big_tier2')
     ,@('automatons', 'enemies/assault_walker')
     ,@('illuminate', 'enemies/beamer_champion')
