@@ -119,4 +119,5 @@ Excel 批注保存在对应的 [浏览首批译表](work/trial/browse-draft.csv)
 - **2026-12-02 恢复**：委托方指示按交接续做，Git 自停工提交 `f2d0a69` 恢复。第 1 批原会话两次未交付，改由独立会话 `session-3c09f876-12bd-4b00-bdec-c2a3bbfbb5ec`（`op-5`）补审。第 2 批 `session-d6c40f77-6ca4-48d5-9b32-16249dc7db7e`（`op-7`）及第 3 批 `session-826e6fb8-df6d-41e9-a905-41a22e57d223`（`op-6`）均在原会话改为文本交付，三批报告已归档。
 - **最近通过验证的成果**：[板块 2 名称预览](work/trial/catalog-entity-names-remaining.json)，入口 `inspection-sweep/run-entity-names`，DLL SHA-256 `506E81D97D1358AD491A7C79CD8E15B7D9FC7DFFE6155297FED94DABB36EFFBE`。90%、100%、150% 三档离线、5 帧名称回归及 39 帧装备回归全部通过。内置及已部署源 DLL 哈希均与基线一致。
 - **续接位置**：板块 3。已有 663 个生成板块对象和 430 条可见字段与标题记录，合计 11,130 处。191 个生成名单名称中有 159 个可直接复用实体定稿名，其余 32 个对象共 9 种显示名，可复用基名并按原标记补齐。组合长标题的 6 个非精确匹配实体也在这 9 种显示名中。
-- **当前下一步**：先生成板块 3 的复用译表与新译队列，再分派新译、一审和整合验证。游戏内 F8 验收继续集中在四块完成后。
+- **当前下一步**：板块 3 已生成复用译表与新译队列。先收新译，再派独立一审，完成整合验证。游戏内 F8 验收继续集中在四块完成后。
+- **板块 3 新译在途**：work/build/editor-0.4.2/catalog-spawning-queue.tsv 共 55 组，SHA-256 139AE38ED652FEFFD65E0F2CA17178D116F90BC62DDF02C6546E6704168DCEBA。已复用 653/663 个名称和 352/430 条字段与标题。译文输出为 work/build/editor-0.4.2/catalog-spawning-translated.tsv。
