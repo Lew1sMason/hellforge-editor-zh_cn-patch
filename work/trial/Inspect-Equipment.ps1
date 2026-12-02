@@ -4,7 +4,8 @@ param(
     [switch]$FactionNames,
     [switch]$EntityNames,
     [switch]$Spawning,
-    [switch]$Effects
+    [switch]$Effects,
+    [switch]$EffectsIme
 )
 
 $ErrorActionPreference = 'Stop'
@@ -50,14 +51,14 @@ $secondary = $nameDraft | Where-Object id -CEQ 'weapons/P-2 Peacemaker'
 $previousQuery = $env:HF_INSPECTION_SECONDARY_QUERY
 try {
     $env:HF_INSPECTION_SECONDARY_QUERY = $secondary.translation.Split(' ', 2)[1]
-    $mode = if ($Effects) { '--effects' } elseif ($Spawning) { '--spawning' } elseif ($EntityNames) { '--entity-names' } elseif ($FactionNames) { '--faction-names' } else { '--equipment' }
+    $mode = if ($EffectsIme) { '--effects-ime' } elseif ($Effects) { '--effects' } elseif ($Spawning) { '--spawning' } elseif ($EntityNames) { '--entity-names' } elseif ($FactionNames) { '--faction-names' } else { '--equipment' }
     & (Join-Path $run 'inspect-overlay.exe') (Join-Path $run 'hellforge_editor.dll') $catalog $screenshots $mode
 } finally {
     $env:HF_INSPECTION_SECONDARY_QUERY = $previousQuery
 }
 
 $open = (Get-Content -Raw -LiteralPath (Join-Path $catalog 'editor-settings.json') | ConvertFrom-Json).open
-$samples = if ($Effects) {
+$samples = if ($Effects -or $EffectsIme) {
     ,@('statuses', 'statuses/Acid Splash')
     ,@('explosions', 'explosions/B-100 Portable Hellbomb (behavior)')
     ,@('projectiles', 'projectiles/106')

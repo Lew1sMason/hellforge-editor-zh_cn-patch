@@ -125,3 +125,7 @@ Excel 批注保存在对应的 [浏览首批译表](work/trial/browse-draft.csv)
 - **总验证**：90%、100%、150% 三档离线检查和 52 帧独立 D3D11 回归通过。正式 F8 验收由委托方在游戏内完成。
 - **交付入口**：[独立预览](work/build/editor-0.4.2/inspection-sweep/run-effects/open-inspection.bat)和[拖放验收包](work/build/editor-0.4.2/HellForge-Editor-0.4.2-zh-CN-F8-185A9CE6.zip)。验收包已用隔离目录验证安装、重复安装、恢复和重复恢复。
 - **下一步**：等待用户集中反馈 F8 验收，按对象和操作步骤回填修订。生成行为和部分状态、爆炸的内部变体见[术语待决表](work/trial/terminology-pending.json)。
+
+- **中文输入法初版（2026-12-02）**：用户报告游戏内 F8 搜索切到中文输入法后无法组字。旧回归使用 `WM_CHAR`，跳过了 IME。已加入 `work/trial/search-ime.patch`，只在全局搜索、浏览筛选或选项筛选接管输入法消息。宿主未关联输入上下文时，在窗口线程关联默认上下文，离开搜索时恢复原状态。
+- **输入法初版验证**：候选独立预览 `work/build/editor-0.4.2/inspection-sweep/run-search-ime/open-inspection.bat`，DLL SHA-256 `D8D10894442C807A53E001A323390F44E3A6A68C285F4E402380D972B252F755`。90%、100%、150% 离线检查通过。用 `Inspect-Equipment.ps1 -EffectsIme -RunName run-search-ime` 模拟宿主屏蔽 IME 字符且解除上下文关联，四类页面经 IME 消息搜索、跳转和展开均通过。测试中 Esc 在组字期间由输入法路径消化。
+- **恢复优先事项**：用实际 Windows 中文输入法确认拼音组字、候选窗、提交、取消与随后正常 Enter 搜索，覆盖全局搜索、Ctrl+F 浏览筛选和选择器。游戏内 F8 与旧回归仍需复验，之后生成新的拖放包。原 F8 验收 ZIP 尚未包含输入法补丁。

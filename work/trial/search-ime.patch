@@ -1,0 +1,123 @@
+--- a/native/editor/app.h
++++ b/native/editor/app.h
+@@ -32,4 +32,5 @@
+ /* One frame: input, then drawing into the list. */
+ void Frame(ImDrawList* list, float width, float height, float dt);
++bool SearchTextFocused();
+ /* HellForge's message for the player (SDK 12 notice) is showing: the window draws it over the game while closed too. */
+ bool NoticeShown();
+--- a/native/editor/app_keys.cpp
++++ b/native/editor/app_keys.cpp
+@@ -309,4 +309,10 @@
+ /* This frame's keys (the characters typed are taken from ImGui's queue every frame): to mod sync's dialog, the lobby
+  * browser, the errors popup, the picker, the value being typed or BROWSE's search box when one is up, else the views'. */
++bool SearchTextFocused()
++{
++    if (g_sync.on || g_lobbies.on || g_errorsPopup.on || g_edit.on) return false;
++    return g_picker.on || g_view == SEARCH || (g_view == BROWSE && g_search.active);
++}
++
+ void HandleKeys()
+ {
+--- a/native/editor/editor.cpp
++++ b/native/editor/editor.cpp
+@@ -27,4 +27,5 @@
+ #define WIN32_LEAN_AND_MEAN
+ #include <windows.h>
++#include <imm.h>
+ #include <d3d11.h>
+ #include <d3d12.h>
+@@ -271,4 +272,33 @@
+ /* The editor's sounds are posted on the window's thread, the game's main thread, as the game's own menus post theirs. */
+ #define WM_EDITOR_SOUND (WM_APP + 0x46)
++#define WM_EDITOR_IME (WM_APP + 0x47)
++
++/* IME contexts belong to the window thread. Attach the default only if the game detached it. */
++static HIMC g_editorIme;
++static bool g_imeComposing;
++
++static void UpdateSearchIme(HWND window, bool focused)
++{
++    HIMC current = ImmGetContext(window);
++    if (current) ImmReleaseContext(window, current);
++    if (focused)
++    {
++        if (!current && ImmAssociateContextEx(window, NULL, IACE_DEFAULT))
++        {
++            g_editorIme = ImmGetContext(window);
++            if (g_editorIme) ImmReleaseContext(window, g_editorIme);
++        }
++    }
++    else
++    {
++        g_imeComposing = false;
++        if (current && current == g_editorIme)
++        {
++            ImmNotifyIME(current, NI_COMPOSITIONSTR, CPS_CANCEL, 0);
++            ImmAssociateContext(window, NULL);
++        }
++        g_editorIme = NULL;
++    }
++}
+
+ /* The sounds asked for, posted on the window's thread. */
+@@ -309,8 +339,49 @@
+ {
+     if (message == WM_EDITOR_SOUND) return SoundMessage();
+-    if (message == WM_KEYDOWN && w == VK_F8 && !(l & 0x40000000)) { ToggleWindow(); return 0; }
++    if (message == WM_KEYDOWN && w == VK_F8 && !(l & 0x40000000))
++    {
++        ToggleWindow();
++        if (!g_open) UpdateSearchIme(window, false);
++        return 0;
++    }
++    if (message == WM_EDITOR_IME)
++    {
++        EnterCriticalSection(&g_lock);
++        const bool focused = g_ready && g_open && editorapp::SearchTextFocused();
++        LeaveCriticalSection(&g_lock);
++        UpdateSearchIme(window, focused);
++        return 0;
++    }
+     if ((g_open || g_modal) && g_ready)
+     {
+         EnterCriticalSection(&g_lock);
++        const bool searching = g_open && editorapp::SearchTextFocused();
++        if (searching)
++        {
++            if (message == WM_IME_STARTCOMPOSITION) g_imeComposing = true;
++            if (message == WM_IME_ENDCOMPOSITION || message == WM_KILLFOCUS) g_imeComposing = false;
++            if (message == WM_IME_CHAR && IsWindowUnicode(window))
++            {
++                ImGui_ImplWin32_WndProcHandler(window, WM_CHAR, w, l);
++                LeaveCriticalSection(&g_lock);
++                return 0;
++            }
++            // The default IME window owns composition and candidates; the game procedure can suppress both.
++            if ((message >= WM_IME_STARTCOMPOSITION && message <= WM_IME_COMPOSITION) ||
++                (message >= WM_IME_SETCONTEXT && message <= WM_IME_KEYUP))
++            {
++                LeaveCriticalSection(&g_lock);
++                return IsWindowUnicode(window) ? DefWindowProcW(window, message, w, l) :
++                    DefWindowProcA(window, message, w, l);
++            }
++            if (g_imeComposing && message == WM_KEYDOWN &&
++                (w == VK_RETURN || w == VK_ESCAPE || w == VK_BACK || w == VK_DELETE ||
++                 w == VK_LEFT || w == VK_RIGHT || w == VK_UP || w == VK_DOWN ||
++                 w == VK_PRIOR || w == VK_NEXT || w == VK_TAB))
++            {
++                LeaveCriticalSection(&g_lock);
++                return 0;
++            }
++        }
+         MouseAt(window, message, l);
+         ImGui_ImplWin32_WndProcHandler(window, message, w, l);
+@@ -760,4 +831,8 @@
+     bool overlay = g_ready && !g_open && !modal && editorapp::NoticeShown();
+     if (g_ready && (g_open || modal || overlay) && !DrawFrame(swapChain, modal, overlay)) { LeaveCriticalSection(&g_lock); return; }
++    static bool searchTextFocused;
++    const bool focused = g_ready && g_open && editorapp::SearchTextFocused();
++    if (focused != searchTextFocused && PostMessageW(g_window, WM_EDITOR_IME, 0, 0))
++        searchTextFocused = focused;
+     /* sounds asked for this frame (the closing one's too) go to the window's thread */
+     if (g_ready && sounds::Waiting() && !sounds::OnGameThread()) PostMessageW(g_window, WM_EDITOR_SOUND, 0, 0);

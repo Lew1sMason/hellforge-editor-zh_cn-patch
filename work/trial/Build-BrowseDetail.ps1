@@ -35,7 +35,7 @@ $editorOrder = @('editor', 'app', 'app_values', 'app_staging', 'app_widgets', 'a
     'app_mods_logs', 'app_sync', 'app_lobbies', 'app_keys', 'app_browse', 'app_views', 'canvas', 'catalog',
     'icons', 'json', 'local_stats', 'sounds')
 $rebuild = @('canvas', 'app_browse')
-if ($Views) { $rebuild += 'app_page', 'app_views', 'app_mods_logs', 'app_presets', 'app_staging', 'app_values' }
+if ($Views) { $rebuild += 'editor', 'app_keys', 'app_page', 'app_views', 'app_mods_logs', 'app_presets', 'app_staging', 'app_values' }
 $editorObjects = foreach ($name in $editorOrder) {
     if ($name -in $rebuild) {
         $object = Join-Path $dest "$name.o"
@@ -50,7 +50,7 @@ $backends = @('imgui_demo', 'imgui_impl_win32', 'imgui_impl_dx11', 'imgui_impl_d
     ForEach-Object { Join-Path $objects "$_.o" }
 $dll = Join-Path $dest 'hellforge_editor.dll'
 Invoke-ZigLink (@('c++') + $common + @('-shared', '-s') + $editorObjects + $core + $backends +
-    @('-ld3d11', '-ld3d12', '-ldxgi', '-ld3dcompiler_47', '-ldwmapi', '-lgdi32', '-lole32', '-luser32', '-o', $dll))
+    @('-ld3d11', '-ld3d12', '-ldxgi', '-ld3dcompiler_47', '-ldwmapi', '-lgdi32', '-lole32', '-luser32', '-limm32', '-o', $dll))
 
 $testObject = Join-Path $dest 'check-browse-detail.o'
 $testExe = Join-Path $dest 'check-browse-detail.exe'

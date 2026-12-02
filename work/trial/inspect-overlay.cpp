@@ -2,6 +2,9 @@
 #include "test/overlay_test.cpp"
 #undef main
 #include <vector>
+#include <imm.h>
+
+static bool suppressHostIme;
 
 static LRESULT CALLBACK InspectionWindow(HWND window, UINT message, WPARAM key, LPARAM param)
 {
@@ -9,6 +12,7 @@ static LRESULT CALLBACK InspectionWindow(HWND window, UINT message, WPARAM key, 
         PostQuitMessage(0);
         return 0;
     }
+    if (suppressHostIme && message == WM_IME_CHAR) return 0;
     return DefWindowProcW(window, message, key, param);
 }
 
@@ -135,7 +139,7 @@ static bool EquipmentInput(HWND window, unsigned frame)
     return true;
 }
 
-static bool CatalogueSearchInput(HWND window, unsigned frame, unsigned pageCount, bool spawning, bool effects)
+static bool CatalogueSearchInput(HWND window, unsigned frame, unsigned pageCount, bool spawning, bool effects, bool ime)
 {
     const wchar_t* const entityQueries[] = {
         L"\u963f\u5c14\u6cd5\u6307\u6325\u5b98", // Alpha Commander
@@ -170,7 +174,17 @@ static bool CatalogueSearchInput(HWND window, unsigned frame, unsigned pageCount
         break;
     case 2: Key(window, VK_DELETE); break;
     case 4:
-        for (const wchar_t* p = search[page]; *p; ++p) SendMessageW(window, WM_CHAR, *p, 0);
+        if (ime)
+        {
+            HIMC context = ImmGetContext(window);
+            if (!context) return false;
+            ImmReleaseContext(window, context);
+            SendMessageW(window, WM_IME_STARTCOMPOSITION, 0, 0);
+            Key(window, VK_ESCAPE);
+        }
+        for (const wchar_t* p = search[page]; *p; ++p)
+            SendMessageW(window, ime && *p >= 128 ? WM_IME_CHAR : WM_CHAR, *p, 0);
+        if (ime) SendMessageW(window, WM_IME_ENDCOMPOSITION, 0, 0);
         break;
     case 7: Key(window, VK_RETURN); break;
     case 9: Key(window, VK_RIGHT); break;
@@ -235,7 +249,8 @@ int main(int argc, char** argv)
     const bool entityNames = argc == 5 && strcmp(argv[4], "--entity-names") == 0;
     const bool factionNames = entityNames || (argc == 5 && strcmp(argv[4], "--faction-names") == 0);
     const bool spawning = argc == 5 && strcmp(argv[4], "--spawning") == 0;
-    const bool effects = argc == 5 && strcmp(argv[4], "--effects") == 0;
+    const bool ime = argc == 5 && strcmp(argv[4], "--effects-ime") == 0;
+    const bool effects = ime || (argc == 5 && strcmp(argv[4], "--effects") == 0);
     const bool catalogueSearch = factionNames || spawning || effects;
     const bool sweep = equipment || catalogueSearch || (argc == 5 && strcmp(argv[4], "--sweep") == 0);
     if ((argc != 4 && !sweep) || strlen(argv[2]) >= sizeof g_folder ||
@@ -293,6 +308,11 @@ int main(int argc, char** argv)
         return 1;
     }
 
+    if (ime)
+    {
+        suppressHostIme = true;
+        ImmAssociateContext(window, NULL);
+    }
     ID3D11Device* device = nullptr;
     ID3D11DeviceContext* context = nullptr;
     IDXGIFactory2* factory = nullptr;
@@ -364,7 +384,7 @@ int main(int argc, char** argv)
         if (!sweep && IsIconic(window)) { Sleep(80); continue; }
         if (frame == 8) Key(window, VK_F8);
         if ((equipment && !EquipmentInput(window, frame)) ||
-            (catalogueSearch && !CatalogueSearchInput(window, frame, pageCount, spawning, effects))) {
+            (catalogueSearch && !CatalogueSearchInput(window, frame, pageCount, spawning, effects, ime))) {
             fputs("Could not send the scripted search or Ctrl+Down to the inspection window.\n", stderr);
             return 1;
         }

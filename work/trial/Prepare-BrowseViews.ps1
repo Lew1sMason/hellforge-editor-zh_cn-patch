@@ -18,6 +18,7 @@ try {
     git @gitOptions apply --directory=$scratch work/trial/equipment.patch
     python work/trial/prepare-weapon-feedback.py
     python work/trial/prepare-equipment-names.py
+    git @gitOptions apply --directory=$scratch work/trial/search-ime.patch
 } finally {
     Pop-Location
 }

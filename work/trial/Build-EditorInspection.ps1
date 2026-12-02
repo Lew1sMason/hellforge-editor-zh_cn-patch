@@ -28,7 +28,7 @@ $linker.UseShellExecute = $false
 $linker.Environment['TMP'] = Join-Path $build 'link-tmp'
 $linker.Environment['TEMP'] = Join-Path $build 'link-tmp'
 foreach ($option in @('c++','-target','x86_64-windows-gnu','-O1','-mwindows',$object) + $objects +
-    @('-ld3d11','-ld3d12','-ldxgi','-lgdi32','-o',$exe)) { $linker.ArgumentList.Add($option) }
+    @('-ld3d11','-ld3d12','-ldxgi','-lgdi32','-limm32','-o',$exe)) { $linker.ArgumentList.Add($option) }
 $link = [Diagnostics.Process]::Start($linker)
 $link.WaitForExit()
 if ($link.ExitCode) { throw "Inspection linker returned $($link.ExitCode)." }
