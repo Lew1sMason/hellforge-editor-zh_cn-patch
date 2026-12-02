@@ -1,0 +1,585 @@
+﻿id,category,source,locator
+enemies/tesla_turret,entities,A/ARC-3 Tesla Tower - Tesla Turret,editor-catalog-entities.json#/objects/0/name
+enemies/flamethrower_turret,entities,A/FLAM-40 Flame Sentry - Flamethrower Turret,editor-catalog-entities.json#/objects/1/name
+enemies/gatling_turret,entities,A/G-16 Gatling Sentry - Gatling Turret,editor-catalog-entities.json#/objects/2/name
+enemies/power_generated_gatling_turret,entities,A/G-16 Gatling Sentry - Power Generated Gatling Turret,editor-catalog-entities.json#/objects/3/name
+enemies/tutorial_turret,entities,A/G-16 Gatling Sentry - Tutorial Turret,editor-catalog-entities.json#/objects/4/name
+enemies/laser_cannon_turret,entities,A/LAS-98 Laser Sentry - Laser Cannon Turret,editor-catalog-entities.json#/objects/5/name
+enemies/mortar_turret,entities,A/M-12 Mortar Sentry - Mortar Turret,editor-catalog-entities.json#/objects/6/name
+enemies/mortar_turret_staticfield,entities,A/M-23 EMS Mortar Sentry - Mortar Turret Staticfield,editor-catalog-entities.json#/objects/7/name
+enemies/turret_machinegun_gpmg,entities,A/MG-43 Machine Gun Sentry - Turret Machinegun Gpmg,editor-catalog-entities.json#/objects/8/name
+enemies/rocket_turret,entities,A/MLS-4X Rocket Sentry - Rocket Turret,editor-catalog-entities.json#/objects/9/name
+enemies/cha_admiral_m,entities,Admiral M,editor-catalog-entities.json#/objects/10/name
+enemies/ammo_rack,entities,Ammo Rack,editor-catalog-entities.json#/objects/11/name
+enemies/ballistic_shield_backpack_mk2,entities,Backpack - Ballistic Shield Backpack Mk2,editor-catalog-entities.json#/objects/12/name
+enemies/cha_battlefront_seaf,entities,Battlefront SEAF,editor-catalog-entities.json#/objects/13/name
+enemies/cha_battlefront_seaf_2,entities,Battlefront SEAF 2,editor-catalog-entities.json#/objects/14/name
+enemies/cha_battlefront_seaf_3,entities,Battlefront SEAF 3,editor-catalog-entities.json#/objects/15/name
+enemies/cha_battlefront_seaf_4,entities,Battlefront SEAF 4,editor-catalog-entities.json#/objects/16/name
+enemies/cha_battlefront_seaf_leader,entities,Battlefront SEAF Leader,editor-catalog-entities.json#/objects/17/name
+enemies/cha_battlefront_seaf_leader_2,entities,Battlefront SEAF Leader 2,editor-catalog-entities.json#/objects/18/name
+enemies/cha_battlefront_seaf_medic,entities,Battlefront SEAF Medic,editor-catalog-entities.json#/objects/19/name
+enemies/cha_battlefront_seaf_medic_2,entities,Battlefront SEAF Medic 2,editor-catalog-entities.json#/objects/20/name
+enemies/cha_battlefront_seaf_medic_3,entities,Battlefront SEAF Medic 3,editor-catalog-entities.json#/objects/21/name
+enemies/cha_battlefront_seaf_specialist,entities,Battlefront SEAF Specialist,editor-catalog-entities.json#/objects/22/name
+enemies/cha_battlefront_seaf_specialist_2,entities,Battlefront SEAF Specialist 2,editor-catalog-entities.json#/objects/23/name
+enemies/c4_charge,entities,C4 Pack - C4 Charge,editor-catalog-entities.json#/objects/24/name
+enemies/cargo_car,entities,Cargo Truck - Cargo Car,editor-catalog-entities.json#/objects/25/name
+enemies/combat_walker_anti_tank_cannon,entities,Combat Walker Anti Tank Cannon,editor-catalog-entities.json#/objects/26/name
+enemies/combat_walker_autocannon_left,entities,Combat Walker Autocannon Left,editor-catalog-entities.json#/objects/27/name
+enemies/combat_walker_autocannon_right,entities,Combat Walker Autocannon Right,editor-catalog-entities.json#/objects/28/name
+enemies/combat_walker_flak_cannon,entities,Combat Walker Flak Cannon,editor-catalog-entities.json#/objects/29/name
+enemies/combat_walker_flamethrower,entities,Combat Walker Flamethrower,editor-catalog-entities.json#/objects/30/name
+enemies/combat_walker_missle_launcher,entities,Combat Walker Missle Launcher,editor-catalog-entities.json#/objects/31/name
+enemies/combat_walker_shield,entities,Combat Walker Shield,editor-catalog-entities.json#/objects/32/name
+enemies/combat_walker_turret,entities,Combat Walker Turret,editor-catalog-entities.json#/objects/33/name
+enemies/damage_test,entities,Damage Test,editor-catalog-entities.json#/objects/34/name
+enemies/cha_deckofficer_f_01,entities,Deckofficer F 01,editor-catalog-entities.json#/objects/35/name
+enemies/cha_deckofficer_m_01,entities,Deckofficer M 01,editor-catalog-entities.json#/objects/36/name
+enemies/cha_deckofficer_spawntask_f_01,entities,Deckofficer Spawntask F 01,editor-catalog-entities.json#/objects/37/name
+enemies/directional_energy_shield,entities,Directional Energy Shield,editor-catalog-entities.json#/objects/38/name
+enemies/drilling_charge,entities,Drilling Charge,editor-catalog-entities.json#/objects/39/name
+enemies/drone_assault_rifle,entities,Drone Assault Rifle,editor-catalog-entities.json#/objects/40/name
+enemies/drone_base,entities,Drone Base,editor-catalog-entities.json#/objects/41/name
+enemies/drone_flamethrower,entities,Drone Flamethrower,editor-catalog-entities.json#/objects/42/name
+enemies/drone_gas_projector,entities,Drone Gas Projector,editor-catalog-entities.json#/objects/43/name
+enemies/drone_laser_rifle,entities,Drone Laser Rifle,editor-catalog-entities.json#/objects/44/name
+enemies/drone_mg,entities,Drone MG,editor-catalog-entities.json#/objects/45/name
+enemies/drone_stun,entities,Drone Stun,editor-catalog-entities.json#/objects/46/name
+enemies/antitank_emplacement,entities,E/AT-12 Anti-Tank Emplacement - Antitank Emplacement,editor-catalog-entities.json#/objects/47/name
+enemies/expandable_cover_grenade_launcher,entities,E/GL-21 Grenadier Battlement - Expandable Cover Grenade Launcher,editor-catalog-entities.json#/objects/48/name
+enemies/manned_turret,entities,E/MG-101 HMG Emplacement - Manned Turret,editor-catalog-entities.json#/objects/49/name
+enemies/manned_turret_discoverable,entities,E/MG-101 HMG Emplacement - Manned Turret Discoverable,editor-catalog-entities.json#/objects/50/name
+enemies/eagle_airstrike,entities,Eagle Storm - Eagle Airstrike,editor-catalog-entities.json#/objects/51/name
+enemies/eagle_airstrike_smoke,entities,Eagle Storm - Eagle Airstrike Smoke,editor-catalog-entities.json#/objects/52/name
+enemies/eagle_base,entities,Eagle Storm - Eagle Base,editor-catalog-entities.json#/objects/53/name
+enemies/eagle_bomb,entities,Eagle Storm - Eagle Bomb,editor-catalog-entities.json#/objects/54/name
+enemies/eagle_gunpods,entities,Eagle Storm - Eagle Gunpods,editor-catalog-entities.json#/objects/55/name
+enemies/eagle_missile,entities,Eagle Storm - Eagle Missile,editor-catalog-entities.json#/objects/56/name
+enemies/eagle_napalm,entities,Eagle Storm - Eagle Napalm,editor-catalog-entities.json#/objects/57/name
+enemies/eagle_rocket,entities,Eagle Storm - Eagle Rocket,editor-catalog-entities.json#/objects/58/name
+enemies/cha_eaglepilot_f,entities,Eaglepilot F,editor-catalog-entities.json#/objects/59/name
+enemies/combat_walker,entities,EXO-45 Patriot Exosuit - Combat Walker,editor-catalog-entities.json#/objects/60/name
+enemies/combat_walker_obsidian,entities,EXO-49 Emancipator Exosuit - Combat Walker Obsidian,editor-catalog-entities.json#/objects/61/name
+enemies/combat_walker_lumberer,entities,EXO-51 Lumberer Exosuit - Combat Walker Lumberer,editor-catalog-entities.json#/objects/62/name
+enemies/combat_walker_breacher,entities,EXO-55 Breakthrough Exosuit - Combat Walker Breacher,editor-catalog-entities.json#/objects/63/name
+enemies/expandable_cover,entities,Expandable Cover,editor-catalog-entities.json#/objects/64/name
+enemies/explosive_gas_chimney,entities,Explosive Gas Chimney,editor-catalog-entities.json#/objects/65/name
+enemies/cha_firsup_f_01,entities,Firsup F 01,editor-catalog-entities.json#/objects/66/name
+enemies/cha_firsup_m_01,entities,Firsup M 01,editor-catalog-entities.json#/objects/67/name
+enemies/frv_supply_rack,entities,Frv Supply Rack,editor-catalog-entities.json#/objects/68/name
+enemies/energy_shield,entities,FX-12 Shield Generator Relay - Energy Shield,editor-catalog-entities.json#/objects/69/name
+enemies/mine_shark,entities,G/40-K Melta Mine - Mine Shark,editor-catalog-entities.json#/objects/70/name
+enemies/energy_shield_grenade,entities,G/SH-39 Shield - Energy Shield Grenade,editor-catalog-entities.json#/objects/71/name
+enemies/game_mode,entities,Game Mode,editor-catalog-entities.json#/objects/72/name
+enemies/generic_human,entities,Generic Human,editor-catalog-entities.json#/objects/73/name
+enemies/oil_rig,entities,Ground All-terrain Extraction Rig - Oil Rig,editor-catalog-entities.json#/objects/74/name
+enemies/health_pack_rack,entities,Health Pack Rack,editor-catalog-entities.json#/objects/75/name
+enemies/hellbomb,entities,Hellbomb,editor-catalog-entities.json#/objects/76/name
+enemies/content/fac_helldivers/cha_avatar/helldiver_dummy,entities,Helldiver Dummy,editor-catalog-entities.json#/objects/77/name
+enemies/content/fac_super_earth/tutorial/helldiver_dummy,entities,Helldiver Dummy,editor-catalog-entities.json#/objects/78/name
+enemies/helldiver_dummy_hatch_adjusted,entities,Helldiver Dummy Hatch Adjusted,editor-catalog-entities.json#/objects/79/name
+enemies/helldiver_dummy_rts,entities,Helldiver Dummy Rts,editor-catalog-entities.json#/objects/80/name
+enemies/helldiver_dummy_shouting,entities,Helldiver Dummy Shouting,editor-catalog-entities.json#/objects/81/name
+enemies/cha_helm_f_01,entities,Helm F 01,editor-catalog-entities.json#/objects/82/name
+enemies/cha_helm_m_01,entities,Helm M 01,editor-catalog-entities.json#/objects/83/name
+enemies/lav_autocannon,entities,Lav Autocannon,editor-catalog-entities.json#/objects/84/name
+enemies/cha_logistic_officer_female,entities,Logistic Officer Female,editor-catalog-entities.json#/objects/85/name
+enemies/frv,entities,M-102 Gunner Frv - Frv,editor-catalog-entities.json#/objects/86/name
+enemies/frv_superearth,entities,M-102 Gunner Frv - Frv Superearth,editor-catalog-entities.json#/objects/87/name
+enemies/frv_supply,entities,M-103 Supply FRV - Frv Supply,editor-catalog-entities.json#/objects/88/name
+enemies/frv_flamer,entities,M-104 Incinerator FRV - Frv Flamer,editor-catalog-entities.json#/objects/89/name
+enemies/marker_enemy_target,entities,Marker Enemy Target,editor-catalog-entities.json#/objects/90/name
+enemies/mine_launcher,entities,MD-6 Anti-Personnel Minefield - Mine Launcher,editor-catalog-entities.json#/objects/91/name
+enemies/mine_launcher_gas,entities,MD-8 Gas Mines - Mine Launcher Gas,editor-catalog-entities.json#/objects/92/name
+enemies/mine_launcher_incendiary,entities,Md-i4 Incendiary Mines - Mine Launcher Incendiary,editor-catalog-entities.json#/objects/93/name
+enemies/cha_mec_f_01,entities,Mec F 01,editor-catalog-entities.json#/objects/94/name
+enemies/cha_mec_f_02,entities,Mec F 02,editor-catalog-entities.json#/objects/95/name
+enemies/cha_mec_f_03,entities,Mec F 03,editor-catalog-entities.json#/objects/96/name
+enemies/cha_mec_m_01,entities,Mec M 01,editor-catalog-entities.json#/objects/97/name
+enemies/cha_mec_m_02,entities,Mec M 02,editor-catalog-entities.json#/objects/98/name
+enemies/cha_mec_m_03,entities,Mec M 03,editor-catalog-entities.json#/objects/99/name
+enemies/objective,entities,Objective,editor-catalog-entities.json#/objects/100/name
+enemies/oilrig_tank,entities,Oilrig Tank,editor-catalog-entities.json#/objects/101/name
+enemies/cha_per_f_01,entities,Per F 01,editor-catalog-entities.json#/objects/102/name
+enemies/cha_per_f_02,entities,Per F 02,editor-catalog-entities.json#/objects/103/name
+enemies/cha_per_f_03,entities,Per F 03,editor-catalog-entities.json#/objects/104/name
+enemies/cha_per_f_04,entities,Per F 04,editor-catalog-entities.json#/objects/105/name
+enemies/poi_text_battlefield_medium_01,entities,Poi Text Battlefield Medium 01,editor-catalog-entities.json#/objects/106/name
+enemies/poi_text_botremains_01_01,entities,Poi Text Botremains 01 01,editor-catalog-entities.json#/objects/107/name
+enemies/poi_text_bug_research_01_01,entities,Poi Text Bug Research 01 01,editor-catalog-entities.json#/objects/108/name
+enemies/poi_text_colony_sign_01,entities,Poi Text Colony Sign 01,editor-catalog-entities.json#/objects/109/name
+enemies/poi_text_crashedbomb_01_01,entities,Poi Text Crashedbomb 01 01,editor-catalog-entities.json#/objects/110/name
+enemies/poi_text_crashedbomb_01_02,entities,Poi Text Crashedbomb 01 02,editor-catalog-entities.json#/objects/111/name
+enemies/poi_text_cy_explosive_battery_01,entities,Poi Text Cy Explosive Battery 01,editor-catalog-entities.json#/objects/112/name
+enemies/poi_text_cy_robot_arm_01,entities,Poi Text Cy Robot Arm 01,editor-catalog-entities.json#/objects/113/name
+enemies/poi_text_driving_accident_01_01,entities,Poi Text Driving Accident 01 01,editor-catalog-entities.json#/objects/114/name
+enemies/poi_text_grave_01_01,entities,Poi Text Grave 01 01,editor-catalog-entities.json#/objects/115/name
+enemies/poi_text_grave_01_02,entities,Poi Text Grave 01 02,editor-catalog-entities.json#/objects/116/name
+enemies/poi_text_habs_plantationbox_6m_01,entities,Poi Text Habs Plantationbox 6m 01,editor-catalog-entities.json#/objects/117/name
+enemies/poi_text_helldiver_statue_01,entities,Poi Text Helldiver Statue 01,editor-catalog-entities.json#/objects/118/name
+enemies/poi_text_hidden_storage_01,entities,Poi Text Hidden Storage 01,editor-catalog-entities.json#/objects/119/name
+enemies/poi_text_hidden_storage_01_02,entities,Poi Text Hidden Storage 01 02,editor-catalog-entities.json#/objects/120/name
+enemies/poi_text_mine_01,entities,Poi Text Mine 01,editor-catalog-entities.json#/objects/121/name
+enemies/poi_text_moor_crashed_ship_01,entities,Poi Text Moor Crashed Ship 01,editor-catalog-entities.json#/objects/122/name
+enemies/poi_text_moor_crashed_ship_01_02,entities,Poi Text Moor Crashed Ship 01 02,editor-catalog-entities.json#/objects/123/name
+enemies/poi_text_moor_crashed_ship_01_03,entities,Poi Text Moor Crashed Ship 01 03,editor-catalog-entities.json#/objects/124/name
+enemies/poi_text_search_light_ground,entities,Poi Text Search Light Ground,editor-catalog-entities.json#/objects/125/name
+enemies/poi_text_smugglers_01,entities,Poi Text Smugglers 01,editor-catalog-entities.json#/objects/126/name
+enemies/poi_text_smugglers_02,entities,Poi Text Smugglers 02,editor-catalog-entities.json#/objects/127/name
+enemies/poi_text_tablet_advertandpropaganda_01,entities,Poi Text Tablet Advertandpropaganda 01,editor-catalog-entities.json#/objects/128/name
+enemies/poi_text_tablet_family_01,entities,Poi Text Tablet Family 01,editor-catalog-entities.json#/objects/129/name
+enemies/poi_text_tablet_mail_01,entities,Poi Text Tablet Mail 01,editor-catalog-entities.json#/objects/130/name
+enemies/poi_text_tablet_overseer_01,entities,Poi Text Tablet Overseer 01,editor-catalog-entities.json#/objects/131/name
+enemies/poi_text_tablet_permit_01,entities,Poi Text Tablet Permit 01,editor-catalog-entities.json#/objects/132/name
+enemies/poi_text_tablet_seaf_retreat_01,entities,Poi Text Tablet SEAF Retreat 01,editor-catalog-entities.json#/objects/133/name
+enemies/base_sample_static,entities,Sample - Base Sample Static,editor-catalog-entities.json#/objects/134/name
+enemies/cha_science_officer_female,entities,Science Officer Female,editor-catalog-entities.json#/objects/135/name
+enemies/cha_scienceadvisor_f,entities,Scienceadvisor F,editor-catalog-entities.json#/objects/136/name
+enemies/cha_seaf_city_civ,entities,SEAF City Civ,editor-catalog-entities.json#/objects/137/name
+enemies/cha_seaf_civ,entities,SEAF Civ,editor-catalog-entities.json#/objects/138/name
+enemies/cha_servicetech_f_01,entities,Servicetech F 01,editor-catalog-entities.json#/objects/139/name
+enemies/ballistic_shield_backpack,entities,SH-20 Ballistic Shield Backpack - Ballistic Shield Backpack,editor-catalog-entities.json#/objects/140/name
+enemies/ballistic_shield_backpack_small,entities,SH-20 Ballistic Shield Backpack - Ballistic Shield Backpack Small,editor-catalog-entities.json#/objects/141/name
+enemies/energy_shield_backpack,entities,SH-32 Shield Generator Pack - Energy Shield Backpack,editor-catalog-entities.json#/objects/142/name
+enemies/directional_energy_shield_backpack,entities,SH-51 Directional Shield - Directional Energy Shield Backpack,editor-catalog-entities.json#/objects/143/name
+enemies/shuttle,entities,Shuttle,editor-catalog-entities.json#/objects/144/name
+enemies/shuttle_dropship,entities,Shuttle Dropship,editor-catalog-entities.json#/objects/145/name
+enemies/shuttle_gunship_turret_hmg,entities,Shuttle Gunship Turret HMG,editor-catalog-entities.json#/objects/146/name
+enemies/shuttle_transport,entities,Shuttle Transport,editor-catalog-entities.json#/objects/147/name
+enemies/content/fac_helldivers/hellpod/landingzone_beacon/sos_beacon,entities,Sos Beacon,editor-catalog-entities.json#/objects/148/name
+enemies/content/fac_helldivers/hellpod/sos_beacon/sos_beacon,entities,Sos Beacon,editor-catalog-entities.json#/objects/149/name
+enemies/target_turret,entities,Target Turret,editor-catalog-entities.json#/objects/150/name
+enemies/tank_storm,entities,TD-110 Maelstrom - Tank Storm,editor-catalog-entities.json#/objects/151/name
+enemies/tank,entities,TD-220 Bastion Mk XVI - Tank,editor-catalog-entities.json#/objects/152/name
+enemies/luring_mine,entities,TM-1 Lure Mine - Luring Mine,editor-catalog-entities.json#/objects/153/name
+enemies/cha_tutorial_bot_store,entities,Tutorial Bot Store,editor-catalog-entities.json#/objects/154/name
+enemies/weapon_rack,entities,Weapon Rack,editor-catalog-entities.json#/objects/155/name
+enemies/weapon_rack_air_burst_rocket_launcher,entities,Weapon Rack Air Burst Rocket Launcher,editor-catalog-entities.json#/objects/156/name
+enemies/weapon_rack_ammo_backpack,entities,Weapon Rack Ammo Backpack,editor-catalog-entities.json#/objects/157/name
+enemies/weapon_rack_arc_thrower,entities,Weapon Rack Arc Thrower,editor-catalog-entities.json#/objects/158/name
+enemies/weapon_rack_automatic_cannon,entities,Weapon Rack Automatic Cannon,editor-catalog-entities.json#/objects/159/name
+enemies/weapon_rack_ballistic_shield,entities,Weapon Rack Ballistic Shield,editor-catalog-entities.json#/objects/160/name
+enemies/weapon_rack_ballistic_shield_small,entities,Weapon Rack Ballistic Shield Small,editor-catalog-entities.json#/objects/161/name
+enemies/weapon_rack_belt_fed_grenade_launcher,entities,Weapon Rack Belt Fed Grenade Launcher,editor-catalog-entities.json#/objects/162/name
+enemies/weapon_rack_c4_charge_backpack,entities,Weapon Rack C4 Charge Backpack,editor-catalog-entities.json#/objects/163/name
+enemies/weapon_rack_carry_data,entities,Weapon Rack Carry Data,editor-catalog-entities.json#/objects/164/name
+enemies/weapon_rack_chem_gun,entities,Weapon Rack Chem Gun,editor-catalog-entities.json#/objects/165/name
+enemies/weapon_rack_cover,entities,Weapon Rack Cover,editor-catalog-entities.json#/objects/166/name
+enemies/weapon_rack_cover_small_cube,entities,Weapon Rack Cover Small Cube,editor-catalog-entities.json#/objects/167/name
+enemies/weapon_rack_darkfluid_backpack,entities,Weapon Rack Darkfluid Backpack,editor-catalog-entities.json#/objects/168/name
+enemies/weapon_rack_directional_energy_shield,entities,Weapon Rack Directional Energy Shield,editor-catalog-entities.json#/objects/169/name
+enemies/weapon_rack_displacement_backpack,entities,Weapon Rack Displacement Backpack,editor-catalog-entities.json#/objects/170/name
+enemies/weapon_rack_drone_assault_rifle,entities,Weapon Rack Drone Assault Rifle,editor-catalog-entities.json#/objects/171/name
+enemies/weapon_rack_drone_flamethrower,entities,Weapon Rack Drone Flamethrower,editor-catalog-entities.json#/objects/172/name
+enemies/weapon_rack_drone_gas_projector,entities,Weapon Rack Drone Gas Projector,editor-catalog-entities.json#/objects/173/name
+enemies/weapon_rack_drone_laser_rifle,entities,Weapon Rack Drone Laser Rifle,editor-catalog-entities.json#/objects/174/name
+enemies/weapon_rack_drone_mg,entities,Weapon Rack Drone MG,editor-catalog-entities.json#/objects/175/name
+enemies/weapon_rack_drone_stun,entities,Weapon Rack Drone Stun,editor-catalog-entities.json#/objects/176/name
+enemies/weapon_rack_energy_shield,entities,Weapon Rack Energy Shield,editor-catalog-entities.json#/objects/177/name
+enemies/weapon_rack_energy_weapon_shark,entities,Weapon Rack Energy Weapon Shark,editor-catalog-entities.json#/objects/178/name
+enemies/weapon_rack_expendable_machinegun,entities,Weapon Rack Expendable Machinegun,editor-catalog-entities.json#/objects/179/name
+enemies/weapon_rack_expendable_massive_rocket_launcher,entities,Weapon Rack Expendable Massive Rocket Launcher,editor-catalog-entities.json#/objects/180/name
+enemies/weapon_rack_expendable_napalm_launcher,entities,Weapon Rack Expendable Napalm Launcher,editor-catalog-entities.json#/objects/181/name
+enemies/weapon_rack_faf_missile_launcher,entities,Weapon Rack Faf Missile Launcher,editor-catalog-entities.json#/objects/182/name
+enemies/weapon_rack_faf_missile_launcher_helghast,entities,Weapon Rack Faf Missile Launcher Helghast,editor-catalog-entities.json#/objects/183/name
+enemies/weapon_rack_flamethrower,entities,Weapon Rack Flamethrower,editor-catalog-entities.json#/objects/184/name
+enemies/weapon_rack_grenade_launcher,entities,Weapon Rack Grenade Launcher,editor-catalog-entities.json#/objects/185/name
+enemies/weapon_rack_grenade_launcher_tactical,entities,Weapon Rack Grenade Launcher Tactical,editor-catalog-entities.json#/objects/186/name
+enemies/weapon_rack_harpoon_gun,entities,Weapon Rack Harpoon Gun,editor-catalog-entities.json#/objects/187/name
+enemies/weapon_rack_heavy_flamethrower,entities,Weapon Rack Heavy Flamethrower,editor-catalog-entities.json#/objects/188/name
+enemies/weapon_rack_heavy_mg,entities,Weapon Rack Heavy MG,editor-catalog-entities.json#/objects/189/name
+enemies/weapon_rack_hellbomb_backpack,entities,Weapon Rack Hellbomb Backpack,editor-catalog-entities.json#/objects/190/name
+enemies/weapon_rack_hoverpack_backpack,entities,Weapon Rack Hoverpack Backpack,editor-catalog-entities.json#/objects/191/name
+enemies/weapon_rack_jammed_pinata,entities,Weapon Rack Jammed Pinata,editor-catalog-entities.json#/objects/192/name
+enemies/weapon_rack_jammed_pinata_empty,entities,Weapon Rack Jammed Pinata Empty,editor-catalog-entities.json#/objects/193/name
+enemies/weapon_rack_jammed_pinata_tutorial,entities,Weapon Rack Jammed Pinata Tutorial,editor-catalog-entities.json#/objects/194/name
+enemies/weapon_rack_jumppack_backpack,entities,Weapon Rack Jumppack Backpack,editor-catalog-entities.json#/objects/195/name
+enemies/weapon_rack_laser_cannon,entities,Weapon Rack Laser Cannon,editor-catalog-entities.json#/objects/196/name
+enemies/weapon_rack_laser_guided_missile_launcher,entities,Weapon Rack Laser Guided Missile Launcher,editor-catalog-entities.json#/objects/197/name
+enemies/weapon_rack_laser_pulse_cannon,entities,Weapon Rack Laser Pulse Cannon,editor-catalog-entities.json#/objects/198/name
+enemies/weapon_rack_lat_oneshot,entities,Weapon Rack Lat Oneshot,editor-catalog-entities.json#/objects/199/name
+enemies/weapon_rack_lightmachinegun,entities,Weapon Rack Lightmachinegun,editor-catalog-entities.json#/objects/200/name
+enemies/weapon_rack_machinegun,entities,Weapon Rack Machinegun,editor-catalog-entities.json#/objects/201/name
+enemies/weapon_rack_medic_backpack,entities,Weapon Rack Medic Backpack,editor-catalog-entities.json#/objects/202/name
+enemies/weapon_rack_melee_chainsaw_greatsword,entities,Weapon Rack Melee Chainsaw Greatsword,editor-catalog-entities.json#/objects/203/name
+enemies/weapon_rack_melee_flag,entities,Weapon Rack Melee Flag,editor-catalog-entities.json#/objects/204/name
+enemies/weapon_rack_melee_sledge_hammer,entities,Weapon Rack Melee Sledge Hammer,editor-catalog-entities.json#/objects/205/name
+enemies/weapon_rack_minigun,entities,Weapon Rack Minigun,editor-catalog-entities.json#/objects/206/name
+enemies/weapon_rack_plasma_blaster,entities,Weapon Rack Plasma Blaster,editor-catalog-entities.json#/objects/207/name
+enemies/weapon_rack_railgun,entities,Weapon Rack Railgun,editor-catalog-entities.json#/objects/208/name
+enemies/weapon_rack_recoilless_rifle,entities,Weapon Rack Recoilless Rifle,editor-catalog-entities.json#/objects/209/name
+enemies/weapon_rack_remote_explosives,entities,Weapon Rack Remote Explosives,editor-catalog-entities.json#/objects/210/name
+enemies/weapon_rack_shoulder_mounted_camera,entities,Weapon Rack Shoulder Mounted Camera,editor-catalog-entities.json#/objects/211/name
+enemies/weapon_rack_sniper_rifle,entities,Weapon Rack Sniper Rifle,editor-catalog-entities.json#/objects/212/name
+enemies/weapon_rack_spire_sterilizer,entities,Weapon Rack Spire Sterilizer,editor-catalog-entities.json#/objects/213/name
+enemies/weapon_rack_support_backpack,entities,Weapon Rack Support Backpack,editor-catalog-entities.json#/objects/214/name
+enemies/unnamed_entity_0414,entities,A/AC-8 Autocannon Sentry - Entry 0414,editor-catalog-entities.json#/objects/215/name
+enemies/unnamed_entity_0182,entities,A/GM-17 Gas Mortar Sentry - Entry 0182,editor-catalog-entities.json#/objects/216/name
+enemies/unnamed_entity_0616,entities,AA Turret - Entry 0616,editor-catalog-entities.json#/objects/217/name
+enemies/unnamed_entity_0993,entities,Ammo Rack - Entry 0993,editor-catalog-entities.json#/objects/218/name
+enemies/unnamed_entity_0818,entities,Aquifer Drill - Entry 0818,editor-catalog-entities.json#/objects/219/name
+enemies/unnamed_entity_0259,entities,Avatar Helldiver - Entry 0259,editor-catalog-entities.json#/objects/220/name
+enemies/unnamed_entity_0607,entities,Avatar Helldiver - Entry 0607,editor-catalog-entities.json#/objects/221/name
+enemies/unnamed_entity_0963,entities,Avatar Helldiver - Entry 0963,editor-catalog-entities.json#/objects/222/name
+enemies/unnamed_entity_0738,entities,Bug Hole - Entry 0738,editor-catalog-entities.json#/objects/223/name
+enemies/unnamed_entity_0313,entities,Bug TCS Support Base Charger 01 - Entry 0313,editor-catalog-entities.json#/objects/224/name
+enemies/unnamed_entity_0193,entities,Cannon Turret - Entry 0193,editor-catalog-entities.json#/objects/225/name
+enemies/unnamed_entity_0026,entities,Cargo Worker Male - Entry 0026,editor-catalog-entities.json#/objects/226/name
+enemies/unnamed_entity_0082,entities,Cargo Worker Male - Entry 0082,editor-catalog-entities.json#/objects/227/name
+enemies/unnamed_entity_0441,entities,Cargo Worker Male - Entry 0441,editor-catalog-entities.json#/objects/228/name
+enemies/unnamed_entity_0552,entities,Cargo Worker Male - Entry 0552,editor-catalog-entities.json#/objects/229/name
+enemies/unnamed_entity_0602,entities,Cargo Worker Male - Entry 0602,editor-catalog-entities.json#/objects/230/name
+enemies/unnamed_entity_0609,entities,Cargo Worker Male - Entry 0609,editor-catalog-entities.json#/objects/231/name
+enemies/unnamed_entity_0713,entities,Cargo Worker Male - Entry 0713,editor-catalog-entities.json#/objects/232/name
+enemies/unnamed_entity_0943,entities,Cargo Worker Male - Entry 0943,editor-catalog-entities.json#/objects/233/name
+enemies/unnamed_entity_0234,entities,Combat Walker Autocannon Left - Entry 0234,editor-catalog-entities.json#/objects/234/name
+enemies/unnamed_entity_0643,entities,Combat Walker Autocannon Left - Entry 0643,editor-catalog-entities.json#/objects/235/name
+enemies/unnamed_entity_0887,entities,Combat Walker Autocannon Left - Entry 0887,editor-catalog-entities.json#/objects/236/name
+enemies/unnamed_entity_0043,entities,Combat Walker Autocannon Right - Entry 0043,editor-catalog-entities.json#/objects/237/name
+enemies/unnamed_entity_0289,entities,Combat Walker Autocannon Right - Entry 0289,editor-catalog-entities.json#/objects/238/name
+enemies/unnamed_entity_0594,entities,Combat Walker Missle Launcher - Entry 0594,editor-catalog-entities.json#/objects/239/name
+enemies/unnamed_entity_0456,entities,Combat Walker Turret - Entry 0456,editor-catalog-entities.json#/objects/240/name
+enemies/unnamed_entity_0346,entities,Common Sample - Entry 0346,editor-catalog-entities.json#/objects/241/name
+enemies/unnamed_entity_0363,entities,Common Sample - Entry 0363,editor-catalog-entities.json#/objects/242/name
+enemies/unnamed_entity_0663,entities,Common Sample - Entry 0663,editor-catalog-entities.json#/objects/243/name
+enemies/unnamed_entity_0007,entities,Drone MG - Entry 0007,editor-catalog-entities.json#/objects/244/name
+enemies/unnamed_entity_1143,entities,Drone MG - Entry 1143,editor-catalog-entities.json#/objects/245/name
+enemies/unnamed_entity_0684,entities,Dropship - Entry 0684,editor-catalog-entities.json#/objects/246/name
+enemies/unnamed_entity_0709,entities,Eagle Storm - Entry 0709,editor-catalog-entities.json#/objects/247/name
+enemies/unnamed_entity_1013,entities,Eagle Storm - Entry 1013,editor-catalog-entities.json#/objects/248/name
+enemies/unnamed_entity_0060,entities,Embryo 01 - Entry 0060,editor-catalog-entities.json#/objects/249/name
+enemies/unnamed_entity_0832,entities,Embryo 01 - Entry 0832,editor-catalog-entities.json#/objects/250/name
+enemies/unnamed_entity_0237,entities,Encounter Ship Landed Shield - Entry 0237,editor-catalog-entities.json#/objects/251/name
+enemies/unnamed_entity_0471,entities,Expandable Cover - Entry 0471,editor-catalog-entities.json#/objects/252/name
+enemies/unnamed_entity_0126,entities,Factory Strider - Entry 0126,editor-catalog-entities.json#/objects/253/name
+enemies/unnamed_entity_0266,entities,Factory Strider - Entry 0266,editor-catalog-entities.json#/objects/254/name
+enemies/unnamed_entity_0279,entities,Factory Strider - Entry 0279,editor-catalog-entities.json#/objects/255/name
+enemies/unnamed_entity_0343,entities,Factory Strider - Entry 0343,editor-catalog-entities.json#/objects/256/name
+enemies/unnamed_entity_0495,entities,Factory Strider - Entry 0495,editor-catalog-entities.json#/objects/257/name
+enemies/unnamed_entity_0251,entities,Fusion Repeater - Entry 0251,editor-catalog-entities.json#/objects/258/name
+enemies/unnamed_entity_0394,entities,Fusion Repeater - Entry 0394,editor-catalog-entities.json#/objects/259/name
+enemies/unnamed_entity_0603,entities,Gate - Entry 0603,editor-catalog-entities.json#/objects/260/name
+enemies/unnamed_entity_0777,entities,Gatling Sentry - Entry 0777,editor-catalog-entities.json#/objects/261/name
+enemies/unnamed_entity_0029,entities,Ground All-terrain Extraction Rig - Entry 0029,editor-catalog-entities.json#/objects/262/name
+enemies/unnamed_entity_0532,entities,Habs Barrel Fuel - Entry 0532,editor-catalog-entities.json#/objects/263/name
+enemies/unnamed_entity_0245,entities,Health Pack Rack - Entry 0245,editor-catalog-entities.json#/objects/264/name
+enemies/unnamed_entity_0600,entities,Heavy Fusion Repeater - Entry 0600,editor-catalog-entities.json#/objects/265/name
+enemies/unnamed_entity_0680,entities,Heavy Fusion Repeater - Entry 0680,editor-catalog-entities.json#/objects/266/name
+enemies/unnamed_entity_0698,entities,Heavy Fusion Repeater - Entry 0698,editor-catalog-entities.json#/objects/267/name
+enemies/unnamed_entity_0294,entities,Hellbomb - Entry 0294,editor-catalog-entities.json#/objects/268/name
+enemies/unnamed_entity_0322,entities,Hive Breaker Drill - Entry 0322,editor-catalog-entities.json#/objects/269/name
+enemies/unnamed_entity_1107,entities,Intel - Entry 1107,editor-catalog-entities.json#/objects/270/name
+enemies/unnamed_entity_1031,entities,Lav Autocannon - Entry 1031,editor-catalog-entities.json#/objects/271/name
+enemies/unnamed_entity_0061,entities,Lightning Spire - Entry 0061,editor-catalog-entities.json#/objects/272/name
+enemies/unnamed_entity_0111,entities,Manned Turret - Entry 0111,editor-catalog-entities.json#/objects/273/name
+enemies/unnamed_entity_0159,entities,Manned Turret - Entry 0159,editor-catalog-entities.json#/objects/274/name
+enemies/unnamed_entity_1047,entities,Manned Turret - Entry 1047,editor-catalog-entities.json#/objects/275/name
+enemies/unnamed_entity_1090,entities,Manned Turret - Entry 1090,editor-catalog-entities.json#/objects/276/name
+enemies/unnamed_entity_0169,entities,MD-17 Anti-tank Mines - Entry 0169,editor-catalog-entities.json#/objects/277/name
+enemies/unnamed_entity_0333,entities,Module Shield - Entry 0333,editor-catalog-entities.json#/objects/278/name
+enemies/unnamed_entity_0689,entities,Module Shield - Entry 0689,editor-catalog-entities.json#/objects/279/name
+enemies/unnamed_entity_1124,entities,Module Shield - Entry 1124,editor-catalog-entities.json#/objects/280/name
+enemies/unnamed_entity_0962,entities,MS-11 Solo Silo - Entry 0962,editor-catalog-entities.json#/objects/281/name
+enemies/unnamed_entity_0696,entities,Observer - Entry 0696,editor-catalog-entities.json#/objects/282/name
+enemies/unnamed_entity_0246,entities,Obtruder - Entry 0246,editor-catalog-entities.json#/objects/283/name
+enemies/unnamed_entity_0012,entities,PA Speaker 01 - Entry 0012,editor-catalog-entities.json#/objects/284/name
+enemies/unnamed_entity_0615,entities,PA Speaker 01 - Entry 0615,editor-catalog-entities.json#/objects/285/name
+enemies/unnamed_entity_0917,entities,PA Speaker 01 - Entry 0917,editor-catalog-entities.json#/objects/286/name
+enemies/unnamed_entity_0027,entities,Particle Unit - Entry 0027,editor-catalog-entities.json#/objects/287/name
+enemies/unnamed_entity_0183,entities,Particle Unit - Entry 0183,editor-catalog-entities.json#/objects/288/name
+enemies/unnamed_entity_0341,entities,Particle Unit - Entry 0341,editor-catalog-entities.json#/objects/289/name
+enemies/unnamed_entity_0566,entities,Particle Unit - Entry 0566,editor-catalog-entities.json#/objects/290/name
+enemies/unnamed_entity_0628,entities,Particle Unit - Entry 0628,editor-catalog-entities.json#/objects/291/name
+enemies/unnamed_entity_0661,entities,Particle Unit - Entry 0661,editor-catalog-entities.json#/objects/292/name
+enemies/unnamed_entity_0710,entities,Particle Unit - Entry 0710,editor-catalog-entities.json#/objects/293/name
+enemies/unnamed_entity_0757,entities,Particle Unit - Entry 0757,editor-catalog-entities.json#/objects/294/name
+enemies/unnamed_entity_0914,entities,Particle Unit - Entry 0914,editor-catalog-entities.json#/objects/295/name
+enemies/unnamed_entity_0173,entities,Power Station Horde - Entry 0173,editor-catalog-entities.json#/objects/296/name
+enemies/unnamed_entity_0354,entities,Power Station Horde - Entry 0354,editor-catalog-entities.json#/objects/297/name
+enemies/unnamed_entity_0797,entities,Power Station Horde - Entry 0797,editor-catalog-entities.json#/objects/298/name
+enemies/unnamed_entity_0921,entities,Power Station Horde - Entry 0921,editor-catalog-entities.json#/objects/299/name
+enemies/unnamed_entity_0192,entities,Raise Building 02 Shield - Entry 0192,editor-catalog-entities.json#/objects/300/name
+enemies/unnamed_entity_0293,entities,Shuttle Transport Personnel - Entry 0293,editor-catalog-entities.json#/objects/301/name
+enemies/unnamed_entity_0812,entities,Super Syringe - Entry 0812,editor-catalog-entities.json#/objects/302/name
+enemies/unnamed_entity_0913,entities,Thumper - Entry 0913,editor-catalog-entities.json#/objects/303/name
+enemies/unnamed_entity_0490,entities,Turret - Entry 0490,editor-catalog-entities.json#/objects/304/name
+enemies/unnamed_entity_1110,entities,Unidentified Breach - Entry 1110,editor-catalog-entities.json#/objects/305/name
+enemies/unnamed_entity_1132,entities,Unidentified Breach - Entry 1132,editor-catalog-entities.json#/objects/306/name
+enemies/unnamed_entity_0003,entities,Unidentified Damageable Entity - Entry 0003,editor-catalog-entities.json#/objects/307/name
+enemies/unnamed_entity_0019,entities,Unidentified Damageable Entity - Entry 0019,editor-catalog-entities.json#/objects/308/name
+enemies/unnamed_entity_0065,entities,Unidentified Damageable Entity - Entry 0065,editor-catalog-entities.json#/objects/309/name
+enemies/unnamed_entity_0069,entities,Unidentified Damageable Entity - Entry 0069,editor-catalog-entities.json#/objects/310/name
+enemies/unnamed_entity_0081,entities,Unidentified Damageable Entity - Entry 0081,editor-catalog-entities.json#/objects/311/name
+enemies/unnamed_entity_0085,entities,Unidentified Damageable Entity - Entry 0085,editor-catalog-entities.json#/objects/312/name
+enemies/unnamed_entity_0095,entities,Unidentified Damageable Entity - Entry 0095,editor-catalog-entities.json#/objects/313/name
+enemies/unnamed_entity_0110,entities,Unidentified Damageable Entity - Entry 0110,editor-catalog-entities.json#/objects/314/name
+enemies/unnamed_entity_0112,entities,Unidentified Damageable Entity - Entry 0112,editor-catalog-entities.json#/objects/315/name
+enemies/unnamed_entity_0141,entities,Unidentified Damageable Entity - Entry 0141,editor-catalog-entities.json#/objects/316/name
+enemies/unnamed_entity_0186,entities,Unidentified Damageable Entity - Entry 0186,editor-catalog-entities.json#/objects/317/name
+enemies/unnamed_entity_0202,entities,Unidentified Damageable Entity - Entry 0202,editor-catalog-entities.json#/objects/318/name
+enemies/unnamed_entity_0267,entities,Unidentified Damageable Entity - Entry 0267,editor-catalog-entities.json#/objects/319/name
+enemies/unnamed_entity_0268,entities,Unidentified Damageable Entity - Entry 0268,editor-catalog-entities.json#/objects/320/name
+enemies/unnamed_entity_0272,entities,Unidentified Damageable Entity - Entry 0272,editor-catalog-entities.json#/objects/321/name
+enemies/unnamed_entity_0274,entities,Unidentified Damageable Entity - Entry 0274,editor-catalog-entities.json#/objects/322/name
+enemies/unnamed_entity_0295,entities,Unidentified Damageable Entity - Entry 0295,editor-catalog-entities.json#/objects/323/name
+enemies/unnamed_entity_0340,entities,Unidentified Damageable Entity - Entry 0340,editor-catalog-entities.json#/objects/324/name
+enemies/unnamed_entity_0362,entities,Unidentified Damageable Entity - Entry 0362,editor-catalog-entities.json#/objects/325/name
+enemies/unnamed_entity_0365,entities,Unidentified Damageable Entity - Entry 0365,editor-catalog-entities.json#/objects/326/name
+enemies/unnamed_entity_0371,entities,Unidentified Damageable Entity - Entry 0371,editor-catalog-entities.json#/objects/327/name
+enemies/unnamed_entity_0426,entities,Unidentified Damageable Entity - Entry 0426,editor-catalog-entities.json#/objects/328/name
+enemies/unnamed_entity_0480,entities,Unidentified Damageable Entity - Entry 0480,editor-catalog-entities.json#/objects/329/name
+enemies/unnamed_entity_0501,entities,Unidentified Damageable Entity - Entry 0501,editor-catalog-entities.json#/objects/330/name
+enemies/unnamed_entity_0502,entities,Unidentified Damageable Entity - Entry 0502,editor-catalog-entities.json#/objects/331/name
+enemies/unnamed_entity_0527,entities,Unidentified Damageable Entity - Entry 0527,editor-catalog-entities.json#/objects/332/name
+enemies/unnamed_entity_0581,entities,Unidentified Damageable Entity - Entry 0581,editor-catalog-entities.json#/objects/333/name
+enemies/unnamed_entity_0590,entities,Unidentified Damageable Entity - Entry 0590,editor-catalog-entities.json#/objects/334/name
+enemies/unnamed_entity_0617,entities,Unidentified Damageable Entity - Entry 0617,editor-catalog-entities.json#/objects/335/name
+enemies/unnamed_entity_0618,entities,Unidentified Damageable Entity - Entry 0618,editor-catalog-entities.json#/objects/336/name
+enemies/unnamed_entity_0640,entities,Unidentified Damageable Entity - Entry 0640,editor-catalog-entities.json#/objects/337/name
+enemies/unnamed_entity_0644,entities,Unidentified Damageable Entity - Entry 0644,editor-catalog-entities.json#/objects/338/name
+enemies/unnamed_entity_0653,entities,Unidentified Damageable Entity - Entry 0653,editor-catalog-entities.json#/objects/339/name
+enemies/unnamed_entity_0666,entities,Unidentified Damageable Entity - Entry 0666,editor-catalog-entities.json#/objects/340/name
+enemies/unnamed_entity_0686,entities,Unidentified Damageable Entity - Entry 0686,editor-catalog-entities.json#/objects/341/name
+enemies/unnamed_entity_0746,entities,Unidentified Damageable Entity - Entry 0746,editor-catalog-entities.json#/objects/342/name
+enemies/unnamed_entity_0756,entities,Unidentified Damageable Entity - Entry 0756,editor-catalog-entities.json#/objects/343/name
+enemies/unnamed_entity_0761,entities,Unidentified Damageable Entity - Entry 0761,editor-catalog-entities.json#/objects/344/name
+enemies/unnamed_entity_0796,entities,Unidentified Damageable Entity - Entry 0796,editor-catalog-entities.json#/objects/345/name
+enemies/unnamed_entity_0808,entities,Unidentified Damageable Entity - Entry 0808,editor-catalog-entities.json#/objects/346/name
+enemies/unnamed_entity_0855,entities,Unidentified Damageable Entity - Entry 0855,editor-catalog-entities.json#/objects/347/name
+enemies/unnamed_entity_0858,entities,Unidentified Damageable Entity - Entry 0858,editor-catalog-entities.json#/objects/348/name
+enemies/unnamed_entity_0897,entities,Unidentified Damageable Entity - Entry 0897,editor-catalog-entities.json#/objects/349/name
+enemies/unnamed_entity_0901,entities,Unidentified Damageable Entity - Entry 0901,editor-catalog-entities.json#/objects/350/name
+enemies/unnamed_entity_0918,entities,Unidentified Damageable Entity - Entry 0918,editor-catalog-entities.json#/objects/351/name
+enemies/unnamed_entity_0920,entities,Unidentified Damageable Entity - Entry 0920,editor-catalog-entities.json#/objects/352/name
+enemies/unnamed_entity_0969,entities,Unidentified Damageable Entity - Entry 0969,editor-catalog-entities.json#/objects/353/name
+enemies/unnamed_entity_0981,entities,Unidentified Damageable Entity - Entry 0981,editor-catalog-entities.json#/objects/354/name
+enemies/unnamed_entity_0982,entities,Unidentified Damageable Entity - Entry 0982,editor-catalog-entities.json#/objects/355/name
+enemies/unnamed_entity_0992,entities,Unidentified Damageable Entity - Entry 0992,editor-catalog-entities.json#/objects/356/name
+enemies/unnamed_entity_1024,entities,Unidentified Damageable Entity - Entry 1024,editor-catalog-entities.json#/objects/357/name
+enemies/unnamed_entity_1063,entities,Unidentified Damageable Entity - Entry 1063,editor-catalog-entities.json#/objects/358/name
+enemies/unnamed_entity_1065,entities,Unidentified Damageable Entity - Entry 1065,editor-catalog-entities.json#/objects/359/name
+enemies/unnamed_entity_1100,entities,Unidentified Damageable Entity - Entry 1100,editor-catalog-entities.json#/objects/360/name
+enemies/unnamed_entity_1152,entities,Unidentified Damageable Entity - Entry 1152,editor-catalog-entities.json#/objects/361/name
+enemies/unnamed_entity_0216,entities,Unidentified Enemy - Entry 0216,editor-catalog-entities.json#/objects/362/name
+enemies/unnamed_entity_0242,entities,Unidentified Enemy - Entry 0242,editor-catalog-entities.json#/objects/363/name
+enemies/unnamed_entity_0248,entities,Unidentified Enemy - Entry 0248,editor-catalog-entities.json#/objects/364/name
+enemies/unnamed_entity_0367,entities,Unidentified Enemy - Entry 0367,editor-catalog-entities.json#/objects/365/name
+enemies/unnamed_entity_0486,entities,Unidentified Enemy - Entry 0486,editor-catalog-entities.json#/objects/366/name
+enemies/unnamed_entity_0496,entities,Unidentified Enemy - Entry 0496,editor-catalog-entities.json#/objects/367/name
+enemies/unnamed_entity_0665,entities,Unidentified Enemy - Entry 0665,editor-catalog-entities.json#/objects/368/name
+enemies/unnamed_entity_0934,entities,Unidentified Enemy - Entry 0934,editor-catalog-entities.json#/objects/369/name
+enemies/unnamed_entity_1062,entities,Unidentified Enemy - Entry 1062,editor-catalog-entities.json#/objects/370/name
+enemies/unnamed_entity_0002,entities,Unidentified Entity - Entry 0002,editor-catalog-entities.json#/objects/371/name
+enemies/unnamed_entity_0006,entities,Unidentified Entity - Entry 0006,editor-catalog-entities.json#/objects/372/name
+enemies/unnamed_entity_0010,entities,Unidentified Entity - Entry 0010,editor-catalog-entities.json#/objects/373/name
+enemies/unnamed_entity_0031,entities,Unidentified Entity - Entry 0031,editor-catalog-entities.json#/objects/374/name
+enemies/unnamed_entity_0035,entities,Unidentified Entity - Entry 0035,editor-catalog-entities.json#/objects/375/name
+enemies/unnamed_entity_0045,entities,Unidentified Entity - Entry 0045,editor-catalog-entities.json#/objects/376/name
+enemies/unnamed_entity_0063,entities,Unidentified Entity - Entry 0063,editor-catalog-entities.json#/objects/377/name
+enemies/unnamed_entity_0068,entities,Unidentified Entity - Entry 0068,editor-catalog-entities.json#/objects/378/name
+enemies/unnamed_entity_0074,entities,Unidentified Entity - Entry 0074,editor-catalog-entities.json#/objects/379/name
+enemies/unnamed_entity_0075,entities,Unidentified Entity - Entry 0075,editor-catalog-entities.json#/objects/380/name
+enemies/unnamed_entity_0096,entities,Unidentified Entity - Entry 0096,editor-catalog-entities.json#/objects/381/name
+enemies/unnamed_entity_0101,entities,Unidentified Entity - Entry 0101,editor-catalog-entities.json#/objects/382/name
+enemies/unnamed_entity_0105,entities,Unidentified Entity - Entry 0105,editor-catalog-entities.json#/objects/383/name
+enemies/unnamed_entity_0108,entities,Unidentified Entity - Entry 0108,editor-catalog-entities.json#/objects/384/name
+enemies/unnamed_entity_0114,entities,Unidentified Entity - Entry 0114,editor-catalog-entities.json#/objects/385/name
+enemies/unnamed_entity_0116,entities,Unidentified Entity - Entry 0116,editor-catalog-entities.json#/objects/386/name
+enemies/unnamed_entity_0119,entities,Unidentified Entity - Entry 0119,editor-catalog-entities.json#/objects/387/name
+enemies/unnamed_entity_0124,entities,Unidentified Entity - Entry 0124,editor-catalog-entities.json#/objects/388/name
+enemies/unnamed_entity_0127,entities,Unidentified Entity - Entry 0127,editor-catalog-entities.json#/objects/389/name
+enemies/unnamed_entity_0133,entities,Unidentified Entity - Entry 0133,editor-catalog-entities.json#/objects/390/name
+enemies/unnamed_entity_0134,entities,Unidentified Entity - Entry 0134,editor-catalog-entities.json#/objects/391/name
+enemies/unnamed_entity_0135,entities,Unidentified Entity - Entry 0135,editor-catalog-entities.json#/objects/392/name
+enemies/unnamed_entity_0139,entities,Unidentified Entity - Entry 0139,editor-catalog-entities.json#/objects/393/name
+enemies/unnamed_entity_0148,entities,Unidentified Entity - Entry 0148,editor-catalog-entities.json#/objects/394/name
+enemies/unnamed_entity_0149,entities,Unidentified Entity - Entry 0149,editor-catalog-entities.json#/objects/395/name
+enemies/unnamed_entity_0150,entities,Unidentified Entity - Entry 0150,editor-catalog-entities.json#/objects/396/name
+enemies/unnamed_entity_0162,entities,Unidentified Entity - Entry 0162,editor-catalog-entities.json#/objects/397/name
+enemies/unnamed_entity_0170,entities,Unidentified Entity - Entry 0170,editor-catalog-entities.json#/objects/398/name
+enemies/unnamed_entity_0187,entities,Unidentified Entity - Entry 0187,editor-catalog-entities.json#/objects/399/name
+enemies/unnamed_entity_0198,entities,Unidentified Entity - Entry 0198,editor-catalog-entities.json#/objects/400/name
+enemies/unnamed_entity_0201,entities,Unidentified Entity - Entry 0201,editor-catalog-entities.json#/objects/401/name
+enemies/unnamed_entity_0204,entities,Unidentified Entity - Entry 0204,editor-catalog-entities.json#/objects/402/name
+enemies/unnamed_entity_0207,entities,Unidentified Entity - Entry 0207,editor-catalog-entities.json#/objects/403/name
+enemies/unnamed_entity_0214,entities,Unidentified Entity - Entry 0214,editor-catalog-entities.json#/objects/404/name
+enemies/unnamed_entity_0217,entities,Unidentified Entity - Entry 0217,editor-catalog-entities.json#/objects/405/name
+enemies/unnamed_entity_0220,entities,Unidentified Entity - Entry 0220,editor-catalog-entities.json#/objects/406/name
+enemies/unnamed_entity_0222,entities,Unidentified Entity - Entry 0222,editor-catalog-entities.json#/objects/407/name
+enemies/unnamed_entity_0231,entities,Unidentified Entity - Entry 0231,editor-catalog-entities.json#/objects/408/name
+enemies/unnamed_entity_0238,entities,Unidentified Entity - Entry 0238,editor-catalog-entities.json#/objects/409/name
+enemies/unnamed_entity_0244,entities,Unidentified Entity - Entry 0244,editor-catalog-entities.json#/objects/410/name
+enemies/unnamed_entity_0247,entities,Unidentified Entity - Entry 0247,editor-catalog-entities.json#/objects/411/name
+enemies/unnamed_entity_0255,entities,Unidentified Entity - Entry 0255,editor-catalog-entities.json#/objects/412/name
+enemies/unnamed_entity_0256,entities,Unidentified Entity - Entry 0256,editor-catalog-entities.json#/objects/413/name
+enemies/unnamed_entity_0263,entities,Unidentified Entity - Entry 0263,editor-catalog-entities.json#/objects/414/name
+enemies/unnamed_entity_0280,entities,Unidentified Entity - Entry 0280,editor-catalog-entities.json#/objects/415/name
+enemies/unnamed_entity_0281,entities,Unidentified Entity - Entry 0281,editor-catalog-entities.json#/objects/416/name
+enemies/unnamed_entity_0298,entities,Unidentified Entity - Entry 0298,editor-catalog-entities.json#/objects/417/name
+enemies/unnamed_entity_0299,entities,Unidentified Entity - Entry 0299,editor-catalog-entities.json#/objects/418/name
+enemies/unnamed_entity_0300,entities,Unidentified Entity - Entry 0300,editor-catalog-entities.json#/objects/419/name
+enemies/unnamed_entity_0303,entities,Unidentified Entity - Entry 0303,editor-catalog-entities.json#/objects/420/name
+enemies/unnamed_entity_0318,entities,Unidentified Entity - Entry 0318,editor-catalog-entities.json#/objects/421/name
+enemies/unnamed_entity_0329,entities,Unidentified Entity - Entry 0329,editor-catalog-entities.json#/objects/422/name
+enemies/unnamed_entity_0338,entities,Unidentified Entity - Entry 0338,editor-catalog-entities.json#/objects/423/name
+enemies/unnamed_entity_0347,entities,Unidentified Entity - Entry 0347,editor-catalog-entities.json#/objects/424/name
+enemies/unnamed_entity_0350,entities,Unidentified Entity - Entry 0350,editor-catalog-entities.json#/objects/425/name
+enemies/unnamed_entity_0355,entities,Unidentified Entity - Entry 0355,editor-catalog-entities.json#/objects/426/name
+enemies/unnamed_entity_0360,entities,Unidentified Entity - Entry 0360,editor-catalog-entities.json#/objects/427/name
+enemies/unnamed_entity_0376,entities,Unidentified Entity - Entry 0376,editor-catalog-entities.json#/objects/428/name
+enemies/unnamed_entity_0381,entities,Unidentified Entity - Entry 0381,editor-catalog-entities.json#/objects/429/name
+enemies/unnamed_entity_0387,entities,Unidentified Entity - Entry 0387,editor-catalog-entities.json#/objects/430/name
+enemies/unnamed_entity_0388,entities,Unidentified Entity - Entry 0388,editor-catalog-entities.json#/objects/431/name
+enemies/unnamed_entity_0389,entities,Unidentified Entity - Entry 0389,editor-catalog-entities.json#/objects/432/name
+enemies/unnamed_entity_0392,entities,Unidentified Entity - Entry 0392,editor-catalog-entities.json#/objects/433/name
+enemies/unnamed_entity_0399,entities,Unidentified Entity - Entry 0399,editor-catalog-entities.json#/objects/434/name
+enemies/unnamed_entity_0404,entities,Unidentified Entity - Entry 0404,editor-catalog-entities.json#/objects/435/name
+enemies/unnamed_entity_0407,entities,Unidentified Entity - Entry 0407,editor-catalog-entities.json#/objects/436/name
+enemies/unnamed_entity_0416,entities,Unidentified Entity - Entry 0416,editor-catalog-entities.json#/objects/437/name
+enemies/unnamed_entity_0418,entities,Unidentified Entity - Entry 0418,editor-catalog-entities.json#/objects/438/name
+enemies/unnamed_entity_0420,entities,Unidentified Entity - Entry 0420,editor-catalog-entities.json#/objects/439/name
+enemies/unnamed_entity_0432,entities,Unidentified Entity - Entry 0432,editor-catalog-entities.json#/objects/440/name
+enemies/unnamed_entity_0436,entities,Unidentified Entity - Entry 0436,editor-catalog-entities.json#/objects/441/name
+enemies/unnamed_entity_0457,entities,Unidentified Entity - Entry 0457,editor-catalog-entities.json#/objects/442/name
+enemies/unnamed_entity_0458,entities,Unidentified Entity - Entry 0458,editor-catalog-entities.json#/objects/443/name
+enemies/unnamed_entity_0478,entities,Unidentified Entity - Entry 0478,editor-catalog-entities.json#/objects/444/name
+enemies/unnamed_entity_0492,entities,Unidentified Entity - Entry 0492,editor-catalog-entities.json#/objects/445/name
+enemies/unnamed_entity_0494,entities,Unidentified Entity - Entry 0494,editor-catalog-entities.json#/objects/446/name
+enemies/unnamed_entity_0504,entities,Unidentified Entity - Entry 0504,editor-catalog-entities.json#/objects/447/name
+enemies/unnamed_entity_0505,entities,Unidentified Entity - Entry 0505,editor-catalog-entities.json#/objects/448/name
+enemies/unnamed_entity_0506,entities,Unidentified Entity - Entry 0506,editor-catalog-entities.json#/objects/449/name
+enemies/unnamed_entity_0514,entities,Unidentified Entity - Entry 0514,editor-catalog-entities.json#/objects/450/name
+enemies/unnamed_entity_0517,entities,Unidentified Entity - Entry 0517,editor-catalog-entities.json#/objects/451/name
+enemies/unnamed_entity_0523,entities,Unidentified Entity - Entry 0523,editor-catalog-entities.json#/objects/452/name
+enemies/unnamed_entity_0533,entities,Unidentified Entity - Entry 0533,editor-catalog-entities.json#/objects/453/name
+enemies/unnamed_entity_0535,entities,Unidentified Entity - Entry 0535,editor-catalog-entities.json#/objects/454/name
+enemies/unnamed_entity_0537,entities,Unidentified Entity - Entry 0537,editor-catalog-entities.json#/objects/455/name
+enemies/unnamed_entity_0539,entities,Unidentified Entity - Entry 0539,editor-catalog-entities.json#/objects/456/name
+enemies/unnamed_entity_0546,entities,Unidentified Entity - Entry 0546,editor-catalog-entities.json#/objects/457/name
+enemies/unnamed_entity_0549,entities,Unidentified Entity - Entry 0549,editor-catalog-entities.json#/objects/458/name
+enemies/unnamed_entity_0553,entities,Unidentified Entity - Entry 0553,editor-catalog-entities.json#/objects/459/name
+enemies/unnamed_entity_0556,entities,Unidentified Entity - Entry 0556,editor-catalog-entities.json#/objects/460/name
+enemies/unnamed_entity_0557,entities,Unidentified Entity - Entry 0557,editor-catalog-entities.json#/objects/461/name
+enemies/unnamed_entity_0560,entities,Unidentified Entity - Entry 0560,editor-catalog-entities.json#/objects/462/name
+enemies/unnamed_entity_0565,entities,Unidentified Entity - Entry 0565,editor-catalog-entities.json#/objects/463/name
+enemies/unnamed_entity_0575,entities,Unidentified Entity - Entry 0575,editor-catalog-entities.json#/objects/464/name
+enemies/unnamed_entity_0576,entities,Unidentified Entity - Entry 0576,editor-catalog-entities.json#/objects/465/name
+enemies/unnamed_entity_0577,entities,Unidentified Entity - Entry 0577,editor-catalog-entities.json#/objects/466/name
+enemies/unnamed_entity_0587,entities,Unidentified Entity - Entry 0587,editor-catalog-entities.json#/objects/467/name
+enemies/unnamed_entity_0589,entities,Unidentified Entity - Entry 0589,editor-catalog-entities.json#/objects/468/name
+enemies/unnamed_entity_0596,entities,Unidentified Entity - Entry 0596,editor-catalog-entities.json#/objects/469/name
+enemies/unnamed_entity_0597,entities,Unidentified Entity - Entry 0597,editor-catalog-entities.json#/objects/470/name
+enemies/unnamed_entity_0606,entities,Unidentified Entity - Entry 0606,editor-catalog-entities.json#/objects/471/name
+enemies/unnamed_entity_0611,entities,Unidentified Entity - Entry 0611,editor-catalog-entities.json#/objects/472/name
+enemies/unnamed_entity_0613,entities,Unidentified Entity - Entry 0613,editor-catalog-entities.json#/objects/473/name
+enemies/unnamed_entity_0634,entities,Unidentified Entity - Entry 0634,editor-catalog-entities.json#/objects/474/name
+enemies/unnamed_entity_0648,entities,Unidentified Entity - Entry 0648,editor-catalog-entities.json#/objects/475/name
+enemies/unnamed_entity_0651,entities,Unidentified Entity - Entry 0651,editor-catalog-entities.json#/objects/476/name
+enemies/unnamed_entity_0664,entities,Unidentified Entity - Entry 0664,editor-catalog-entities.json#/objects/477/name
+enemies/unnamed_entity_0669,entities,Unidentified Entity - Entry 0669,editor-catalog-entities.json#/objects/478/name
+enemies/unnamed_entity_0688,entities,Unidentified Entity - Entry 0688,editor-catalog-entities.json#/objects/479/name
+enemies/unnamed_entity_0703,entities,Unidentified Entity - Entry 0703,editor-catalog-entities.json#/objects/480/name
+enemies/unnamed_entity_0718,entities,Unidentified Entity - Entry 0718,editor-catalog-entities.json#/objects/481/name
+enemies/unnamed_entity_0722,entities,Unidentified Entity - Entry 0722,editor-catalog-entities.json#/objects/482/name
+enemies/unnamed_entity_0740,entities,Unidentified Entity - Entry 0740,editor-catalog-entities.json#/objects/483/name
+enemies/unnamed_entity_0743,entities,Unidentified Entity - Entry 0743,editor-catalog-entities.json#/objects/484/name
+enemies/unnamed_entity_0748,entities,Unidentified Entity - Entry 0748,editor-catalog-entities.json#/objects/485/name
+enemies/unnamed_entity_0751,entities,Unidentified Entity - Entry 0751,editor-catalog-entities.json#/objects/486/name
+enemies/unnamed_entity_0760,entities,Unidentified Entity - Entry 0760,editor-catalog-entities.json#/objects/487/name
+enemies/unnamed_entity_0764,entities,Unidentified Entity - Entry 0764,editor-catalog-entities.json#/objects/488/name
+enemies/unnamed_entity_0773,entities,Unidentified Entity - Entry 0773,editor-catalog-entities.json#/objects/489/name
+enemies/unnamed_entity_0781,entities,Unidentified Entity - Entry 0781,editor-catalog-entities.json#/objects/490/name
+enemies/unnamed_entity_0782,entities,Unidentified Entity - Entry 0782,editor-catalog-entities.json#/objects/491/name
+enemies/unnamed_entity_0805,entities,Unidentified Entity - Entry 0805,editor-catalog-entities.json#/objects/492/name
+enemies/unnamed_entity_0807,entities,Unidentified Entity - Entry 0807,editor-catalog-entities.json#/objects/493/name
+enemies/unnamed_entity_0809,entities,Unidentified Entity - Entry 0809,editor-catalog-entities.json#/objects/494/name
+enemies/unnamed_entity_0811,entities,Unidentified Entity - Entry 0811,editor-catalog-entities.json#/objects/495/name
+enemies/unnamed_entity_0823,entities,Unidentified Entity - Entry 0823,editor-catalog-entities.json#/objects/496/name
+enemies/unnamed_entity_0825,entities,Unidentified Entity - Entry 0825,editor-catalog-entities.json#/objects/497/name
+enemies/unnamed_entity_0828,entities,Unidentified Entity - Entry 0828,editor-catalog-entities.json#/objects/498/name
+enemies/unnamed_entity_0836,entities,Unidentified Entity - Entry 0836,editor-catalog-entities.json#/objects/499/name
+enemies/unnamed_entity_0837,entities,Unidentified Entity - Entry 0837,editor-catalog-entities.json#/objects/500/name
+enemies/unnamed_entity_0840,entities,Unidentified Entity - Entry 0840,editor-catalog-entities.json#/objects/501/name
+enemies/unnamed_entity_0853,entities,Unidentified Entity - Entry 0853,editor-catalog-entities.json#/objects/502/name
+enemies/unnamed_entity_0862,entities,Unidentified Entity - Entry 0862,editor-catalog-entities.json#/objects/503/name
+enemies/unnamed_entity_0869,entities,Unidentified Entity - Entry 0869,editor-catalog-entities.json#/objects/504/name
+enemies/unnamed_entity_0881,entities,Unidentified Entity - Entry 0881,editor-catalog-entities.json#/objects/505/name
+enemies/unnamed_entity_0930,entities,Unidentified Entity - Entry 0930,editor-catalog-entities.json#/objects/506/name
+enemies/unnamed_entity_0931,entities,Unidentified Entity - Entry 0931,editor-catalog-entities.json#/objects/507/name
+enemies/unnamed_entity_0942,entities,Unidentified Entity - Entry 0942,editor-catalog-entities.json#/objects/508/name
+enemies/unnamed_entity_0946,entities,Unidentified Entity - Entry 0946,editor-catalog-entities.json#/objects/509/name
+enemies/unnamed_entity_0948,entities,Unidentified Entity - Entry 0948,editor-catalog-entities.json#/objects/510/name
+enemies/unnamed_entity_0949,entities,Unidentified Entity - Entry 0949,editor-catalog-entities.json#/objects/511/name
+enemies/unnamed_entity_0953,entities,Unidentified Entity - Entry 0953,editor-catalog-entities.json#/objects/512/name
+enemies/unnamed_entity_0954,entities,Unidentified Entity - Entry 0954,editor-catalog-entities.json#/objects/513/name
+enemies/unnamed_entity_0956,entities,Unidentified Entity - Entry 0956,editor-catalog-entities.json#/objects/514/name
+enemies/unnamed_entity_0958,entities,Unidentified Entity - Entry 0958,editor-catalog-entities.json#/objects/515/name
+enemies/unnamed_entity_0959,entities,Unidentified Entity - Entry 0959,editor-catalog-entities.json#/objects/516/name
+enemies/unnamed_entity_0989,entities,Unidentified Entity - Entry 0989,editor-catalog-entities.json#/objects/517/name
+enemies/unnamed_entity_0990,entities,Unidentified Entity - Entry 0990,editor-catalog-entities.json#/objects/518/name
+enemies/unnamed_entity_0991,entities,Unidentified Entity - Entry 0991,editor-catalog-entities.json#/objects/519/name
+enemies/unnamed_entity_1002,entities,Unidentified Entity - Entry 1002,editor-catalog-entities.json#/objects/520/name
+enemies/unnamed_entity_1006,entities,Unidentified Entity - Entry 1006,editor-catalog-entities.json#/objects/521/name
+enemies/unnamed_entity_1008,entities,Unidentified Entity - Entry 1008,editor-catalog-entities.json#/objects/522/name
+enemies/unnamed_entity_1016,entities,Unidentified Entity - Entry 1016,editor-catalog-entities.json#/objects/523/name
+enemies/unnamed_entity_1023,entities,Unidentified Entity - Entry 1023,editor-catalog-entities.json#/objects/524/name
+enemies/unnamed_entity_1025,entities,Unidentified Entity - Entry 1025,editor-catalog-entities.json#/objects/525/name
+enemies/unnamed_entity_1030,entities,Unidentified Entity - Entry 1030,editor-catalog-entities.json#/objects/526/name
+enemies/unnamed_entity_1033,entities,Unidentified Entity - Entry 1033,editor-catalog-entities.json#/objects/527/name
+enemies/unnamed_entity_1067,entities,Unidentified Entity - Entry 1067,editor-catalog-entities.json#/objects/528/name
+enemies/unnamed_entity_1072,entities,Unidentified Entity - Entry 1072,editor-catalog-entities.json#/objects/529/name
+enemies/unnamed_entity_1075,entities,Unidentified Entity - Entry 1075,editor-catalog-entities.json#/objects/530/name
+enemies/unnamed_entity_1077,entities,Unidentified Entity - Entry 1077,editor-catalog-entities.json#/objects/531/name
+enemies/unnamed_entity_1078,entities,Unidentified Entity - Entry 1078,editor-catalog-entities.json#/objects/532/name
+enemies/unnamed_entity_1081,entities,Unidentified Entity - Entry 1081,editor-catalog-entities.json#/objects/533/name
+enemies/unnamed_entity_1083,entities,Unidentified Entity - Entry 1083,editor-catalog-entities.json#/objects/534/name
+enemies/unnamed_entity_1084,entities,Unidentified Entity - Entry 1084,editor-catalog-entities.json#/objects/535/name
+enemies/unnamed_entity_1087,entities,Unidentified Entity - Entry 1087,editor-catalog-entities.json#/objects/536/name
+enemies/unnamed_entity_1092,entities,Unidentified Entity - Entry 1092,editor-catalog-entities.json#/objects/537/name
+enemies/unnamed_entity_1093,entities,Unidentified Entity - Entry 1093,editor-catalog-entities.json#/objects/538/name
+enemies/unnamed_entity_1094,entities,Unidentified Entity - Entry 1094,editor-catalog-entities.json#/objects/539/name
+enemies/unnamed_entity_1095,entities,Unidentified Entity - Entry 1095,editor-catalog-entities.json#/objects/540/name
+enemies/unnamed_entity_1097,entities,Unidentified Entity - Entry 1097,editor-catalog-entities.json#/objects/541/name
+enemies/unnamed_entity_1099,entities,Unidentified Entity - Entry 1099,editor-catalog-entities.json#/objects/542/name
+enemies/unnamed_entity_1116,entities,Unidentified Entity - Entry 1116,editor-catalog-entities.json#/objects/543/name
+enemies/unnamed_entity_1119,entities,Unidentified Entity - Entry 1119,editor-catalog-entities.json#/objects/544/name
+enemies/unnamed_entity_1121,entities,Unidentified Entity - Entry 1121,editor-catalog-entities.json#/objects/545/name
+enemies/unnamed_entity_1127,entities,Unidentified Entity - Entry 1127,editor-catalog-entities.json#/objects/546/name
+enemies/unnamed_entity_1129,entities,Unidentified Entity - Entry 1129,editor-catalog-entities.json#/objects/547/name
+enemies/unnamed_entity_1131,entities,Unidentified Entity - Entry 1131,editor-catalog-entities.json#/objects/548/name
+enemies/unnamed_entity_1133,entities,Unidentified Entity - Entry 1133,editor-catalog-entities.json#/objects/549/name
+enemies/unnamed_entity_1138,entities,Unidentified Entity - Entry 1138,editor-catalog-entities.json#/objects/550/name
+enemies/unnamed_entity_1139,entities,Unidentified Entity - Entry 1139,editor-catalog-entities.json#/objects/551/name
+enemies/unnamed_entity_1145,entities,Unidentified Entity - Entry 1145,editor-catalog-entities.json#/objects/552/name
+enemies/unnamed_entity_1146,entities,Unidentified Entity - Entry 1146,editor-catalog-entities.json#/objects/553/name
+enemies/unnamed_entity_1156,entities,Unidentified Entity - Entry 1156,editor-catalog-entities.json#/objects/554/name
+enemies/unnamed_entity_1159,entities,Unidentified Entity - Entry 1159,editor-catalog-entities.json#/objects/555/name
+enemies/unnamed_entity_1161,entities,Unidentified Entity - Entry 1161,editor-catalog-entities.json#/objects/556/name
+enemies/unnamed_entity_1167,entities,Unidentified Entity - Entry 1167,editor-catalog-entities.json#/objects/557/name
+enemies/unnamed_entity_1174,entities,Unidentified Entity - Entry 1174,editor-catalog-entities.json#/objects/558/name
+enemies/unnamed_entity_0004,entities,Unidentified Hive Director - Entry 0004,editor-catalog-entities.json#/objects/559/name
+enemies/unnamed_entity_0058,entities,Unidentified Hive Director - Entry 0058,editor-catalog-entities.json#/objects/560/name
+enemies/unnamed_entity_0070,entities,Unidentified Hive Director - Entry 0070,editor-catalog-entities.json#/objects/561/name
+enemies/unnamed_entity_0165,entities,Unidentified Hive Director - Entry 0165,editor-catalog-entities.json#/objects/562/name
+enemies/unnamed_entity_0210,entities,Unidentified Hive Director - Entry 0210,editor-catalog-entities.json#/objects/563/name
+enemies/unnamed_entity_0236,entities,Unidentified Hive Director - Entry 0236,editor-catalog-entities.json#/objects/564/name
+enemies/unnamed_entity_0269,entities,Unidentified Hive Director - Entry 0269,editor-catalog-entities.json#/objects/565/name
+enemies/unnamed_entity_0296,entities,Unidentified Hive Director - Entry 0296,editor-catalog-entities.json#/objects/566/name
+enemies/unnamed_entity_0325,entities,Unidentified Hive Director - Entry 0325,editor-catalog-entities.json#/objects/567/name
+enemies/unnamed_entity_0530,entities,Unidentified Hive Director - Entry 0530,editor-catalog-entities.json#/objects/568/name
+enemies/unnamed_entity_0571,entities,Unidentified Hive Director - Entry 0571,editor-catalog-entities.json#/objects/569/name
+enemies/unnamed_entity_0608,entities,Unidentified Hive Director - Entry 0608,editor-catalog-entities.json#/objects/570/name
+enemies/unnamed_entity_0704,entities,Unidentified Hive Director - Entry 0704,editor-catalog-entities.json#/objects/571/name
+enemies/unnamed_entity_0827,entities,Unidentified Hive Director - Entry 0827,editor-catalog-entities.json#/objects/572/name
+enemies/unnamed_entity_0965,entities,Unidentified Hive Director - Entry 0965,editor-catalog-entities.json#/objects/573/name
+enemies/unnamed_entity_0974,entities,Unidentified Hive Director - Entry 0974,editor-catalog-entities.json#/objects/574/name
+enemies/unnamed_entity_1046,entities,Unidentified Hive Director - Entry 1046,editor-catalog-entities.json#/objects/575/name
+enemies/unnamed_entity_1048,entities,Unidentified Hive Director - Entry 1048,editor-catalog-entities.json#/objects/576/name
+enemies/unnamed_entity_0249,entities,Vox Engine - Entry 0249,editor-catalog-entities.json#/objects/577/name
+enemies/unnamed_entity_1123,entities,Vox Engine - Entry 1123,editor-catalog-entities.json#/objects/578/name
+enemies/unnamed_entity_0191,entities,Weapon Rack - Entry 0191,editor-catalog-entities.json#/objects/579/name
+enemies/unnamed_entity_0409,entities,Weapon Rack - Entry 0409,editor-catalog-entities.json#/objects/580/name
+enemies/unnamed_entity_0868,entities,Weapon Rack - Entry 0868,editor-catalog-entities.json#/objects/581/name
+enemies/unnamed_entity_0961,entities,Weapon Rack - Entry 0961,editor-catalog-entities.json#/objects/582/name
+enemies/unnamed_entity_1053,entities,Weapon Rack - Entry 1053,editor-catalog-entities.json#/objects/583/name

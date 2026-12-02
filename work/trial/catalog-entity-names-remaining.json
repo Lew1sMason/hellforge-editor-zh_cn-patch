@@ -1,0 +1,40 @@
+{
+  "editorVersion": "0.4.2",
+  "gameBuild": "25480438",
+  "objectCounts": {"structures": 428, "entities": 584},
+  "entitySourceGroups": 257,
+  "entityGroupsRevised": 39,
+  "entitySourceCsvSha256": "74302160F9A748E99D762088E8CCC6167EA7786B5C60D7F4E732390810E7B8E2",
+  "entityDraftCsvSha256": "77C22981E841D7ACB1E4FDCFD6EA2513AB7E805188DC6F5F2906C243E67A4CBA",
+  "structureDraftCsvSha256": "3794AD5A8D1F97E94A6A5E083D999076D55BCBCA4F6E9D54F430BFC63DE9E22C",
+  "previewDllSha256": "506E81D97D1358AD491A7C79CD8E15B7D9FC7DFFE6155297FED94DABB36EFFBE",
+  "review": {
+    "firstReviews": [
+      "work/trial/catalog-entity-names-entities-1-first-review.md",
+      "work/trial/catalog-entity-names-entities-2-first-review.md",
+      "work/trial/catalog-entity-names-entities-3-first-review.md"
+    ],
+    "secondReview": "统一载人炮塔、超级地球武装部队、栖地燃料桶、群袭和肩挂摄像机。采用荒地、矛枪及背包式地狱火炸弹的同版本用语。整理探索点平板文本和武器架引证，合并 M-102 重复基名以适配标题宽度。",
+    "open": "游戏内确认生命包架和候选武器架载荷，暂译登记在 terminology-pending.json。"
+  },
+  "verification": {
+    "csv": "UTF-8 BOM、CRLF，ID 逐行匹配源表，保留原条目号和前导零。",
+    "offlineScales": [90, 100, 150],
+    "renderer": "独立模拟宿主 D3D11，1600×900",
+    "entitySearchFrames": 5,
+    "equipmentRegressionFrames": 39,
+    "ctrlDown": {
+      "enemies/warrior_big_tier2": 10,
+      "enemies/assault_walker": 32,
+      "enemies/beamer_champion": 30,
+      "enemies/il_obj_asset_weather_device_core": 1,
+      "enemies/health_pack_rack": 3
+    },
+    "bundledAndInstalledDllSha256": "73989B7828219A86E8C562247C78DCD56AA1C3077D284C825A9F221429221FB3"
+  },
+  "screenshots": [
+    "work/qa/editor-0.4.2-entity-names-structure.png",
+    "work/qa/editor-0.4.2-entity-names-other.png"
+  ],
+  "localPreview": "work/build/editor-0.4.2/inspection-sweep/run-entity-names/open-inspection.bat"
+}

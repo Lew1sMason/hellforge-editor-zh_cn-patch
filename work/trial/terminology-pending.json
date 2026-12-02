@@ -528,6 +528,28 @@
         "editor-catalog-helldiver.json#/objects/0/page/6/subs/2/rows/1/values"
       ],
       "status": "pending_final_acceptance"
+    },
+    {
+      "id": "entity_health_pack_rack",
+      "source": "Health Pack Rack",
+      "context": "其他实体 / enemies/health_pack_rack",
+      "provisional": "生命包架",
+      "reason": "沿用游戏交互中的「生命包」。总验收时确认架上物品和目录命名是否对应。",
+      "references": [
+        "游戏构建 25480438，字符串 ID 0xd48e8ebd、0x10f3dffd"
+      ],
+      "status": "pending_final_acceptance"
+    },
+    {
+      "id": "entity_weapon_rack_payloads",
+      "source": "Weapon Rack Minigun / Weapon Rack Faf Missile Launcher Helghast",
+      "context": "其他实体 / 武器架",
+      "provisional": "武器架（转管机枪）／武器架（Helghast FAF 导弹发射器）",
+      "reason": "目录只给出武器架通用名或内部变体。总验收时核对载荷能否对应重装机枪和 W.A.S.P. 发射器。",
+      "references": [
+        "work/trial/catalog-entity-names-entities-3-first-review.md"
+      ],
+      "status": "pending_final_acceptance"
     }
   ],
   "equipmentNames": {

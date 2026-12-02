@@ -179,7 +179,7 @@ enemies/il_obj_asset_weather_device_generic_shield,structures,Exospire Shield - 
 enemies/il_weather_device_tower,structures,Exospire Tower - Weather Device Tower,editor-catalog-structures.json#/objects/177/name,异界尖塔 - 天气装置塔,同版本 0x3038c257「摧毁异界尖塔」。
 enemies/exploration_reward_generic,structures,Exploration Reward Generic,editor-catalog-structures.json#/objects/178/name,探索奖励（通用）,无同版本名称候选；Exploration Reward 探索奖励，Generic 为通用型变体，括号保留以区分具体奖励变体。
 enemies/canister,structures,Explosive Barrel - Canister,editor-catalog-structures.json#/objects/179/name,爆炸桶 - 罐体,前半沿用「爆炸桶」（0x6c601eb7）；后半 Canister 为桶类变体，按罐体译以区分。
-enemies/habs_barrel_fuel,structures,Explosive Barrel - Habs Barrel Fuel,editor-catalog-structures.json#/objects/180/name,爆炸桶 - 居住区燃料桶,前半沿用「爆炸桶」（0x6c601eb7）；后半 Habs Barrel Fuel 为内部变体名，Habs 为超级地球居住区内部简称按居住区译，Barrel 桶，Fuel 燃料；待裁定。
+enemies/habs_barrel_fuel,structures,Explosive Barrel - Habs Barrel Fuel,editor-catalog-structures.json#/objects/180/name,爆炸桶 - 栖地燃料桶,前半沿用 0x6c601eb7「爆炸桶」；变体与其他实体 Habs Barrel Fuel 统一为「栖地燃料桶」，参照 0x49ca4fc6。
 enemies/bug_kill,structures,Exterminate Terminids - Bug Kill,editor-catalog-structures.json#/objects/181/name,消灭终结族 - 虫族击杀,前半沿用「消灭终结族」（0x8e9a2218）；后半 Bug Kill 为内部对象名，Bug 按同版本「虫族」，Kill 按击杀译以区分；Terminids 依项目术语作「终结族」。
 enemies/extract_civilians_rescue_point,structures,Extract Civilians Rescue Point,editor-catalog-structures.json#/objects/182/name,撤离平民救援点,无同版本名称候选；Extract 按撤离译，Civilian 同版本「平民」（0x9ba27878），Rescue Point 救援点。
 enemies/objective_extract_oil_hive_world_terminal,structures,Extract Oil Hive World Terminal - Extract Oil Hive World Terminal,editor-catalog-structures.json#/objects/183/name,虫窝世界原油提取终端,同版本 0xc5d4d1b1「虫窝世界」。相同的两段合并。
@@ -374,7 +374,7 @@ enemies/objective_stratagem_blocker_terminal,structures,Stratagem Jammer Termina
 enemies/super_earth_cache,structures,Super Earth Cache,editor-catalog-structures.json#/objects/372/name,超级地球储藏箱,无同版本名称候选；Super Earth 超级地球，Cache 依第一批「储藏箱」用语；属超级地球场景储藏点。
 enemies/super_earth_cache_lid,structures,Super Earth Cache Lid,editor-catalog-structures.json#/objects/373/name,超级地球储藏箱盖,同「超级地球储藏箱」；Lid 盖，指储藏箱盖部件，与箱体区分。
 enemies/super_uranium_sample_01,structures,Super Sample - Super Uranium Sample 01,editor-catalog-structures.json#/objects/374/name,超级样本 - 超铀样本 01,前半沿用同版本「超级样本」（0xdc199a0e）；Super Uranium 同版本作「超铀」（0xfc024f79），Sample 样本，编号 01 保留。
-enemies/shoulder_mounted_camera,structures,Tactical Video Camera - Shoulder Mounted Camera,editor-catalog-structures.json#/objects/375/name,战术摄像机 - 肩挂式摄像机,前半沿用同版本「战术摄像机」（0x7b75f2ca）；后半 Shoulder Mounted Camera 为内部变体名，Shoulder 同版本作「肩」（0x343bd77b），Mounted 按挂载译，按肩挂式摄像机译以区分；待二审。
+enemies/shoulder_mounted_camera,structures,Tactical Video Camera - Shoulder Mounted Camera,editor-catalog-structures.json#/objects/375/name,战术摄像机 - 肩挂摄像机,正式名采用 0x7b75f2ca「战术摄像机」，内部名称与共用字段选项「肩挂摄像机」统一。
 enemies/tcs_02_button,structures,TCS 02 Button,editor-catalog-structures.json#/objects/376/name,TCS 02 按钮,无同版本名称候选；TCS 为终结族遏制体系（Terminid Control System，0x9985d6d2）缩写，依第一批体例保留，编号 02 保留；Button 交互按钮。
 enemies/tcs_button,structures,TCS Button,editor-catalog-structures.json#/objects/377/name,TCS 按钮,无同版本名称候选；TCS 缩写保留（0x9985d6d2）；Button 交互按钮。
 enemies/tcs_main_tower,structures,TCS Main Tower,editor-catalog-structures.json#/objects/378/name,TCS 主塔,无同版本名称候选；TCS 缩写保留（0x9985d6d2）；Main Tower 按主塔译。
