@@ -132,4 +132,6 @@ Excel 批注保存在对应的 [浏览首批译表](work/trial/browse-draft.csv)
 - **其他实体名称第 1 批一审暂停点**：`session-f5c7feec-5139-476c-9f95-18ff2386baee`（`op-13`，暂停 `op-15`）已逐组读到第 110 组 `M-102 Gunner Frv - Frv`。问题清单仍在原会话，`work/trial/catalog-entity-names-entities-1-first-review.md` 尚未创建。第 2、3 批一审尚未派发。
 - **回归脚本断点**：新增 `Inspect-Equipment.ps1 -EntityNames`，在现有三阵营样本后追加异界尖塔核心与生命包架。检查程序已构建，原 `-FactionNames` 三帧回归通过；新模式等待其他实体名称合入后验证。当前交付入口仍为共用字段独立预览。
 - **板块 3 准备**：`python work/trial/collect-helldiver-fields.py spawning` 可重建生成板块盘点。663 个对象中有 430 条可见字段和标题记录，合计 11,130 处。191 个名单名称有 159 个与板块 2 实体原始显示名逐字一致，组合长标题也包含实体引用。待板块 2 名称定稿后复用，再整理新译队列。尚未派单。
-- **恢复后的唯一下一步**：在第 1 批一审原会话收回并落盘问题清单，再安排第 2、3 批独立一审。名称全部定稿后合入同份预览，用 `-EntityNames` 抽验建筑和其他实体的中文搜索与展开，并核对引用。
+- **当前下一步**：收齐三批独立一审报告，核对原文定位后进行二审。名称全部定稿后合入同份预览，用 `-EntityNames` 抽验建筑和其他实体的中文搜索与展开，并核对引用。
+
+- **2026-12-02 恢复**：委托方已指示续做。Git 起点 `f2d0a69`，三批译稿哈希均与停工记录一致。第 1 批在原 DSH 会话重新收件（本轮 `op-1` 无输出，`op-2` 报错无输出，均无报告），同一工单改由独立新会话 `session-3c09f876-12bd-4b00-bdec-c2a3bbfbb5ec`（`op-5`）补齐。第 2 批一审已派 `session-d6c40f77-6ca4-48d5-9b32-16249dc7db7e`（`op-4`），第 3 批已派 `session-826e6fb8-df6d-41e9-a905-41a22e57d223`（`op-3`）。两批独立审校，分别输出 `work/trial/catalog-entity-names-entities-2-first-review.md` 和 `work/trial/catalog-entity-names-entities-3-first-review.md`。
