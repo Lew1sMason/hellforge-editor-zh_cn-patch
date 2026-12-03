@@ -4,6 +4,8 @@
 
 ## 当前接续点
 
+- 2026-12-03 更新了中文搜索。搜索框及无匹配提示已补入常用简体字，独立预览用输入法消息确认「啊喂」正常显示。新版拖放包含输入法补丁和字库更新，等游戏内 F8 验收。 [新版独立预览](work/build/editor-0.4.2/inspection-sweep/run-search-ime-glyphs/open-inspection.bat) · [新版拖放包](work/build/editor-0.4.2/HellForge-Editor-0.4.2-zh-CN-F8-2FEF5D36.zip)
+
 - 四个板块的初步汉化已合并，3,400 个目录对象名称已回填。效果与高级包括 1,311 个名称与 213 条字段，已通过独立 D3D11 回归。拖放测试包待用户游戏内 F8 总验收。 [构建与核对](work/trial/catalog-effects.json)
 
 - 板块 3 已定稿并合入预览。任务难度、生成名单、生成组合与拆毁模板通过四类页面的独立回归。 [构建与核对](work/trial/catalog-spawning.json)
@@ -128,4 +130,6 @@ Excel 批注保存在对应的 [浏览首批译表](work/trial/browse-draft.csv)
 
 - **中文输入法初版（2026-12-02）**：用户报告游戏内 F8 搜索切到中文输入法后无法组字。旧回归使用 `WM_CHAR`，跳过了 IME。已加入 `work/trial/search-ime.patch`，只在全局搜索、浏览筛选或选项筛选接管输入法消息。宿主未关联输入上下文时，在窗口线程关联默认上下文，离开搜索时恢复原状态。
 - **输入法初版验证**：候选独立预览 `work/build/editor-0.4.2/inspection-sweep/run-search-ime/open-inspection.bat`，DLL SHA-256 `D8D10894442C807A53E001A323390F44E3A6A68C285F4E402380D972B252F755`。90%、100%、150% 离线检查通过。用 `Inspect-Equipment.ps1 -EffectsIme -RunName run-search-ime` 模拟宿主屏蔽 IME 字符且解除上下文关联，四类页面经 IME 消息搜索、跳转和展开均通过。测试中 Esc 在组字期间由输入法路径消化。
-- **恢复优先事项**：用实际 Windows 中文输入法确认拼音组字、候选窗、提交、取消与随后正常 Enter 搜索，覆盖全局搜索、Ctrl+F 浏览筛选和选择器。游戏内 F8 与旧回归仍需复验，之后生成新的拖放包。原 F8 验收 ZIP 尚未包含输入法补丁。
+- **搜索缺字（2026-12-03）**：「啊」U+554A 与「喂」U+5582 均不在旧版从界面文案提取的字体图集内。搜索框及无匹配提示所用的两档正文字体现合并常用简体字与原有译文字符。90%、100%、150% 三档确认两字有实际字形。独立 D3D11 回归共 53 帧，含 5 帧 IME、4 帧生成、5 帧实体、39 帧装备。[搜索截图](work/qa/editor-0.4.2-search-ime-glyphs.png)
+- **当前安装包**：[新版拖放包](work/build/editor-0.4.2/HellForge-Editor-0.4.2-zh-CN-F8-2FEF5D36.zip)，ZIP SHA-256 `706EE77D0F4859A902DEA001D682389F38B18E1CC290E9F06FD28FAB63FE5831`，DLL SHA-256 `2FEF5D36DDC9D192A8E952E1D4893C13210301556DDC31EDA304E9B8025AB6CF`。从 ZIP 解压到隔离目录验证了重复安装与重复恢复，两份源安装 DLL 哈希仍与基线一致。已安装旧汉化包时，用原包的 `uninstall.bat` 恢复后再安装新版。
+- **下一步**：用户游戏内 F8 验收新版时，使用实际中文输入法确认拼音组字、候选窗、选词提交和取消，再用 Enter 打开结果。覆盖全局搜索、Ctrl+F 浏览筛选、选项选择器。若有漏字，记下具体字符及所在页面。

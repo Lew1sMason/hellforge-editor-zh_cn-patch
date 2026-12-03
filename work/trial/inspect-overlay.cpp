@@ -159,6 +159,7 @@ static bool CatalogueSearchInput(HWND window, unsigned frame, unsigned pageCount
         L"B-100 \u4fbf\u643a\u5f0f\u5730\u72f1\u706b\u70b8\u5f39 \u884c\u4e3a",
         L"\u6295\u5c04\u7269 106",
         L"\u4f24\u5bb3\u7c7b\u578b 107",
+        L"\u554a\u5582", // IME-only sample absent from the catalogue.
     };
     const wchar_t* const* search = spawning ? spawningQueries : effects ? effectQueries : entityQueries;
     const unsigned pageFrames = spawning ? 50 : 20;
@@ -166,6 +167,7 @@ static bool CatalogueSearchInput(HWND window, unsigned frame, unsigned pageCount
     const unsigned step = frame - 20;
     const unsigned page = step / pageFrames;
     const unsigned input = step % pageFrames;
+    const bool glyphSample = ime && page + 1 == pageCount;
     if (spawning && page == 2 && input >= 13 && input <= 37 && (input - 13) % 3 == 0)
         Key(window, VK_DOWN);
     switch (input) {
@@ -186,9 +188,9 @@ static bool CatalogueSearchInput(HWND window, unsigned frame, unsigned pageCount
             SendMessageW(window, ime && *p >= 128 ? WM_IME_CHAR : WM_CHAR, *p, 0);
         if (ime) SendMessageW(window, WM_IME_ENDCOMPOSITION, 0, 0);
         break;
-    case 7: Key(window, VK_RETURN); break;
-    case 9: Key(window, VK_RIGHT); break;
-    case 11: return ControlKey(window, VK_DOWN);
+    case 7: if (!glyphSample) Key(window, VK_RETURN); break;
+    case 9: if (!glyphSample) Key(window, VK_RIGHT); break;
+    case 11: return glyphSample || ControlKey(window, VK_DOWN);
     }
     return true;
 }
@@ -354,7 +356,7 @@ int main(int argc, char** argv)
     const char* const tabs[] = {"01-browse", "02-search", "03-changes", "04-mods", "05-presets", "06-logs", "07-settings"};
     const char* const entities[] = {"01-terminid", "02-automaton", "03-illuminate", "04-structure", "05-other-entity"};
     const char* const spawningPages[] = {"01-difficulty", "02-roster", "03-composition", "04-demolition"};
-    const char* const effectPages[] = {"01-status", "02-explosion", "03-projectile", "04-damage-type"};
+    const char* const effectPages[] = {"01-status", "02-explosion", "03-projectile", "04-damage-type", "05-search-glyphs"};
     const char* const samples[] = {"01-search", "02-primary", "03-secondary", "04-mods", "05-presets", "06-changes",
                                    "07-offensive", "08-defensive", "09-support", "10-projectile-explosion",
                                    "11-armory", "12-armor-penetration-picker", "13-melee", "14-underbarrel",
@@ -369,7 +371,7 @@ int main(int argc, char** argv)
         factionNames ? entities : tabs;
     const unsigned pageCount = equipment ? sizeof samples / sizeof *samples :
         spawning ? sizeof spawningPages / sizeof *spawningPages :
-        effects ? sizeof effectPages / sizeof *effectPages :
+        effects ? sizeof effectPages / sizeof *effectPages - (ime ? 0 : 1) :
         entityNames ? sizeof entities / sizeof *entities : factionNames ? 3 : sizeof tabs / sizeof *tabs;
     std::vector<uint64_t> pageHashes(pageCount);
     unsigned captured = 0;

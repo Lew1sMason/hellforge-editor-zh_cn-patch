@@ -157,10 +157,28 @@ pairs = [f'0x{point:04X}, 0x{point:04X}' for point in sorted(points) if point >=
 new_ranges = '        static const ImWchar chineseRanges[] = {\n'
 new_ranges += ''.join('            ' + ', '.join(pairs[i:i + 6]) + ',\n' for i in range(0, len(pairs), 6))
 new_ranges += '            0};'
-edit('canvas.cpp', [(ranges, new_ranges)])
+search_ranges = '''
+        // Search inputs use the 15 px body face and echo unmatched text at 13 px.
+        const ImWchar* glyphRanges = chineseRanges;
+        if (face == BODY && (SIZES[i] == 13 || SIZES[i] == 15))
+        {
+            static ImVector<ImWchar> searchRanges;
+            if (searchRanges.empty())
+            {
+                ImFontGlyphRangesBuilder builder;
+                builder.AddRanges(chineseRanges);
+                builder.AddRanges(io.Fonts->GetGlyphRangesChineseSimplifiedCommon());
+                builder.BuildRanges(&searchRanges);
+            }
+            glyphRanges = searchRanges.Data;
+        }'''
+edit('canvas.cpp', [(ranges, new_ranges + search_ranges),
+                    ('&config, chineseRanges);', '&config, glyphRanges);')])
 
 check = build / 'browse-views/browse-trial-check-data.h'
 with check.open('a', encoding='ascii', newline='\n') as output:
+    for size in (13, 15):
+        output.write(f'{{"search_input_glyphs", {cpp("啊喂")}, {size}, true, 0}},\n')
     for row in draft:
         for size, body, limit in [(20, 'false', 420), (15, 'true', 0), (13, 'true', 0)]:
             output.write(f'{{{cpp(row["id"])}, {cpp(row["translation"])}, {size}, {body}, {limit}}},\n')
