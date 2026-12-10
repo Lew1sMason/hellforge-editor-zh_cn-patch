@@ -4,6 +4,8 @@
 
 ## 当前接续点
 
+- 2026-12-10 在本地分支 `editor/0.5.0-beta-zh-cn` 启动 0.5 首批迁移。原 0.4 独立预览程序已用原版 0.5 Editor DLL 渲染通过。简中词表与 AR-59 搜索别名做了隔离对照，游戏内 F8 和真实中文输入法仍待复验。 [首批记录](work/trial/editor-0.5.0-beta/README.md)
+
 - 2026-12-03 更新了中文搜索。搜索框及无匹配提示已补入常用简体字，独立预览用输入法消息确认「啊喂」正常显示。新版拖放包含输入法补丁和字库更新，等游戏内 F8 验收。 [新版独立预览](work/build/editor-0.4.2/inspection-sweep/run-search-ime-glyphs/open-inspection.bat) · [新版拖放包](work/build/editor-0.4.2/HellForge-Editor-0.4.2-zh-CN-F8-2FEF5D36.zip)
 
 - 四个板块的初步汉化已合并，3,400 个目录对象名称已回填。效果与高级包括 1,311 个名称与 213 条字段，已通过独立 D3D11 回归。拖放测试包待用户游戏内 F8 总验收。 [构建与核对](work/trial/catalog-effects.json)
