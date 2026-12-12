@@ -33,11 +33,11 @@ def read_csv(name):
         return list(csv.DictReader(stream))
 
 
-def load_review():
+def load_review(categories=CATEGORIES, batches=FIELD_BATCHES):
     result = {}
-    for batch in FIELD_BATCHES:
+    for batch in batches:
         for row in read_csv(f"catalog-{batch}"):
-            for category in set(row["categories"].split(";")).intersection(CATEGORIES):
+            for category in set(row["categories"].split(";")).intersection(categories):
                 key = category, row["kind"], row["lookup_context"], row["source"]
                 if result.setdefault(key, row["translation"]) != row["translation"]:
                     raise ValueError(f"Conflicting reviewed text: {key}")
@@ -165,7 +165,7 @@ class Weapons:
         return True
 
     def field(self, category, row, previous, path):
-        if not previous and self.new_field(row, path):
+        if category in CATEGORIES and not previous and self.new_field(row, path):
             return
         context = row["key"] + "\t" + (row.get("unit") or "")
         self.copy_text(category, row, "label", "field_label", context, previous, path,
@@ -175,12 +175,13 @@ class Weapons:
         if unit in ("health/second", "/shot"):
             self.apply(row, "unit", previous.get("unit"),
                        {"health/second": "生命值/秒", "/shot": "/发"}[unit], "unit", path)
+        option_context = "pod\t" + (unit or "") if row.get("choice") == "pod" else context
         for collection in ("options", "values"):
             options = {(o["value"], o.get("label")): o for o in previous.get(collection) or []}
             for option in row.get(collection) or []:
                 old_option = options.get((option["value"], option.get("label")), {})
                 for key in ("label", "group", "note"):
-                    self.copy_text(category, option, key, f"choice_{key}", context, old_option,
+                    self.copy_text(category, option, key, f"choice_{key}", option_context, old_option,
                                    f'{path}/{collection}/{option["value"]}')
 
     def objects(self, category, data, previous):
@@ -276,11 +277,7 @@ class Weapons:
         return "\n".join(["[exact]", *lines, f"__weapons_catalogue_glyphs__\t{glyphs}", ""])
 
 
-def main(argv=None):
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--ar2-only", action="store_true",
-                        help="use weapons-new.json only for AR-2 Coyote ProjectileSettings")
-    options = parser.parse_args(argv)
+def build_preview(migration, output, categories, expected_new_fields):
     dll = PILOT["ORIGINAL"] / "hellforge_editor.dll"
     index = BASE / "editor-catalog.json"
     digest = PILOT["digest"]
@@ -290,40 +287,48 @@ def main(argv=None):
     if digest(old_index) != "caacf708df706c94e77c4fc9187d1baea9ad57ab72286bc993035d3edbb417c8":
         raise SystemExit("The 0.4 catalogue differs from the reviewed baseline.")
     data = read_json(index)
-    preview = OUTPUT / "catalog"
+    preview = output / "catalog"
     translations = preview / "translations"
     translations.mkdir(parents=True, exist_ok=True)
-    scope = {f"editor-catalog-{cat}.json": cat for cat in CATEGORIES}
-    weapons = Weapons(ar2_only=options.ar2_only)
+    scope = {f"editor-catalog-{cat}.json": cat for cat in categories}
     for name in data["files"]:
         source = BASE / name
         if name in scope:
             part = read_json(source)
             if (part["format"], part["build"], part["schema"]) != (2, "25480438", PILOT["SCHEMA"]):
                 raise SystemExit(f"Wrong catalogue version in {name}")
-            weapons.objects(scope[name], part, read_json(OLD / name))
+            migration.objects(scope[name], part, read_json(OLD / name))
             write_json(preview / name, part)
         else:
             shutil.copyfile(source, preview / name)
-    if weapons.new_count != (6 if options.ar2_only else 577):
-        raise ValueError(f"Unexpected new field count: {weapons.new_count}")
-    weapons.index(data)
+    if migration.new_count != expected_new_fields:
+        raise ValueError(f"Unexpected new field count: {migration.new_count}")
+    migration.index(data)
     write_json(preview / index.name, data)
-    (translations / "zh-cn.tsv").write_bytes(weapons.word_list().encode("utf-8"))
+    (translations / "zh-cn.tsv").write_bytes(migration.word_list().encode("utf-8"))
     for name in ("fs-sinclair.ttf", "fs-sinclair-medium.ttf", "game-icons.bin"):
         shutil.copyfile(BASE / name, preview / name)
-    shutil.copyfile(dll, OUTPUT / dll.name)
+    shutil.copyfile(dll, output / dll.name)
     harness = WORK / "build/editor-0.4.2/inspection-sweep/inspect-overlay.exe"
-    shutil.copyfile(harness, OUTPUT / harness.name)
-    shutil.copyfile(TRIAL / "open-inspection.bat", OUTPUT / "open-inspection.bat")
+    shutil.copyfile(harness, output / harness.name)
+    shutil.copyfile(TRIAL / "open-inspection.bat", output / "open-inspection.bat")
     (preview / "editor-settings.json").write_bytes(b'{"language":"zh-cn"}\n')
-    with (OUTPUT / "migration.csv").open("w", encoding="utf-8-sig", newline="") as stream:
+    with (output / "migration.csv").open("w", encoding="utf-8-sig", newline="") as stream:
         writer = csv.writer(stream)
         writer.writerow(("location", "kind", "source", "display", "status"))
-        writer.writerows(weapons.audit)
-    print("Localized:", dict(sorted(weapons.changed.items())))
-    print("Retained:", dict(sorted(weapons.retained.items())))
-    print(OUTPUT)
+        writer.writerows(migration.audit)
+    print("Localized:", dict(sorted(migration.changed.items())))
+    print("Retained:", dict(sorted(migration.retained.items())))
+    print(output)
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--ar2-only", action="store_true",
+                        help="use weapons-new.json only for AR-2 Coyote ProjectileSettings")
+    options = parser.parse_args(argv)
+    build_preview(Weapons(ar2_only=options.ar2_only), OUTPUT, CATEGORIES,
+                  6 if options.ar2_only else 577)
 
 
 if __name__ == "__main__":
