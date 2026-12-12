@@ -1,5 +1,6 @@
 """Move reviewed 0.4 Weapons text into an isolated 0.5 preview."""
 
+import argparse
 import csv
 import json
 import runpy
@@ -19,6 +20,8 @@ CATEGORIES = ("primary", "secondary", "throwables")
 FIELD_BATCHES = (
     "equipment", "projectile", "weapon-details", "weapon-remaining", "helldiver-fields",
 )
+AR2 = "weapons/AR-2 Coyote/"
+NEW = HERE / "weapons-new.json"
 
 
 def read_json(path):
@@ -59,7 +62,10 @@ def write_json(path, value):
 
 
 class Weapons:
-    def __init__(self):
+    def __init__(self, ar2_only=False):
+        self.ar2_only = ar2_only
+        self.new = read_json(NEW)
+        self.new_count = 0
         self.review = load_review()
         self.names = {r["id"]: r for r in read_csv("catalog-equipment-names")}
         self.browse = {(r["kind"], r["source"]): r["translation"] for r in read_csv("browse-detail")}
@@ -136,7 +142,31 @@ class Weapons:
                         self.copy_text(category, prefix_item, "prefix", "row_prefix", context,
                                        old_prefix, path, self.browse.get(("header", prefix_item.get("prefix"))))
 
+    def new_field(self, row, path):
+        """Fill a field that has no 0.4 predecessor from the reviewer's new sheet."""
+        if self.ar2_only and not (path.startswith(AR2) and row.get("component") == "ProjectileSettings"):
+            return False
+        entry = self.new["fields"].get(row["label"])
+        if not entry or row["key"] not in entry["keys"]:
+            return False
+        if row.get("unit") != entry["unit"] or (row.get("note") or None) not in (entry["notes"] or [None]):
+            raise ValueError(f"Changed unit or description at {path}")
+        translated = self.new["translations"]
+        for key, kind in (("label", "field_label"), ("note", "row_note")):
+            if source := row.get(key):
+                self.apply(row, key, source, translated[source], kind, path)
+        for option in row.get("values") or []:
+            value = str(option["value"])
+            source = entry["choices"][value]
+            if option["label"] != source:
+                raise ValueError(f"Changed choice at {path}/values/{value}")
+            self.apply(option, "label", source, translated[source], "choice_label", f"{path}/values/{value}")
+        self.new_count += 1
+        return True
+
     def field(self, category, row, previous, path):
+        if not previous and self.new_field(row, path):
+            return
         context = row["key"] + "\t" + (row.get("unit") or "")
         self.copy_text(category, row, "label", "field_label", context, previous, path,
                        self.browse.get(("field", row["label"])))
@@ -246,7 +276,11 @@ class Weapons:
         return "\n".join(["[exact]", *lines, f"__weapons_catalogue_glyphs__\t{glyphs}", ""])
 
 
-def main():
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--ar2-only", action="store_true",
+                        help="use weapons-new.json only for AR-2 Coyote ProjectileSettings")
+    options = parser.parse_args(argv)
     dll = PILOT["ORIGINAL"] / "hellforge_editor.dll"
     index = BASE / "editor-catalog.json"
     digest = PILOT["digest"]
@@ -260,7 +294,7 @@ def main():
     translations = preview / "translations"
     translations.mkdir(parents=True, exist_ok=True)
     scope = {f"editor-catalog-{cat}.json": cat for cat in CATEGORIES}
-    weapons = Weapons()
+    weapons = Weapons(ar2_only=options.ar2_only)
     for name in data["files"]:
         source = BASE / name
         if name in scope:
@@ -271,6 +305,8 @@ def main():
             write_json(preview / name, part)
         else:
             shutil.copyfile(source, preview / name)
+    if weapons.new_count != (6 if options.ar2_only else 577):
+        raise ValueError(f"Unexpected new field count: {weapons.new_count}")
     weapons.index(data)
     write_json(preview / index.name, data)
     (translations / "zh-cn.tsv").write_bytes(weapons.word_list().encode("utf-8"))

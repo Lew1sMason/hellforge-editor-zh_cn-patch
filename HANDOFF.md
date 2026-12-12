@@ -1,12 +1,12 @@
 # HellForge Editor 简体中文交接
 
-2026-11-26 更新。工作仓库位于 `E:\CN Translations\HellForge_ZH-CN\DS-HFeditorWorkspace`，分支为 `main`。启动新 Codex 会话后，在这个仓库读取 `AGENTS.md`、本交接和最新 Git 提交。
+2026-12-12 更新。工作仓库位于 `E:\CN Translations\HellForge_ZH-CN\DS-HFeditorWorkspace`，0.5 试译分支为 `editor/0.5.0-beta-zh-cn`。启动新 Codex 会话后，在这个仓库读取 `AGENTS.md`、本交接和最新 Git 提交。
 
 ## 当前接续点
 
-- 0.5 Weapons 的 577 个新增字段已有三批翻译计划，待开工。首批先验收 AR-2 野狼的六项投射物字段，再回填其余同类字段。 [新增字段翻译计划](work/trial/editor-0.5.0-beta/WEAPONS.md#新增字段翻译计划)
+- 0.5 Weapons 新增的 577 处字段标签、576 处说明、2,574 处选项已合入独立预览。下一步复核迁移清单余下的 44 处改写。游戏内 F8 待验。[新增字段验收](work/trial/editor-0.5.0-beta/WEAPONS.md#新增字段验收)
 
-- 0.5 的 Weapons 试译已迁入主武器、副武器和投掷物的 104 个名称、8,447 处字段标签及旧选项。577 个新增字段保留英文。独立预览已验证三类搜索与展开、AR-59 投射物选择器中英文筛选；游戏内 F8 待验。 [Weapons 迁移记录](work/trial/editor-0.5.0-beta/WEAPONS.md)
+- 0.5 的 Weapons 首次迁移已迁入主武器、副武器和投掷物的 104 个名称、8,447 处字段标签及旧选项。当时的 577 个新增字段保留英文。独立预览已验证三类搜索与展开、AR-59 投射物选择器中英文筛选；游戏内 F8 待验。 [Weapons 迁移记录](work/trial/editor-0.5.0-beta/WEAPONS.md)
 
 - 2026-12-10 在本地分支 `editor/0.5.0-beta-zh-cn` 启动 0.5 首批迁移。原 0.4 独立预览程序已用原版 0.5 Editor DLL 渲染通过。用户游戏内确认全局搜索用半角空格可组词，全角空格显示为问号；「啊喂」缺字，「野狼」在全局搜索和 Ctrl+F 均显示问号。真实输入法组字态、Ctrl+F 命中情况和投射物选择器的实机验收待续。 [首批记录](work/trial/editor-0.5.0-beta/README.md)
 
@@ -128,6 +128,10 @@ Excel 批注保存在对应的 [浏览首批译表](work/trial/browse-draft.csv)
 
 ## 当前执行断点
 
+当前参见下方 [0.5 Weapons 新增字段](#05-weapons-新增字段2026-12-12)。
+
+### 0.4 验收历史
+
 - **2026-12-02 交付 F8 总验收**：四块初步汉化已合入一份独立预览。板块 3 二审修订 7 组，覆盖 663 个名称和 430 条字段与标题。[生成板块记录](work/trial/catalog-spawning.json)
 - **板块 4 完成**：1,311 个名称和 213 条字段已回填，字段覆盖 20,201 处。核对 35 个状态和 139 个爆炸在目录及选择器同名，26 份测试目录 JSON 与基线逐字节相同。两份源安装 DLL 哈希与基线相同。[效果板块与总回归记录](work/trial/catalog-effects.json)
 - **总验证**：90%、100%、150% 三档离线检查和 52 帧独立 D3D11 回归通过。正式 F8 验收由委托方在游戏内完成。
@@ -139,3 +143,25 @@ Excel 批注保存在对应的 [浏览首批译表](work/trial/browse-draft.csv)
 - **搜索缺字（2026-12-03）**：「啊」U+554A 与「喂」U+5582 均不在旧版从界面文案提取的字体图集内。搜索框及无匹配提示所用的两档正文字体现合并常用简体字与原有译文字符。90%、100%、150% 三档确认两字有实际字形。独立 D3D11 回归共 53 帧，含 5 帧 IME、4 帧生成、5 帧实体、39 帧装备。[搜索截图](work/qa/editor-0.4.2-search-ime-glyphs.png)
 - **当前安装包**：[新版拖放包](work/build/editor-0.4.2/HellForge-Editor-0.4.2-zh-CN-F8-2FEF5D36.zip)，ZIP SHA-256 `706EE77D0F4859A902DEA001D682389F38B18E1CC290E9F06FD28FAB63FE5831`，DLL SHA-256 `2FEF5D36DDC9D192A8E952E1D4893C13210301556DDC31EDA304E9B8025AB6CF`。从 ZIP 解压到隔离目录验证了重复安装与重复恢复，两份源安装 DLL 哈希仍与基线一致。已安装旧汉化包时，用原包的 `uninstall.bat` 恢复后再安装新版。
 - **下一步**：用户游戏内 F8 验收新版时，使用实际中文输入法确认拼音组字、候选窗、选词提交和取消，再用 Enter 打开结果。覆盖全局搜索、Ctrl+F 浏览筛选、选项选择器。若有漏字，记下具体字符及所在页面。
+
+### 0.5 Weapons 新增字段（2026-12-12）
+
+- 输入为 6fe9b36 迁移清单与 25480438 原版目录。已确认无在途任务。工单 w05_translate，DSH 翻译按计划分三批归并的新增文案，输入 work/build/editor-0.5.0-beta/weapons/batch1.json 至 batch3.json，输出同目录 draft.json。首批先验 AR-2。
+
+- w05_translate 已受理，session-f9fc9cc7-79d5-463c-9498-429a8ac001b3 / op-1。
+
+- w05_embed 技术工单。输入 6fe9b36 的 prepare-weapons.py 与三批字段清单。只改该脚本，接入审定表并支持首件预览。
+
+- w05_embed 已受理，session-4de247a4-a59b-4b3e-9066-a3a841decec9 / op-2。
+
+- 翻译与嵌字遇到 Messages transport failed，原会话分别续接 op-3、op-5 和 op-4。翻译输入精简为 strings.json，负责人按旧表回填选项。
+
+- 用户确认 dsh-subagent-bridge 随本体更新至 0.24.0。嵌字原会话续接 op-6。已收 65 条译稿，合并 42 条旧表选项。独立工单 w05_review 一审同目录 review-input.json，输出 review.txt。
+
+- w05_review 已受理，session-c39a0bbc-1dbb-428d-a4aa-b931d8f04477 / op-7。
+
+- w05_embed 原会话 op-8 仍传输失败，无脚本改动。改派 w05_embed2 接续同一脚本及输入。
+
+- w05_embed2 已受理，session-48345dc2-beb9-4a5c-a22b-9df391f36f23 / op-9。
+- 四个会话均已停止。翻译及一审收尾有传输错误，已核实 65 条译稿和 107 条一审报告完整落盘。技术补单完成。二审已核对 42 种选项并修订文案，AR-2 首件和全量目录检查通过。[验收记录](work/trial/editor-0.5.0-beta/WEAPONS.md#新增字段验收)
+- 下一步按 migration.csv 的 new-or-changed 复核 2 个组标题、3 个子组标题、4 条旧字段说明和 35 个共用引用名。无在途工单。

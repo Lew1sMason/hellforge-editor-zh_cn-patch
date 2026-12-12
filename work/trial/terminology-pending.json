@@ -573,6 +573,17 @@
         "work/trial/catalog-effects-explosion-first-review.md"
       ],
       "status": "pending_final_acceptance"
+    },
+    {
+      "id": "editor05_firing_stagger",
+      "source": "the VG-70 Variable's stagger (2692)",
+      "context": "0.5 Weapons / Firing ability 说明",
+      "provisional": "VG-70 的顿挫动作（2692）",
+      "alternatives": [
+        "VG-70 的踉跄动作（2692）"
+      ],
+      "reason": "按射击动作语境暂译，具体动画待游戏内确认。",
+      "status": "pending_final_acceptance"
     }
   ],
   "equipmentNames": {

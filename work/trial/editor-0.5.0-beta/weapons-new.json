@@ -1,0 +1,638 @@
+{
+  "fields": {
+    "Ricochets": {
+      "keys": [
+        "projectile.ricochets",
+        "projectile.primary.ricochets",
+        "projectile.alternate.ricochets",
+        "heat.level_1.projectile.ricochets",
+        "heat.level_2.projectile.ricochets",
+        "heat.level_3.projectile.ricochets"
+      ],
+      "unit": null,
+      "notes": [
+        "Whether its rounds bounce off what they hit: 0 never (a grenade launcher's grenade then goes off or stops at the first hit). The grenade launchers have 1."
+      ],
+      "choices": {}
+    },
+    "Ricochet angle": {
+      "keys": [
+        "projectile.ricochet_angle",
+        "projectile.primary.ricochet_angle",
+        "projectile.alternate.ricochet_angle",
+        "heat.level_1.projectile.ricochet_angle",
+        "heat.level_2.projectile.ricochet_angle",
+        "heat.level_3.projectile.ricochet_angle"
+      ],
+      "unit": "°",
+      "notes": [
+        "How flat a hit must be to bounce, in degrees off straight on: 0 bounces at any angle, 360 never (an unarmed grenade bounces anyway)."
+      ],
+      "choices": {}
+    },
+    "Ricochet minimum speed": {
+      "keys": [
+        "projectile.ricochet_min_speed",
+        "projectile.primary.ricochet_min_speed",
+        "projectile.alternate.ricochet_min_speed",
+        "heat.level_1.projectile.ricochet_min_speed",
+        "heat.level_2.projectile.ricochet_min_speed",
+        "heat.level_3.projectile.ricochet_min_speed"
+      ],
+      "unit": "m/s",
+      "notes": [
+        "Slower rounds stop instead of bouncing."
+      ],
+      "choices": {}
+    },
+    "Lifetime": {
+      "keys": [
+        "projectile.lifetime",
+        "projectile.primary.lifetime",
+        "projectile.alternate.lifetime"
+      ],
+      "unit": "s",
+      "notes": [
+        "Seconds before the round expires and sets off its expiry payload, if it has one. 0: no limit (the grenade launchers' grenades fly until they hit)."
+      ],
+      "choices": {}
+    },
+    "Lifetime variance": {
+      "keys": [
+        "projectile.lifetime_variance",
+        "projectile.primary.lifetime_variance",
+        "projectile.alternate.lifetime_variance",
+        "heat.level_1.projectile.lifetime_variance",
+        "heat.level_2.projectile.lifetime_variance",
+        "heat.level_3.projectile.lifetime_variance"
+      ],
+      "unit": null,
+      "notes": [
+        "How much the lifetime varies at random, as a share of it: 0.5 lives from half to one and a half times the lifetime."
+      ],
+      "choices": {}
+    },
+    "Arming distance": {
+      "keys": [
+        "projectile.arming_distance",
+        "projectile.primary.arming_distance",
+        "projectile.alternate.arming_distance",
+        "heat.level_1.projectile.arming_distance",
+        "heat.level_2.projectile.arming_distance",
+        "heat.level_3.projectile.arming_distance"
+      ],
+      "unit": "m",
+      "notes": [
+        "How far a round with an impact payload flies before it arms: one that hits sooner bounces instead of going off. The GL-21 has 7 m, the GP-31 and GL-52 4 m."
+      ],
+      "choices": {}
+    },
+    "Firing ability": {
+      "keys": [
+        "weapon.fire_ability"
+      ],
+      "unit": null,
+      "notes": [
+        "The ability every shot starts: the firing motion, a bolt, pump or lever cycle (R-36 Eruptor 2660, SG-8 Punisher 2661), the VG-70 Variable's stagger (2692). Another weapon's gives its motion; 0 none"
+      ],
+      "choices": {
+        "0": "None",
+        "50": "50: MGX-42 Bullet Storm, VG-70 Variable",
+        "2659": "2659: CB-9 Exploding Crossbow",
+        "2660": "2660: R-36 Eruptor",
+        "2661": "2661: SG-8 Punisher, SG-8S Slugger",
+        "2662": "2662: SG-20 Halt",
+        "2663": "2663: SG-451 Cookout",
+        "2664": "2664: ARC-12 Blitzer",
+        "2665": "2665: SG-8P Punisher Plasma",
+        "2667": "2667: GL-15 Evictor",
+        "2668": "2668: AC-8 Autocannon",
+        "2670": "2670: P-4 Senator",
+        "2671": "2671: P-11 Stim Pistol",
+        "2672": "2672: GP-31 Grenade Pistol",
+        "2673": "2673: P-34 Breacher",
+        "2674": "2674: M-105 Stalwart",
+        "2675": "2675: MG-206 Heavy Machine Gun, MG-43 Machine Gun",
+        "2676": "2676: RS-422 Railgun",
+        "2677": "2677: GR-8 Recoilless Rifle",
+        "2678": "2678: FAF-14 Spear",
+        "2679": "2679: StA-X3 W.A.S.P. Launcher",
+        "2680": "2680: StA-X3 W.A.S.P. Launcher",
+        "2681": "2681: RL-77 Airburst Rocket Launcher",
+        "2682": "2682: EAT-17 Expendable Anti-Tank, EAT-411 Leveller",
+        "2683": "2683: EAT-700 Expendable Napalm",
+        "2684": "2684: R-2124 Constitution",
+        "2685": "2685: StA-52 Assault Rifle",
+        "2686": "2686: AR-11 Arbitrator",
+        "2688": "2688: GP-20 Ultimatum",
+        "2689": "2689: P-35 Re-Educator",
+        "2690": "2690: R-6 Deadeye",
+        "2691": "2691: SMG-37 Defender, SMG-72 Pummeler +1 more",
+        "2692": "2692: MGX-42 Bullet Storm, VG-70 Variable",
+        "2693": "2693: GL-52 De-Escalator",
+        "2694": "2694: S-11 Speargun",
+        "2696": "2696: M90A Shotgun",
+        "2697": "2697: SG-97 Sweeper",
+        "2700": "2700: DBS-2 Double Freedom",
+        "2701": "2701: P-33 Missile Pistol, P-33 Missile Pistol +1 more",
+        "2708": "2708: APW-1 Anti-Materiel Rifle, AR-2 Coyote +38 more"
+      }
+    },
+    "Rounds per reload": {
+      "keys": [
+        "rounds.rounds_per_reload"
+      ],
+      "unit": "rnd",
+      "notes": [
+        "Rounds each reload step loads into the feed and takes from the spare rounds (game.dll 0x7768F0); 1 loads them one by one"
+      ],
+      "choices": {}
+    },
+    "Starting heatsinks": {
+      "keys": [
+        "attachment.magazine.laser_heatsink_blaster_improved_cooldown.heatsink.starting"
+      ],
+      "unit": null,
+      "notes": [
+        "0 keeps the weapon's own count; set, HellForge adds it to this heatsink's changes"
+      ],
+      "choices": {}
+    },
+    "Spare heatsinks": {
+      "keys": [
+        "attachment.magazine.laser_heatsink_blaster_improved_cooldown.heatsink.spare"
+      ],
+      "unit": null,
+      "notes": [
+        "0 keeps the weapon's own count; set, HellForge adds it to this heatsink's changes"
+      ],
+      "choices": {}
+    },
+    "Firing ability (fire mode 7)": {
+      "keys": [
+        "weapon.fire_ability_2"
+      ],
+      "unit": null,
+      "notes": [
+        "Used instead in fire mode 7 (the Variable's and the Bullet Storm's 50)"
+      ],
+      "choices": {
+        "0": "None",
+        "50": "50: MGX-42 Bullet Storm, VG-70 Variable",
+        "2659": "2659: CB-9 Exploding Crossbow",
+        "2660": "2660: R-36 Eruptor",
+        "2661": "2661: SG-8 Punisher, SG-8S Slugger",
+        "2662": "2662: SG-20 Halt",
+        "2663": "2663: SG-451 Cookout",
+        "2664": "2664: ARC-12 Blitzer",
+        "2665": "2665: SG-8P Punisher Plasma",
+        "2667": "2667: GL-15 Evictor",
+        "2668": "2668: AC-8 Autocannon",
+        "2670": "2670: P-4 Senator",
+        "2671": "2671: P-11 Stim Pistol",
+        "2672": "2672: GP-31 Grenade Pistol",
+        "2673": "2673: P-34 Breacher",
+        "2674": "2674: M-105 Stalwart",
+        "2675": "2675: MG-206 Heavy Machine Gun, MG-43 Machine Gun",
+        "2676": "2676: RS-422 Railgun",
+        "2677": "2677: GR-8 Recoilless Rifle",
+        "2678": "2678: FAF-14 Spear",
+        "2679": "2679: StA-X3 W.A.S.P. Launcher",
+        "2680": "2680: StA-X3 W.A.S.P. Launcher",
+        "2681": "2681: RL-77 Airburst Rocket Launcher",
+        "2682": "2682: EAT-17 Expendable Anti-Tank, EAT-411 Leveller",
+        "2683": "2683: EAT-700 Expendable Napalm",
+        "2684": "2684: R-2124 Constitution",
+        "2685": "2685: StA-52 Assault Rifle",
+        "2686": "2686: AR-11 Arbitrator",
+        "2688": "2688: GP-20 Ultimatum",
+        "2689": "2689: P-35 Re-Educator",
+        "2690": "2690: R-6 Deadeye",
+        "2691": "2691: SMG-37 Defender, SMG-72 Pummeler +1 more",
+        "2692": "2692: MGX-42 Bullet Storm, VG-70 Variable",
+        "2693": "2693: GL-52 De-Escalator",
+        "2694": "2694: S-11 Speargun",
+        "2696": "2696: M90A Shotgun",
+        "2697": "2697: SG-97 Sweeper",
+        "2700": "2700: DBS-2 Double Freedom",
+        "2701": "2701: P-33 Missile Pistol, P-33 Missile Pistol +1 more",
+        "2708": "2708: APW-1 Anti-Materiel Rifle, AR-2 Coyote +38 more"
+      }
+    },
+    "Firing ability (weapon function on)": {
+      "keys": [
+        "weapon.fire_ability_function"
+      ],
+      "unit": null,
+      "notes": [
+        "Used instead while its weapon function 8 is on (the W.A.S.P.'s, the Warrant's)"
+      ],
+      "choices": {
+        "0": "None",
+        "50": "50: MGX-42 Bullet Storm, VG-70 Variable",
+        "2659": "2659: CB-9 Exploding Crossbow",
+        "2660": "2660: R-36 Eruptor",
+        "2661": "2661: SG-8 Punisher, SG-8S Slugger",
+        "2662": "2662: SG-20 Halt",
+        "2663": "2663: SG-451 Cookout",
+        "2664": "2664: ARC-12 Blitzer",
+        "2665": "2665: SG-8P Punisher Plasma",
+        "2667": "2667: GL-15 Evictor",
+        "2668": "2668: AC-8 Autocannon",
+        "2670": "2670: P-4 Senator",
+        "2671": "2671: P-11 Stim Pistol",
+        "2672": "2672: GP-31 Grenade Pistol",
+        "2673": "2673: P-34 Breacher",
+        "2674": "2674: M-105 Stalwart",
+        "2675": "2675: MG-206 Heavy Machine Gun, MG-43 Machine Gun",
+        "2676": "2676: RS-422 Railgun",
+        "2677": "2677: GR-8 Recoilless Rifle",
+        "2678": "2678: FAF-14 Spear",
+        "2679": "2679: StA-X3 W.A.S.P. Launcher",
+        "2680": "2680: StA-X3 W.A.S.P. Launcher",
+        "2681": "2681: RL-77 Airburst Rocket Launcher",
+        "2682": "2682: EAT-17 Expendable Anti-Tank, EAT-411 Leveller",
+        "2683": "2683: EAT-700 Expendable Napalm",
+        "2684": "2684: R-2124 Constitution",
+        "2685": "2685: StA-52 Assault Rifle",
+        "2686": "2686: AR-11 Arbitrator",
+        "2688": "2688: GP-20 Ultimatum",
+        "2689": "2689: P-35 Re-Educator",
+        "2690": "2690: R-6 Deadeye",
+        "2691": "2691: SMG-37 Defender, SMG-72 Pummeler +1 more",
+        "2692": "2692: MGX-42 Bullet Storm, VG-70 Variable",
+        "2693": "2693: GL-52 De-Escalator",
+        "2694": "2694: S-11 Speargun",
+        "2696": "2696: M90A Shotgun",
+        "2697": "2697: SG-97 Sweeper",
+        "2700": "2700: DBS-2 Double Freedom",
+        "2701": "2701: P-33 Missile Pistol, P-33 Missile Pistol +1 more",
+        "2708": "2708: APW-1 Anti-Materiel Rifle, AR-2 Coyote +38 more"
+      }
+    },
+    "Heatsinks from supply": {
+      "keys": [
+        "attachment.magazine.laser_heatsink_blaster_improved_cooldown.heatsink.from_supply",
+        "attachment.magazine.laser_heatsink_blaster_improved_heatcapacity.heatsink.from_supply"
+      ],
+      "unit": null,
+      "notes": [
+        "0 keeps the weapon's own count; set, HellForge adds it to this heatsink's changes"
+      ],
+      "choices": {}
+    },
+    "Lock-on range": {
+      "keys": [
+        "targeting.range"
+      ],
+      "unit": "m",
+      "notes": [
+        "How far it finds a target to lock on to."
+      ],
+      "choices": {}
+    },
+    "Missile seeker range": {
+      "keys": [
+        "missile.seeker_range"
+      ],
+      "unit": "m",
+      "notes": [
+        "How far its missile looks for a target in flight."
+      ],
+      "choices": {}
+    },
+    "Spread": {
+      "keys": [
+        "missile.spread.enabled",
+        "function_missile.spread.enabled"
+      ],
+      "unit": null,
+      "notes": [
+        "Yes: each missile veers off its launch line, curves, then swings back onto its target (the fields below). No: it flies straight at its target. Read when it is fired."
+      ],
+      "choices": {
+        "0": "No",
+        "1": "Yes"
+      }
+    },
+    "Veer direction min": {
+      "keys": [
+        "missile.spread.direction_min",
+        "function_missile.spread.direction_min"
+      ],
+      "unit": "°",
+      "notes": [
+        "Which way a missile veers, as an angle around its flight line (0: up, 90 or -90: to a side, 180: down). Each missile picks one between min and max."
+      ],
+      "choices": {}
+    },
+    "Veer direction max": {
+      "keys": [
+        "missile.spread.direction_max",
+        "function_missile.spread.direction_max"
+      ],
+      "unit": "°",
+      "notes": [
+        "The other end of the veer direction (see Veer direction min)."
+      ],
+      "choices": {}
+    },
+    "Veer angle min": {
+      "keys": [
+        "missile.spread.angle_min",
+        "function_missile.spread.angle_min"
+      ],
+      "unit": "°",
+      "notes": [
+        "How far a missile turns off its launch line. Each missile picks an angle between min and max; 0 and 0: no veer."
+      ],
+      "choices": {}
+    },
+    "Veer angle max": {
+      "keys": [
+        "missile.spread.angle_max",
+        "function_missile.spread.angle_max"
+      ],
+      "unit": "°",
+      "notes": [
+        "The other end of the veer angle (see Veer angle min)."
+      ],
+      "choices": {}
+    },
+    "Veer start": {
+      "keys": [
+        "missile.spread.veer_start",
+        "function_missile.spread.veer_start"
+      ],
+      "unit": "s",
+      "notes": [
+        "Seconds after launch the missile starts to veer. Until then it flies straight on."
+      ],
+      "choices": {}
+    },
+    "Veer end": {
+      "keys": [
+        "missile.spread.veer_end",
+        "function_missile.spread.veer_end"
+      ],
+      "unit": "s",
+      "notes": [
+        "Seconds after launch the missile has turned its full veer angle (it turns evenly from Veer start). Its curve and return start here."
+      ],
+      "choices": {}
+    },
+    "Curve pitch min": {
+      "keys": [
+        "missile.spread.curve_pitch_min",
+        "function_missile.spread.curve_pitch_min"
+      ],
+      "unit": "°",
+      "notes": [
+        "After the veer the missile keeps turning: up or down by this much a second (times Curve speed), picked between min and max per missile."
+      ],
+      "choices": {}
+    },
+    "Curve roll min": {
+      "keys": [
+        "missile.spread.curve_roll_min",
+        "function_missile.spread.curve_roll_min"
+      ],
+      "unit": "°",
+      "notes": [
+        "Its curve's roll around its flight line, as Curve pitch min."
+      ],
+      "choices": {}
+    },
+    "Curve yaw min": {
+      "keys": [
+        "missile.spread.curve_yaw_min",
+        "function_missile.spread.curve_yaw_min"
+      ],
+      "unit": "°",
+      "notes": [
+        "Its curve's turn to the side, as Curve pitch min."
+      ],
+      "choices": {}
+    },
+    "Curve pitch max": {
+      "keys": [
+        "missile.spread.curve_pitch_max",
+        "function_missile.spread.curve_pitch_max"
+      ],
+      "unit": "°",
+      "notes": [
+        "The other end of the curve's pitch (see Curve pitch min)."
+      ],
+      "choices": {}
+    },
+    "Curve roll max": {
+      "keys": [
+        "missile.spread.curve_roll_max",
+        "function_missile.spread.curve_roll_max"
+      ],
+      "unit": "°",
+      "notes": [
+        "The other end of the curve's roll."
+      ],
+      "choices": {}
+    },
+    "Curve yaw max": {
+      "keys": [
+        "missile.spread.curve_yaw_max",
+        "function_missile.spread.curve_yaw_max"
+      ],
+      "unit": "°",
+      "notes": [
+        "The other end of the curve's turn to the side."
+      ],
+      "choices": {}
+    },
+    "Curve either way": {
+      "keys": [
+        "missile.spread.curve_either_way",
+        "function_missile.spread.curve_either_way"
+      ],
+      "unit": null,
+      "notes": [
+        "Yes: each of the curve's pitch, roll and turn goes one way or the other at random. No: always the way min and max say."
+      ],
+      "choices": {
+        "0": "No",
+        "1": "Yes"
+      }
+    },
+    "Curve speed": {
+      "keys": [
+        "missile.spread.curve_speed",
+        "function_missile.spread.curve_speed"
+      ],
+      "unit": "×",
+      "notes": [
+        "How fast the curve turns: its angles are degrees a second times this."
+      ],
+      "choices": {}
+    },
+    "Return time": {
+      "keys": [
+        "missile.spread.return_time",
+        "function_missile.spread.return_time"
+      ],
+      "unit": "s",
+      "notes": [
+        "Seconds after the veer the missile takes to swing fully back onto its target, curving less as it goes. Then it homes as usual."
+      ],
+      "choices": {}
+    },
+    "Return turn rate": {
+      "keys": [
+        "missile.spread.return_turn_rate",
+        "function_missile.spread.return_turn_rate"
+      ],
+      "unit": "×",
+      "notes": [
+        "Its turn rate while it swings back, as a multiple of its usual turn rate. Past about 60 divided by that turn rate it overshoots and swings wildly."
+      ],
+      "choices": {}
+    },
+    "Function missile seeker range": {
+      "keys": [
+        "function_missile.seeker_range"
+      ],
+      "unit": "m",
+      "notes": [
+        "How far its missile looks for a target in flight."
+      ],
+      "choices": {}
+    },
+    "Seeker range": {
+      "keys": [
+        "targeting.range"
+      ],
+      "unit": "m",
+      "notes": [
+        "How far it finds a target to lock on to."
+      ],
+      "choices": {}
+    },
+    "Stops grenades": {
+      "keys": [
+        "shield.blocks_grenades"
+      ],
+      "unit": null,
+      "notes": [],
+      "choices": {
+        "0": "No",
+        "1": "Yes"
+      }
+    }
+  },
+  "translations": {
+    "None": "无",
+    "Yes": "是",
+    "No": "否",
+    "50: MGX-42 Bullet Storm, VG-70 Variable": "50：MGX-42 子弹风暴、VG-70 变数",
+    "2659: CB-9 Exploding Crossbow": "2659：CB-9 爆燃弩",
+    "2660: R-36 Eruptor": "2660：R-36 爆裂铳",
+    "2661: SG-8 Punisher, SG-8S Slugger": "2661：SG-8 制裁者、SG-8S 重炮手",
+    "2662: SG-20 Halt": "2662：SG-20 止息",
+    "2663: SG-451 Cookout": "2663：SG-451 野炊",
+    "2664: ARC-12 Blitzer": "2664：ARC-12 雷霆",
+    "2665: SG-8P Punisher Plasma": "2665：SG-8P 等离子“制裁者”",
+    "2667: GL-15 Evictor": "2667：GL-15 驱逐者",
+    "2668: AC-8 Autocannon": "2668：AC-8 机炮",
+    "2670: P-4 Senator": "2670：P-4 参议员",
+    "2671: P-11 Stim Pistol": "2671：P-11 治疗剂手枪",
+    "2672: GP-31 Grenade Pistol": "2672：GP-31 榴弹手枪",
+    "2673: P-34 Breacher": "2673：P-34 爆破者",
+    "2674: M-105 Stalwart": "2674：M-105 盟友",
+    "2675: MG-206 Heavy Machine Gun, MG-43 Machine Gun": "2675：MG-206 重机枪、MG-43 机枪",
+    "2676: RS-422 Railgun": "2676：RS-422 磁轨炮",
+    "2677: GR-8 Recoilless Rifle": "2677：GR-8 无后坐力炮",
+    "2678: FAF-14 Spear": "2678：FAF-14 飞矛",
+    "2679: StA-X3 W.A.S.P. Launcher": "2679：StA-X3 W.A.S.P.发射器",
+    "2680: StA-X3 W.A.S.P. Launcher": "2680：StA-X3 W.A.S.P.发射器",
+    "2681: RL-77 Airburst Rocket Launcher": "2681：RL-77 空爆火箭弹发射器",
+    "2682: EAT-17 Expendable Anti-Tank, EAT-411 Leveller": "2682：EAT-17 消耗性反坦克武器、EAT-411 荡平者",
+    "2683: EAT-700 Expendable Napalm": "2683：EAT-700 消耗性凝固汽油弹",
+    "2684: R-2124 Constitution": "2684：R-2124 宪法",
+    "2685: StA-52 Assault Rifle": "2685：StA-52 突击步枪",
+    "2686: AR-11 Arbitrator": "2686：AR-11 仲裁者",
+    "2688: GP-20 Ultimatum": "2688：GP-20 最后通牒",
+    "2689: P-35 Re-Educator": "2689：P-35 思想改造",
+    "2690: R-6 Deadeye": "2690：R-6 鹰眼",
+    "2691: SMG-37 Defender, SMG-72 Pummeler +1 more": "2691：SMG-37 防卫者、SMG-72 暴击斗士，另有 1 件",
+    "2692: MGX-42 Bullet Storm, VG-70 Variable": "2692：MGX-42 子弹风暴、VG-70 变数",
+    "2693: GL-52 De-Escalator": "2693：GL-52 缓和使者",
+    "2694: S-11 Speargun": "2694：S-11 矛枪",
+    "2696: M90A Shotgun": "2696：M90A 霰弹枪",
+    "2697: SG-97 Sweeper": "2697：SG-97 扫荡者",
+    "2700: DBS-2 Double Freedom": "2700：DBS-2 双重自由",
+    "2701: P-33 Missile Pistol, P-33 Missile Pistol +1 more": "2701：P-33 制导手枪、P-33 制导手枪，另有 1 件",
+    "2708: APW-1 Anti-Materiel Rifle, AR-2 Coyote +38 more": "2708：APW-1 反器材步枪、AR-2 野狼，另有 38 件",
+    "Ricochets": "允许跳弹",
+    "Whether its rounds bounce off what they hit: 0 never (a grenade launcher's grenade then goes off or stops at the first hit). The grenade launchers have 1.": "0 禁止跳弹，榴弹首次命中即爆炸或停下。榴弹发射器原值为 1。",
+    "Ricochet angle": "跳弹角度",
+    "How flat a hit must be to bounce, in degrees off straight on: 0 bounces at any angle, 360 never (an unarmed grenade bounces anyway).": "相对正面命中的最小跳弹偏角。0° 任意角度均可跳弹，360° 不跳弹。保险未解除的榴弹仍会跳弹。",
+    "Ricochet minimum speed": "最低跳弹速度",
+    "Slower rounds stop instead of bouncing.": "弹丸速度低于此值时会停下，不会跳弹。",
+    "Lifetime": "存续时间",
+    "Seconds before the round expires and sets off its expiry payload, if it has one. 0: no limit (the grenade launchers' grenades fly until they hit).": "弹丸经过多少秒到期。若有到期载荷，届时一并触发。0 表示不限时，榴弹发射器的榴弹会一直飞行直至命中。",
+    "Lifetime variance": "存续时间随机幅度",
+    "How much the lifetime varies at random, as a share of it: 0.5 lives from half to one and a half times the lifetime.": "按存续时间的比例随机增减。设为 0.5 时，实际存续时间为设定值的 0.5 至 1.5 倍。",
+    "Arming distance": "解除保险距离",
+    "How far a round with an impact payload flies before it arms: one that hits sooner bounces instead of going off. The GL-21 has 7 m, the GP-31 and GL-52 4 m.": "带撞击载荷的弹丸飞行多远后解除保险。此前命中只跳弹。GL-21 为 7 m，GP-31 和 GL-52 为 4 m。",
+    "Firing ability": "射击动作",
+    "The ability every shot starts: the firing motion, a bolt, pump or lever cycle (R-36 Eruptor 2660, SG-8 Punisher 2661), the VG-70 Variable's stagger (2692). Another weapon's gives its motion; 0 none": "每次射击触发的动作，如拉栓、泵动或扳动杠杆（R-36 为 2660，SG-8 为 2661），或 VG-70 的顿挫动作（2692）。可套用其他武器的动作，0 表示无。",
+    "Rounds per reload": "每步装填弹数",
+    "Rounds each reload step loads into the feed and takes from the spare rounds (game.dll 0x7768F0); 1 loads them one by one": "每步从备用弹药中扣除并装入供弹机构的弹数（game.dll 0x7768F0）。1 表示逐发装填。",
+    "Starting heatsinks": "初始散热器",
+    "0 keeps the weapon's own count; set, HellForge adds it to this heatsink's changes": "0 沿用武器原有数量。非 0 时，HellForge 将该项计入此散热器的改动。",
+    "Spare heatsinks": "备用散热器",
+    "Firing ability (fire mode 7)": "射击动作（射击模式 7）",
+    "Used instead in fire mode 7 (the Variable's and the Bullet Storm's 50)": "射击模式 7 下改用此动作。变数和子弹风暴的值为 50。",
+    "Firing ability (weapon function on)": "射击动作（武器功能开启）",
+    "Used instead while its weapon function 8 is on (the W.A.S.P.'s, the Warrant's)": "武器功能 8 开启时改用此动作，例如 W.A.S.P.发射器和法令。",
+    "Heatsinks from supply": "补给散热器数",
+    "Lock-on range": "锁定距离",
+    "How far it finds a target to lock on to.": "能够发现并锁定目标的最远距离。",
+    "Missile seeker range": "导弹寻的距离",
+    "How far its missile looks for a target in flight.": "导弹在飞行中搜索目标的最远距离。",
+    "Spread": "偏转与回转",
+    "Yes: each missile veers off its launch line, curves, then swings back onto its target (the fields below). No: it flies straight at its target. Read when it is fired.": "选择「是」时，导弹先偏离发射轴线，再沿曲线飞行，最后转回目标方向（见下方字段）。选择「否」时，导弹径直飞向目标。发射时读取此设置。",
+    "Veer direction min": "偏转方向下限",
+    "Which way a missile veers, as an angle around its flight line (0: up, 90 or -90: to a side, 180: down). Each missile picks one between min and max.": "导弹偏转的方向，以绕飞行轴线的角度表示（0：上，90 或 -90：侧向，180：下）。每枚导弹在最小值与最大值之间取一个方向。",
+    "Veer direction max": "偏转方向上限",
+    "The other end of the veer direction (see Veer direction min).": "偏转方向的另一端（见「偏转方向下限」）。",
+    "Veer angle min": "偏转角度下限",
+    "How far a missile turns off its launch line. Each missile picks an angle between min and max; 0 and 0: no veer.": "导弹偏离发射轴线的角度。每枚导弹在最小值与最大值之间取一个角度；两者均为 0 时不偏转。",
+    "Veer angle max": "偏转角度上限",
+    "The other end of the veer angle (see Veer angle min).": "偏转角度的另一端（见「偏转角度下限」）。",
+    "Veer start": "偏转开始时间",
+    "Seconds after launch the missile starts to veer. Until then it flies straight on.": "发射后经过多少秒导弹开始偏转。此前导弹沿直线飞行。",
+    "Veer end": "偏转结束时间",
+    "Seconds after launch the missile has turned its full veer angle (it turns evenly from Veer start). Its curve and return start here.": "从发射到完成偏转的秒数。导弹从「偏转开始时间」起匀速偏转，到此时开始回转和回正。",
+    "Curve pitch min": "回转俯仰下限",
+    "After the veer the missile keeps turning: up or down by this much a second (times Curve speed), picked between min and max per missile.": "偏转结束后导弹继续转向：每秒向上或向下转动此角度（乘以「回转速度」），每枚导弹在最小值与最大值之间取值。",
+    "Curve roll min": "回转滚转下限",
+    "Its curve's roll around its flight line, as Curve pitch min.": "其回转绕飞行轴线的滚转量，取值方式同「回转俯仰下限」。",
+    "Curve yaw min": "回转偏航下限",
+    "Its curve's turn to the side, as Curve pitch min.": "其回转的侧向偏航量，取值方式同「回转俯仰下限」。",
+    "Curve pitch max": "回转俯仰上限",
+    "The other end of the curve's pitch (see Curve pitch min).": "回转俯仰的另一端（见「回转俯仰下限」）。",
+    "Curve roll max": "回转滚转上限",
+    "The other end of the curve's roll.": "回转滚转的另一端。",
+    "Curve yaw max": "回转偏航上限",
+    "The other end of the curve's turn to the side.": "回转侧向偏航的另一端。",
+    "Curve either way": "回转双向随机",
+    "Yes: each of the curve's pitch, roll and turn goes one way or the other at random. No: always the way min and max say.": "是：回转的俯仰、滚转和偏航各自随机取正反方向。否：始终按最小值与最大值所确定的方向。",
+    "Curve speed": "回转速度",
+    "How fast the curve turns: its angles are degrees a second times this.": "回转速度倍率。各轴每秒转动的度数均乘以此值。",
+    "Return time": "回正时间",
+    "Seconds after the veer the missile takes to swing fully back onto its target, curving less as it goes. Then it homes as usual.": "从偏转结束到重新对准目标所需的秒数。期间回转逐渐减弱，随后恢复常规制导。",
+    "Return turn rate": "回正转向速率",
+    "Its turn rate while it swings back, as a multiple of its usual turn rate. Past about 60 divided by that turn rate it overshoots and swings wildly.": "回正转向速率相对常规值的倍数。超过约「60 ÷ 常规转向速率」时会转过头并剧烈摆动。",
+    "Function missile seeker range": "智能弹药导弹寻的距离",
+    "Seeker range": "寻的距离",
+    "Stops grenades": "阻挡榴弹"
+  }
+}
