@@ -4,7 +4,7 @@
 
 ## 当前接续点
 
-- 0.5 武器之后按五板块迁移。当前已生成全部 25 个目录分片的集成预览，开始处理新版新增和改写文案。执行顺序、工单和进度见 [0.5 五板块迁移](#05-五板块迁移2026-12-12)。
+- 0.5 五板块已集成至独立预览。目录清单 239,554 条均已回填，游戏内 F8 总验收待续。 [回填和验证](work/trial/editor-0.5.0-beta/CATALOG.md) · [执行断点](#05-五板块迁移2026-12-12)
 
 - 0.5 Weapons 新增的 577 处字段标签、576 处说明、2,574 处选项已合入独立预览。下一步复核迁移清单余下的 44 处改写。游戏内 F8 待验。[新增字段验收](work/trial/editor-0.5.0-beta/WEAPONS.md#新增字段验收)
 
@@ -145,12 +145,16 @@ Excel 批注保存在对应的 [浏览首批译表](work/trial/browse-draft.csv)
 每块按对象和字段身份迁入旧审定译文，记录未匹配项，验证后集成。Weapons 保留当前已验预览；44 处改写列入板块 5。最后统一进行独立回归，再交由委托方做游戏内 F8 总验收。
 
 - 本轮从 7381476 恢复。5 小时剩余额度不足 8% 或临近 14:00（GMT+8）时结束制作工作；最晚 13:55 停派并通知仍在制作的 DSH 工单保存、停止和回报，待回传后更新本断点并提交 Git。
-- 板块 1 工单 strat05_delta（已受理，session-039a10e4-d48e-4a16-88a4-e328f2134e27 / op-1）。DSH 对照 0.4 验收目录和原版 0.5 的 STRATAGEMS 六类，盘点主要新增或改写文案，输出 work/build/editor-0.5.0-beta/strat05-delta.md，供板块 5 排队。负责人同时迁入已审定旧译。首次回传 error 且无产物，已在原会话续接 op-2。
-- 板块 5 工单 spawn05_names（已受理，session-46ee5809-453a-4fdb-b7ee-6b5c1c38029d / op-3）。0.5 把 452 个生成组合标题改为用途和实体名，旧名称成为副标题。DSH 对新版名称和组标题整理可复用术语，输出 work/build/editor-0.5.0-beta/spawn05-names.json。
-- 板块 5 工单 enemy05_text（已受理，session-4a89b420-16c3-4eaa-830b-cab714a44064 / op-5）。翻译 ENEMIES 的新增和改写文本，输入 work/build/editor-0.5.0-beta/remaining-enemies.json，输出同目录 enemy05-text.json。
-- 板块 5 工单 spawn05_text（已受理，session-04c2e1c8-e15a-4410-ad94-b40cd07c2979 / op-4）。翻译 SPAWNING 的新增和改写字段、选项和说明，输入 work/build/editor-0.5.0-beta/remaining-spawning.json，输出同目录 spawn05-text.json。
+- 板块 1 工单 strat05_delta（已受理，session-039a10e4-d48e-4a16-88a4-e328f2134e27 / op-1）。DSH 对照 0.4 验收目录和原版 0.5 的 STRATAGEMS 六类，盘点主要新增或改写文案，输出 work/build/editor-0.5.0-beta/strat05-delta.md，供板块 5 排队。负责人同时迁入已审定旧译。首次回传 error 且无产物，原会话续接 op-2 后结案。98 个对象无增减；按身份和标签去重，新增 979 条字段。报告已归档。
+- 板块 5 工单 spawn05_names（已受理，session-46ee5809-453a-4fdb-b7ee-6b5c1c38029d / op-3）。0.5 把 452 个生成组合标题改为用途和实体名，旧名称成为副标题。DSH 对新版名称和组标题整理可复用术语，输出 work/build/editor-0.5.0-beta/spawn05-names.json。op-3、op-8、op-11 停在 error，已收 198/225 条。负责人按旧定稿实体专名和用途规则生成并核对全量 225 种。
+- 板块 5 工单 enemy05_text（已受理，session-4a89b420-16c3-4eaa-830b-cab714a44064 / op-5）。翻译 ENEMIES 的新增和改写文本，输入 work/build/editor-0.5.0-beta/remaining-enemies.json，输出同目录 enemy05-text.json。op-5、op-7、op-9 后收到 60 条说明，已二审；负责人补齐标签、标题和选项。
+- 板块 5 工单 spawn05_text（已受理，session-04c2e1c8-e15a-4410-ad94-b40cd07c2979 / op-4）。翻译 SPAWNING 的新增和改写字段、选项和说明，输入 work/build/editor-0.5.0-beta/remaining-spawning.json，输出同目录 spawn05-text.json。op-4、op-10 均回传 error，未落盘。负责人复用同版本实体定稿并补齐本批文案。
 - 板块 1–4 和 ADVANCED 的旧译迁移脚本已落盘。合并预览 work/build/editor-0.5.0-beta/block-5 已通过一轮 1600×900 独立 D3D11 七页扫描；新版新增和改写项进入板块 5 队列（work/build/editor-0.5.0-beta/remaining-queue.json）。
-- 板块 5 工单 explosion05_text（待派）。翻译 ADVANCED 中新增或改写的爆炸对象名及共用引用，输入 work/build/editor-0.5.0-beta/remaining-advanced.json，输出同目录 explosion05-text.json。
+- 板块 5 工单 explosion05_text（已结案，session-0f826010-132b-4ead-9774-dc92918c1e3a / op-6、op-12）。翻译 ADVANCED 中新增或改写的爆炸对象名及共用引用，输入 work/build/editor-0.5.0-beta/remaining-advanced.json，输出同目录 explosion05-text.json。已收并核对 201 个名称，与 35 个改写引用共用译名。
+- 板块 5 工单 catalog05_review（已受理，session-e1a48969-c56e-471a-ab33-ce7c55a93daa / op-13）。新开独立 DSH 一审会话，抽查新版说明、选项与共享引用，输出 work/build/editor-0.5.0-beta/catalog05-review.md。负责人同时实测界面。首次回传 error，无报告，原会话 op-14 用精简样本结案。已收 17 条一审记录，二审修改已入译表。
+- 用原版 0.5 DLL 构建全部 25 个分片。结构比对通过，DLL SHA-256 为 11DD4052A71E250C3D818097030D6DA1934B0EABF803AC84E64A10137AD67021。生成的 migration.csv 共 239,554 条回填定位，无待回填记录。
+- 1600×900 独立预览七页扫描通过。旧装备回归在军械库更改处停下，另用 0.5 定向查询验证战略配备六类、强化效果、绝地潜兵、护甲强化以及高级三页共 12 个目标。生成、实体和效果抽样见 [回填和验证](work/trial/editor-0.5.0-beta/CATALOG.md)。
+- **本轮收尾**：已停止派单，六个 DSH 会话均已收件核对并关闭，保留原会话和本地报告。当前验证入口为 work/build/editor-0.5.0-beta/block-5/open-inspection.bat。唯一下一步是按 CATALOG.md 进行游戏内 F8 总验收，核对中文输入法、说明显示、配置生效及应用／还原，集中记录遗漏和术语反馈。
 
 ### 0.4 验收历史
 

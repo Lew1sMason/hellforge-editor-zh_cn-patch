@@ -22,12 +22,16 @@ NAME_BATCHES = (
     "entity-names-factions", "entity-names-structures", "entity-names-entities",
     "spawning-names", "effects-names",
 )
+ADDITIONS = Path(__file__).with_name("catalog-additions.json")
 
 
 class Catalogue(WEAPONS["Weapons"]):
     def __init__(self, through):
         super().__init__()
         self.categories = WEAPON_CATEGORIES + sum(BLOCKS[:through], ())
+        self.additions = WEAPONS["read_json"](ADDITIONS) if through == len(BLOCKS) else {}
+        self.object_count = 0
+        self.field_count = 0
         self.review.update(WEAPONS["load_review"](
             self.categories, WEAPONS["FIELD_BATCHES"] + FIELD_BATCHES,
         ))
@@ -36,7 +40,20 @@ class Catalogue(WEAPONS["Weapons"]):
                 if row["category"] in self.categories:
                     self.names[row["id"]] = row
 
+    def apply(self, item, key, old_value, translation, kind, location):
+        source = item.get(key)
+        if source and (source != old_value or translation is None):
+            reviewed = self.additions.get(kind, {}).get(source)
+            if reviewed is None and kind == "reference_label":
+                reviewed = self.additions.get("object_name", {}).get(source)
+            if reviewed is not None:
+                old_value = source
+                translation = reviewed
+        super().apply(item, key, old_value, translation, kind, location)
+
     def objects(self, category, data, previous):
+        if self.additions:
+            self.count_labels(data["objects"])
         if category in WEAPON_CATEGORIES:
             super().objects(category, data, previous)
             return
@@ -54,14 +71,16 @@ class Catalogue(WEAPONS["Weapons"]):
                 self.add_exact(source, name_copy["name"])
 
             subtitle = obj.get("subtitle")
-            self.copy_text(category, obj, "subtitle", "object_subtitle", "subtitle",
-                           before, ident, self.browse.get(("filter", subtitle)))
+            if category == "compositions" and subtitle == name.get("source"):
+                self.apply(obj, "subtitle", name["source"], name["translation"],
+                           "object_subtitle", ident)
+            else:
+                self.copy_text(category, obj, "subtitle", "object_subtitle", "subtitle",
+                               before, ident, self.browse.get(("filter", subtitle)))
             self.copy_text(category, obj, "detail", "object_detail", ident, before, ident)
-            warning = self.reference.get(("no_swap", category, ident), {})
-            self.apply(obj, "notOffered", warning.get("source"),
-                       warning.get("note", "").removeprefix("简述："), "no_swap", ident)
-            if warning and not warning.get("note"):
-                raise ValueError(f"Missing reviewed warning at {ident}")
+            warning = self.reference.get(("no_swap", category, ident))
+            self.apply(obj, "notOffered", warning["source"] if warning else before.get("notOffered"),
+                       warning["note"].removeprefix("简述：") if warning else None, "no_swap", ident)
 
             aliases = []
             if name_copy["name"] != source:
@@ -71,6 +90,26 @@ class Catalogue(WEAPONS["Weapons"]):
             if aliases:
                 obj["search"] = " ".join((obj["search"].rstrip(), *aliases))
             self.fields(category, obj, before)
+
+    def count_labels(self, objects):
+        self.object_count += len(objects)
+        for obj in objects:
+            count = 0
+            for page in obj["page"]:
+                groups = page["subs"]
+                group_count = len(groups)
+                field_count = 0
+                for group in groups:
+                    rows = len(group["rows"])
+                    field_count += rows
+                    self.add_exact(f"{rows} fields", f"{rows} 个字段")
+                self.add_exact(f"{field_count} fields", f"{field_count} 个字段")
+                if group_count > 1:
+                    self.add_exact(f"{group_count} parts · {field_count} fields",
+                                   f"{group_count} 组 · {field_count} 个字段")
+                count += field_count
+            self.add_exact(f"{count} fields", f"{count} 个字段")
+            self.field_count += count
 
     def index(self, index):
         super().index(index)
@@ -82,6 +121,23 @@ class Catalogue(WEAPONS["Weapons"]):
             for pair in pairs:
                 if pair in self.browse:
                     self.add_exact(pair[1], self.browse[pair])
+        if self.additions:
+            build = index["build"]
+            self.add_exact(f"Game build {build}   {self.object_count} objects, {self.field_count} fields",
+                           f"游戏版本 {build}   {self.object_count} 个对象，{self.field_count} 个字段")
+
+    def word_list(self):
+        if self.additions:
+            for source, translation in self.additions["interface"].items():
+                self.add_exact(source, translation)
+            for table in ("views", "browse", "browse-detail"):
+                for row in WEAPONS["read_csv"](table):
+                    if table == "browse-detail" and row["kind"] != "ui":
+                        continue
+                    source = row["source"]
+                    if source not in self.exact:
+                        self.add_exact(source, row["translation"])
+        return super().word_list()
 
 
 def main():
