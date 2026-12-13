@@ -1,12 +1,10 @@
 # HellForge Editor 简体中文交接
 
-2026-12-12 更新。工作仓库位于 `E:\CN Translations\HellForge_ZH-CN\DS-HFeditorWorkspace`，0.5 试译分支为 `editor/0.5.0-beta-zh-cn`。启动新 Codex 会话后，在这个仓库读取 `AGENTS.md`、本交接和最新 Git 提交。
+2026-12-13 更新。工作仓库位于 `E:\CN Translations\HellForge_ZH-CN\DS-HFeditorWorkspace`，0.5 试译分支为 `editor/0.5.0-beta-zh-cn`。启动新 Codex 会话后，在这个仓库读取 `AGENTS.md`、本交接和最新 Git 提交。
 
 ## 当前接续点
 
-- 0.5 五板块已集成至独立预览。目录清单 239,554 条均已回填，游戏内 F8 总验收待续。 [回填和验证](work/trial/editor-0.5.0-beta/CATALOG.md) · [执行断点](#05-五板块迁移2026-12-12)
-
-- 0.5 Weapons 新增的 577 处字段标签、576 处说明、2,574 处选项已合入独立预览。下一步复核迁移清单余下的 44 处改写。游戏内 F8 待验。[新增字段验收](work/trial/editor-0.5.0-beta/WEAPONS.md#新增字段验收)
+- 2026-12-13 已备好 [0.5 拖放验收包](work/build/editor-0.5.0-beta/HellForge-Editor-0.5.0-beta-zh-CN-F8.zip)。五板块及 Weapons 44 处改写已回填。下一步由委托方按 [F8 清单](work/trial/editor-0.5.0-beta/F8.md) 实机验收并反馈。未改动源安装。[验证记录](work/trial/editor-0.5.0-beta/CATALOG.md)
 
 - 0.5 的 Weapons 首次迁移已迁入主武器、副武器和投掷物的 104 个名称、8,447 处字段标签及旧选项。当时的 577 个新增字段保留英文。独立预览已验证三类搜索与展开、AR-59 投射物选择器中英文筛选；游戏内 F8 待验。 [Weapons 迁移记录](work/trial/editor-0.5.0-beta/WEAPONS.md)
 
@@ -155,6 +153,10 @@ Excel 批注保存在对应的 [浏览首批译表](work/trial/browse-draft.csv)
 - 用原版 0.5 DLL 构建全部 25 个分片。结构比对通过，DLL SHA-256 为 11DD4052A71E250C3D818097030D6DA1934B0EABF803AC84E64A10137AD67021。生成的 migration.csv 共 239,554 条回填定位，无待回填记录。
 - 1600×900 独立预览七页扫描通过。旧装备回归在军械库更改处停下，另用 0.5 定向查询验证战略配备六类、强化效果、绝地潜兵、护甲强化以及高级三页共 12 个目标。生成、实体和效果抽样见 [回填和验证](work/trial/editor-0.5.0-beta/CATALOG.md)。
 - **本轮收尾**：已停止派单，六个 DSH 会话均已收件核对并关闭，保留原会话和本地报告。当前验证入口为 work/build/editor-0.5.0-beta/block-5/open-inspection.bat。唯一下一步是按 CATALOG.md 进行游戏内 F8 总验收，核对中文输入法、说明显示、配置生效及应用／还原，集中记录遗漏和术语反馈。
+
+### 0.5 游戏内验收断点（2026-12-13）
+
+从 ccea391 接续，无在途工单。已从 ZIP 在隔离目录验证拖放安装、重复安装、卸载、重复卸载及已有自定义词表保护。唯一下一步为委托方游戏内 F8 总验收。收到反馈后记录实机结果和术语裁定，再处理反馈。此前 12 月 12 日的停派时限属于当轮。
 
 ### 0.4 验收历史
 
