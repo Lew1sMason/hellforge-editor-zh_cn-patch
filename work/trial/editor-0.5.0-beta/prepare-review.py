@@ -19,7 +19,7 @@ for arrow in "↑→↓←":
     if dll.count(broken) != 1:
         raise ValueError(arrow)
     dll = dll.replace(broken, proper.ljust(len(broken), b"\0"))
-review = preview / "review-r4"
+review = preview / "review-r5"
 review.mkdir(exist_ok=True)
 (review / "editor-preview.dll").write_bytes(dll)
 shutil.copyfile(args.host, review / "review.exe")

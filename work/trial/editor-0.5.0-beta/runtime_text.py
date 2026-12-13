@@ -52,6 +52,9 @@ def finish(words, references, donor_fields, selectors):
 
     # The original DLL stores UTF-8 direction symbols re-encoded as Latin-1.
     fragments = {
+        " change applied and saved to Local Stats": " 项更改已应用并保存到本地属性",
+        " changes applied and saved to Local Stats": " 项更改已应用并保存到本地属性",
+        " change applied": " 项更改已应用",
         "APPLY": "应用", " fields were refused": " 个字段被拒绝", " changes applied": " 项更改已应用",
         "CHANGES": "更改", " ACTIVE": " 项生效", " PENDING": " 项待应用", " ": " ",
     }

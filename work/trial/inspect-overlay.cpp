@@ -2,6 +2,8 @@
 #include "test/overlay_test.cpp"
 #undef main
 #include <vector>
+#include <map>
+#include <tuple>
 #include <imm.h>
 #include "editor-0.5.0-beta/call-preview.h"
 
@@ -41,6 +43,29 @@ static int EquipmentLive(HfMod* mod, HfRef ref, const HfField* field, HfLiveValu
     if (ref == 119 && !strcmp(field->component, "StratagemDefinition") && field->offset == 200)
         out->base.number = out->now.number = 0; // MD-6: its own cooldown pool
     return applies;
+}
+
+// Keep applied values in the interactive preview only. The SDK mock otherwise
+// returns its original sample on every read, even after a successful F9.
+using PreviewKey = std::tuple<HfRef, std::string, uint16_t>;
+static std::map<PreviewKey, HfValue> previewValues;
+
+static int PreviewSet(HfMod* mod, HfRef ref, const HfField* field, const HfValue* value, uint32_t flags)
+{
+    int result = SetLive(mod, ref, field, value, flags);
+    if (!result) return result;
+    PreviewKey key{ref, field->component, field->offset};
+    if (value) previewValues[key] = *value;
+    else previewValues.erase(key);
+    return result;
+}
+
+static int PreviewGet(HfMod* mod, HfRef ref, const HfField* field, HfLiveValue* out)
+{
+    int result = EquipmentLive(mod, ref, field, out);
+    auto saved = previewValues.find({ref, field->component, field->offset});
+    if (saved != previewValues.end()) out->now = saved->second;
+    return result;
 }
 
 static int EquipmentStat(HfMod* mod, const HfStat* stat, HfLiveValue* out)
@@ -281,8 +306,8 @@ int main(int argc, char** argv)
     g_api.on = On;
     g_api.hook = Hook;
     g_api.mod_folder = ModFolder;
-    g_api.set_live = SetLive;
-    g_api.get_live = (equipment || calls) ? EquipmentLive : GetLive;
+    g_api.set_live = calls ? PreviewSet : SetLive;
+    g_api.get_live = calls ? PreviewGet : equipment ? EquipmentLive : GetLive;
     g_api.record = Record;
     g_api.get_stat = equipment ? EquipmentStat : GetStat;
     g_api.session = Session;
