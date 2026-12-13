@@ -71,3 +71,13 @@ S.E.A.F. 缩写覆盖 49 处对象名和 1 处引用。飞鹰 8 项 Uses before 
 [独立预览](../../build/editor-0.5.0-beta/block-5/review-r5/open-preview.bat)。仅交互式预览按对象引用、组件和字段偏移保存 set_live 成功写入的值。get_live 保留模拟默认值并返回已应用的当前值，还原时清除对应记录。模拟值仅供本次窗口使用。词表补入单复数应用并保存提示。
 
 在 1600×900、150% 隔离预览中重放两组各 10 帧操作。URDDD 在确认、[应用](../../build/editor-0.5.0-beta/block-5/test-r5/call/applied.bmp)和重新编辑时均为 ↑ → ↓ ↓ ↓，默认列为 ↑。Del 后 F9 还原为 ↑。轨道激光输入 0 后应用显示无限，重开字段读到 Unlimited。未修改游戏安装和已发布压缩包。
+
+## R6 游戏内验收
+
+[ZIP](../../build/editor-0.5.0-beta/HellForge-Editor-0.5.0-beta-zh-CN-F8-bilingual-r6.zip) SHA-256 为 `E9291D73B14C7720A3438B38180F473170588E6462BE7E5F1BF999DB40198532`，Editor DLL 为 `8389F59BF0C8D27E8484AB93225FC085CD14B0117E151D998653EF5262FD66E9`。仅适用已核对的 806685d8 发布版原始 DLL。内置和已部署 Editor 使用同一份修订 DLL。R5 的双语词表、方向字符校正和输入提示均已沿用。未将预览程序、模拟数据或配置打包。
+
+在 work/build/editor-0.5.0-beta 中用项目 Zig 执行 `zig cc -target x86_64-windows-gnu -c ../../trial/editor-0.5.0-beta/editor-keys.s -o editor-keys.obj`，再依次运行同试译目录的 build_editor.py、package-f8.py。使用固定版本的原生编辑字段分支，只在呼叫指令编辑中优先处理 ImGui 方向和 UDLR 按键，复用原生提交、取消和保存。不同 DLL 版本需重新核对，不能直接迁用。
+
+验证程序禁用 R4/R5 的消息拦截，使用 SDK 模拟数据。字母与方向键两组 URDDD 均得到 ↑ → ↓ ↓ ↓，确认、应用、重开和还原通过。轨道激光输入 0 返回无限。使用从解压安装目录加载的 DLL 测试十位混合指令、超过上限、Tab、重新编辑、Backspace、再次应用和 Esc。150% 下十位箭头在窄框中有省略号。实际游戏生效待验。
+
+从 ZIP 在隔离目录分别验证原版、完整 R2、本机 R2 词表加原版分片。首次变更分别为 28、3、28 项。重复安装和重复卸载均为 0 项，卸载逐文件回到各自初始哈希。自定义词表被拒绝覆盖。游戏安装未改动。

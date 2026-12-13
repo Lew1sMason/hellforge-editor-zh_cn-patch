@@ -4,6 +4,8 @@
 
 ## 当前接续点
 
+- 2026-12-13 已交付 [R6 游戏内验收包](work/build/editor-0.5.0-beta/HellForge-Editor-0.5.0-beta-zh-CN-F8-bilingual-r6.zip)。方案 A 已在 Editor DLL 内处理，不依赖预览宿主。隔离目录验证了三种安装状态与回滚。用户当前 R2 词表及原版分片可直接升级。下一步收集用户游戏内 F8 反馈，尤其是实际呼叫与应用后的配置。[构建与验收](work/trial/editor-0.5.0-beta/CATALOG.md#r6-游戏内验收)
+
 - 2026-12-13 [R5 独立验收](work/build/editor-0.5.0-beta/block-5/review-r5/open-preview.bat)已启动。修复 R4 应用后读回模拟初值的问题，补译本地属性保存提示。已核对 URDDD 与无限次数应用、重开字段和还原。下一步收取用户预览反馈。[验证记录](work/trial/editor-0.5.0-beta/CATALOG.md#r5-应用后回读)
 
 - 2026-12-13 [R4 独立验收](work/build/editor-0.5.0-beta/block-5/review-r4/open-preview.bat)已启动。方案 A 在预览宿主中通过方向键与 UDLR 输入、确认、取消、恢复导航和模拟应用。轨道激光输入 0 或 -1 均显示无限。下一步收集用户的 R4 体验反馈。未接入游戏内宿主，未修改游戏安装或 R2 压缩包。[记录](work/trial/editor-0.5.0-beta/CATALOG.md#r4-呼叫指令输入优先级)
