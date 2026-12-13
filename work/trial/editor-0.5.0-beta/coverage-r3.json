@@ -1,0 +1,108 @@
+{
+  "totals": {
+    "shards": 25,
+    "objects": 3469,
+    "rows": 86819
+  },
+  "static": {
+    "objects": {
+      "positions": 6065,
+      "distinct": 3764,
+      "before": 0,
+      "after": 0,
+      "untranslated": []
+    },
+    "groups": {
+      "positions": 13122,
+      "distinct": 881,
+      "before": 0,
+      "after": 0,
+      "untranslated": []
+    },
+    "labels": {
+      "positions": 86819,
+      "distinct": 903,
+      "before": 0,
+      "after": 0,
+      "untranslated": []
+    },
+    "units": {
+      "positions": 33062,
+      "distinct": 37,
+      "before": 718,
+      "after": 0,
+      "untranslated": []
+    },
+    "notes": {
+      "positions": 30438,
+      "distinct": 181,
+      "before": 0,
+      "after": 0,
+      "untranslated": []
+    },
+    "options": {
+      "positions": 100920,
+      "distinct": 528,
+      "before": 0,
+      "after": 0,
+      "untranslated": []
+    },
+    "joined": {
+      "positions": 563,
+      "distinct": 105,
+      "before": 0,
+      "after": 0,
+      "untranslated": []
+    },
+    "references": {
+      "positions": 1114,
+      "distinct": 729,
+      "before": 0,
+      "after": 0,
+      "untranslated": []
+    }
+  },
+  "generated": {
+    "interface": {
+      "distinct": 74,
+      "before": 70,
+      "after": 0
+    },
+    "reference_info": {
+      "distinct": 268,
+      "before": 268,
+      "after": 0
+    },
+    "projectiles": {
+      "distinct": 3999,
+      "before": 3999,
+      "after": 0
+    },
+    "explosions": {
+      "distinct": 4960,
+      "before": 4960,
+      "after": 0
+    },
+    "statuses": {
+      "distinct": 1295,
+      "before": 1295,
+      "after": 0
+    },
+    "headers": {
+      "distinct": 988,
+      "before": 0,
+      "after": 0
+    },
+    "edited": {
+      "distinct": 40791,
+      "before": 40791,
+      "after": 0
+    }
+  },
+  "exact_keys": {
+    "r2": 34093,
+    "r3": 85476,
+    "added": 51383,
+    "removed": 0
+  }
+}

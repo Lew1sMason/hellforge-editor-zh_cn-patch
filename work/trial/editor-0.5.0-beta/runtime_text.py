@@ -51,7 +51,10 @@ def finish(words, references, donor_fields, selectors):
             words[key] = f"当前使用{shown}的投射物。还原“{display}”后可查看原投射物参数。"
 
     # The original DLL stores UTF-8 direction symbols re-encoded as Latin-1.
-    fragments = {"CHANGES": "更改", " ACTIVE": " 项生效", " PENDING": " 项待应用", " ": " "}
+    fragments = {
+        "APPLY": "应用", " fields were refused": " 个字段被拒绝", " changes applied": " 项更改已应用",
+        "CHANGES": "更改", " ACTIVE": " 项生效", " PENDING": " 项待应用", " ": " ",
+    }
     for arrow in "↑→↓←":
         broken = arrow.encode().decode("latin1")
         fragments[broken] = arrow

@@ -4,6 +4,7 @@ import shutil
 from pathlib import Path
 
 import runtime_text
+import coverage05
 
 
 def prepare_inspection(output, original):
@@ -54,6 +55,7 @@ def prepare_inspection(output, original):
             runtime_text.collect_rows(words, obj, zh, donor_fields, selectors)
         (preview / name).write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     fragments = runtime_text.finish(words, references, donor_fields, selectors)
+    coverage05.expand(preview, words)
     (preview / tsv).write_bytes(("[exact]\n" + "".join(f"{k}\t{v}\n" for k, v in words.items()) + fragments).encode())
     launcher = (Path(__file__).parents[1] / "open-inspection.bat").read_bytes()
     for target, language, script in [(preview, "zh-cn", "open-inspection"), (english, "en", "open-english")]:

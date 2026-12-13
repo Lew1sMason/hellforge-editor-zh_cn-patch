@@ -24,6 +24,8 @@ struct FrameCheck {
 static int EquipmentLive(HfMod* mod, HfRef ref, const HfField* field, HfLiveValue* out)
 {
     int applies = GetLive(mod, ref, field, out);
+    if (!strcmp(field->component, "StratagemCode"))
+        out->base.number = out->now.number = 1; // One simulated up arrow; the default 600 is not a code.
     if (ref == 0x708EA298C82093D0ull && !strcmp(field->component, "WeaponDataComponentData") &&
         field->offset == 356) { // AR-59 Suppressor: weapon.ergonomics
         out->base.number = 60;
@@ -247,6 +249,7 @@ static bool SaveFrame(const char* path, ID3D11Device* device, ID3D11DeviceContex
 
 int main(int argc, char** argv)
 {
+    const bool calls = argc == 5 && strcmp(argv[4], "--call-preview") == 0;
     const bool equipment = argc == 5 && strcmp(argv[4], "--equipment") == 0;
     const bool entityNames = argc == 5 && strcmp(argv[4], "--entity-names") == 0;
     const bool factionNames = entityNames || (argc == 5 && strcmp(argv[4], "--faction-names") == 0);
@@ -255,9 +258,9 @@ int main(int argc, char** argv)
     const bool effects = ime || (argc == 5 && strcmp(argv[4], "--effects") == 0);
     const bool catalogueSearch = factionNames || spawning || effects;
     const bool sweep = equipment || catalogueSearch || (argc == 5 && strcmp(argv[4], "--sweep") == 0);
-    if ((argc != 4 && !sweep) || strlen(argv[2]) >= sizeof g_folder ||
+    if ((argc != 4 && !sweep && !calls) || strlen(argv[2]) >= sizeof g_folder ||
         (sweep && strlen(argv[3]) >= sizeof g_logsFolder)) {
-        fputs("Usage: inspect-overlay.exe <editor.dll> <test catalogue folder> <initial.bmp>\n"
+        fputs("Usage: inspect-overlay.exe <editor.dll> <test catalogue folder> <initial.bmp> [--call-preview]\n"
               "       inspect-overlay.exe <editor.dll> <isolated catalogue folder> <output directory> --sweep|--equipment|--faction-names|--entity-names|--spawning|--effects\n", stderr);
         return 2;
     }
@@ -276,7 +279,7 @@ int main(int argc, char** argv)
     g_api.hook = Hook;
     g_api.mod_folder = ModFolder;
     g_api.set_live = SetLive;
-    g_api.get_live = equipment ? EquipmentLive : GetLive;
+    g_api.get_live = (equipment || calls) ? EquipmentLive : GetLive;
     g_api.record = Record;
     g_api.get_stat = equipment ? EquipmentStat : GetStat;
     g_api.session = Session;
@@ -385,6 +388,15 @@ int main(int argc, char** argv)
         if (!IsWindow(window)) break;
         if (!sweep && IsIconic(window)) { Sleep(80); continue; }
         if (frame == 8) Key(window, VK_F8);
+        if (calls) {
+            switch (frame) {
+            case 20: Key(window, VK_F6); break;
+            case 24: Type(window, "Eagle 500kg Bomb"); break;
+            case 27: Key(window, VK_RETURN); break;
+            case 29: Key(window, VK_RIGHT); break;
+            case 31: ControlKey(window, VK_DOWN); break;
+            }
+        }
         if ((equipment && !EquipmentInput(window, frame)) ||
             (catalogueSearch && !CatalogueSearchInput(window, frame, pageCount, spawning, effects, ime))) {
             fputs("Could not send the scripted search or Ctrl+Down to the inspection window.\n", stderr);
