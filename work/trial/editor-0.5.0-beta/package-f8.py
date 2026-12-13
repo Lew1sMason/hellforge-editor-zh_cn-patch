@@ -26,7 +26,7 @@ terms = json.loads((here.parent / "terminology-pending.json").read_bytes())["ent
 pending = [f"{x['source']} → {x['provisional']}（{x['context']}）"
            for x in terms if x["status"] == "pending_final_acceptance"]
 notes = (here / "F8.md").read_text(encoding="utf-8") + "\n" + "\n\n".join(pending)
-package = build / "HellForge-Editor-0.5.0-beta-zh-CN-F8-bilingual.zip"
+package = build / "HellForge-Editor-0.5.0-beta-zh-CN-F8-bilingual-r2.zip"
 with ZipFile(package, "w", compression=ZIP_DEFLATED) as out:
     out.writestr("manifest.json", json.dumps(dict(baseline=baseline, files=files), indent=2))
     out.writestr("F8.txt", notes.replace("\n", "\r\n").encode("utf-8-sig"))

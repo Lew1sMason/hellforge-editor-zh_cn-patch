@@ -4,6 +4,8 @@
 
 ## 当前接续点
 
+- 2026-12-13 已按首轮游戏截图制作[双语 R2](work/build/editor-0.5.0-beta/HellForge-Editor-0.5.0-beta-zh-CN-F8-bilingual-r2.zip)。只更新词表，旧包卸载后再装。下一步请用户复验呼叫方向、替换投射物及轨道战略配备的动态提示。[测试范围](work/trial/editor-0.5.0-beta/CATALOG.md#游戏反馈-r2)
+
 - 2026-12-13 用户正在[双语独立预览](work/build/editor-0.5.0-beta/block-5/open-inspection.bat)中核查。已修复英文详情问号，缩短 S.E.A.F. 名称，按委托方裁定更新飞鹰 8 处「重新武装前可用次数（下次返场时）」。[实测与待验](work/trial/editor-0.5.0-beta/CATALOG.md#双语独立预览)。已生成并验证[新版双语 F8 包](work/build/editor-0.5.0-beta/HellForge-Editor-0.5.0-beta-zh-CN-F8-bilingual.zip)。下一步由委托方进行游戏内 F8 验收。独立预览使用模拟数值。
 
 - 2026-12-13 旧版已被双语包取代 [0.5 拖放验收包](work/build/editor-0.5.0-beta/HellForge-Editor-0.5.0-beta-zh-CN-F8.zip)。五板块及 Weapons 44 处改写已回填。下一步由委托方按 [F8 清单](work/trial/editor-0.5.0-beta/F8.md) 实机验收并反馈。未改动源安装。[验证记录](work/trial/editor-0.5.0-beta/CATALOG.md)

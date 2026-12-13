@@ -3,6 +3,8 @@ import json
 import shutil
 from pathlib import Path
 
+import runtime_text
+
 
 def prepare_inspection(output, original):
     localized = output / "catalog"
@@ -35,6 +37,7 @@ def prepare_inspection(output, original):
             raise ValueError((field, source, display))
         return translate(source, display)
 
+    donor_fields, selectors = {}, {}
     index = "editor-catalog.json"
     for name in [index, *json.loads((original / index).read_bytes())["files"]]:
         shutil.copyfile(original / name, english / name)
@@ -45,8 +48,13 @@ def prepare_inspection(output, original):
                 count = sum(len(group["rows"]) for page in obj["page"] for group in page["subs"])
                 translate(f'{obj["subtitle"]}   {count} fields', f'{zh["subtitle"]}   {count} 个字段')
         data = merge(source, display)
+        if name == index:
+            references = data["references"]
+        for obj, zh in zip(data.get("objects", []), display.get("objects", []), strict=True):
+            runtime_text.collect_rows(words, obj, zh, donor_fields, selectors)
         (preview / name).write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    (preview / tsv).write_bytes(("[exact]\n" + "".join(f"{k}\t{v}\n" for k, v in words.items())).encode())
+    fragments = runtime_text.finish(words, references, donor_fields, selectors)
+    (preview / tsv).write_bytes(("[exact]\n" + "".join(f"{k}\t{v}\n" for k, v in words.items()) + fragments).encode())
     launcher = (Path(__file__).parents[1] / "open-inspection.bat").read_bytes()
     for target, language, script in [(preview, "zh-cn", "open-inspection"), (english, "en", "open-english")]:
         for name in ("fs-sinclair.ttf", "fs-sinclair-medium.ttf", "game-icons.bin"):
