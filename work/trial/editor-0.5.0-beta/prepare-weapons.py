@@ -308,9 +308,11 @@ def build_preview(migration, output, categories, expected_new_fields):
     (translations / "zh-cn.tsv").write_bytes(migration.word_list().encode("utf-8"))
     for name in ("fs-sinclair.ttf", "fs-sinclair-medium.ttf", "game-icons.bin"):
         shutil.copyfile(BASE / name, preview / name)
-    shutil.copyfile(dll, output / dll.name)
     harness = WORK / "build/editor-0.4.2/inspection-sweep/inspect-overlay.exe"
-    shutil.copyfile(harness, output / harness.name)
+    for binary in (dll, harness):
+        target = output / binary.name
+        if not target.exists() or digest(target) != digest(binary):
+            shutil.copyfile(binary, target)
     shutil.copyfile(TRIAL / "open-inspection.bat", output / "open-inspection.bat")
     (preview / "editor-settings.json").write_bytes(b'{"language":"zh-cn"}\n')
     with (output / "migration.csv").open("w", encoding="utf-8-sig", newline="") as stream:

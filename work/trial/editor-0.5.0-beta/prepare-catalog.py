@@ -49,6 +49,8 @@ class Catalogue(WEAPONS["Weapons"]):
             if reviewed is not None:
                 old_value = source
                 translation = reviewed
+        if translation and kind in ("object_name", "reference_label"):
+            translation = translation.replace("超级地球武装部队", "S.E.A.F.")
         super().apply(item, key, old_value, translation, kind, location)
 
     def objects(self, category, data, previous):
@@ -148,6 +150,9 @@ def main():
     migration = Catalogue(args.through)
     output = WEAPONS["OUTPUT"].parent / f"block-{args.through}"
     WEAPONS["build_preview"](migration, output, migration.categories, 577)
+    if args.through == len(BLOCKS):
+        from inspection import prepare_inspection
+        prepare_inspection(output, WEAPONS["BASE"])
 
 
 if __name__ == "__main__":
