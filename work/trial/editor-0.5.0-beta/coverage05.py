@@ -11,6 +11,9 @@ UNITS = {
 }
 SYMBOLS = {"hp", "AP", "m/s", "g", "m", "m/s²", "°/s", "°/s²", "s", "kg", "mrad", "rpm", "°", "×"}
 UI = {
+    "unlimited (-1 or 0), or 1 to 100": "0 或 -1 表示无限，限次填 1 至 100",
+    "applies next mission (expected)": "预计下次任务生效",
+    "applies from the next boot (expected)": "预计下次启动生效",
     "applies now": "立即生效", "applies now (expected)": "预计立即生效",
     "applies on respawn (expected)": "预计重生时生效", "applies next mission": "下次任务生效",
     "applies from the next boot": "下次启动生效", "no published range, whole numbers": "范围未公布，仅限整数",

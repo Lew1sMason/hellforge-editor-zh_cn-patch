@@ -3,6 +3,7 @@
 #undef main
 #include <vector>
 #include <imm.h>
+#include "editor-0.5.0-beta/call-preview.h"
 
 static bool suppressHostIme;
 
@@ -35,6 +36,8 @@ static int EquipmentLive(HfMod* mod, HfRef ref, const HfField* field, HfLiveValu
     if (ref == 0x05E4E5C2DB6E44A2ull && !strcmp(field->component, "LoadoutEntryComponentData") &&
         field->offset >= 12 && field->offset <= 28) // P-2 Peacemaker: empty armory trait slots
         out->base.number = out->now.number = 0;
+    if ((ref == 107 || ref == 136) && !strcmp(field->component, "StratagemDefinition") && field->offset == 80)
+        out->base.number = out->now.number = ref == 107 ? 3 : 4294967295.0; // Simulate limited and unlimited uses.
     if (ref == 119 && !strcmp(field->component, "StratagemDefinition") && field->offset == 200)
         out->base.number = out->now.number = 0; // MD-6: its own cooldown pool
     return applies;
@@ -345,6 +348,7 @@ int main(int argc, char** argv)
         fputs("Could not initialize the Editor DLL.\n", stderr);
         return 1;
     }
+    if (calls && !call_preview::bind(editor)) { fputs("Unexpected call preview DLL.\n", stderr); return 1; }
     g_ready(&g_mod, HF_EVENT_ENTITIES_READY, nullptr);
     if (!sweep) {
         ShowWindow(window, SW_SHOW);
@@ -382,6 +386,7 @@ int main(int argc, char** argv)
     MSG message;
     while (IsWindow(window)) {
         while (PeekMessageW(&message, nullptr, 0, 0, PM_REMOVE)) {
+            if (calls && message.hwnd == window && call_preview::consume(message)) continue;
             TranslateMessage(&message);
             DispatchMessageW(&message);
         }

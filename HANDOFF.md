@@ -4,6 +4,8 @@
 
 ## 当前接续点
 
+- 2026-12-13 [R4 独立验收](work/build/editor-0.5.0-beta/block-5/review-r4/open-preview.bat)已启动。方案 A 在预览宿主中通过方向键与 UDLR 输入、确认、取消、恢复导航和模拟应用。轨道激光输入 0 或 -1 均显示无限。下一步收集用户的 R4 体验反馈。未接入游戏内宿主，未修改游戏安装或 R2 压缩包。[记录](work/trial/editor-0.5.0-beta/CATALOG.md#r4-呼叫指令输入优先级)
+
 - 2026-12-13 [R3 预览](work/build/editor-0.5.0-beta/block-5/review-r3/open-preview.bat)已启动验收，原游戏安装及 R2 包未动。[覆盖统计](work/trial/editor-0.5.0-beta/coverage-r3.json)和[测试记录](work/trial/editor-0.5.0-beta/CATALOG.md#r3-全量扫描与呼叫指令预览)。下一步收集独立预览反馈。方向显示修复仅在预览 DLL 副本，UDLR 和方向键提交未通过，不能按已修复发布。
 
 - 2026-12-13 已按首轮游戏截图制作[双语 R2](work/build/editor-0.5.0-beta/HellForge-Editor-0.5.0-beta-zh-CN-F8-bilingual-r2.zip)。只更新词表，旧包卸载后再装。下一步请用户复验呼叫方向、替换投射物及轨道战略配备的动态提示。[测试范围](work/trial/editor-0.5.0-beta/CATALOG.md#游戏反馈-r2)
