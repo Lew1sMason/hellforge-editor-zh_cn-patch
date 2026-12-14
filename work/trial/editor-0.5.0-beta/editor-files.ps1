@@ -39,6 +39,7 @@ $entries = foreach ($item in $manifest.files) {
     $current = Get-EditorDigest "$target/$name"
     $allowed = @($item.original, $item.localized)
     if ($item.r2) { $allowed += $item.r2 }
+    if ($item.r6) { $allowed += $item.r6 }
     if ($current -notin $allowed) { throw "Unexpected file: $target/$name" }
     $original = $current
     if ($state) {
