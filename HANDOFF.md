@@ -1,8 +1,28 @@
 # HellForge Editor 简体中文交接
 
-2026-11-26 更新。工作仓库位于 `E:\CN Translations\HellForge_ZH-CN\DS-HFeditorWorkspace`，分支为 `main`。启动新 Codex 会话后，在这个仓库读取 `AGENTS.md`、本交接和最新 Git 提交。
+2026-12-14 更新。工作仓库位于 `E:\CN Translations\HellForge_ZH-CN\DS-HFeditorWorkspace`，0.5 试译分支为 `editor/0.5.0-beta-zh-cn`。启动新 Codex 会话后，在这个仓库读取 `AGENTS.md`、本交接和最新 Git 提交。
 
 ## 当前接续点
+
+- 2026-12-14 [R7 游戏内验收包](work/build/editor-0.5.0-beta/HellForge-Editor-0.5.0-beta-zh-CN-F8-bilingual-r7.zip) 已修复 F8 长指令截断，三档缩放独立预览通过。落地后游戏战备列表仍待实机复现。[验证记录](work/trial/editor-0.5.0-beta/CATALOG.md#r7-长指令显示)
+
+- 2026-12-13 已交付 [R6 游戏内验收包](work/build/editor-0.5.0-beta/HellForge-Editor-0.5.0-beta-zh-CN-F8-bilingual-r6.zip)。方案 A 已在 Editor DLL 内处理，不依赖预览宿主。隔离目录验证了三种安装状态与回滚。用户当前 R2 词表及原版分片可直接升级。用户已实机确认呼叫指令可修改。落地后战备列表未同步、F8 长指令显示不全已列入[战备呼叫指令待办](#战备呼叫指令待办)。[构建与验收](work/trial/editor-0.5.0-beta/CATALOG.md#r6-游戏内验收)
+
+- 2026-12-13 [R5 独立验收](work/build/editor-0.5.0-beta/block-5/review-r5/open-preview.bat)已启动。修复 R4 应用后读回模拟初值的问题，补译本地属性保存提示。已核对 URDDD 与无限次数应用、重开字段和还原。下一步收取用户预览反馈。[验证记录](work/trial/editor-0.5.0-beta/CATALOG.md#r5-应用后回读)
+
+- 2026-12-13 [R4 独立验收](work/build/editor-0.5.0-beta/block-5/review-r4/open-preview.bat)已启动。方案 A 在预览宿主中通过方向键与 UDLR 输入、确认、取消、恢复导航和模拟应用。轨道激光输入 0 或 -1 均显示无限。下一步收集用户的 R4 体验反馈。未接入游戏内宿主，未修改游戏安装或 R2 压缩包。[记录](work/trial/editor-0.5.0-beta/CATALOG.md#r4-呼叫指令输入优先级)
+
+- 2026-12-13 [R3 预览](work/build/editor-0.5.0-beta/block-5/review-r3/open-preview.bat)已启动验收，原游戏安装及 R2 包未动。[覆盖统计](work/trial/editor-0.5.0-beta/coverage-r3.json)和[测试记录](work/trial/editor-0.5.0-beta/CATALOG.md#r3-全量扫描与呼叫指令预览)。下一步收集独立预览反馈。方向显示修复仅在预览 DLL 副本，UDLR 和方向键提交未通过，不能按已修复发布。
+
+- 2026-12-13 已按首轮游戏截图制作[双语 R2](work/build/editor-0.5.0-beta/HellForge-Editor-0.5.0-beta-zh-CN-F8-bilingual-r2.zip)。只更新词表，旧包卸载后再装。下一步请用户复验呼叫方向、替换投射物及轨道战略配备的动态提示。[测试范围](work/trial/editor-0.5.0-beta/CATALOG.md#游戏反馈-r2)
+
+- 2026-12-13 用户正在[双语独立预览](work/build/editor-0.5.0-beta/block-5/open-inspection.bat)中核查。已修复英文详情问号，缩短 S.E.A.F. 名称，按委托方裁定更新飞鹰 8 处「重新武装前可用次数（下次返场时）」。[实测与待验](work/trial/editor-0.5.0-beta/CATALOG.md#双语独立预览)。已生成并验证[新版双语 F8 包](work/build/editor-0.5.0-beta/HellForge-Editor-0.5.0-beta-zh-CN-F8-bilingual.zip)。下一步由委托方进行游戏内 F8 验收。独立预览使用模拟数值。
+
+- 2026-12-13 旧版已被双语包取代 [0.5 拖放验收包](work/build/editor-0.5.0-beta/HellForge-Editor-0.5.0-beta-zh-CN-F8.zip)。五板块及 Weapons 44 处改写已回填。下一步由委托方按 [F8 清单](work/trial/editor-0.5.0-beta/F8.md) 实机验收并反馈。未改动源安装。[验证记录](work/trial/editor-0.5.0-beta/CATALOG.md)
+
+- 0.5 的 Weapons 首次迁移已迁入主武器、副武器和投掷物的 104 个名称、8,447 处字段标签及旧选项。当时的 577 个新增字段保留英文。独立预览已验证三类搜索与展开、AR-59 投射物选择器中英文筛选；游戏内 F8 待验。 [Weapons 迁移记录](work/trial/editor-0.5.0-beta/WEAPONS.md)
+
+- 2026-12-10 在本地分支 `editor/0.5.0-beta-zh-cn` 启动 0.5 首批迁移。原 0.4 独立预览程序已用原版 0.5 Editor DLL 渲染通过。用户游戏内确认全局搜索用半角空格可组词，全角空格显示为问号；「啊喂」缺字，「野狼」在全局搜索和 Ctrl+F 均显示问号。真实输入法组字态、Ctrl+F 命中情况和投射物选择器的实机验收待续。 [首批记录](work/trial/editor-0.5.0-beta/README.md)
 
 - 2026-12-03 更新了中文搜索。搜索框及无匹配提示已补入常用简体字，独立预览用输入法消息确认「啊喂」正常显示。新版拖放包含输入法补丁和字库更新，等游戏内 F8 验收。 [新版独立预览](work/build/editor-0.4.2/inspection-sweep/run-search-ime-glyphs/open-inspection.bat) · [新版拖放包](work/build/editor-0.4.2/HellForge-Editor-0.4.2-zh-CN-F8-2FEF5D36.zip)
 
@@ -122,6 +142,47 @@ Excel 批注保存在对应的 [浏览首批译表](work/trial/browse-draft.csv)
 
 ## 当前执行断点
 
+当前参见下方 [战备呼叫指令待办](#战备呼叫指令待办)。
+
+### 0.5 五板块迁移（2026-12-12）
+
+| 顺序 | 板块 | 目录范围 |
+| --- | --- | --- |
+| 1 | STRATAGEMS | offensive、defensive、support、backpacks、vehicles、mission |
+| 2 | EQUIPMENT 和 HELLDIVER | boosters、helldiver、perks |
+| 3 | ENEMIES | terminids、automatons、illuminate、structures、entities |
+| 4 | SPAWNING 和 EFFECTS | difficulty、rosters、compositions、demolition、statuses |
+| 5 | 剩余未汉化 | 各板块未迁移项、新增或改写字段、ADVANCED 三页、共享引用及通用界面漏译 |
+
+每块按对象和字段身份迁入旧审定译文，记录未匹配项，验证后集成。Weapons 保留当前已验预览；44 处改写列入板块 5。最后统一进行独立回归，再交由委托方做游戏内 F8 总验收。
+
+- 本轮从 7381476 恢复。5 小时剩余额度不足 8% 或临近 14:00（GMT+8）时结束制作工作；最晚 13:55 停派并通知仍在制作的 DSH 工单保存、停止和回报，待回传后更新本断点并提交 Git。
+- 板块 1 工单 strat05_delta（已受理，session-039a10e4-d48e-4a16-88a4-e328f2134e27 / op-1）。DSH 对照 0.4 验收目录和原版 0.5 的 STRATAGEMS 六类，盘点主要新增或改写文案，输出 work/build/editor-0.5.0-beta/strat05-delta.md，供板块 5 排队。负责人同时迁入已审定旧译。首次回传 error 且无产物，原会话续接 op-2 后结案。98 个对象无增减；按身份和标签去重，新增 979 条字段。报告已归档。
+- 板块 5 工单 spawn05_names（已受理，session-46ee5809-453a-4fdb-b7ee-6b5c1c38029d / op-3）。0.5 把 452 个生成组合标题改为用途和实体名，旧名称成为副标题。DSH 对新版名称和组标题整理可复用术语，输出 work/build/editor-0.5.0-beta/spawn05-names.json。op-3、op-8、op-11 停在 error，已收 198/225 条。负责人按旧定稿实体专名和用途规则生成并核对全量 225 种。
+- 板块 5 工单 enemy05_text（已受理，session-4a89b420-16c3-4eaa-830b-cab714a44064 / op-5）。翻译 ENEMIES 的新增和改写文本，输入 work/build/editor-0.5.0-beta/remaining-enemies.json，输出同目录 enemy05-text.json。op-5、op-7、op-9 后收到 60 条说明，已二审；负责人补齐标签、标题和选项。
+- 板块 5 工单 spawn05_text（已受理，session-04c2e1c8-e15a-4410-ad94-b40cd07c2979 / op-4）。翻译 SPAWNING 的新增和改写字段、选项和说明，输入 work/build/editor-0.5.0-beta/remaining-spawning.json，输出同目录 spawn05-text.json。op-4、op-10 均回传 error，未落盘。负责人复用同版本实体定稿并补齐本批文案。
+- 板块 1–4 和 ADVANCED 的旧译迁移脚本已落盘。合并预览 work/build/editor-0.5.0-beta/block-5 已通过一轮 1600×900 独立 D3D11 七页扫描；新版新增和改写项进入板块 5 队列（work/build/editor-0.5.0-beta/remaining-queue.json）。
+- 板块 5 工单 explosion05_text（已结案，session-0f826010-132b-4ead-9774-dc92918c1e3a / op-6、op-12）。翻译 ADVANCED 中新增或改写的爆炸对象名及共用引用，输入 work/build/editor-0.5.0-beta/remaining-advanced.json，输出同目录 explosion05-text.json。已收并核对 201 个名称，与 35 个改写引用共用译名。
+- 板块 5 工单 catalog05_review（已受理，session-e1a48969-c56e-471a-ab33-ce7c55a93daa / op-13）。新开独立 DSH 一审会话，抽查新版说明、选项与共享引用，输出 work/build/editor-0.5.0-beta/catalog05-review.md。负责人同时实测界面。首次回传 error，无报告，原会话 op-14 用精简样本结案。已收 17 条一审记录，二审修改已入译表。
+- 用原版 0.5 DLL 构建全部 25 个分片。结构比对通过，DLL SHA-256 为 11DD4052A71E250C3D818097030D6DA1934B0EABF803AC84E64A10137AD67021。生成的 migration.csv 共 239,554 条回填定位，无待回填记录。
+- 1600×900 独立预览七页扫描通过。旧装备回归在军械库更改处停下，另用 0.5 定向查询验证战略配备六类、强化效果、绝地潜兵、护甲强化以及高级三页共 12 个目标。生成、实体和效果抽样见 [回填和验证](work/trial/editor-0.5.0-beta/CATALOG.md)。
+- **本轮收尾**：已停止派单，六个 DSH 会话均已收件核对并关闭，保留原会话和本地报告。当前验证入口为 work/build/editor-0.5.0-beta/block-5/open-inspection.bat。唯一下一步是按 CATALOG.md 进行游戏内 F8 总验收，核对中文输入法、说明显示、配置生效及应用／还原，集中记录遗漏和术语反馈。
+
+### 0.5 游戏内验收断点（2026-12-14）
+
+从反馈提交 `134d402` 接续，R7 可直接从 R6 升级。下一步在游戏内对照落地前后的轨道空爆。0.5 SDK 的 hellforge_components.h 说明 StratagemCode.packed 由加载器转换为方向数组，未找到任务内 HUD 列表的刷新接口。当前无运行中的游戏，独立预览只模拟 F8 读写，不能判断列表是否缓存。未改游戏安装。
+
+### 战备呼叫指令待办
+
+- [ ] **落地后同步游戏内战备列表。** 用户实测潜兵落地后将轨道空爆从 `RRR`（→ → →）改为 `LLL`（← ← ←），实际指令已修改，呼出战备列表仍显示 `RRR`。**落地后改短或改长均未测试。**
+  - 对比落地前后应用指令时，F8 回读、实际输入判定和战备列表各自更新的时点。检查列表是否沿用初始化时的指令副本。若确认存在缓存，尝试在应用成功和还原后刷新对应条目的方向序列及长度。
+  - 验收时分别测试等长、改短、改长和还原。重新呼出列表，核对箭头顺序、数量和实际可用指令，特别检查短指令末尾有无旧箭头残留。
+- [x] **完整显示 F8 长指令。** R7 已通过独立预览，待游戏内复核。 用户实测轨道 380 等战备的长指令在 F8 中显示不全。此前独立预览在 150% 缩放下也观察到十位指令被省略。
+  - 按箭头序列的实际渲染宽度调整间距，空间仍不足时让呼叫指令行换行并增高。默认值和当前值分别布局，避免遮住状态标记。
+  - 验收时用轨道 380 和十位测试指令检查 90%、100%、150% 缩放，确认编辑、待应用、已应用及还原后均能看清完整序列。
+
+### 0.4 验收历史
+
 - **2026-12-02 交付 F8 总验收**：四块初步汉化已合入一份独立预览。板块 3 二审修订 7 组，覆盖 663 个名称和 430 条字段与标题。[生成板块记录](work/trial/catalog-spawning.json)
 - **板块 4 完成**：1,311 个名称和 213 条字段已回填，字段覆盖 20,201 处。核对 35 个状态和 139 个爆炸在目录及选择器同名，26 份测试目录 JSON 与基线逐字节相同。两份源安装 DLL 哈希与基线相同。[效果板块与总回归记录](work/trial/catalog-effects.json)
 - **总验证**：90%、100%、150% 三档离线检查和 52 帧独立 D3D11 回归通过。正式 F8 验收由委托方在游戏内完成。
@@ -133,3 +194,25 @@ Excel 批注保存在对应的 [浏览首批译表](work/trial/browse-draft.csv)
 - **搜索缺字（2026-12-03）**：「啊」U+554A 与「喂」U+5582 均不在旧版从界面文案提取的字体图集内。搜索框及无匹配提示所用的两档正文字体现合并常用简体字与原有译文字符。90%、100%、150% 三档确认两字有实际字形。独立 D3D11 回归共 53 帧，含 5 帧 IME、4 帧生成、5 帧实体、39 帧装备。[搜索截图](work/qa/editor-0.4.2-search-ime-glyphs.png)
 - **当前安装包**：[新版拖放包](work/build/editor-0.4.2/HellForge-Editor-0.4.2-zh-CN-F8-2FEF5D36.zip)，ZIP SHA-256 `706EE77D0F4859A902DEA001D682389F38B18E1CC290E9F06FD28FAB63FE5831`，DLL SHA-256 `2FEF5D36DDC9D192A8E952E1D4893C13210301556DDC31EDA304E9B8025AB6CF`。从 ZIP 解压到隔离目录验证了重复安装与重复恢复，两份源安装 DLL 哈希仍与基线一致。已安装旧汉化包时，用原包的 `uninstall.bat` 恢复后再安装新版。
 - **下一步**：用户游戏内 F8 验收新版时，使用实际中文输入法确认拼音组字、候选窗、选词提交和取消，再用 Enter 打开结果。覆盖全局搜索、Ctrl+F 浏览筛选、选项选择器。若有漏字，记下具体字符及所在页面。
+
+### 0.5 Weapons 新增字段（2026-12-12）
+
+- 输入为 6fe9b36 迁移清单与 25480438 原版目录。已确认无在途任务。工单 w05_translate，DSH 翻译按计划分三批归并的新增文案，输入 work/build/editor-0.5.0-beta/weapons/batch1.json 至 batch3.json，输出同目录 draft.json。首批先验 AR-2。
+
+- w05_translate 已受理，session-f9fc9cc7-79d5-463c-9498-429a8ac001b3 / op-1。
+
+- w05_embed 技术工单。输入 6fe9b36 的 prepare-weapons.py 与三批字段清单。只改该脚本，接入审定表并支持首件预览。
+
+- w05_embed 已受理，session-4de247a4-a59b-4b3e-9066-a3a841decec9 / op-2。
+
+- 翻译与嵌字遇到 Messages transport failed，原会话分别续接 op-3、op-5 和 op-4。翻译输入精简为 strings.json，负责人按旧表回填选项。
+
+- 用户确认 dsh-subagent-bridge 随本体更新至 0.24.0。嵌字原会话续接 op-6。已收 65 条译稿，合并 42 条旧表选项。独立工单 w05_review 一审同目录 review-input.json，输出 review.txt。
+
+- w05_review 已受理，session-c39a0bbc-1dbb-428d-a4aa-b931d8f04477 / op-7。
+
+- w05_embed 原会话 op-8 仍传输失败，无脚本改动。改派 w05_embed2 接续同一脚本及输入。
+
+- w05_embed2 已受理，session-48345dc2-beb9-4a5c-a22b-9df391f36f23 / op-9。
+- 四个会话均已停止。翻译及一审收尾有传输错误，已核实 65 条译稿和 107 条一审报告完整落盘。技术补单完成。二审已核对 42 种选项并修订文案，AR-2 首件和全量目录检查通过。[验收记录](work/trial/editor-0.5.0-beta/WEAPONS.md#新增字段验收)
+- 下一步按 migration.csv 的 new-or-changed 复核 2 个组标题、3 个子组标题、4 条旧字段说明和 35 个共用引用名。无在途工单。

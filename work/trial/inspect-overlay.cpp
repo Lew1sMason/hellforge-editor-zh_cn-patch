@@ -2,7 +2,10 @@
 #include "test/overlay_test.cpp"
 #undef main
 #include <vector>
+#include <map>
+#include <tuple>
 #include <imm.h>
+#include "editor-0.5.0-beta/call-preview.h"
 
 static bool suppressHostIme;
 
@@ -24,6 +27,8 @@ struct FrameCheck {
 static int EquipmentLive(HfMod* mod, HfRef ref, const HfField* field, HfLiveValue* out)
 {
     int applies = GetLive(mod, ref, field, out);
+    if (!strcmp(field->component, "StratagemCode"))
+        out->base.number = out->now.number = 1; // One simulated up arrow; the default 600 is not a code.
     if (ref == 0x708EA298C82093D0ull && !strcmp(field->component, "WeaponDataComponentData") &&
         field->offset == 356) { // AR-59 Suppressor: weapon.ergonomics
         out->base.number = 60;
@@ -33,9 +38,34 @@ static int EquipmentLive(HfMod* mod, HfRef ref, const HfField* field, HfLiveValu
     if (ref == 0x05E4E5C2DB6E44A2ull && !strcmp(field->component, "LoadoutEntryComponentData") &&
         field->offset >= 12 && field->offset <= 28) // P-2 Peacemaker: empty armory trait slots
         out->base.number = out->now.number = 0;
+    if ((ref == 107 || ref == 136) && !strcmp(field->component, "StratagemDefinition") && field->offset == 80)
+        out->base.number = out->now.number = ref == 107 ? 3 : 4294967295.0; // Simulate limited and unlimited uses.
     if (ref == 119 && !strcmp(field->component, "StratagemDefinition") && field->offset == 200)
         out->base.number = out->now.number = 0; // MD-6: its own cooldown pool
     return applies;
+}
+
+// Keep applied values in the interactive preview only. The SDK mock otherwise
+// returns its original sample on every read, even after a successful F9.
+using PreviewKey = std::tuple<HfRef, std::string, uint16_t>;
+static std::map<PreviewKey, HfValue> previewValues;
+
+static int PreviewSet(HfMod* mod, HfRef ref, const HfField* field, const HfValue* value, uint32_t flags)
+{
+    int result = SetLive(mod, ref, field, value, flags);
+    if (!result) return result;
+    PreviewKey key{ref, field->component, field->offset};
+    if (value) previewValues[key] = *value;
+    else previewValues.erase(key);
+    return result;
+}
+
+static int PreviewGet(HfMod* mod, HfRef ref, const HfField* field, HfLiveValue* out)
+{
+    int result = EquipmentLive(mod, ref, field, out);
+    auto saved = previewValues.find({ref, field->component, field->offset});
+    if (saved != previewValues.end()) out->now = saved->second;
+    return result;
 }
 
 static int EquipmentStat(HfMod* mod, const HfStat* stat, HfLiveValue* out)
@@ -247,6 +277,7 @@ static bool SaveFrame(const char* path, ID3D11Device* device, ID3D11DeviceContex
 
 int main(int argc, char** argv)
 {
+    const bool calls = argc == 5 && strcmp(argv[4], "--call-preview") == 0;
     const bool equipment = argc == 5 && strcmp(argv[4], "--equipment") == 0;
     const bool entityNames = argc == 5 && strcmp(argv[4], "--entity-names") == 0;
     const bool factionNames = entityNames || (argc == 5 && strcmp(argv[4], "--faction-names") == 0);
@@ -255,9 +286,9 @@ int main(int argc, char** argv)
     const bool effects = ime || (argc == 5 && strcmp(argv[4], "--effects") == 0);
     const bool catalogueSearch = factionNames || spawning || effects;
     const bool sweep = equipment || catalogueSearch || (argc == 5 && strcmp(argv[4], "--sweep") == 0);
-    if ((argc != 4 && !sweep) || strlen(argv[2]) >= sizeof g_folder ||
+    if ((argc != 4 && !sweep && !calls) || strlen(argv[2]) >= sizeof g_folder ||
         (sweep && strlen(argv[3]) >= sizeof g_logsFolder)) {
-        fputs("Usage: inspect-overlay.exe <editor.dll> <test catalogue folder> <initial.bmp>\n"
+        fputs("Usage: inspect-overlay.exe <editor.dll> <test catalogue folder> <initial.bmp> [--call-preview]\n"
               "       inspect-overlay.exe <editor.dll> <isolated catalogue folder> <output directory> --sweep|--equipment|--faction-names|--entity-names|--spawning|--effects\n", stderr);
         return 2;
     }
@@ -275,8 +306,8 @@ int main(int argc, char** argv)
     g_api.on = On;
     g_api.hook = Hook;
     g_api.mod_folder = ModFolder;
-    g_api.set_live = SetLive;
-    g_api.get_live = equipment ? EquipmentLive : GetLive;
+    g_api.set_live = calls ? PreviewSet : SetLive;
+    g_api.get_live = calls ? PreviewGet : equipment ? EquipmentLive : GetLive;
     g_api.record = Record;
     g_api.get_stat = equipment ? EquipmentStat : GetStat;
     g_api.session = Session;
@@ -342,6 +373,7 @@ int main(int argc, char** argv)
         fputs("Could not initialize the Editor DLL.\n", stderr);
         return 1;
     }
+    if (calls && !call_preview::bind(editor)) { fputs("Unexpected call preview DLL.\n", stderr); return 1; }
     g_ready(&g_mod, HF_EVENT_ENTITIES_READY, nullptr);
     if (!sweep) {
         ShowWindow(window, SW_SHOW);
@@ -379,12 +411,22 @@ int main(int argc, char** argv)
     MSG message;
     while (IsWindow(window)) {
         while (PeekMessageW(&message, nullptr, 0, 0, PM_REMOVE)) {
+            if (calls && message.hwnd == window && call_preview::consume(message)) continue;
             TranslateMessage(&message);
             DispatchMessageW(&message);
         }
         if (!IsWindow(window)) break;
         if (!sweep && IsIconic(window)) { Sleep(80); continue; }
         if (frame == 8) Key(window, VK_F8);
+        if (calls) {
+            switch (frame) {
+            case 20: Key(window, VK_F6); break;
+            case 24: Type(window, "Eagle 500kg Bomb"); break;
+            case 27: Key(window, VK_RETURN); break;
+            case 29: Key(window, VK_RIGHT); break;
+            case 31: ControlKey(window, VK_DOWN); break;
+            }
+        }
         if ((equipment && !EquipmentInput(window, frame)) ||
             (catalogueSearch && !CatalogueSearchInput(window, frame, pageCount, spawning, effects, ime))) {
             fputs("Could not send the scripted search or Ctrl+Down to the inspection window.\n", stderr);
